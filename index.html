@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0b2e59">
+<title>Lijnen &amp; omleidingen</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--blauw:#0a58ca;--oranje:#f07800;--donker:#0b2e59;--grijs:#6c757d}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font-family:-apple-system,system-ui,sans-serif;background:#eef1f5;color:#111;-webkit-tap-highlight-color:transparent}
+header{background:var(--donker);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 14px 12px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:20px}
+header .sub{font-size:12px;opacity:.75;margin-top:2px}
+.zoekrij{display:flex;gap:8px;margin-top:10px}
+.zoekrij input{flex:1;padding:11px 12px;border-radius:10px;border:none;font-size:17px}
+.chip{border:none;border-radius:10px;padding:0 12px;font-weight:700;background:#24497a;color:#fff;font-size:14px}
+.chip.aan{background:var(--oranje)}
+main{padding:10px 10px calc(20px + env(safe-area-inset-bottom))}
+h2{font-size:14px;color:#444;margin:16px 4px 8px;text-transform:uppercase;letter-spacing:.04em}
+.melding{background:#fff6ec;border:2px solid var(--oranje);border-radius:12px;padding:10px 12px;margin:4px 0 10px;font-size:14px}
+.melding b{color:#a34f00}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.kaart{background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.12);display:flex;align-items:stretch;overflow:hidden}
+.kaart .hoofd{flex:1;display:flex;gap:12px;align-items:center;padding:10px;border:none;background:none;text-align:left;font:inherit;color:inherit;cursor:pointer;min-width:0}
+.nr{background:var(--blauw);color:#fff;font-weight:800;font-size:20px;min-width:52px;height:52px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tekst{min-width:0}.tekst .n{font-weight:700;font-size:15px}.tekst .r{font-size:13px;color:#555;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.omlknop{border:none;background:var(--oranje);color:#fff;font-weight:800;font-size:13px;padding:0 12px;cursor:pointer;line-height:1.15}
+.status{display:inline-block;font-size:11px;font-weight:700;padding:2px 6px;border-radius:6px;color:#fff;margin-right:4px}
+.s-actief{background:#198754}.s-gepland{background:var(--grijs)}
+/* navigatie */
+#nav{position:fixed;inset:0;display:none;z-index:10;background:#ddd}
+#nav.open{display:block}
+#map{position:absolute;inset:0}
+#balk{position:absolute;top:0;left:0;right:0;z-index:1000;padding:calc(6px + env(safe-area-inset-top)) 6px 6px;display:flex;gap:6px;align-items:center;background:rgba(255,255,255,.95);box-shadow:0 1px 4px rgba(0,0,0,.2)}
+#balk .t{flex:1;font-weight:700;font-size:15px;line-height:1.2;min-width:0}
+#balk .t small{display:block;font-weight:400;color:#555;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rb{border:none;background:#e9ecef;border-radius:10px;padding:10px 11px;font-size:15px;font-weight:600;color:#111;text-decoration:none;white-space:nowrap}
+.rb.osm{background:#2e7d32;color:#fff}
+#bord{position:absolute;left:10px;right:10px;top:calc(66px + env(safe-area-inset-top));z-index:1000;background:#ffd400;border-radius:12px;padding:10px 14px;font-weight:700;font-size:18px;box-shadow:0 2px 8px rgba(0,0,0,.3);display:none}
+#bord small{display:block;font-size:15px;font-weight:600}
+.fab{position:absolute;right:14px;z-index:1000;width:58px;height:58px;border-radius:50%;border:none;background:#fff;font-size:26px;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+#volg{bottom:calc(26px + env(safe-area-inset-bottom))}
+#geluid{bottom:calc(96px + env(safe-area-inset-bottom));font-size:22px}
+.fab.aan{background:var(--blauw);color:#fff}
+#paneel{position:absolute;left:0;right:0;bottom:0;z-index:1001;background:#fff;border-radius:16px 16px 0 0;padding:14px 14px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -2px 10px rgba(0,0,0,.25);max-height:65%;overflow:auto;display:none;font-size:14px}
+#paneel.open{display:block}
+#paneel h3{margin:4px 0 8px;font-size:16px}
+.keuze{display:flex;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid #eee}
+.keuze .k{flex:1}.keuze .k small{display:block;color:#666}
+.keuze button,.keuze a{border:none;border-radius:8px;padding:9px 10px;font-weight:700;font-size:13px;text-decoration:none;color:#fff;background:var(--blauw)}
+.keuze a{background:#2e7d32}
+.keuze.huidig .k{font-weight:700}
+.nummer{background:var(--oranje);color:#fff;border:2px solid #fff;border-radius:50%;width:24px;height:24px;line-height:20px;text-align:center;font-weight:800;font-size:12px}
+.leeg{padding:20px;text-align:center;color:#666}
+</style>
+</head>
+<body>
+<header>
+  <h1>Lijnen &amp; omleidingen</h1>
+  <div class="sub" id="bijgewerkt">Laden…</div>
+  <div class="zoekrij">
+    <input id="zoek" type="search" inputmode="numeric" placeholder="Lijnnummer of plaats…" autocomplete="off">
+    <button class="chip" id="alleenOml">Omleidingen</button>
+  </div>
+</header>
+<main id="lijst"><div class="leeg">Laden…</div></main>
+
+<div id="nav">
+  <div id="map"></div>
+  <div id="balk">
+    <button class="rb" id="terug" aria-label="Terug">‹</button>
+    <div class="t" id="titel"></div>
+    <button class="rb" id="routeknop">Route</button>
+    <a class="rb osm" id="osmand" download>OsmAnd</a>
+  </div>
+  <div id="bord"></div>
+  <button class="fab" id="geluid" title="Gesproken aanwijzingen">🔇</button>
+  <button class="fab aan" id="volg" title="Volg mij">◎</button>
+  <div id="paneel"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+let LIJNEN=[],OML=[],BRON={},filterOml=false;
+const cache={};
+const fmt=s=>{const d=new Date(s);return d.toLocaleDateString('nl-NL',{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'});};
+function status(o){const n=Date.now(),v=new Date(o.van).getTime(),t=new Date(o.tot).getTime();
+  return n<v?['gepland','Gepland']:n>t?['verlopen','Verlopen']:['actief','Nu actief'];}
+const omlNaam=o=>o.traject&&o.traject!==o.plaats?o.plaats+' – '+o.traject:o.plaats;
+const zichtbaar=()=>OML.filter(o=>status(o)[0]!=='verlopen');
+const omlVoor=l=>zichtbaar().filter(o=>(o.lijnen||[]).includes(l.nr)&&(!o.regio||o.regio===l.regio));
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+async function laad(){
+  const nocache='?t='+Math.floor(Date.now()/3e5);
+  const [l,o,b]=await Promise.all([
+    fetch('data/lijnen.json'+nocache).then(r=>r.json()).catch(()=>[]),
+    fetch('data/omleidingen.json'+nocache).then(r=>r.json()).catch(()=>[]),
+    fetch('data/bron.json'+nocache).then(r=>r.json()).catch(()=>({}))]);
+  LIJNEN=l;OML=o;BRON=b;
+  $('bijgewerkt').textContent=b.bijgewerkt?`Dienstregeling bijgewerkt ${fmt(b.bijgewerkt)} · ${LIJNEN.length} lijnen`:'';
+  route();
+}
+async function lijnData(id){
+  if(!cache[id]) cache[id]=await fetch('data/lijn/'+encodeURIComponent(id)+'.json').then(r=>r.json());
+  return cache[id];
+}
+
+/* ---------------- overzicht ---------------- */
+function toonLijst(){
+  const q=$('zoek').value.trim().toLowerCase();
+  const act=zichtbaar();
+  let html='';
+  const actief=act.filter(o=>status(o)[0]==='actief');
+  if(actief.length&&!q) html+=`<div class="melding"><b>${actief.length} actieve omleiding${actief.length>1?'en':''}:</b> `+
+    actief.map(o=>`lijn ${o.lijnen.join(', ')} (${esc(omlNaam(o))})`).join(' · ')+`</div>`;
+  const regios=[...new Set(LIJNEN.map(l=>l.regio))];
+  for(const r of regios){
+    const ls=LIJNEN.filter(l=>l.regio===r).filter(l=>{
+      if(filterOml&&!omlVoor(l).length) return false;
+      if(!q) return true;
+      return l.nr.toLowerCase().startsWith(q)||(l.naam+' '+l.van+' '+l.naar).toLowerCase().includes(q);});
+    if(!ls.length) continue;
+    html+=`<h2>${esc(r)}</h2><div class="grid">`+ls.map(l=>{
+      const om=omlVoor(l);
+      return `<div class="kaart">
+        <button class="hoofd" onclick="go('${l.id}')">
+          <div class="nr" ${om.length?'style="background:var(--oranje)"':''}>${esc(l.nr)}</div>
+          <div class="tekst"><div class="n">${esc(l.naam||('Lijn '+l.nr))}</div>
+          <div class="r">${om.length?om.map(o=>`<span class="status s-${status(o)[0]}">${status(o)[1]}</span>${esc(o.nr)} t/m ${fmt(o.tot)}`).join(' '):esc(l.van+' ⇄ '+l.naar)}</div></div>
+        </button>
+        ${om.length?`<button class="omlknop" onclick="go('${l.id}','${om[0].id}')">Met<br>omleiding</button>`:''}
+      </div>`;}).join('')+`</div>`;
+  }
+  $('lijst').innerHTML=html||`<div class="leeg">${LIJNEN.length?'Geen lijn gevonden.':'Nog geen lijnen geladen.'}</div>`;
+}
+$('zoek').oninput=toonLijst;
+$('alleenOml').onclick=()=>{filterOml=!filterOml;$('alleenOml').classList.toggle('aan',filterOml);toonLijst();};
+
+/* ---------------- navigatie ---------------- */
+let map,lagen,ik=null,volg=true,huidig=null,spreek=false,gezegd={};
+function go(id,oml,v){location.hash='nav/'+id+(v!=null?'/v'+v:'')+(oml?'/o/'+oml:'');}
+$('terug').onclick=()=>{location.hash='';};
+
+function initMap(){
+  map=L.map('map',{zoomControl:false});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+  lagen=L.layerGroup().addTo(map);
+  map.on('dragstart',()=>{volg=false;$('volg').classList.remove('aan');});
+  if('geolocation' in navigator) navigator.geolocation.watchPosition(posUpdate,()=>{},{enableHighAccuracy:true,maximumAge:2000});
+}
+function dist(a,b){const k=Math.cos(a[0]*Math.PI/180)*111320;return Math.hypot((a[1]-b[1])*k,(a[0]-b[0])*111320);}
+function nabij(track,p){let bi=0,bd=1e12;track.forEach((t,i)=>{const d=dist(t,p);if(d<bd){bd=d;bi=i;}});return [bi,bd];}
+
+async function toonNav(id,vsel,omlId){
+  const l=LIJNEN.find(x=>x.id===id); if(!l){location.hash='';return;}
+  const d=await lijnData(id);
+  const o=omlId?OML.find(x=>x.id===omlId):null;
+  if(!map) initMap();
+  $('nav').classList.add('open'); setTimeout(()=>map.invalidateSize(),60);
+  lagen.clearLayers(); $('paneel').classList.remove('open'); $('bord').style.display='none'; gezegd={};
+  // gekozen route: heen en terug (standaard) of een variant
+  let spoor,keer=null,gpx,rnaam;
+  if(vsel==null&&d.heenTerug){spoor=d.heenTerug.spoor;keer=d.heenTerug.keer;gpx=d.heenTerug.gpx;rnaam='Heen en terug';}
+  else{const v=d.varianten[vsel||0];spoor=v.spoor;gpx=v.gpx;rnaam=v.van+' → '+v.naar;}
+  const lijn=L.polyline(spoor,{color:o?'#7a8899':'#0a58ca',weight:o?4:6,opacity:o?.6:.9}).addTo(lagen);
+  L.circleMarker(spoor[0],{radius:8,color:'#fff',weight:2,fillColor:'#198754',fillOpacity:1}).addTo(lagen);
+  if(keer!=null) L.circleMarker(spoor[keer],{radius:8,color:'#fff',weight:2,fillColor:'#dc3545',fillOpacity:1}).addTo(lagen);
+  else L.circleMarker(spoor[spoor.length-1],{radius:8,color:'#fff',weight:2,fillColor:'#dc3545',fillOpacity:1}).addTo(lagen);
+  huidig={l,d,o,punten:[],vsel};
+  let osmGpx=gpx;
+  if(o){
+    (o.routes||[]).forEach(rt=>{ if(!rt.track||!rt.track.length) return;
+      L.polyline(rt.track,{color:'#f07800',weight:7,opacity:.95}).addTo(lagen);
+      (rt.punten||[]).forEach((p,i)=>{
+        L.marker(p.p,{icon:L.divIcon({className:'',html:`<div class="nummer">${i+1}</div>`,iconSize:[24,24],iconAnchor:[12,12]})}).bindTooltip(p.t).addTo(lagen);
+        huidig.punten.push({...p,track:rt.track,idx:nabij(rt.track,p.p)[0],key:o.id+rt.naam+i});
+      });
+    });
+    const g=(o.gpx||[]).filter(x=>!x.lijn||x.lijn===l.nr);
+    if(g.length) osmGpx=g[0].pad;
+    $('titel').innerHTML=`Lijn ${esc(l.nr)} · omleiding<small>${esc(o.nr)} ${esc(omlNaam(o))} · t/m ${fmt(o.tot)}</small>`;
+  } else {
+    $('titel').innerHTML=`Lijn ${esc(l.nr)}<small>${esc(rnaam)}</small>`;
+  }
+  $('osmand').href=osmGpx; $('osmand').setAttribute('download',osmGpx.split('/').pop());
+  $('geluid').style.display=o?'block':'none';
+  volg=true; $('volg').classList.add('aan');
+  if(ik) map.setView(ik.getLatLng(),16); else map.fitBounds(lijn.getBounds(),{padding:[40,40]});
+}
+function paneel(){
+  const {l,d,o,vsel}=huidig, om=omlVoor(l);
+  let h=`<h3>Lijn ${esc(l.nr)} – ${esc(l.naam)}</h3>`;
+  if(om.length){
+    h+=`<div style="font-weight:700;color:#a34f00;margin-top:8px">Omleiding</div>`+om.map(x=>{
+      const g=(x.gpx||[]).filter(y=>!y.lijn||y.lijn===l.nr);
+      return `<div class="keuze ${o&&o.id===x.id?'huidig':''}"><div class="k">${esc(x.nr)} ${esc(omlNaam(x))}<small>${status(x)[1]} · ${fmt(x.van)} t/m ${fmt(x.tot)}</small></div>
+      <button onclick="go('${l.id}','${x.id}')" style="background:var(--oranje)">Navigeer</button>
+      ${g.map(y=>`<a href="${esc(y.pad)}" download>OsmAnd</a>`).join('')}</div>
+      ${o&&o.id===x.id?`<div style="font-size:13px;color:#444;padding:6px 0">${x.reden?'Reden: '+esc(x.reden)+'<br>':''}${x.vervalt&&x.vervalt.length?'<b>Vervalt:</b> '+x.vervalt.map(esc).join(', ')+'<br>':''}${x.tijdelijk&&x.tijdelijk.length?'<b>Tijdelijk:</b> '+x.tijdelijk.map(esc).join(', ')+'<br>':''}${(x.routes||[]).map(r=>`<b>${esc(r.naam)}:</b> ${esc(r.tekst)}`).join('<br>')}</div>`:''}`;}).join('');
+  }
+  h+=`<div style="font-weight:700;margin-top:12px">Normale route</div>`;
+  if(d.heenTerug) h+=`<div class="keuze ${!o&&vsel==null?'huidig':''}"><div class="k">Heen en terug<small>${esc(d.varianten[0].van)} ⇄ ${esc(d.varianten[0].naar)}</small></div>
+    <button onclick="go('${l.id}')">Navigeer</button><a href="${esc(d.heenTerug.gpx)}" download>OsmAnd</a></div>`;
+  h+=d.varianten.map((v,i)=>`<div class="keuze ${!o&&vsel===i?'huidig':''}"><div class="k">${esc(v.van)} → ${esc(v.naar)}<small>${v.ritten?v.ritten+' ritten':''}${/variant/.test(v.naam)?' · '+esc(v.naam.split(' - ').pop()):''}</small></div>
+    <button onclick="go('${l.id}',null,${i})">Navigeer</button><a href="${esc(v.gpx)}" download>OsmAnd</a></div>`).join('');
+  h+=`<p style="color:#666;font-size:12px">OsmAnd: tik op de groene knop, open het bestand en kies OsmAnd. Kies daar <i>Navigeren volgens track</i> voor gesproken aanwijzingen.</p>`;
+  $('paneel').innerHTML=h; $('paneel').classList.toggle('open');
+}
+$('routeknop').onclick=paneel;
+$('map').addEventListener('click',()=>$('paneel').classList.remove('open'));
+
+function posUpdate(p){
+  const ll=[p.coords.latitude,p.coords.longitude];
+  if(!map) return;
+  if(!ik) ik=L.circleMarker(ll,{radius:10,color:'#fff',weight:3,fillColor:'#0d6efd',fillOpacity:1}).addTo(map);
+  else ik.setLatLng(ll);
+  if(volg&&$('nav').classList.contains('open')) map.setView(ll,Math.max(map.getZoom(),16));
+  bord(ll);
+}
+function zeg(t){ if(!spreek||!('speechSynthesis' in window)) return;
+  const u=new SpeechSynthesisUtterance(t); u.lang='nl-NL'; speechSynthesis.cancel(); speechSynthesis.speak(u); }
+function bord(ll){
+  const b=$('bord'); if(!huidig||!huidig.punten.length){b.style.display='none';return;}
+  let best=null;
+  huidig.punten.forEach(p=>{const [i,d]=nabij(p.track,ll); if(d<300&&p.idx>=i){
+    let m=d;for(let k=i;k<p.idx;k++) m+=dist(p.track[k],p.track[k+1]);
+    if(!best||m<best.m) best={p,m};}});
+  if(!best){b.style.display='none';return;}
+  const m=best.m, afst=m<1000?Math.round(m/10)*10+' meter':(m/1000).toFixed(1).replace('.',',')+' kilometer';
+  b.innerHTML=`${esc(best.p.t)}<small>over ${afst}</small>`; b.style.display='block';
+  const k=best.p.key, fase=m<80?2:m<400?1:0;
+  if(fase>(gezegd[k]||0)){gezegd[k]=fase; zeg(fase===2?best.p.t:`Over ${afst}: ${best.p.t}`);}
+}
+$('volg').onclick=()=>{volg=!volg;$('volg').classList.toggle('aan',volg);if(volg&&ik)map.setView(ik.getLatLng(),16);};
+$('geluid').onclick=()=>{spreek=!spreek;$('geluid').textContent=spreek?'🔊':'🔇';$('geluid').classList.toggle('aan',spreek);
+  if(spreek) zeg('Gesproken aanwijzingen staan aan');};
+
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(!h.startsWith('nav/')){$('nav').classList.remove('open');huidig=null;toonLijst();return;}
+  const deel=h.split('/'); const id=deel[1]; let v=null,o=null;
+  for(let i=2;i<deel.length;i++){ if(/^v\d+$/.test(deel[i])) v=+deel[i].slice(1); if(deel[i]==='o') o=deel[++i]; }
+  toonNav(id,v,o);
+}
+window.addEventListener('hashchange',route);
+laad();
+</script>
+</body>
+</html>

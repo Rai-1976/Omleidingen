@@ -1,0 +1,350 @@
+#!/usr/bin/env python3
+"""
+Haalt de NeTEx-dienstregeling van Qbuzz op bij het NDOV-loket en maakt:
+  gpx/<regio>/<lijn>/*.gpx         één GPX per routevariant (volledige resolutie)
+  gpx/<regio>/<lijn>/... heen en terug.gpx   hoofdroute heen + terug in één spoor
+  data/lijnen.json                 overzicht voor het dashboard
+  data/lijn/<regio>-<lijn>.json    vereenvoudigde sporen per lijn (voor de kaart)
+  data/bron.json                   welke NeTEx-bestanden gebruikt zijn
+
+Draait dagelijks via GitHub Actions. Doet niets als de bronbestanden niet veranderd zijn
+(tenzij --force).
+"""
+import argparse, gzip, io, json, math, os, re, shutil, sys, urllib.request
+from collections import defaultdict, Counter
+from datetime import datetime, timezone
+import xml.etree.ElementTree as ET
+
+BASIS = "http://data.ndovloket.nl/netex/qbuzz/"
+REGIO = {"GD": "Groningen-Drenthe", "DMG": "Groningen-Drenthe", "FY": "Fryslân"}
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# ---------------------------------------------------------------- download
+def lijst_bestanden():
+    html = urllib.request.urlopen(BASIS, timeout=60).read().decode("utf-8", "replace")
+    rijen = re.findall(r'href="(NeTEx_QBUZZ_([A-Z]+)_(\d{8})_(\d{8})\.xml\.gz)".*?(\d{2}-\w{3}-\d{4} \d{2}:\d{2})', html, re.S)
+    beste = {}
+    for naam, conc, van, tot, gewijzigd in rijen:
+        if conc not in REGIO:
+            continue
+        t = datetime.strptime(gewijzigd, "%d-%b-%Y %H:%M")
+        if conc not in beste or t > beste[conc][1]:
+            beste[conc] = (naam, t)
+    return {c: {"bestand": n, "gewijzigd": t.isoformat()} for c, (n, t) in beste.items()}
+
+def download(naam):
+    with urllib.request.urlopen(BASIS + naam, timeout=300) as r:
+        return gzip.decompress(r.read())
+
+# ---------------------------------------------------------------- coördinaten
+def rd_naar_wgs84(x, y):
+    """RD (EPSG:28992) -> WGS84, benadering van Schreutelkamp & Strang van Hees (~1 m)."""
+    dx, dy = (x - 155000) * 1e-5, (y - 463000) * 1e-5
+    K = [(0,1,3235.65389),(2,0,-32.58297),(0,2,-0.24750),(2,1,-0.84978),(0,3,-0.06550),
+         (2,2,-0.01709),(1,0,-0.00738),(4,0,0.00530),(2,3,-0.00039),(4,1,0.00033),(1,1,-0.00012)]
+    L = [(1,0,5260.52916),(1,1,105.94684),(1,2,2.45656),(3,0,-0.81885),(1,3,0.05594),
+         (3,1,-0.05607),(0,1,0.01199),(3,2,-0.00256),(1,4,0.00128),(0,2,0.00022),(2,0,-0.00022),(5,0,0.00026)]
+    lat = 52.15517440 + sum(c * dx**p * dy**q for p, q, c in K) / 3600
+    lon = 5.38720621 + sum(c * dx**p * dy**q for p, q, c in L) / 3600
+    return lat, lon
+
+def lees_poslist(el, standaard_srs):
+    """Geeft [(lat, lon), ...] uit een gml:LineString of gml:posList."""
+    srs = el.get("srsName") or standaard_srs or ""
+    pl = None
+    for e in el.iter():
+        if e.tag.endswith("posList"):
+            pl = e; srs = e.get("srsName") or srs
+            break
+    if pl is None:
+        pos = [e.text for e in el.iter() if e.tag.endswith("}pos") and e.text]
+        getallen = [float(v) for t in pos for v in t.split()]
+    else:
+        getallen = [float(v) for v in (pl.text or "").split()]
+    dim = int((pl.get("srsDimension") if pl is not None else None) or el.get("srsDimension") or 2)
+    paren = [getallen[i:i + dim][:2] for i in range(0, len(getallen) - dim + 1, dim)]
+    if not paren:
+        return []
+    rd = "28992" in srs or (not srs and paren[0][0] > 1000)
+    if rd:
+        return [rd_naar_wgs84(a, b) for a, b in paren]
+    if "4326" in srs and abs(paren[0][0]) < 20 and paren[0][1] > 40:  # lon/lat-volgorde
+        return [(b, a) for a, b in paren]
+    return [(a, b) for a, b in paren]
+
+def afstand(a, b):
+    k = math.cos(math.radians((a[0] + b[0]) / 2)) * 111320
+    return math.hypot((a[1] - b[1]) * k, (a[0] - b[0]) * 111320)
+
+def vereenvoudig(p, eps=4.0):
+    if len(p) < 3:
+        return p
+    def seg(a, b, c):
+        k = math.cos(math.radians(a[0])) * 111320
+        ax, ay, bx, by, cx, cy = a[1]*k, a[0]*111320, b[1]*k, b[0]*111320, c[1]*k, c[0]*111320
+        dx, dy = bx - ax, by - ay
+        if dx == dy == 0:
+            return math.hypot(cx - ax, cy - ay)
+        t = max(0, min(1, ((cx - ax) * dx + (cy - ay) * dy) / (dx * dx + dy * dy)))
+        return math.hypot(cx - ax - t * dx, cy - ay - t * dy)
+    houd = {0, len(p) - 1}; stapel = [(0, len(p) - 1)]
+    while stapel:
+        i, j = stapel.pop(); m, mi = 0, None
+        for k in range(i + 1, j):
+            d = seg(p[i], p[j], p[k])
+            if d > m:
+                m, mi = d, k
+        if mi is not None and m > eps:
+            houd.add(mi); stapel += [(i, mi), (mi, j)]
+    return [p[i] for i in sorted(houd)]
+
+def ontdubbel(p):
+    uit = []
+    for q in p:
+        if not uit or afstand(uit[-1], q) > 0.05:
+            uit.append(q)
+    return uit
+
+# ---------------------------------------------------------------- NeTEx lezen
+def lokaal(tag):
+    return tag.rsplit("}", 1)[-1]
+
+def kind(el, naam):
+    for c in el:
+        if lokaal(c.tag) == naam:
+            return c
+    return None
+
+def tekst(el, naam):
+    c = kind(el, naam)
+    return (c.text or "").strip() if c is not None and c.text else ""
+
+def ref(el, naam):
+    c = kind(el, naam)
+    return c.get("ref") if c is not None else None
+
+def lees_netex(xml_bytes, conc):
+    boom = ET.parse(io.BytesIO(xml_bytes)).getroot()
+    srs = ""
+    for e in boom.iter():
+        if lokaal(e.tag) == "DefaultLocationSystem" and e.text:
+            srs = e.text; break
+
+    lijnen, haltes, routepunt_halte, routelinks, routes, jp_route = {}, {}, {}, {}, {}, {}
+    servicelinks, jp_links, jp_stops = {}, {}, {}
+    ritten = Counter()
+
+    for e in boom.iter():
+        t = lokaal(e.tag)
+        if t == "Line":
+            lijnen[e.get("id")] = {"nr": tekst(e, "PublicCode") or tekst(e, "ShortName"), "naam": tekst(e, "Name")}
+        elif t == "ScheduledStopPoint":
+            haltes[e.get("id")] = tekst(e, "Name")
+        elif t == "RoutePoint":
+            for p in e.iter():
+                if lokaal(p.tag) == "ProjectToPointRef" and p.get("ref"):
+                    routepunt_halte[e.get("id")] = p.get("ref")
+        elif t == "RouteLink":
+            ls = next((x for x in e.iter() if lokaal(x.tag) == "LineString"), None)
+            routelinks[(ref(e, "FromPointRef"), ref(e, "ToPointRef"))] = lees_poslist(ls, srs) if ls is not None else []
+        elif t == "ServiceLink":
+            ls = next((x for x in e.iter() if lokaal(x.tag) == "LineString"), None)
+            servicelinks[e.get("id")] = {"geo": lees_poslist(ls, srs) if ls is not None else [],
+                                         "van": ref(e, "FromPointRef"), "naar": ref(e, "ToPointRef")}
+        elif t == "Route":
+            pis = kind(e, "pointsInSequence")
+            punten = []
+            if pis is not None:
+                for p in sorted(pis, key=lambda x: int(x.get("order") or 0)):
+                    r = ref(p, "RoutePointRef")
+                    if r:
+                        punten.append(r)
+            routes[e.get("id")] = {"lijn": ref(e, "LineRef"), "richting": tekst(e, "DirectionType"), "punten": punten}
+        elif t in ("ServiceJourneyPattern", "JourneyPattern"):
+            jp_route[e.get("id")] = ref(e, "RouteRef")
+            lis = kind(e, "linksInSequence")
+            if lis is not None:
+                jp_links[e.get("id")] = [ref(x, "ServiceLinkRef") for x in sorted(lis, key=lambda x: int(x.get("order") or 0))]
+            pis = kind(e, "pointsInSequence")
+            if pis is not None:
+                jp_stops[e.get("id")] = [ref(x, "ScheduledStopPointRef") for x in sorted(pis, key=lambda x: int(x.get("order") or 0))]
+        elif t == "ServiceJourney":
+            jp = ref(e, "ServiceJourneyPatternRef") or ref(e, "JourneyPatternRef")
+            if jp:
+                ritten[jp] += 1
+
+    route_ritten = Counter()
+    for jp, n in ritten.items():
+        if jp_route.get(jp):
+            route_ritten[jp_route[jp]] += n
+
+    uit = []
+    for rid, r in routes.items():
+        geo, ontbreekt = [], 0
+        for a, b in zip(r["punten"], r["punten"][1:]):
+            seg = routelinks.get((a, b))
+            if seg:
+                geo += seg
+            else:
+                ontbreekt += 1
+        stops = [routepunt_halte[p] for p in r["punten"] if p in routepunt_halte]
+        if (not geo or ontbreekt > len(r["punten"]) // 3):
+            # terugval: sporen via ServiceLinks van een journey pattern op deze route
+            for jp, rr in jp_route.items():
+                if rr == rid and jp in jp_links:
+                    geo = [q for sl in jp_links[jp] for q in servicelinks.get(sl, {}).get("geo", [])]
+                    stops = jp_stops.get(jp, stops)
+                    if geo:
+                        break
+        geo = ontdubbel(geo)
+        if len(geo) < 2:
+            continue
+        lijn = lijnen.get(r["lijn"], {"nr": "?", "naam": ""})
+        van = haltes.get(stops[0], "") if stops else ""
+        naar = haltes.get(stops[-1], "") if stops else ""
+        uit.append({"id": rid, "conc": conc, "nr": lijn["nr"], "lijnnaam": lijn["naam"],
+                    "richting": r["richting"], "van": van, "naar": naar,
+                    "ritten": route_ritten.get(rid, 0), "geo": geo})
+    return uit
+
+# ---------------------------------------------------------------- schrijven
+def veilig(s):
+    return re.sub(r'[\\/:*?"<>|]', "-", s).strip()
+
+def gpx(naam, punten):
+    esc = lambda s: s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+    r = ['<?xml version="1.0" encoding="UTF-8"?>',
+         '<gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">',
+         f'  <metadata><name>{esc(naam)}</name></metadata>',
+         f'  <trk><name>{esc(naam)}</name><trkseg>']
+    r += [f'    <trkpt lat="{a:.7f}" lon="{b:.7f}"/>' for a, b in punten]
+    r += ['  </trkseg></trk>', '</gpx>', '']
+    return "\n".join(r)
+
+def lijn_sleutel(nr):
+    m = re.match(r"(\d+)", nr or "")
+    return (int(m.group(1)) if m else 9999, nr)
+
+def bouw(routes, bronnen):
+    for d in ("gpx", "data/lijn"):
+        shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
+        os.makedirs(os.path.join(ROOT, d), exist_ok=True)
+
+    per_lijn = defaultdict(list)
+    for r in routes:
+        per_lijn[(REGIO[r["conc"]], r["nr"])].append(r)
+
+    overzicht = []
+    for (regio, nr), rs in sorted(per_lijn.items(), key=lambda kv: (kv[0][0], lijn_sleutel(kv[0][1]))):
+        # zelfde geometrie = één variant
+        uniek, gezien = [], set()
+        for r in sorted(rs, key=lambda r: -r["ritten"]):
+            key = (r["richting"], tuple((round(a, 4), round(b, 4)) for a, b in r["geo"][::max(1, len(r["geo"]) // 50)]))
+            if key in gezien:
+                continue
+            gezien.add(key); uniek.append(r)
+        regiomap = veilig(regio)
+        map_ = os.path.join(ROOT, "gpx", regiomap, veilig(nr))
+        os.makedirs(map_, exist_ok=True)
+        tellers, varianten = Counter(), []
+        for r in uniek:
+            basis = f"Lijn {nr} - {r['van']} naar {r['naar']}"
+            tellers[basis] += 1
+            naam = basis + (f" - variant {tellers[basis]}" if tellers[basis] > 1 else "")
+            bestand = veilig(naam) + ".gpx"
+            with open(os.path.join(map_, bestand), "w", encoding="utf-8") as f:
+                f.write(gpx(naam, r["geo"]))
+            varianten.append({"naam": naam, "richting": r["richting"], "van": r["van"], "naar": r["naar"],
+                              "ritten": r["ritten"], "gpx": f"gpx/{regiomap}/{veilig(nr)}/{bestand}",
+                              "spoor": [[round(a, 6), round(b, 6)] for a, b in vereenvoudig(r["geo"])],
+                              "_geo": r["geo"]})
+
+        # hoofdroute heen en terug: drukste route + drukste route die terugrijdt
+        heen_terug = None
+        if varianten:
+            a = varianten[0]
+            terug = [v for v in varianten[1:] if v["richting"] != a["richting"]]
+            best = None
+            for v in terug:
+                score = afstand(a["_geo"][-1], v["_geo"][0]) + afstand(v["_geo"][-1], a["_geo"][0])
+                if best is None or score < best[0]:
+                    best = (score, v)
+            if best and best[0] < 3000:
+                b = best[1]
+                if (b["richting"] or "") < (a["richting"] or "") or "Hoofdstation" in b["van"]:
+                    a, b = b, a
+                geo = a["_geo"] + b["_geo"][1:]
+                naam = f"Lijn {nr} - {a['van']} - {a['naar']} (heen en terug)"
+                bestand = veilig(naam) + ".gpx"
+                with open(os.path.join(map_, bestand), "w", encoding="utf-8") as f:
+                    f.write(gpx(naam, geo))
+                heen_terug = {"naam": naam, "gpx": f"gpx/{regiomap}/{veilig(nr)}/{bestand}",
+                              "keer": len(vereenvoudig(a["_geo"])) - 1,
+                              "spoor": [[round(x, 6), round(y, 6)] for x, y in vereenvoudig(geo)]}
+        for v in varianten:
+            v.pop("_geo")
+        sleutel = f"{regiomap}-{veilig(nr)}"
+        lijnnaam = next((r["lijnnaam"] for r in rs if r["lijnnaam"]), "")
+        with open(os.path.join(ROOT, "data", "lijn", sleutel + ".json"), "w", encoding="utf-8") as f:
+            json.dump({"nr": nr, "regio": regio, "naam": lijnnaam, "heenTerug": heen_terug, "varianten": varianten},
+                      f, ensure_ascii=False, separators=(",", ":"))
+        overzicht.append({"id": sleutel, "nr": nr, "regio": regio, "naam": lijnnaam,
+                          "van": varianten[0]["van"] if varianten else "",
+                          "naar": varianten[0]["naar"] if varianten else "",
+                          "varianten": len(varianten)})
+
+    with open(os.path.join(ROOT, "data", "lijnen.json"), "w", encoding="utf-8") as f:
+        json.dump(overzicht, f, ensure_ascii=False, separators=(",", ":"))
+    bronnen["bijgewerkt"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    bronnen["routes"] = len(routes)
+    bronnen["lijnen"] = len(overzicht)
+    with open(os.path.join(ROOT, "data", "bron.json"), "w", encoding="utf-8") as f:
+        json.dump(bronnen, f, ensure_ascii=False, indent=1)
+    return overzicht
+
+# ---------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--lokaal", nargs="*", help="lokale NeTEx-bestanden (test), naam bevat _GD_/_FY_/_DMG_")
+    a = ap.parse_args()
+
+    if a.lokaal:
+        bestanden = {}
+        for p in a.lokaal:
+            c = re.search(r"_(GD|DMG|FY)_", os.path.basename(p)).group(1)
+            bestanden[c] = {"bestand": os.path.basename(p), "pad": p}
+    else:
+        bestanden = lijst_bestanden()
+        if not bestanden:
+            sys.exit("Geen NeTEx-bestanden gevonden op " + BASIS)
+
+    vorige = {}
+    try:
+        vorige = json.load(open(os.path.join(ROOT, "data", "bron.json"), encoding="utf-8")).get("bestanden", {})
+    except Exception:
+        pass
+    if not a.force and not a.lokaal and {c: v["bestand"] for c, v in bestanden.items()} == {c: v["bestand"] for c, v in vorige.items()}:
+        print("Geen nieuwe NeTEx-bestanden; niets te doen.")
+        return
+
+    routes = []
+    for c, info in sorted(bestanden.items()):
+        print("Lezen:", info["bestand"])
+        data = open(info["pad"], "rb").read() if "pad" in info else download(info["bestand"])
+        if data[:2] == b"\x1f\x8b":
+            data = gzip.decompress(data)
+        rs = lees_netex(data, c)
+        print(f"  {len(rs)} routes")
+        routes += rs
+        info.pop("pad", None)
+    # zelfde route-id uit twee bestanden: één keer
+    gezien, uniek = set(), []
+    for r in routes:
+        if r["id"] not in gezien:
+            gezien.add(r["id"]); uniek.append(r)
+    ov = bouw(uniek, {"bestanden": bestanden})
+    print(f"Klaar: {len(ov)} lijnen, {len(uniek)} routes.")
+
+if __name__ == "__main__":
+    main()
