@@ -10,7 +10,7 @@
 <style>
 :root{--blauw:#0a58ca;--oranje:#f07800;--donker:#0b2e59;--grijs:#6c757d}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;font-family:-apple-system,system-ui,sans-serif;background:#eef1f5;color:#111;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;overflow-x:hidden;height:100%;font-family:-apple-system,system-ui,sans-serif;background:#eef1f5;color:#111;-webkit-tap-highlight-color:transparent}
 header{background:var(--donker);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 14px 12px;position:sticky;top:0;z-index:5}
 header h1{margin:0;font-size:20px}
 header .sub{font-size:12px;opacity:.75;margin-top:2px}
@@ -22,7 +22,7 @@ main{padding:10px 10px calc(20px + env(safe-area-inset-bottom))}
 h2{font-size:14px;color:#444;margin:16px 4px 8px;text-transform:uppercase;letter-spacing:.04em}
 .melding{background:#fff6ec;border:2px solid var(--oranje);border-radius:12px;padding:10px 12px;margin:4px 0 10px;font-size:14px}
 .melding b{color:#a34f00}
-.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
 .kaart{background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.12);display:flex;align-items:stretch;overflow:hidden}
 .kaart .hoofd{flex:1;display:flex;gap:12px;align-items:center;padding:10px;border:none;background:none;text-align:left;font:inherit;color:inherit;cursor:pointer;min-width:0}
 .nr{background:var(--blauw);color:#fff;font-weight:800;font-size:20px;min-width:52px;height:52px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
@@ -92,7 +92,8 @@ function status(o){const n=Date.now(),v=new Date(o.van).getTime(),t=new Date(o.t
   return n<v?['gepland','Gepland']:n>t?['verlopen','Verlopen']:['actief','Nu actief'];}
 const omlNaam=o=>o.traject&&o.traject!==o.plaats?o.plaats+' – '+o.traject:o.plaats;
 const zichtbaar=()=>OML.filter(o=>status(o)[0]!=='verlopen');
-const omlVoor=l=>zichtbaar().filter(o=>(o.lijnen||[]).includes(l.nr)&&(!o.regio||o.regio===l.regio));
+const basisNr=nr=>String(nr).split(' (')[0];
+const omlVoor=l=>zichtbaar().filter(o=>(o.lijnids?o.lijnids.includes(l.id):(o.lijnen||[]).includes(basisNr(l.nr)))&&(!o.regio||o.regio===l.regio));
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 async function laad(){
@@ -118,22 +119,22 @@ function toonLijst(){
   const actief=act.filter(o=>status(o)[0]==='actief');
   if(actief.length&&!q) html+=`<div class="melding"><b>${actief.length} actieve omleiding${actief.length>1?'en':''}:</b> `+
     actief.map(o=>`lijn ${o.lijnen.join(', ')} (${esc(omlNaam(o))})`).join(' · ')+`</div>`;
-  const regios=[...new Set(LIJNEN.map(l=>l.regio))];
+  const regios=[...new Set(LIJNEN.map(l=>l.regio))].sort((a,b)=>(a.startsWith('Groningen')?0:1)-(b.startsWith('Groningen')?0:1));
   for(const r of regios){
     const ls=LIJNEN.filter(l=>l.regio===r).filter(l=>{
       if(filterOml&&!omlVoor(l).length) return false;
       if(!q) return true;
-      return l.nr.toLowerCase().startsWith(q)||(l.naam+' '+l.van+' '+l.naar).toLowerCase().includes(q);});
+      return basisNr(l.nr).toLowerCase()===q||basisNr(l.nr).toLowerCase().startsWith(q)||(l.naam+' '+l.van+' '+l.naar).toLowerCase().includes(q);});
     if(!ls.length) continue;
     html+=`<h2>${esc(r)}</h2><div class="grid">`+ls.map(l=>{
       const om=omlVoor(l);
       return `<div class="kaart">
-        <button class="hoofd" onclick="go('${l.id}')">
-          <div class="nr" ${om.length?'style="background:var(--oranje)"':''}>${esc(l.nr)}</div>
+        <button class="hoofd" data-id="${esc(l.id)}" onclick="go(this.dataset.id)">
+          <div class="nr" ${om.length?'style="background:var(--oranje)"':''}>${esc(basisNr(l.nr))}</div>
           <div class="tekst"><div class="n">${esc(l.naam||('Lijn '+l.nr))}</div>
           <div class="r">${om.length?om.map(o=>`<span class="status s-${status(o)[0]}">${status(o)[1]}</span>${esc(o.nr)} t/m ${fmt(o.tot)}`).join(' '):esc(l.van+' ⇄ '+l.naar)}</div></div>
         </button>
-        ${om.length?`<button class="omlknop" onclick="go('${l.id}','${om[0].id}')">Met<br>omleiding</button>`:''}
+        ${om.length?`<button class="omlknop" data-id="${esc(l.id)}" data-o="${esc(om[0].id)}" onclick="go(this.dataset.id,this.dataset.o)">Met<br>omleiding</button>`:''}
       </div>`;}).join('')+`</div>`;
   }
   $('lijst').innerHTML=html||`<div class="leeg">${LIJNEN.length?'Geen lijn gevonden.':'Nog geen lijnen geladen.'}</div>`;
@@ -143,7 +144,7 @@ $('alleenOml').onclick=()=>{filterOml=!filterOml;$('alleenOml').classList.toggle
 
 /* ---------------- navigatie ---------------- */
 let map,lagen,ik=null,volg=true,huidig=null,spreek=false,gezegd={};
-function go(id,oml,v){location.hash='nav/'+id+(v!=null?'/v'+v:'')+(oml?'/o/'+oml:'');}
+function go(id,oml,v){location.hash='nav/'+encodeURIComponent(id)+(v!=null?'/v'+v:'')+(oml?'/o/'+encodeURIComponent(oml):'');}
 $('terug').onclick=()=>{location.hash='';};
 
 function initMap(){
@@ -181,33 +182,33 @@ async function toonNav(id,vsel,omlId){
         huidig.punten.push({...p,track:rt.track,idx:nabij(rt.track,p.p)[0],key:o.id+rt.naam+i});
       });
     });
-    const g=(o.gpx||[]).filter(x=>!x.lijn||x.lijn===l.nr);
+    const g=(o.gpx||[]).filter(x=>!x.lijn||x.lijn===basisNr(l.nr));
     if(g.length) osmGpx=g[0].pad;
-    $('titel').innerHTML=`Lijn ${esc(l.nr)} · omleiding<small>${esc(o.nr)} ${esc(omlNaam(o))} · t/m ${fmt(o.tot)}</small>`;
+    $('titel').innerHTML=`Lijn ${esc(basisNr(l.nr))} · omleiding<small>${esc(o.nr)} ${esc(omlNaam(o))} · t/m ${fmt(o.tot)}</small>`;
   } else {
-    $('titel').innerHTML=`Lijn ${esc(l.nr)}<small>${esc(rnaam)}</small>`;
+    $('titel').innerHTML=`Lijn ${esc(basisNr(l.nr))}<small>${esc(rnaam)}</small>`;
   }
-  $('osmand').href=osmGpx; $('osmand').setAttribute('download',osmGpx.split('/').pop());
+  $('osmand').href=encodeURI(osmGpx); $('osmand').setAttribute('download',osmGpx.split('/').pop());
   $('geluid').style.display=o?'block':'none';
   volg=true; $('volg').classList.add('aan');
   if(ik) map.setView(ik.getLatLng(),16); else map.fitBounds(lijn.getBounds(),{padding:[40,40]});
 }
 function paneel(){
   const {l,d,o,vsel}=huidig, om=omlVoor(l);
-  let h=`<h3>Lijn ${esc(l.nr)} – ${esc(l.naam)}</h3>`;
+  let h=`<h3>Lijn ${esc(basisNr(l.nr))} – ${esc(l.naam)}</h3>`;
   if(om.length){
     h+=`<div style="font-weight:700;color:#a34f00;margin-top:8px">Omleiding</div>`+om.map(x=>{
-      const g=(x.gpx||[]).filter(y=>!y.lijn||y.lijn===l.nr);
+      const g=(x.gpx||[]).filter(y=>!y.lijn||y.lijn===basisNr(l.nr));
       return `<div class="keuze ${o&&o.id===x.id?'huidig':''}"><div class="k">${esc(x.nr)} ${esc(omlNaam(x))}<small>${status(x)[1]} · ${fmt(x.van)} t/m ${fmt(x.tot)}</small></div>
-      <button onclick="go('${l.id}','${x.id}')" style="background:var(--oranje)">Navigeer</button>
-      ${g.map(y=>`<a href="${esc(y.pad)}" download>OsmAnd</a>`).join('')}</div>
+      <button data-id="${esc(l.id)}" data-o="${esc(x.id)}" onclick="go(this.dataset.id,this.dataset.o)" style="background:var(--oranje)">Navigeer</button>
+      ${g.map(y=>`<a href="${esc(encodeURI(y.pad))}" download>OsmAnd</a>`).join('')}</div>
       ${o&&o.id===x.id?`<div style="font-size:13px;color:#444;padding:6px 0">${x.reden?'Reden: '+esc(x.reden)+'<br>':''}${x.vervalt&&x.vervalt.length?'<b>Vervalt:</b> '+x.vervalt.map(esc).join(', ')+'<br>':''}${x.tijdelijk&&x.tijdelijk.length?'<b>Tijdelijk:</b> '+x.tijdelijk.map(esc).join(', ')+'<br>':''}${(x.routes||[]).map(r=>`<b>${esc(r.naam)}:</b> ${esc(r.tekst)}`).join('<br>')}</div>`:''}`;}).join('');
   }
   h+=`<div style="font-weight:700;margin-top:12px">Normale route</div>`;
   if(d.heenTerug) h+=`<div class="keuze ${!o&&vsel==null?'huidig':''}"><div class="k">Heen en terug<small>${esc(d.varianten[0].van)} ⇄ ${esc(d.varianten[0].naar)}</small></div>
-    <button onclick="go('${l.id}')">Navigeer</button><a href="${esc(d.heenTerug.gpx)}" download>OsmAnd</a></div>`;
+    <button data-id="${esc(l.id)}" onclick="go(this.dataset.id)">Navigeer</button><a href="${esc(encodeURI(d.heenTerug.gpx))}" download>OsmAnd</a></div>`;
   h+=d.varianten.map((v,i)=>`<div class="keuze ${!o&&vsel===i?'huidig':''}"><div class="k">${esc(v.van)} → ${esc(v.naar)}<small>${v.ritten?v.ritten+' ritten':''}${/variant/.test(v.naam)?' · '+esc(v.naam.split(' - ').pop()):''}</small></div>
-    <button onclick="go('${l.id}',null,${i})">Navigeer</button><a href="${esc(v.gpx)}" download>OsmAnd</a></div>`).join('');
+    <button data-id="${esc(l.id)}" onclick="go(this.dataset.id,null,${i})">Navigeer</button><a href="${esc(encodeURI(v.gpx))}" download>OsmAnd</a></div>`).join('');
   h+=`<p style="color:#666;font-size:12px">OsmAnd: tik op de groene knop, open het bestand en kies OsmAnd. Kies daar <i>Navigeren volgens track</i> voor gesproken aanwijzingen.</p>`;
   $('paneel').innerHTML=h; $('paneel').classList.toggle('open');
 }
@@ -241,9 +242,9 @@ $('geluid').onclick=()=>{spreek=!spreek;$('geluid').textContent=spreek?'🔊':'�
   if(spreek) zeg('Gesproken aanwijzingen staan aan');};
 
 function route(){
-  const h=decodeURIComponent(location.hash.slice(1));
+  const h=location.hash.slice(1);
   if(!h.startsWith('nav/')){$('nav').classList.remove('open');huidig=null;toonLijst();return;}
-  const deel=h.split('/'); const id=deel[1]; let v=null,o=null;
+  const deel=h.split('/').map(decodeURIComponent); const id=deel[1]; let v=null,o=null;
   for(let i=2;i<deel.length;i++){ if(/^v\d+$/.test(deel[i])) v=+deel[i].slice(1); if(deel[i]==='o') o=deel[++i]; }
   toonNav(id,v,o);
 }
