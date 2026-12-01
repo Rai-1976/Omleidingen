@@ -202,7 +202,7 @@ function paneel(){
       return `<div class="keuze ${o&&o.id===x.id?'huidig':''}"><div class="k">${esc(x.nr)} ${esc(omlNaam(x))}<small>${status(x)[1]} · ${fmt(x.van)} t/m ${fmt(x.tot)}</small></div>
       <button data-id="${esc(l.id)}" data-o="${esc(x.id)}" onclick="go(this.dataset.id,this.dataset.o)" style="background:var(--oranje)">Navigeer</button>
       ${g.map(y=>`<a href="${esc(encodeURI(y.pad))}" download>OsmAnd</a>`).join('')}</div>
-      ${o&&o.id===x.id?`<div style="font-size:13px;color:#444;padding:6px 0">${x.reden?'Reden: '+esc(x.reden)+'<br>':''}${x.vervalt&&x.vervalt.length?'<b>Vervalt:</b> '+x.vervalt.map(esc).join(', ')+'<br>':''}${x.tijdelijk&&x.tijdelijk.length?'<b>Tijdelijk:</b> '+x.tijdelijk.map(esc).join(', ')+'<br>':''}${(x.routes||[]).map(r=>`<b>${esc(r.naam)}:</b> ${esc(r.tekst)}`).join('<br>')}</div>`:''}`;}).join('');
+      ${o&&o.id===x.id?`<div style="font-size:13px;color:#444;padding:6px 0">${x.opmerking?'<b style="color:#b00">'+esc(x.opmerking)+'</b><br>':''}${x.reden?'Reden: '+esc(x.reden)+'<br>':''}${x.vervalt&&x.vervalt.length?'<b>Vervalt:</b> '+x.vervalt.map(esc).join(', ')+'<br>':''}${x.tijdelijk&&x.tijdelijk.length?'<b>Tijdelijk:</b> '+x.tijdelijk.map(esc).join(', ')+'<br>':''}${(x.routes||[]).map(r=>`<b>${esc(r.naam)}:</b> ${esc(r.tekst)}`).join('<br>')}</div>`:''}`;}).join('');
   }
   h+=`<div style="font-weight:700;margin-top:12px">Normale route</div>`;
   if(d.heenTerug) h+=`<div class="keuze ${!o&&vsel==null?'huidig':''}"><div class="k">Heen en terug<small>${esc(d.varianten[0].van)} ⇄ ${esc(d.varianten[0].naar)}</small></div>

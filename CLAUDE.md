@@ -1,0 +1,11 @@
+# Werkafspraken voor deze opslagplaats
+
+- Taal: Nederlands. Eigenaar: buschauffeur Qbuzz, Garage Koningsweg Groningen.
+- `gpx/` en `data/lijnen.json`, `data/lijn/`, `data/bron.json` worden elke nacht door `.github/workflows/dienstregeling.yml` opnieuw gemaakt uit de NeTEx van het NDOV-loket. Niet met de hand wijzigen.
+- Omleidingen staan in `data/omleidingen.json` (lijst objecten) en hun GPX-bestanden in `omleidingen/`.
+  Object: `{id, nr, plaats, traject, lijnen:["76"], regio:"Groningen-Drenthe", van:"YYYY-MM-DDTHH:MM", tot:"...", reden, vervalt:[], tijdelijk:[], opmerking?, routes:[{naam, tekst, track:[[lat,lon]...], punten:[{p:[lat,lon], t:"afslag"}]}], gpx:[{lijn:"76", naam, pad:"omleidingen/....gpx"}]}`.
+  Optioneel `lijnids:["Groningen-Drenthe-1 (P+R Reitdiep - Zernike - Hoofdstation)"]` als een lijnnummer dubbel voorkomt.
+- Werkwijze voor een omleidings-PDF: volg de skill `omleiding-verwerken` (GPX per lijn en richting, Valhalla costing bus, waypoints per afslag).
+- Verlopen omleidingen (tot > 2 dagen geleden) mogen weg, met hun GPX in `omleidingen/`.
+- Site: GitHub Pages vanaf `main` (root). Dashboard: `index.html`.
+- Commit-berichten in het Nederlands.
