@@ -3,6 +3,11 @@ name: Dienstregeling bijwerken
 on:
   schedule:
     - cron: "17 2 * * *"   # elke nacht (UTC)
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/dienstregeling.yml"
   workflow_dispatch:
     inputs:
       force:
@@ -27,7 +32,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: NeTEx ophalen en omzetten naar GPX
-        run: python scripts/netex2gpx.py ${{ inputs.force && '--force' || '' }}
+        run: python scripts/netex2gpx.py ${{ (inputs.force || github.event_name == 'push') && '--force' || '' }}
       - name: Wijzigingen opslaan
         run: |
           git config user.name "dienstregeling-bot"
