@@ -1,9 +1,5 @@
 {
  "bestanden": {
-  "DMG": {
-   "bestand": "NeTEx_QBUZZ_DMG_20261120_20261129.xml.gz",
-   "gewijzigd": "2026-11-20T17:40:00"
-  },
   "FY": {
    "bestand": "NeTEx_QBUZZ_FY_20261113_20261213.xml.gz",
    "gewijzigd": "2026-11-13T10:31:00"
@@ -13,7 +9,7 @@
    "gewijzigd": "2026-11-20T17:40:00"
   }
  },
- "bijgewerkt": "2026-12-01T18:53+00:00",
- "routes": 2015,
- "lijnen": 608
+ "bijgewerkt": "2026-12-01T18:55+00:00",
+ "routes": 1790,
+ "lijnen": 589
 }
