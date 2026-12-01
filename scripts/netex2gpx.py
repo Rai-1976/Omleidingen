@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 import xml.etree.ElementTree as ET
 
 BASIS = "http://data.ndovloket.nl/netex/qbuzz/"
-REGIO = {"GD": "Groningen-Drenthe", "DMG": "Groningen-Drenthe", "FY": "Fryslân"}
+REGIO = {"GD": "Groningen-Drenthe", "FY": "Fryslân"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # ---------------------------------------------------------------- download
@@ -312,7 +312,7 @@ def main():
     if a.lokaal:
         bestanden = {}
         for p in a.lokaal:
-            c = re.search(r"_(GD|DMG|FY)_", os.path.basename(p)).group(1)
+            c = re.search(r"_(GD|FY)_", os.path.basename(p)).group(1)
             bestanden[c] = {"bestand": os.path.basename(p), "pad": p}
     else:
         bestanden = lijst_bestanden()
