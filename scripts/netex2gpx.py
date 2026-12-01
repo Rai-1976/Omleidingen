@@ -130,48 +130,62 @@ def lees_netex(xml_bytes, conc):
         if lokaal(e.tag) == "DefaultLocationSystem" and e.text:
             srs = e.text; break
 
-    lijnen, haltes, routepunt_halte, routelinks, routes, jp_route = {}, {}, {}, {}, {}, {}
-    servicelinks, jp_links, jp_stops = {}, {}, {}
+    lijnen, haltes, halte_area, areas, routepunt_halte, rp_loc = {}, {}, {}, {}, {}, {}
+    routelinks, routelink_id, routes, jp_route = {}, {}, {}, {}
     ritten = Counter()
 
     for e in boom.iter():
         t = lokaal(e.tag)
         if t == "Line":
-            lijnen[e.get("id")] = {"nr": tekst(e, "PublicCode") or tekst(e, "ShortName"), "naam": tekst(e, "Name")}
+            ext = next((x.get("ref") for x in e if lokaal(x.tag) == "ExternalLineRef" and x.get("type") == "VetagLineNumber"), None)
+            tos = ref(e, "TypeOfServiceRef") or ""
+            lijnen[e.get("id")] = {"nr": ext or tekst(e, "PublicCode") or tekst(e, "ShortName"),
+                                   "naam": tekst(e, "Name"), "flex": tos.endswith(":Flex")}
         elif t == "ScheduledStopPoint":
             haltes[e.get("id")] = tekst(e, "Name")
+            for p in e.iter():
+                lt = lokaal(p.tag)
+                if lt == "ProjectToPointRef" and p.get("ref"):
+                    routepunt_halte[p.get("ref")] = e.get("id")
+                elif lt == "StopAreaRef" and p.get("ref"):
+                    halte_area[e.get("id")] = p.get("ref")
+        elif t == "StopArea":
+            areas[e.get("id")] = tekst(e, "Name")
         elif t == "RoutePoint":
             for p in e.iter():
-                if lokaal(p.tag) == "ProjectToPointRef" and p.get("ref"):
-                    routepunt_halte[e.get("id")] = p.get("ref")
+                lt = lokaal(p.tag)
+                if lt == "ProjectToPointRef" and p.get("ref"):      # andere profielen
+                    routepunt_halte.setdefault(e.get("id"), p.get("ref"))
+                elif lt == "pos" and p.text:
+                    rp_loc[e.get("id")] = lees_poslist(p, srs)[0] if lees_poslist(p, srs) else None
         elif t == "RouteLink":
             ls = next((x for x in e.iter() if lokaal(x.tag) == "LineString"), None)
-            routelinks[(ref(e, "FromPointRef"), ref(e, "ToPointRef"))] = lees_poslist(ls, srs) if ls is not None else []
-        elif t == "ServiceLink":
-            ls = next((x for x in e.iter() if lokaal(x.tag) == "LineString"), None)
-            servicelinks[e.get("id")] = {"geo": lees_poslist(ls, srs) if ls is not None else [],
-                                         "van": ref(e, "FromPointRef"), "naar": ref(e, "ToPointRef")}
+            geo = lees_poslist(ls, srs) if ls is not None else []
+            routelink_id[e.get("id")] = geo
+            routelinks[(ref(e, "FromPointRef"), ref(e, "ToPointRef"))] = geo
         elif t == "Route":
             pis = kind(e, "pointsInSequence")
-            punten = []
+            punten, links = [], []
             if pis is not None:
-                for p in sorted(pis, key=lambda x: int(x.get("order") or 0)):
+                for p in pis:
                     r = ref(p, "RoutePointRef")
                     if r:
                         punten.append(r)
-            routes[e.get("id")] = {"lijn": ref(e, "LineRef"), "richting": tekst(e, "DirectionType"), "punten": punten}
+                    links.append(ref(p, "OnwardRouteLinkRef"))
+            routes[e.get("id")] = {"lijn": ref(e, "LineRef"), "richting": tekst(e, "DirectionType"),
+                                   "punten": punten, "links": links}
         elif t in ("ServiceJourneyPattern", "JourneyPattern"):
             jp_route[e.get("id")] = ref(e, "RouteRef")
-            lis = kind(e, "linksInSequence")
-            if lis is not None:
-                jp_links[e.get("id")] = [ref(x, "ServiceLinkRef") for x in sorted(lis, key=lambda x: int(x.get("order") or 0))]
-            pis = kind(e, "pointsInSequence")
-            if pis is not None:
-                jp_stops[e.get("id")] = [ref(x, "ScheduledStopPointRef") for x in sorted(pis, key=lambda x: int(x.get("order") or 0))]
         elif t == "ServiceJourney":
             jp = ref(e, "ServiceJourneyPatternRef") or ref(e, "JourneyPatternRef")
             if jp:
                 ritten[jp] += 1
+
+    def haltenaam(ssp):
+        n = haltes.get(ssp, "")
+        n = re.sub(r"\s*\((Perron|perron|halte|Halte)[^)]*\)", "", n)
+        n = re.sub(r"\s*\(([^)]*)\)", r" \1", n).strip()
+        return n or areas.get(halte_area.get(ssp), "")
 
     route_ritten = Counter()
     for jp, n in ritten.items():
@@ -180,30 +194,25 @@ def lees_netex(xml_bytes, conc):
 
     uit = []
     for rid, r in routes.items():
-        geo, ontbreekt = [], 0
-        for a, b in zip(r["punten"], r["punten"][1:]):
-            seg = routelinks.get((a, b))
+        lijn = lijnen.get(r["lijn"], {"nr": "?", "naam": "", "flex": False})
+        if lijn["flex"]:
+            continue
+        geo = []
+        for i, l in enumerate(r["links"]):
+            seg = routelink_id.get(l) if l else None
+            if seg is None and i + 1 < len(r["punten"]):
+                seg = routelinks.get((r["punten"][i], r["punten"][i + 1]))
             if seg:
                 geo += seg
-            else:
-                ontbreekt += 1
-        stops = [routepunt_halte[p] for p in r["punten"] if p in routepunt_halte]
-        if (not geo or ontbreekt > len(r["punten"]) // 3):
-            # terugval: sporen via ServiceLinks van een journey pattern op deze route
-            for jp, rr in jp_route.items():
-                if rr == rid and jp in jp_links:
-                    geo = [q for sl in jp_links[jp] for q in servicelinks.get(sl, {}).get("geo", [])]
-                    stops = jp_stops.get(jp, stops)
-                    if geo:
-                        break
+            elif i + 1 < len(r["punten"]) and rp_loc.get(r["punten"][i]) and rp_loc.get(r["punten"][i + 1]):
+                geo += [rp_loc[r["punten"][i]], rp_loc[r["punten"][i + 1]]]
         geo = ontdubbel(geo)
         if len(geo) < 2:
             continue
-        lijn = lijnen.get(r["lijn"], {"nr": "?", "naam": ""})
-        van = haltes.get(stops[0], "") if stops else ""
-        naar = haltes.get(stops[-1], "") if stops else ""
-        uit.append({"id": rid, "conc": conc, "nr": lijn["nr"], "lijnnaam": lijn["naam"],
-                    "richting": r["richting"], "van": van, "naar": naar,
+        stops = [routepunt_halte[p] for p in r["punten"] if p in routepunt_halte]
+        uit.append({"id": rid, "lijnid": r["lijn"], "conc": conc, "nr": lijn["nr"], "lijnnaam": lijn["naam"],
+                    "richting": r["richting"], "van": haltenaam(stops[0]) if stops else "",
+                    "naar": haltenaam(stops[-1]) if stops else "",
                     "ritten": route_ritten.get(rid, 0), "geo": geo})
     return uit
 
@@ -231,8 +240,14 @@ def bouw(routes, bronnen):
         os.makedirs(os.path.join(ROOT, d), exist_ok=True)
 
     per_lijn = defaultdict(list)
+    nrs = defaultdict(set)
     for r in routes:
-        per_lijn[(REGIO[r["conc"]], r["nr"])].append(r)
+        nrs[(REGIO[r["conc"]], r["nr"])].add(r["lijnid"])
+    for r in routes:
+        nr = r["nr"]
+        if len(nrs[(REGIO[r["conc"]], nr)]) > 1:   # zelfde nummer, andere lijn
+            nr = f"{nr} ({r['lijnnaam'] or r['lijnid'].split(':')[-1]})"
+        per_lijn[(REGIO[r["conc"]], nr)].append(r)
 
     overzicht = []
     for (regio, nr), rs in sorted(per_lijn.items(), key=lambda kv: (kv[0][0], lijn_sleutel(kv[0][1]))):

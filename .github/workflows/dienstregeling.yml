@@ -31,8 +31,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Debug (tijdelijk)
-        run: python scripts/debug_netex.py
       - name: NeTEx ophalen en omzetten naar GPX
         run: python scripts/netex2gpx.py ${{ (inputs.force || github.event_name == 'push') && '--force' || '' }}
       - name: Wijzigingen opslaan
