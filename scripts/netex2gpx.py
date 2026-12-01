@@ -139,7 +139,7 @@ def lees_netex(xml_bytes, conc):
         if t == "Line":
             ext = next((x.get("ref") for x in e if lokaal(x.tag) == "ExternalLineRef" and x.get("type") == "VetagLineNumber"), None)
             tos = ref(e, "TypeOfServiceRef") or ""
-            lijnen[e.get("id")] = {"nr": ext or tekst(e, "PublicCode") or tekst(e, "ShortName"),
+            lijnen[e.get("id")] = {"nr": tekst(e, "PublicCode") or ext or tekst(e, "ShortName"),
                                    "naam": tekst(e, "Name"), "flex": tos.endswith(":Flex")}
         elif t == "ScheduledStopPoint":
             haltes[e.get("id")] = tekst(e, "Name")
