@@ -1,15 +1,15 @@
 {
  "bestanden": {
   "FY": {
-   "bestand": "NeTEx_QBUZZ_FY_20261113_20261213.xml.gz",
-   "gewijzigd": "2026-11-13T10:31:00"
+   "bestand": "NeTEx_QBUZZ_FY_20261202_20261213.xml.gz",
+   "gewijzigd": "2026-12-02T17:54:00"
   },
   "GD": {
    "bestand": "NeTEx_QBUZZ_GD_20261120_20261128.xml.gz",
    "gewijzigd": "2026-11-20T17:40:00"
   }
  },
- "bijgewerkt": "2026-12-01T19:03+00:00",
- "routes": 994,
- "lijnen": 207
+ "bijgewerkt": "2026-12-03T04:35+00:00",
+ "routes": 1004,
+ "lijnen": 208
 }
