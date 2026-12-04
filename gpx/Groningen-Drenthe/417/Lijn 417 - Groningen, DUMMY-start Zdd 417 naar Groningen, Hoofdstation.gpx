@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
-  <metadata><name>Lijn 417 - Groningen, DUMMY-start Zdd 417 naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
-  <trk><name>Lijn 417 - Groningen, DUMMY-start Zdd 417 naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
+  <metadata><name>Lijn 417 - Groningen, DUMMY-start Zdd 417 naar Groningen, Hoofdstation</name></metadata>
+  <trk><name>Lijn 417 - Groningen, DUMMY-start Zdd 417 naar Groningen, Hoofdstation</name><trkseg>
     <trkpt lat="53.2162496" lon="6.5714216"/>
     <trkpt lat="53.2161523" lon="6.5712692"/>
     <trkpt lat="53.2161256" lon="6.5712386"/>
@@ -1320,5 +1320,6 @@
     <trkpt lat="53.2097211" lon="6.5618123"/>
     <trkpt lat="53.2097647" lon="6.5619482"/>
     <trkpt lat="53.2098209" lon="6.5635515"/>
+    <trkpt lat="53.2098748" lon="6.5653791"/>
   </trkseg></trk>
 </gpx>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
-  <metadata><name>Lijn 4 (Beijum - Roden) - Roden, Kastelenlaan naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
-  <trk><name>Lijn 4 (Beijum - Roden) - Roden, Kastelenlaan naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
+  <metadata><name>Lijn 4 (Beijum - Roden) - Roden, Kastelenlaan naar Groningen, Hoofdstation</name></metadata>
+  <trk><name>Lijn 4 (Beijum - Roden) - Roden, Kastelenlaan naar Groningen, Hoofdstation</name><trkseg>
     <trkpt lat="53.1329597" lon="6.4044511"/>
     <trkpt lat="53.1329956" lon="6.4044519"/>
     <trkpt lat="53.1331752" lon="6.4044711"/>
@@ -629,5 +629,6 @@
     <trkpt lat="53.2097211" lon="6.5618123"/>
     <trkpt lat="53.2097647" lon="6.5619482"/>
     <trkpt lat="53.2098209" lon="6.5635515"/>
+    <trkpt lat="53.2098464" lon="6.5646149"/>
   </trkseg></trk>
 </gpx>
