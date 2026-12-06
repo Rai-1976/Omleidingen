@@ -174,12 +174,13 @@ let dag=null,openLijn=null;
 let pakket=null;
 const kiesKey='focusdash-dienstkeuze';
 function zetGekozen(){try{const k=JSON.parse(localStorage.getItem(kiesKey)||'null');if(!pakket||!k||k.datum!==today())return false;const d=(pakket.diensten||[]).find(x=>x.dienst&&x.dienst.nr===k.nr);if(!d)return false;dag=Object.assign({},d,{datum:today()});return true}catch(e){return false}}
-fetch('diensten.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(p=>{if(!p||!Array.isArray(p.diensten))return;pakket=p;if(!dag||dag.datum!==today())zetGekozen();render()}).catch(()=>{});
+fetch('diensten.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(p=>{if(!p||!Array.isArray(p.diensten))return;pakket=p;if(!dag||dag.datum!==today()){if(!zetGekozen())opDatum()}render()}).catch(()=>{});
+function opDatum(){if(!pakket||(dag&&dag.overnacht))return false;const d=(pakket.diensten||[]).find(x=>x.datum===today()&&x.dienst);if(!d)return false;dag=d;const extra=(d.omlopen||[]).map(String).filter(n=>!om.list.includes(n));if(extra.length){if(om.date!==today())om={date:today(),list:[]};om.list.push(...extra);omSave()}return true}
 const gisteren=()=>{const d=new Date();d.setDate(d.getDate()-1);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const nuMin=()=>{const n=new Date();return n.getHours()*60+n.getMinutes()};
 fetch('vandaag.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;
- if(d.datum===gisteren()){const st=mins(d.start),en=mins(d.eind);if(!(st!=null&&en!=null&&en<st&&nuMin()<=en+30))return;d.overnacht=true}
- else if(d.datum!==today())return;dag=d;
+ if(d.datum===gisteren()){const st=mins(d.start),en=mins(d.eind);if(!(st!=null&&en!=null&&en<st&&nuMin()<=en+30)){if(!dag&&opDatum())render();return}d.overnacht=true}
+ else if(d.datum!==today()){if(!dag&&opDatum())render();return}dag=d;
  const extra=(d.omlopen||[]).map(String).filter(n=>!om.list.includes(n));if(extra.length){if(om.date!==today())om={date:today(),list:[]};om.list.push(...extra);omSave()}render()}).catch(()=>{});
 const SC='Route naar OsmAnd';
 const absUrl=u=>new URL(u,location.href).href;
