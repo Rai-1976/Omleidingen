@@ -1,0 +1,585 @@
+{
+ "datum": "2026-12-06",
+ "start": "16:40",
+ "eind": "00:57",
+ "omlopen": [
+  "648721",
+  "448411",
+  "648044",
+  "458642",
+  "648032"
+ ],
+ "lijnen": [
+  {
+   "nr": "5",
+   "naam": "Annen - Haren - P+R Meerstad - Tersluis/Harkstede",
+   "gpx": [
+    {
+     "naam": "Heen en terug",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Groningen, Tersluis - Annen, Zuid (heen en terug).gpx"
+    },
+    {
+     "naam": "Groningen, Tersluis → Annen, Zuid",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Groningen, Tersluis naar Annen, Zuid.gpx"
+    },
+    {
+     "naam": "Annen, Zuid → Groningen, Tersluis",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Annen, Zuid naar Groningen, Tersluis.gpx"
+    },
+    {
+     "naam": "Scharmer, Goldbergweg → Haren, P+R Haren",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Scharmer, Goldbergweg naar Haren, P+R Haren.gpx"
+    },
+    {
+     "naam": "Haren, P+R Haren → Scharmer, Goldbergweg",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Haren, P+R Haren naar Scharmer, Goldbergweg.gpx"
+    },
+    {
+     "naam": "Scharmer, Goldbergweg → Annen, Zuid",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Scharmer, Goldbergweg naar Annen, Zuid.gpx"
+    },
+    {
+     "naam": "Annen, Zuid → Scharmer, Goldbergweg",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Annen, Zuid naar Scharmer, Goldbergweg.gpx"
+    },
+    {
+     "naam": "Groningen, P+R Meerstad → Haren, P+R Haren",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Groningen, P+R Meerstad naar Haren, P+R Haren.gpx"
+    },
+    {
+     "naam": "Haren, P+R Haren → Groningen, P+R Meerstad",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Haren, P+R Haren naar Groningen, P+R Meerstad.gpx"
+    },
+    {
+     "naam": "Haren, P+R Haren → Groningen, Tersluis",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Haren, P+R Haren naar Groningen, Tersluis.gpx"
+    },
+    {
+     "naam": "Groningen, Tersluis → Haren, P+R Haren",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Groningen, Tersluis naar Haren, P+R Haren.gpx"
+    },
+    {
+     "naam": "Annen, Zuid → Groningen, P+R Meerstad",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Annen, Zuid naar Groningen, P+R Meerstad.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Haren, P+R Haren",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Groningen, Hoofdstation naar Haren, P+R Haren.gpx"
+    },
+    {
+     "naam": "Haren, P+R Haren → Groningen, Hoofdstation",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Haren, P+R Haren naar Groningen, Hoofdstation.gpx"
+    },
+    {
+     "naam": "Groningen, P+R Meerstad → Groningen, Hoofdstation",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Groningen, P+R Meerstad naar Groningen, Hoofdstation.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Groningen, P+R Meerstad",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Groningen, Hoofdstation naar Groningen, P+R Meerstad.gpx"
+    },
+    {
+     "naam": "Groningen, Tersluis → Groningen, Hoofdstation",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Groningen, Tersluis naar Groningen, Hoofdstation.gpx"
+    },
+    {
+     "naam": "Scharmer, Goldbergweg → Groningen, P+R Meerstad",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Scharmer, Goldbergweg naar Groningen, P+R Meerstad.gpx"
+    },
+    {
+     "naam": "Annen, Zuid → Groningen, UMCG Hoofdingang",
+     "pad": "gpx/Groningen-Drenthe/5/Lijn 5 - Annen, Zuid naar Groningen, UMCG Hoofdingang.gpx"
+    }
+   ]
+  },
+  {
+   "nr": "65",
+   "naam": "Zoutkamp - Groningen",
+   "gpx": [
+    {
+     "naam": "Heen en terug",
+     "pad": "gpx/Groningen-Drenthe/65/Lijn 65 - Groningen, Hoofdstation - Zoutkamp, Marnestraat (heen en terug).gpx"
+    },
+    {
+     "naam": "Zoutkamp, Marnestraat → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/65/Lijn 65 - Zoutkamp, Marnestraat naar Groningen, Hoofdstation uitstaphalte ZZ.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Zoutkamp, Marnestraat",
+     "pad": "gpx/Groningen-Drenthe/65/Lijn 65 - Groningen, Hoofdstation naar Zoutkamp, Marnestraat.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Winsum, Station",
+     "pad": "gpx/Groningen-Drenthe/65/Lijn 65 - Groningen, Hoofdstation naar Winsum, Station.gpx"
+    }
+   ]
+  },
+  {
+   "nr": "19",
+   "naam": "WKC Paddepoel - Oranjebuurt - Hoofdstation",
+   "gpx": [
+    {
+     "naam": "Heen en terug",
+     "pad": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, Maartenshof - Groningen, Winkelc P'poel (heen en terug).gpx"
+    },
+    {
+     "naam": "Groningen, Maartenshof → Groningen, Winkelc P'poel",
+     "pad": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, Maartenshof naar Groningen, Winkelc P'poel.gpx"
+    },
+    {
+     "naam": "Groningen, Winkelc P'poel → Groningen, Maartenshof",
+     "pad": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, Winkelc P'poel naar Groningen, Maartenshof.gpx"
+    },
+    {
+     "naam": "Groningen, Winkelc P'poel → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, Winkelc P'poel naar Groningen, Hoofdstation uitstaphalte ZZ.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Groningen, Winkelc P'poel",
+     "pad": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, Hoofdstation naar Groningen, Winkelc P'poel.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Groningen, Maartenshof",
+     "pad": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, Hoofdstation naar Groningen, Maartenshof.gpx"
+    },
+    {
+     "naam": "Groningen, Maartenshof → Groningen, Hoofdstation",
+     "pad": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, Maartenshof naar Groningen, Hoofdstation.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Groningen, MartiniZKH Hoofdingang",
+     "pad": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, Hoofdstation naar Groningen, MartiniZKH Hoofdingang.gpx"
+    },
+    {
+     "naam": "Groningen, MartiniZKH Hoofdingang → Groningen, Hoofdstation uitstaphalte NZ",
+     "pad": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, MartiniZKH Hoofdingang naar Groningen, Hoofdstation uitstaphalte NZ.gpx"
+    }
+   ]
+  },
+  {
+   "nr": "7",
+   "naam": "WKC Paddepoel - Vinkhuizen - Hoofdstation",
+   "gpx": [
+    {
+     "naam": "Heen en terug",
+     "pad": "gpx/Groningen-Drenthe/7/Lijn 7 - Groningen, Hoofdstation - Groningen, Winkelc P'poel (heen en terug).gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Groningen, Winkelc P'poel",
+     "pad": "gpx/Groningen-Drenthe/7/Lijn 7 - Groningen, Hoofdstation naar Groningen, Winkelc P'poel.gpx"
+    },
+    {
+     "naam": "Groningen, Winkelc P'poel → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/7/Lijn 7 - Groningen, Winkelc P'poel naar Groningen, Hoofdstation uitstaphalte ZZ.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Groningen, Winkelc P'poel",
+     "pad": "gpx/Groningen-Drenthe/7/Lijn 7 - Groningen, Hoofdstation naar Groningen, Winkelc P'poel - variant 2.gpx"
+    },
+    {
+     "naam": "Groningen, Winkelc P'poel → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/7/Lijn 7 - Groningen, Winkelc P'poel naar Groningen, Hoofdstation uitstaphalte ZZ - variant 2.gpx"
+    },
+    {
+     "naam": "Groningen, Goudlaan → Groningen, Winkelc P'poel",
+     "pad": "gpx/Groningen-Drenthe/7/Lijn 7 - Groningen, Goudlaan naar Groningen, Winkelc P'poel.gpx"
+    },
+    {
+     "naam": "Groningen, Winkelc P'poel → Groningen, Goudlaan",
+     "pad": "gpx/Groningen-Drenthe/7/Lijn 7 - Groningen, Winkelc P'poel naar Groningen, Goudlaan.gpx"
+    }
+   ]
+  },
+  {
+   "nr": "178",
+   "naam": "Appingedam - Groningen",
+   "gpx": [
+    {
+     "naam": "Heen en terug",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Hoofdstation - Siddeburen, Leeuwerikhoogte (heen en terug).gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Siddeburen, Leeuwerikhoogte",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Hoofdstation naar Siddeburen, Leeuwerikhoogte.gpx"
+    },
+    {
+     "naam": "Siddeburen, Leeuwerikhoogte → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Siddeburen, Leeuwerikhoogte naar Groningen, Hoofdstation uitstaphalte ZZ.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Appingedam, Busstation uitstaphalte",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Hoofdstation naar Appingedam, Busstation uitstaphalte.gpx"
+    },
+    {
+     "naam": "Appingedam, Busstation → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Appingedam, Busstation naar Groningen, Hoofdstation uitstaphalte ZZ.gpx"
+    },
+    {
+     "naam": "Appingedam, Busstation → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Appingedam, Busstation naar Groningen, Hoofdstation uitstaphalte ZZ - variant 2.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Appingedam, Busstation uitstaphalte",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Hoofdstation naar Appingedam, Busstation uitstaphalte - variant 2.gpx"
+    },
+    {
+     "naam": "Siddeburen, Leeuwerikhoogte → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Siddeburen, Leeuwerikhoogte naar Groningen, Hoofdstation uitstaphalte ZZ - variant 2.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Siddeburen, Leeuwerikhoogte",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Hoofdstation naar Siddeburen, Leeuwerikhoogte - variant 2.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Woldendorp, Zwaagweg",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Hoofdstation naar Woldendorp, Zwaagweg.gpx"
+    },
+    {
+     "naam": "Woldendorp, Zwaagweg → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Woldendorp, Zwaagweg naar Groningen, Hoofdstation uitstaphalte ZZ.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Groningen, Roodehaan",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Hoofdstation naar Groningen, Roodehaan.gpx"
+    },
+    {
+     "naam": "Groningen, Roodehaan → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Roodehaan naar Groningen, Hoofdstation uitstaphalte ZZ.gpx"
+    },
+    {
+     "naam": "Woldendorp, Zwaagweg → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Woldendorp, Zwaagweg naar Groningen, Hoofdstation uitstaphalte ZZ - variant 2.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Wagenborgen, Fam Bronsweg",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Hoofdstation naar Wagenborgen, Fam Bronsweg.gpx"
+    },
+    {
+     "naam": "Wagenborgen, Fam Bronsweg → Groningen, Hoofdstation uitstaphalte ZZ",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Wagenborgen, Fam Bronsweg naar Groningen, Hoofdstation uitstaphalte ZZ.gpx"
+    },
+    {
+     "naam": "Groningen, Hoofdstation → Woldendorp, Zwaagweg",
+     "pad": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Hoofdstation naar Woldendorp, Zwaagweg - variant 2.gpx"
+    }
+   ]
+  }
+ ],
+ "dienst": {
+  "nr": "L-5212",
+  "regels": [
+   {
+    "t": "16:40",
+    "k": "Opstap",
+    "soort": "actie",
+    "aankomst": "16:43",
+    "extra": "Aflosauto meenemen"
+   },
+   {
+    "t": "16:43",
+    "k": "MAT",
+    "soort": "mat",
+    "auto": true,
+    "omloop": "62 0001",
+    "van": "GngKon",
+    "naar": "P+R Mstd",
+    "aankomst": "16:49"
+   },
+   {
+    "t": "16:49",
+    "k": "Aflosauto overdragen",
+    "soort": "actie"
+   },
+   {
+    "t": "16:51",
+    "k": "Overnemen",
+    "soort": "actie",
+    "omloop": "64 8721",
+    "extra": "Q-link Mercedes elektrisch"
+   },
+   {
+    "t": "16:51",
+    "k": "5",
+    "soort": "rit",
+    "van": "P+R Mstd",
+    "via": "GnCS B3 17:10",
+    "naar": "HrnP+R",
+    "aankomst": "17:21",
+    "gpx": "gpx/Groningen-Drenthe/5/Lijn 5 - Groningen, P+R Meerstad naar Haren, P+R Haren.gpx",
+    "gpxnaam": "Groningen, P+R Meerstad → Haren, P+R Haren"
+   },
+   {
+    "t": "17:21",
+    "k": "Laden",
+    "soort": "laden",
+    "aankomst": "17:25"
+   },
+   {
+    "t": "17:25",
+    "k": "5",
+    "soort": "rit",
+    "van": "HrnP+R",
+    "naar": "GnCS A4",
+    "aankomst": "17:34",
+    "gpx": "gpx/Groningen-Drenthe/5/Lijn 5 - Haren, P+R Haren naar Groningen, Hoofdstation.gpx",
+    "gpxnaam": "Haren, P+R Haren → Groningen, Hoofdstation"
+   },
+   {
+    "t": "17:34",
+    "k": "Bus overdragen",
+    "soort": "actie"
+   },
+   {
+    "t": "17:38",
+    "k": "Overnemen",
+    "soort": "actie",
+    "omloop": "44 8411",
+    "extra": "Elektrisch 12 m Ebusco, STREEK"
+   },
+   {
+    "t": "17:38",
+    "k": "65",
+    "soort": "rit",
+    "van": "GnCS B2",
+    "naar": "ZkpMns",
+    "aankomst": "18:47",
+    "gpx": "gpx/Groningen-Drenthe/65/Lijn 65 - Groningen, Hoofdstation naar Zoutkamp, Marnestraat.gpx",
+    "gpxnaam": "Groningen, Hoofdstation → Zoutkamp, Marnestraat"
+   },
+   {
+    "t": "18:47",
+    "k": "MAT",
+    "soort": "mat",
+    "van": "ZkpMns",
+    "naar": "zkpgar",
+    "aankomst": "18:51"
+   },
+   {
+    "t": "18:51",
+    "k": "Aan lader",
+    "soort": "actie",
+    "aankomst": "18:52"
+   },
+   {
+    "t": "18:53",
+    "k": "Pauze",
+    "soort": "pauze",
+    "aankomst": "19:10"
+   },
+   {
+    "t": "19:12",
+    "k": "Van lader",
+    "soort": "actie",
+    "aankomst": "19:13"
+   },
+   {
+    "t": "19:13",
+    "k": "MAT",
+    "soort": "mat",
+    "van": "zkpgar",
+    "naar": "ZkpMns",
+    "aankomst": "19:17"
+   },
+   {
+    "t": "19:17",
+    "k": "65",
+    "soort": "rit",
+    "van": "ZkpMns",
+    "naar": "GnCS Uit",
+    "aankomst": "20:21",
+    "gpx": "gpx/Groningen-Drenthe/65/Lijn 65 - Zoutkamp, Marnestraat naar Groningen, Hoofdstation uitstaphalte ZZ.gpx",
+    "gpxnaam": "Zoutkamp, Marnestraat → Groningen, Hoofdstation uitstaphalte ZZ"
+   },
+   {
+    "t": "20:21",
+    "k": "MAT",
+    "soort": "mat",
+    "van": "GnCS Uit",
+    "naar": "Gng126",
+    "aankomst": "20:26"
+   },
+   {
+    "t": "20:26",
+    "k": "Aan lader",
+    "soort": "actie",
+    "aankomst": "20:27"
+   },
+   {
+    "t": "20:27",
+    "k": "Tussentijd",
+    "soort": "tussen",
+    "aankomst": "20:33"
+   },
+   {
+    "t": "20:33",
+    "k": "Meerijden lijn 4",
+    "soort": "actie",
+    "van": "GnBdrPzw",
+    "naar": "GnCS A",
+    "aankomst": "20:38"
+   },
+   {
+    "t": "20:41",
+    "k": "Tussentijd",
+    "soort": "tussen",
+    "aankomst": "20:47"
+   },
+   {
+    "t": "20:47",
+    "k": "Overnemen",
+    "soort": "actie",
+    "omloop": "64 8044",
+    "extra": "Elektrisch 18 m VDL, STAD"
+   },
+   {
+    "t": "20:47",
+    "k": "19",
+    "soort": "rit",
+    "van": "GnCS B5",
+    "naar": "GnHoornM",
+    "aankomst": "20:59",
+    "gpx": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, Hoofdstation naar Groningen, Maartenshof.gpx",
+    "gpxnaam": "Groningen, Hoofdstation → Groningen, Maartenshof"
+   },
+   {
+    "t": "20:59",
+    "k": "Laden",
+    "soort": "laden",
+    "aankomst": "21:07"
+   },
+   {
+    "t": "21:07",
+    "k": "19",
+    "soort": "rit",
+    "van": "GnHoornM",
+    "via": "GnCS A4 21:20",
+    "naar": "GnWKCPdp",
+    "aankomst": "21:32",
+    "gpx": "gpx/Groningen-Drenthe/19/Lijn 19 - Groningen, Maartenshof naar Groningen, Winkelc P'poel.gpx",
+    "gpxnaam": "Groningen, Maartenshof → Groningen, Winkelc P'poel"
+   },
+   {
+    "t": "21:32",
+    "k": "7",
+    "soort": "rit",
+    "van": "GnWKCPdp",
+    "naar": "GnCS Uit",
+    "aankomst": "21:53",
+    "gpx": "gpx/Groningen-Drenthe/7/Lijn 7 - Groningen, Winkelc P'poel naar Groningen, Hoofdstation uitstaphalte ZZ.gpx",
+    "gpxnaam": "Groningen, Winkelc P'poel → Groningen, Hoofdstation uitstaphalte ZZ"
+   },
+   {
+    "t": "21:53",
+    "k": "MAT",
+    "soort": "mat",
+    "van": "GnCS Uit",
+    "naar": "Gng126",
+    "aankomst": "21:58"
+   },
+   {
+    "t": "21:58",
+    "k": "Aan lader",
+    "soort": "actie",
+    "aankomst": "21:59"
+   },
+   {
+    "t": "22:01",
+    "k": "Pauze",
+    "soort": "pauze",
+    "aankomst": "22:37"
+   },
+   {
+    "t": "22:37",
+    "k": "Tussentijd",
+    "soort": "tussen",
+    "aankomst": "22:40"
+   },
+   {
+    "t": "22:40",
+    "k": "Van lader",
+    "soort": "actie",
+    "omloop": "45 8642",
+    "aankomst": "22:43",
+    "extra": "Waterstof 12 m"
+   },
+   {
+    "t": "22:43",
+    "k": "MAT",
+    "soort": "mat",
+    "van": "Gng126",
+    "naar": "GnCS B4",
+    "aankomst": "22:48"
+   },
+   {
+    "t": "22:49",
+    "k": "178",
+    "soort": "rit",
+    "van": "GnCS B4",
+    "naar": "SdbLwrht",
+    "aankomst": "23:32",
+    "gpx": "gpx/Groningen-Drenthe/178/Lijn 178 - Groningen, Hoofdstation naar Siddeburen, Leeuwerikhoogte.gpx",
+    "gpxnaam": "Groningen, Hoofdstation → Siddeburen, Leeuwerikhoogte"
+   },
+   {
+    "t": "23:33",
+    "k": "178",
+    "soort": "rit",
+    "van": "SdbLwrht",
+    "naar": "GnCS Uit",
+    "aankomst": "0:16",
+    "gpx": "gpx/Groningen-Drenthe/178/Lijn 178 - Siddeburen, Leeuwerikhoogte naar Groningen, Hoofdstation uitstaphalte ZZ.gpx",
+    "gpxnaam": "Siddeburen, Leeuwerikhoogte → Groningen, Hoofdstation uitstaphalte ZZ"
+   },
+   {
+    "t": "0:16",
+    "k": "MAT",
+    "soort": "mat",
+    "van": "GnCS Uit",
+    "naar": "GnCS B4",
+    "aankomst": "0:17"
+   },
+   {
+    "t": "0:17",
+    "k": "Bus overdragen",
+    "soort": "actie"
+   },
+   {
+    "t": "0:22",
+    "k": "Overnemen",
+    "soort": "actie",
+    "omloop": "64 8032",
+    "extra": "Elektrisch 18 m Heuliez, Qlk Paars"
+   },
+   {
+    "t": "0:22",
+    "k": "5",
+    "soort": "rit",
+    "van": "GnCS A4",
+    "naar": "Tersluis",
+    "aankomst": "0:42",
+    "gpx": "gpx/Groningen-Drenthe/5/Lijn 5 - Groningen, Tersluis - Annen, Zuid (heen en terug).gpx",
+    "gpxnaam": "Heen en terug (richting niet gevonden)"
+   },
+   {
+    "t": "0:42",
+    "k": "MAT",
+    "soort": "mat",
+    "van": "Tersluis",
+    "naar": "GngKon",
+    "aankomst": "0:55"
+   },
+   {
+    "t": "0:55",
+    "k": "Aan lader",
+    "soort": "actie",
+    "aankomst": "0:56"
+   },
+   {
+    "t": "0:56",
+    "k": "Afstap",
+    "soort": "afstap",
+    "aankomst": "0:57"
+   }
+  ]
+ }
+}
