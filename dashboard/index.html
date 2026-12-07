@@ -182,18 +182,18 @@ const isoD=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+Str
 function geldig(x,datum){if(!x||!x.dienst||x.datum)return false;const d=new Date(datum+'T12:00'),wd=d.getDay();if(x.vanaf&&datum<x.vanaf)return false;if(x.tot&&datum>x.tot)return false;const g=(x.dagen||'').toLowerCase();if(g==='ma-vr'&&(wd===0||wd===6))return false;if(g==='za'&&wd!==6)return false;if(g==='zo'&&wd!==0)return false;return true}
 const geldigeDiensten=datum=>pakket?(pakket.diensten||[]).filter(x=>geldig(x,datum||today())):[];
 function metLijnen(x,datum){const d=Object.assign({},x,{datum});if(!d.lijnen&&pakket&&pakket.lijnen){const nrs=[...new Set((x.dienst.regels||[]).filter(r=>r.soort==='rit').map(r=>String(r.k)))];d.lijnen=nrs.map(n=>pakket.lijnen[n]).filter(Boolean)}return d}
-function zetGekozen(){try{let k=JSON.parse(localStorage.getItem(kiesKey)||'null');if(plan[today()])k={datum:today(),nr:plan[today()]};else if(plan[gisteren()]&&!(k&&k.datum===today()))k={datum:gisteren(),nr:plan[gisteren()]};if(!pakket||!k||!k.nr)return false;
+function zetGekozen(){try{let k=JSON.parse(localStorage.getItem(kiesKey)||'null');if(!(k&&k.datum===today())&&planVan(today()))k={datum:today(),nr:planVan(today())};else if(!(k&&k.datum===today())&&planVan(gisteren()))k={datum:gisteren(),nr:planVan(gisteren())};if(!pakket||!k||!k.nr)return false;
  if(k.datum===today()){const d=dienstVoor(today(),k.nr);if(!d)return false;dag=metLijnen(d,today());voegOm(dag);return true}
  if(k.datum===gisteren()){const d=dienstVoor(gisteren(),k.nr);if(!d)return false;const st=mins(d.start),en=mins(d.eind);if(st!=null&&en!=null&&en<st&&nuMin()<=en+30){dag=metLijnen(d,gisteren());dag.overnacht=true;return true}}
  return false}catch(e){return false}}
 function voegOm(d){const extra=(d.omlopen||[]).map(String).filter(n=>!om.list.includes(n));if(extra.length){if(om.date!==today())om={date:today(),list:[]};om.list.push(...extra);omSave()}}
-fetch('diensten.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(p=>{if(!p||!Array.isArray(p.diensten))return;pakket=p;if(!dag||dag.datum!==today()){if(!zetGekozen())opDatum()}render()}).catch(()=>{});
+fetch('diensten.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(p=>{if(!p||!Array.isArray(p.diensten))return;pakket=p;if(!dag||(dag.datum!==today()&&!dag.overnacht)){if(!zetGekozen())opDatum()}render()}).catch(()=>{});
 function opDatum(){if(!pakket||(dag&&dag.overnacht))return false;const d=(pakket.diensten||[]).find(x=>x.datum===today()&&x.dienst);if(!d)return false;dag=metLijnen(d,today());voegOm(dag);return true}
 const gisteren=()=>{const d=new Date();d.setDate(d.getDate()-1);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const nuMin=()=>{const n=new Date();return n.getHours()*60+n.getMinutes()};
 fetch('vandaag.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;
- if(d.datum===gisteren()){const st=mins(d.start),en=mins(d.eind);if(!(st!=null&&en!=null&&en<st&&nuMin()<=en+30)){if(!dag&&opDatum())render();return}d.overnacht=true}
- else if(d.datum!==today()){if(!dag&&opDatum())render();return}dag=d;
+ if(d.datum===gisteren()){const st=mins(d.start),en=mins(d.eind);if(!(st!=null&&en!=null&&en<st&&nuMin()<=en+30)){if(!dag&&(zetGekozen()||opDatum()))render();return}d.overnacht=true}
+ else if(d.datum!==today()){if(!dag&&(zetGekozen()||opDatum()))render();return}dag=d;
  const extra=(d.omlopen||[]).map(String).filter(n=>!om.list.includes(n));if(extra.length){if(om.date!==today())om={date:today(),list:[]};om.list.push(...extra);omSave()}render()}).catch(()=>{});
 const SC='Route naar OsmAnd';
 const absUrl=u=>new URL(u,location.href).href;
@@ -258,10 +258,11 @@ const morgen=()=>{const d=new Date();d.setDate(d.getDate()+1);return isoD(d)};
 const DAG=['zo','ma','di','wo','do','vr','za'],MND=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];
 const datumT=d=>{const x=new Date(d+'T12:00');return DAG[x.getDay()]+' '+x.getDate()+' '+MND[x.getMonth()]};
 function dienstVoor(datum,nr){const vast=pakket?(pakket.diensten||[]).find(x=>x.datum===datum&&x.dienst&&x.dienst.nr===nr):null;return vast||geldigeDiensten(datum).find(x=>x.dienst.nr===nr)||null}
-function planBlok(){if(!pakket)return '';const pd=planDatum||morgen();const lijst=geldigeDiensten(pd);const cur=plan[pd]||'';
+function planBlok(){if(!pakket)return '';const pd=planDatum||morgen();const lijst=geldigeDiensten(pd);const cur=planVan(pd);
  const rijen=Object.keys(plan).filter(d=>d>=today()).sort().map((d,i)=>{const x=dienstVoor(d,plan[d]);return `<li class="${d===today()?'vd':''}"><b>${esc(datumT(d))}</b><span>${esc(plan[d])}${x&&x.start?' · '+esc(x.start)+'–'+esc(x.eind):''}</span><button data-a="planAg" data-g="${i}">Agenda</button><button data-a="planImg" data-g="${i}">Dienstblad</button><button class="x" data-a="planDel" data-g="${i}" aria-label="Weghalen">×</button></li>`}).join('');
- return `<details class="plan" id="plan"${planOpen?' open':''}><summary>Vooruit plannen${Object.keys(plan).filter(d=>d>=today()).length?' ('+Object.keys(plan).filter(d=>d>=today()).length+')':''}</summary><div class="pf"><input type="date" id="pdat" value="${esc(pd)}" min="${esc(today())}" aria-label="Datum"><select id="pkies" aria-label="Dienst voor deze datum"><option value="">${lijst.length?'Kies dienst…':'Geen diensten op deze dag'}</option>${lijst.map(x=>`<option value="${esc(x.dienst.nr)}"${x.dienst.nr===cur?' selected':''}>${esc(x.dienst.nr)} · ${esc(x.start)}–${esc(x.eind)}</option>`).join('')}</select></div>${rijen?`<ul>${rijen}</ul><small>Agenda: zet de dienst als losse afspraken in je agenda (kies daar ‘Voeg alles toe’). Dienstblad: maakt een afbeelding die je kunt bewaren of delen.</small>`:'<small>Kies een datum en een dienst. Op die dag staat hij vanzelf klaar.</small>'}</details>`}
-const planLijst=()=>Object.keys(plan).filter(d=>d>=today()).sort();
+ return `<details class="plan" id="plan"${planOpen?' open':''}><summary>Vooruit plannen${planLijst().length?' ('+planLijst().length+')':''}</summary><div class="pf"><input type="date" id="pdat" value="${esc(pd)}" min="${esc(today())}" aria-label="Datum"><select id="pkies" aria-label="Dienst voor deze datum"><option value="">${lijst.length?'Kies dienst…':'Geen diensten op deze dag'}</option>${lijst.map(x=>`<option value="${esc(x.dienst.nr)}"${x.dienst.nr===cur?' selected':''}>${esc(x.dienst.nr)} · ${esc(x.start)}–${esc(x.eind)}</option>`).join('')}</select></div>${rijen?`<ul>${rijen}</ul><small>Agenda: zet de dienst als losse afspraken in je agenda (kies daar ‘Voeg alles toe’). Dienstblad: maakt een afbeelding die je kunt bewaren of delen.</small>`:'<small>Kies een datum en een dienst. Op die dag staat hij vanzelf klaar.</small>'}</details>`}
+const planVan=d=>plan[d]||(pakket&&pakket.rooster&&pakket.rooster[d])||'';
+const planLijst=()=>[...new Set(Object.keys(plan).concat(Object.keys((pakket&&pakket.rooster)||{})))].filter(d=>d>=today()&&planVan(d)).sort();
 // ---- agenda (.ics) ----
 function regelTijden(datum,regels){let prev=null,dag=0;return regels.map(r=>{let m=mins(r.t);if(m==null)return null;if(prev!=null&&m<prev-600)dag++;prev=m;let e=mins(r.aankomst);let ed=dag;if(e!=null&&e<m-600)ed++;const b=new Date(datum+'T00:00');const st=new Date(b);st.setDate(b.getDate()+dag);st.setHours(0,m,0,0);let en=null;if(e!=null){en=new Date(b);en.setDate(b.getDate()+ed);en.setHours(0,e,0,0)}return {st,en}})}
 const icsT=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'T'+String(d.getHours()).padStart(2,'0')+String(d.getMinutes()).padStart(2,'0')+'00';
@@ -391,9 +392,9 @@ const acts={
  addT(g){const f=F();form('Nieuwe snelkoppeling',tileFields({name:'',url:'',icon:''},f,g),v=>{f.groups[v.grp!=null?+v.grp:g].tiles.push({name:v.name,url:fixUrl(v.url),icon:iconOf(v),color:v.color})})},
  editT(g,t){const f=F(),T=f.groups[g].tiles[t];form('Snelkoppeling wijzigen',tileFields(T,f,g),v=>{Object.assign(T,{name:v.name,url:fixUrl(v.url),icon:iconOf(v),color:v.color});const ng=v.grp!=null?+v.grp:g;if(ng!==g){f.groups[g].tiles.splice(f.groups[g].tiles.indexOf(T),1);f.groups[ng].tiles.push(T)}},
   [{l:'← Eerder',fn:()=>move(f.groups[g].tiles,t,-1)},{l:'Later →',fn:()=>move(f.groups[g].tiles,t,1)},{l:'Verwijderen',danger:1,fn:()=>f.groups[g].tiles.splice(t,1)}])},
- planAg(i){const d=planLijst()[i];const x=d&&dienstVoor(d,plan[d]);if(!x){alert('Deze dienst geldt niet op '+d);return}openBestand(new Blob([maakIcs(x,d)],{type:'text/calendar'}),'Dienst '+x.dienst.nr+' '+d+'.ics')},
- planImg(i){const d=planLijst()[i];const x=d&&dienstVoor(d,plan[d]);if(!x){alert('Deze dienst geldt niet op '+d);return}dienstbladJpg(x,d)},
- planDel(i){const d=planLijst()[i];if(d){delete plan[d];planSave();planOpen=true;render()}},
+ planAg(i){const d=planLijst()[i];const x=d&&dienstVoor(d,planVan(d));if(!x){alert('Deze dienst geldt niet op '+d);return}openBestand(new Blob([maakIcs(x,d)],{type:'text/calendar'}),'Dienst '+x.dienst.nr+' '+d+'.ics')},
+ planImg(i){const d=planLijst()[i];const x=d&&dienstVoor(d,planVan(d));if(!x){alert('Deze dienst geldt niet op '+d);return}dienstbladJpg(x,d)},
+ planDel(i){const d=planLijst()[i];if(d){if(pakket&&pakket.rooster&&pakket.rooster[d])plan[d]='';else delete plan[d];planSave();planOpen=true;render()}},
  wxSw(){wxMode=wxMode==='kolom'?'strip':'kolom';try{localStorage.setItem('focusdash-weer',wxMode)}catch(e){}render()},
  dLijn(i){openDL=openDL===i?null:i;const el=document.getElementById('dnst');if(el){const n=document.createElement('div');n.innerHTML=dienstBlock();el.replaceWith(n.firstElementChild)}},
  lijnOpen(i){openLijn=openLijn===i?null:i;render()},
