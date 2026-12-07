@@ -17,6 +17,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .tab{flex:none;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;text-decoration:none;color:var(--mute);background:transparent;border:1px solid var(--line);font-weight:600;white-space:nowrap}
 .tab i{width:8px;height:8px;border-radius:50%;background:var(--c)}
 .tab.on{background:color-mix(in srgb,var(--c) 22%,var(--card));color:var(--ink);border-color:color-mix(in srgb,var(--c) 60%,transparent)}
+.instbtn{flex:none;font-size:20px;padding:0 12px;background:transparent;color:var(--mute)}.instbtn.on{background:var(--card2);color:var(--ink)}.instbtn.piep{color:#facc15}
+.inst{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px;margin-bottom:22px}.inst h2{margin:0 0 10px;font-size:18px}.inst .sw{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:600}.inst .sw input{width:24px;height:24px;accent-color:var(--ac)}.inst .rij{display:flex;gap:10px;align-items:center;min-height:44px}.inst select{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card2);padding:0 10px}.inst .pst{margin:10px 0 6px;color:var(--ink);font-variant-numeric:tabular-nums}.inst small{color:var(--mute);display:block}
 .edbtn{flex:none;font-weight:600;background:transparent;color:var(--mute)}.edbtn.on{background:var(--ac);color:#fff;border-color:transparent}
 main{max-width:1000px;margin:0 auto;padding:clamp(18px,4vw,40px) max(4vw,14px) 40px}
 .hd{margin-bottom:28px}
@@ -142,7 +144,7 @@ textarea{width:100%;min-height:150px;font-size:14px;border:1px solid var(--line)
 .omc h3{font-size:13px;color:var(--mute);margin:14px 0 8px;font-weight:600}
 .omc small{display:block;color:var(--mute);font-size:13px;margin-top:8px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body><div id="root"></div><script type="application/json" id="cfg">{"updated":1796638005576,"sample":false,"focuses":[{"id":"werk","name":"Werk","color":"#c8102e","note":"","groups":[{"name":"Dienstvoorbereiding","tiles":[{"name":"Mijn Planning","url":"https://planning.qbuzz.nl/MijnPlanning/Assignments","icon":"i:planning","color":"#e4007c"},{"name":"Omleidingen","url":"https://qbuzz.sharepoint.com/sites/GD/Stremmingen/Forms/Actieve%20stremmingen.aspx","icon":"i:omleiding","color":"#ea580c"},{"name":"Agenda","url":"calshow://","icon":"i:agenda","color":"#e5533d"},{"name":"Buienradar","url":"https://www.buienradar.nl","icon":"i:regen","color":"#0c7bdc"},{"name":"Verkeer","url":"https://www.anwb.nl/verkeer/nederland","icon":"i:verkeer","color":"#e0a100"},{"name":"Qbuzz","url":"https://www.qbuzz.nl","icon":"i:bus","color":"#e4007c"}]},{"name":"Dienst","tiles":[{"name":"Reisregie","url":"tel:+31881272021","icon":"i:telefoon","color":"#16a34a"},{"name":"Omloop zoeken","url":"https://busposities.nl/omloopzoeken","icon":"i:bus","color":"#c8102e"},{"name":"Bussen live","url":"https://transit.reppie.org/","icon":"i:kaart","color":"#a855f7"},{"name":"OVinfo","url":"https://apps.apple.com/app/id1144468923","icon":"i:info","color":"#0a6ebd"},{"name":"OsmAnd","url":"https://osmand.net/map","icon":"i:navigatie","color":"#f28c00"},{"name":"Flitsmeister","url":"https://apps.apple.com/nl/app/flitsmeister/id354936286","icon":"i:waarschuwing","color":"#f5a300"},{"name":"GPS-meldingen","url":"../gps/","icon":"i:kaart","color":"#c8102e"}]}],"omlopen":true},{"id":"pg8r","name":"PG8R","color":"#1d4ed8","note":"","groups":[{"name":"Propagatie","tiles":[{"name":"PSK Reporter","url":"https://pskreporter.info/pskmap.html","icon":"i:golf","color":"#0f766e"},{"name":"Zonnecondities","url":"https://www.hamqsl.com/solar.html","icon":"i:zon","color":"#d97706"},{"name":"DX Summit","url":"https://www.dxsummit.fi","icon":"i:wereld","color":"#1d4ed8"},{"name":"Bliksem","url":"https://map.blitzortung.org","icon":"i:bliksem","color":"#7c3aed"}]},{"name":"Logboek en info","tiles":[{"name":"QRZ PG8R","url":"https://www.qrz.com/db/PG8R","icon":"i:antenne","color":"#334155"},{"name":"Club Log","url":"https://clublog.org","icon":"i:logboek","color":"#15803d"},{"name":"VERON","url":"https://www.veron.nl","icon":"i:antenne","color":"#b91c1c"},{"name":"WebSDR Twente","url":"http://websdr.ewi.utwente.nl:8901/","icon":"i:golf","color":"#0e7490"}]}]}]}</script><script id="app">{
+</style></head><body><div id="root"></div><script type="application/json" id="cfg">{"updated":1796650913950,"sample":false,"focuses":[{"id":"werk","name":"Werk","color":"#c8102e","note":"","groups":[{"name":"Dienstvoorbereiding","tiles":[{"name":"Mijn Planning","url":"https://planning.qbuzz.nl/MijnPlanning/Assignments","icon":"i:planning","color":"#e4007c"},{"name":"Omleidingen","url":"https://qbuzz.sharepoint.com/sites/GD/Stremmingen/Forms/Actieve%20stremmingen.aspx","icon":"i:omleiding","color":"#ea580c"},{"name":"Agenda","url":"calshow://","icon":"i:agenda","color":"#e5533d"},{"name":"Buienradar","url":"https://www.buienradar.nl","icon":"i:regen","color":"#0c7bdc"},{"name":"Verkeer","url":"https://www.anwb.nl/verkeer/nederland","icon":"i:verkeer","color":"#e0a100"},{"name":"Qbuzz","url":"https://www.qbuzz.nl","icon":"i:bus","color":"#e4007c"}]},{"name":"Dienst","tiles":[{"name":"Reisregie","url":"tel:+31881272021","icon":"i:telefoon","color":"#16a34a"},{"name":"Omloop zoeken","url":"https://busposities.nl/omloopzoeken","icon":"i:bus","color":"#c8102e"},{"name":"Bussen live","url":"https://transit.reppie.org/","icon":"i:kaart","color":"#a855f7"},{"name":"OVinfo","url":"https://apps.apple.com/app/id1144468923","icon":"i:info","color":"#0a6ebd"},{"name":"OsmAnd","url":"https://osmand.net/map","icon":"i:navigatie","color":"#f28c00"},{"name":"Flitsmeister","url":"https://apps.apple.com/nl/app/flitsmeister/id354936286","icon":"i:waarschuwing","color":"#f5a300"},{"name":"GPS-meldingen","url":"../gps/","icon":"i:kaart","color":"#c8102e"},{"name":"Spotify","url":"spotify://","icon":"i:muziek","color":"#1db954"}]}],"omlopen":true},{"id":"pg8r","name":"PG8R","color":"#1d4ed8","note":"","groups":[{"name":"Propagatie","tiles":[{"name":"PSK Reporter","url":"https://pskreporter.info/pskmap.html","icon":"i:golf","color":"#0f766e"},{"name":"Zonnecondities","url":"https://www.hamqsl.com/solar.html","icon":"i:zon","color":"#d97706"},{"name":"DX Summit","url":"https://www.dxsummit.fi","icon":"i:wereld","color":"#1d4ed8"},{"name":"Bliksem","url":"https://map.blitzortung.org","icon":"i:bliksem","color":"#7c3aed"}]},{"name":"Logboek en info","tiles":[{"name":"QRZ PG8R","url":"https://www.qrz.com/db/PG8R","icon":"i:antenne","color":"#334155"},{"name":"Club Log","url":"https://clublog.org","icon":"i:logboek","color":"#15803d"},{"name":"VERON","url":"https://www.veron.nl","icon":"i:antenne","color":"#b91c1c"},{"name":"WebSDR Twente","url":"http://websdr.ewi.utwente.nl:8901/","icon":"i:golf","color":"#0e7490"}]}]}]}</script><script id="app">{
 const R=document.getElementById('root');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const col=c=>/^#[0-9a-f]{3,8}$/i.test(c||'')?c:'#666666';
@@ -151,7 +153,7 @@ const fixUrl=u=>{u=String(u||'').trim();if(!u)return '';return /^[a-z][a-z0-9+.-
 const slug=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'focus';
 const mono=n=>{const w=String(n||'?').trim().split(/\s+/);return (w.length>1?w[0][0]+w[1][0]:w[0].slice(0,2)).toUpperCase()};
 const host=u=>{try{if(/^tel:/i.test(u)){const n=u.replace(/^tel:\+31/i,'0').replace(/^tel:/i,'');return n.length===10&&n.startsWith('088')?'('+n.slice(0,3)+') '+n.slice(3,6)+' '+n.slice(6,8)+' '+n.slice(8):n}const x=new URL(u);return x.protocol.startsWith('http')?x.hostname.replace(/^www\./,''):'app-link'}catch(e){return ''}};
-const ICONS_EXTRA={wolk:'<path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19 11a4 4 0 0 1-1 7H7z"/>',halfzon:'<circle cx="8" cy="8" r="3"/><path d="M8 2v1.5M2 8h1.5M3.8 3.8l1 1M12.2 3.8l-1 1"/><path d="M9 20a4 4 0 1 1 .8-7.9A5 5 0 0 1 19 14a3 3 0 0 1-.8 6H9z"/>',sneeuw:'<path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/>',mist:'<path d="M4 9h16M3 13h18M5 17h14"/>'};
+const ICONS_EXTRA={muziek:'<circle cx="12" cy="12" r="9"/><path d="M7.5 9.5c3-1 6.5-.7 9 .8M8 12.6c2.4-.7 5.2-.5 7.3.7M8.6 15.5c2-.5 4-.3 5.7.6"/>',wolk:'<path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19 11a4 4 0 0 1-1 7H7z"/>',halfzon:'<circle cx="8" cy="8" r="3"/><path d="M8 2v1.5M2 8h1.5M3.8 3.8l1 1M12.2 3.8l-1 1"/><path d="M9 20a4 4 0 1 1 .8-7.9A5 5 0 0 1 19 14a3 3 0 0 1-.8 6H9z"/>',sneeuw:'<path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/>',mist:'<path d="M4 9h16M3 13h18M5 17h14"/>'};
 const ICONS={"bus": "<rect x=\"4\" y=\"3\" width=\"16\" height=\"15\" rx=\"3\"/><path d=\"M4 11h16M7 21v-3M17 21v-3M8 14.5h.01M16 14.5h.01\"/>", "kaart": "<path d=\"M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14\"/>", "omleiding": "<path d=\"M5 21V11a5 5 0 0 1 5-5h8\"/><path d=\"m15 3 3 3-3 3\"/><path d=\"M19 21v-6\"/>", "zoeken": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-4-4\"/>", "planning": "<rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M9 4V3h6v1M9 10h6M9 14h6M9 18h3\"/>", "agenda": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4\"/>", "opdrachten": "<path d=\"m12 3 9 5-9 5-9-5 9-5z\"/><path d=\"m3 13 9 5 9-5\"/>", "regen": "<path d=\"M7 15a5 5 0 1 1 1-9.9A6 6 0 0 1 19 8a4 4 0 0 1-1 7H7z\"/><path d=\"m8 18-1 3M12 18l-1 3M16 18l-1 3\"/>", "verkeer": "<rect x=\"8\" y=\"2\" width=\"8\" height=\"20\" rx=\"3\"/><circle cx=\"12\" cy=\"7\" r=\"1.5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/><circle cx=\"12\" cy=\"17\" r=\"1.5\"/>", "trein": "<rect x=\"5\" y=\"3\" width=\"14\" height=\"14\" rx=\"3\"/><path d=\"M5 10h14M8 21l2-4M16 21l-2-4\"/>", "navigatie": "<path d=\"M12 2 20 21l-8-4-8 4 8-19z\"/>", "locatie": "<path d=\"M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z\"/><circle cx=\"12\" cy=\"9\" r=\"2.5\"/>", "waarschuwing": "<path d=\"M12 3 2 20h20L12 3z\"/><path d=\"M12 10v4M12 17h.01\"/>", "antenne": "<path d=\"M12 22V10\"/><circle cx=\"12\" cy=\"8\" r=\"2\"/><path d=\"M8 12a6 6 0 0 1 0-8M16 4a6 6 0 0 1 0 8M5 15a10 10 0 0 1 0-14M19 1a10 10 0 0 1 0 14\"/>", "golf": "<path d=\"M2 12c2-6 4-6 6 0s4 6 6 0 4-6 6 0\"/>", "zon": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/>", "bliksem": "<path d=\"M13 2 4 14h7l-1 8 9-12h-7l1-8z\"/>", "wereld": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>", "logboek": "<path d=\"M4 4h11a3 3 0 0 1 3 3v14H7a3 3 0 0 1-3-3V4z\"/><path d=\"M4 18a3 3 0 0 1 3-3h11M8 8h6\"/>", "info": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v6M12 7.5h.01\"/>", "telefoon": "<rect x=\"7\" y=\"2\" width=\"10\" height=\"20\" rx=\"2\"/><path d=\"M11 18h2\"/>", "huis": "<path d=\"M3 11 12 3l9 8v10H3V11z\"/><path d=\"M9 21v-6h6v6\"/>", "link": "<path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"/>"};
 Object.assign(ICONS,ICONS_EXTRA);
 const ico=t=>{const k=String(t.icon||"");return k.startsWith("i:")&&ICONS[k.slice(2)]?`<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[k.slice(2)]}</svg>`:esc(k||mono(t.name))};
@@ -340,6 +342,44 @@ setInterval(()=>{const el=document.getElementById('dnst');if(el){const n=documen
 const clockT=()=>new Date().toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'});
 const dateT=()=>{const d=new Date().toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});return d[0].toUpperCase()+d.slice(1)};
 setInterval(()=>{const c=document.getElementById('clk'),d=document.getElementById('dt');if(c)c.textContent=clockT();if(d)d.textContent=dateT()},10000);
+/* ---------- instellingen: drie piepjes bij haltes van de huidige rit ---------- */
+const instKey='focusdash-inst';
+let inst={piep:false,straal:75};try{Object.assign(inst,JSON.parse(localStorage.getItem(instKey))||{})}catch(e){}
+let instOpen=false,piepTxt='',actx=null,gpsId=null,wl=null,armed={},ritSl=null;
+const instSave=()=>{try{localStorage.setItem(instKey,JSON.stringify(inst))}catch(e){}};
+function audio(){try{if(!actx)actx=new (window.AudioContext||window.webkitAudioContext)();if(actx.state!=='running')actx.resume()}catch(e){}return actx}
+document.addEventListener('pointerdown',()=>{if(inst.piep)audio()},true);
+function piep3(){const a=audio();if(!a)return;const t0=a.currentTime+.05;for(let i=0;i<3;i++){const o=a.createOscillator(),g=a.createGain(),t=t0+i*.25;o.type='sine';o.frequency.value=1400;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.7,t+.01);g.gain.setValueAtTime(.7,t+.13);g.gain.linearRampToValueAtTime(0,t+.15);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+.17)}}
+const lijnCache={};
+function lijnSleutel(r){const l=lijnData(r.k);const pad=r.gpx||(l&&l.gpx&&l.gpx[0]&&l.gpx[0].pad)||'';const m=/^gpx\/([^/]+)\/([^/]+)\//.exec(pad);return m?m[1]+'-'+m[2]:null}
+function haalLijn(k){if(!(k in lijnCache)){lijnCache[k]=null;fetch('../data/lijn/'+encodeURIComponent(k)+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():false).then(j=>{lijnCache[k]=j||false;if(laatstePos)opPos(laatstePos)}).catch(()=>{delete lijnCache[k]})}return lijnCache[k]}
+function huidigeRit(){const d=dag&&dag.dienst;if(!d||!Array.isArray(d.regels))return null;const now=nuMin()+(dag.overnacht?1440:0);let prev=null;
+ for(const r of d.regels){let m=mins(r.t);if(m!=null&&prev!=null&&m<prev-600)m+=1440;if(m!=null)prev=m;if(r.soort!=='rit'||m==null)continue;let e=mins(r.aankomst);if(e==null)continue;while(e<m)e+=1440;if(now>=m-3&&now<=e+3)return r}return null}
+function ritHaltes(r){const k=lijnSleutel(r);if(!k)return {fout:'geen route bekend'};const j=haalLijn(k);if(j===null)return {laden:1};if(!j)return {fout:'lijngegevens niet gevonden'};
+ const vs=j.varianten||[];const v=r.gpx&&vs.find(x=>x.gpx===r.gpx);const h=(v?[v]:vs).flatMap(x=>x.haltes||[]);
+ return h.length?{haltes:h,alle:!v}:{fout:'nog geen haltes in de lijngegevens'}}
+function piepStatus(t){piepTxt=t;const el=document.getElementById('piepSt');if(el)el.textContent=t}
+const afst=(a,b)=>{const k=Math.cos((a[0]+b[0])/360*Math.PI)*111320;return Math.hypot((a[1]-b[1])*k,(a[0]-b[0])*111320)};
+async function houdWakker(){try{if(inst.piep&&'wakeLock' in navigator&&!wl&&document.visibilityState==='visible'){wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>wl=null)}}catch(e){}}
+document.addEventListener('visibilitychange',houdWakker);
+function piepAan(){
+ if(inst.piep&&gpsId==null){if(!('geolocation' in navigator)){piepStatus('Deze browser heeft geen GPS.');return}piepStatus('Wachten op GPS…');gpsId=navigator.geolocation.watchPosition(opPos,()=>piepStatus('Geen GPS: geef het dashboard toegang tot je locatie.'),{enableHighAccuracy:true,maximumAge:2000,timeout:20000});houdWakker()}
+ if(!inst.piep&&gpsId!=null){navigator.geolocation.clearWatch(gpsId);gpsId=null;try{wl&&wl.release()}catch(e){}wl=null;piepStatus('Uit')}}
+let laatstePos=null;
+function opPos(g){laatstePos=g;const p=[g.coords.latitude,g.coords.longitude],acc=Math.round(g.coords.accuracy);
+ const r=huidigeRit();if(!r){piepStatus(`Geen rit bezig, dus geen piepjes · GPS ±${acc} m`);return}
+ const sl=r.t+'|'+r.k;if(sl!==ritSl){ritSl=sl;armed={}}
+ const h=ritHaltes(r);if(h.laden){piepStatus('Haltes van lijn '+r.k+' laden…');return}if(h.fout){piepStatus('Lijn '+r.k+': '+h.fout);return}
+ if(acc>60){piepStatus(`GPS te onnauwkeurig (±${acc} m)`);return}
+ const rad=inst.straal,per={};h.haltes.forEach(([la,lo,nm])=>{const d=afst(p,[la,lo]);if(!(nm in per)||d<per[nm])per[nm]=d});
+ let dicht=null;for(const nm in per){const d=per[nm];if(d<=rad){if(armed[nm]!==false){armed[nm]=false;piep3()}}else if(d>rad*1.5+30)armed[nm]=true;if(!dicht||d<dicht[1])dicht=[nm,d]}
+ piepStatus(`Lijn ${r.k}${h.alle?' (alle haltes van de lijn)':''} · dichtstbij: ${dicht[0]}, ${Math.round(dicht[1])} m · GPS ±${acc} m`)}
+function instBlok(){return `<section class="inst" id="inst"><h2>Instellingen</h2>
+ <label class="sw"><input type="checkbox" id="instPiep"${inst.piep?' checked':''}><span>Drie piepjes bij een halte</span></label>
+ <label class="rij">Afstand tot de halte <select id="instStraal">${[50,75,100,150,200].map(n=>`<option value="${n}"${n===inst.straal?' selected':''}>${n} m</option>`).join('')}</select></label>
+ <div class="row"><button data-a="piepTest">Test piepjes</button></div>
+ <p class="pst" id="piepSt">${esc(inst.piep?(piepTxt||'Wachten op GPS…'):'Uit')}</p>
+ <small>Piept alleen bij de haltes van de rit die je volgens je dienst nu rijdt, één keer per halte. Het dashboard moet open blijven; het scherm blijft dan vanzelf aan. Tik na het openen één keer op het scherm, anders mag de iPhone geen geluid maken. Staat de stil-schakelaar aan, dan hoor je niets.</small></section>`}
 function render(){
  const f=F();
  document.documentElement.style.setProperty('--ac',f?col(f.color):'#555');
@@ -355,7 +395,7 @@ function render(){
    (edit?`<button class="tile addt" data-a="addT" data-g="${gi}"><span class="ic">+</span><span class="nm">Toevoegen</span></button>`:'')+'</div></section>').join('')+
   (f.groups.length?'':'<p class="empty">Deze focus is nog leeg. Tik op Bewerken en dan + Groep.</p>');
  }
- R.innerHTML=`<header class="top"><nav class="tabs">${tabs}</nav><button class="edbtn${edit?' on':''}" data-a="toggle">${edit?'Klaar':'Bewerken'}</button></header><main>${body}${edit?tools():''}</main><p class="status">${esc(msg)}</p>`;
+ R.innerHTML=`<header class="top"><nav class="tabs">${tabs}</nav><button class="instbtn${instOpen?' on':''}${inst.piep?' piep':''}" data-a="inst" aria-label="Instellingen" aria-expanded="${instOpen}">⚙︎</button><button class="edbtn${edit?' on':''}" data-a="toggle">${edit?'Klaar':'Bewerken'}</button></header><main>${instOpen?instBlok():''}${body}${edit?tools():''}</main><p class="status">${esc(msg)}</p>`;
 }
 function save(){
  st.updated=Date.now();st.sample=false;dirty=true;
@@ -405,6 +445,8 @@ const acts={
  planAg(i){const d=planLijst()[i];const x=d&&dienstVoor(d,planVan(d));if(!x){alert('Deze dienst geldt niet op '+d);return}if(!plan[d]&&pakket&&pakket.rooster&&pakket.rooster[d]){location.href=new URL('agenda/'+d+'.ics',location.href).href;return}openBestand(new Blob([maakIcs(x,d)],{type:'text/calendar'}),'Dienst '+x.dienst.nr+' '+d+'.ics')},
  planImg(i){const d=planLijst()[i];const x=d&&dienstVoor(d,planVan(d));if(!x){alert('Deze dienst geldt niet op '+d);return}dienstbladJpg(x,d)},
  planDel(i){const d=planLijst()[i];if(d){delete plan[d];planSave();planOpen=true;render()}},
+ inst(){instOpen=!instOpen;render()},
+ piepTest(){audio();piep3()},
  wxSw(){wxMode=wxMode==='kolom'?'strip':'kolom';try{localStorage.setItem('focusdash-weer',wxMode)}catch(e){}render()},
  dLijn(i){openDL=openDL===i?null:i;const el=document.getElementById('dnst');if(el){const n=document.createElement('div');n.innerHTML=dienstBlock();el.replaceWith(n.firstElementChild)}},
  lijnOpen(i){openLijn=openLijn===i?null:i;render()},
@@ -415,6 +457,8 @@ const acts={
 R.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=acts[b.dataset.a];if(a){e.preventDefault();a(+b.dataset.g,+b.dataset.t)}});
 R.addEventListener('submit',e=>{if(e.target.id!=='omf')return;e.preventDefault();const v=String(e.target.n.value||'').replace(/\D/g,'');if(v&&!om.list.includes(v)){if(om.date!==today())om={date:today(),list:[]};om.list.push(v);omSave()}render();const i=document.querySelector('#omf input');if(i)i.focus()});
 R.addEventListener('change',e=>{const id=e.target.id;
+ if(id==='instPiep'){inst.piep=e.target.checked;instSave();if(inst.piep)audio();piepAan();const b=document.querySelector('.instbtn');if(b)b.classList.toggle('piep',inst.piep);return}
+ if(id==='instStraal'){inst.straal=+e.target.value||75;armed={};instSave();return}
  if(id==='pdat'){planDatum=e.target.value||'';planOpen=true;render();return}
  if(id==='pkies'){const d=planDatum||morgen();if(e.target.value)plan[d]=e.target.value;else delete plan[d];planSave();planOpen=true;if(d===today()){dag=null;zetGekozen()||opDatum()}render();return}
  if(id!=='kiesd')return;const nr=e.target.value;try{localStorage.setItem(kiesKey,JSON.stringify({datum:today(),nr}))}catch(x){}if(nr){plan[today()]=nr}else delete plan[today()];planSave();if(nr){zetGekozen()}render()});
@@ -422,6 +466,7 @@ R.addEventListener('toggle',e=>{if(e.target.id==='plan')planOpen=e.target.open},
 addEventListener('hashchange',render);
 new MutationObserver(()=>{const r=document.getElementById('wxr'),n=r&&r.querySelector('.nu');if(r&&n&&!r.dataset.s){r.dataset.s=1;r.scrollLeft=Math.max(0,n.offsetLeft-r.offsetLeft-8)}}).observe(R,{childList:true});
 render();
+piepAan();
 const hook=()=>{if(window.claude&&claude.use)claude.use('artifact').then(a=>{if(a){art=a;if(edit)render()}}).catch(()=>{});};
 if(window.claude)hook();else addEventListener('load',hook,{once:true});
 }</script></body></html>

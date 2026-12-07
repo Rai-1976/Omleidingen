@@ -4,7 +4,8 @@ Haalt de NeTEx-dienstregeling van Qbuzz op bij het NDOV-loket en maakt:
   gpx/<regio>/<lijn>/*.gpx         één GPX per routevariant (volledige resolutie)
   gpx/<regio>/<lijn>/... heen en terug.gpx   hoofdroute heen + terug in één spoor
   data/lijnen.json                 overzicht voor het dashboard
-  data/lijn/<regio>-<lijn>.json    vereenvoudigde sporen per lijn (voor de kaart)
+  data/lijn/<regio>-<lijn>.json    vereenvoudigde sporen per lijn (voor de kaart) en haltes per variant
+                                   ("haltes": [[lat, lon, naam], ...] in rijvolgorde, voor de halte-piepjes)
   data/bron.json                   welke NeTEx-bestanden gebruikt zijn
 
 Draait dagelijks via GitHub Actions. Doet niets als de bronbestanden niet veranderd zijn
@@ -130,7 +131,7 @@ def lees_netex(xml_bytes, conc):
         if lokaal(e.tag) == "DefaultLocationSystem" and e.text:
             srs = e.text; break
 
-    lijnen, haltes, halte_area, areas, routepunt_halte, rp_loc = {}, {}, {}, {}, {}, {}
+    lijnen, haltes, halte_area, areas, routepunt_halte, rp_loc, halte_loc = {}, {}, {}, {}, {}, {}, {}
     routelinks, routelink_id, routes, jp_route = {}, {}, {}, {}
     ritten = Counter()
 
@@ -149,6 +150,10 @@ def lees_netex(xml_bytes, conc):
                     routepunt_halte[p.get("ref")] = e.get("id")
                 elif lt == "StopAreaRef" and p.get("ref"):
                     halte_area[e.get("id")] = p.get("ref")
+                elif lt == "pos" and p.text and e.get("id") not in halte_loc:
+                    xy = lees_poslist(p, srs)
+                    if xy:
+                        halte_loc[e.get("id")] = xy[0]
         elif t == "StopArea":
             areas[e.get("id")] = tekst(e, "Name")
         elif t == "RoutePoint":
@@ -210,10 +215,18 @@ def lees_netex(xml_bytes, conc):
         if len(geo) < 2:
             continue
         stops = [routepunt_halte[p] for p in r["punten"] if p in routepunt_halte]
+        hlt = []
+        for p in r["punten"]:
+            ssp = routepunt_halte.get(p)
+            if not ssp:
+                continue
+            loc = halte_loc.get(ssp) or rp_loc.get(p)
+            if loc:
+                hlt.append([round(loc[0], 6), round(loc[1], 6), haltenaam(ssp)])
         uit.append({"id": rid, "lijnid": r["lijn"], "conc": conc, "nr": lijn["nr"], "lijnnaam": lijn["naam"],
                     "richting": r["richting"], "van": haltenaam(stops[0]) if stops else "",
                     "naar": haltenaam(stops[-1]) if stops else "",
-                    "ritten": route_ritten.get(rid, 0), "geo": geo})
+                    "ritten": route_ritten.get(rid, 0), "geo": geo, "haltes": hlt})
     return uit
 
 # ---------------------------------------------------------------- schrijven
@@ -272,6 +285,7 @@ def bouw(routes, bronnen):
             varianten.append({"naam": naam, "richting": r["richting"], "van": r["van"], "naar": r["naar"],
                               "ritten": r["ritten"], "gpx": f"gpx/{regiomap}/{veilig(nr)}/{bestand}",
                               "spoor": [[round(a, 6), round(b, 6)] for a, b in vereenvoudig(r["geo"])],
+                              "haltes": r.get("haltes", []),
                               "_geo": r["geo"]})
 
         # hoofdroute heen en terug: drukste route + drukste route die terugrijdt
