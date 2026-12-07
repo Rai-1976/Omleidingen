@@ -44,6 +44,7 @@ def strm(r, t):
         if (v and t < v) or (e and t > e): continue
         if str(r.get('k')) not in [str(l) for l in x.get('lijnen', [])]: continue
         if x.get('naar') and not re.search(x['naar'], r.get('naar') or '', re.I): continue
+        if x.get('rit') and not re.search(x['rit'], ' '.join(str(r.get(k) or '') for k in ('van', 'naar', 'via')), re.I): continue
         res.append(x)
     return res
 def items(x, datum):
