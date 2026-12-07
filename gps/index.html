@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>GPS-meldingen</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--ac:#c8102e;--card:#fff;--ink:#16171a;--mute:#666;--line:#ddd}
+@media (prefers-color-scheme:dark){:root{--card:#1c1d21;--ink:#ececea;--mute:#9c9ea4;--line:#33353a}}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font:16px/1.4 system-ui,-apple-system,sans-serif;color:var(--ink);background:#000}
+#map{position:fixed;inset:0}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:10px 10px calc(10px + env(safe-area-inset-bottom));z-index:500;pointer-events:none}
+.bar button{pointer-events:auto}
+button{font:inherit;color:var(--ink);min-height:50px;min-width:50px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);box-shadow:0 2px 10px rgba(0,0,0,.25);font-weight:600}
+button.pri{background:var(--ac);color:#fff;border-color:transparent}
+button.on{background:#15803d;color:#fff;border-color:transparent}
+.info{position:fixed;top:calc(8px + env(safe-area-inset-top));left:8px;right:8px;z-index:500;display:flex;justify-content:center;pointer-events:none}
+.info span{background:var(--card);border-radius:12px;padding:6px 12px;font-size:14px;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+dialog{border:0;border-radius:18px;padding:18px;width:min(440px,94vw);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog h3{margin:0 0 10px}
+label{display:block;margin-bottom:10px;font-weight:600;font-size:15px}
+input,textarea{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font-weight:400}
+textarea{min-height:80px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.row.end{justify-content:flex-end}
+.danger{color:#c0392b}
+.list{max-height:50vh;overflow:auto;margin:0;padding:0;list-style:none}
+.list li{padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.list small{color:var(--mute)}
+.terug{position:fixed;top:calc(52px + env(safe-area-inset-top));left:8px;z-index:500;background:var(--card);color:var(--ink);text-decoration:none;border-radius:12px;padding:8px 12px;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+button.kies{background:#1d4ed8;color:#fff;border-color:transparent}
+.pijl{width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:16px solid #c8102e;transform-origin:50% 70%}
+select{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit}
+.me{width:18px;height:18px;border-radius:50%;background:#1d4ed8;border:3px solid #fff;box-shadow:0 0 0 2px #1d4ed8}
+</style></head><body>
+<div id="map"></div>
+<div class="info"><span id="st">GPS starten…</span></div>
+<a class="terug" href="../dashboard/#werk" aria-label="Terug naar dashboard">‹ Dashboard</a>
+<div class="bar">
+ <button id="bSound">Geluid uit</button>
+ <button id="bFollow" class="on">Volgen</button>
+ <button id="bMark" class="pri">Markeer hier</button>
+ <button id="bKaart">Op kaart</button>
+ <button id="bList">Lijst</button>
+</div>
+<dialog id="dlg"></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>{
+const KEY='gpsmeldingen';
+let pts=[];try{pts=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(pts))}catch(e){}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const dist=(a,b)=>{const R=6371000,r=Math.PI/180,dLa=(b[0]-a[0])*r,dLo=(b[1]-a[1])*r,x=Math.sin(dLa/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dLo/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
+
+const windr=g=>['noord','noordoost','oost','zuidoost','zuid','zuidwest','west','noordwest'][Math.round(((g%360)+360)%360/45)%8];
+const peil=(a,b)=>{const r=Math.PI/180,y=Math.sin((b[1]-a[1])*r)*Math.cos(b[0]*r),x=Math.cos(a[0]*r)*Math.sin(b[0]*r)-Math.sin(a[0]*r)*Math.cos(b[0]*r)*Math.cos((b[1]-a[1])*r);return (Math.atan2(y,x)/r+360)%360};
+const hoekVerschil=(a,b)=>Math.abs(((a-b)%360+540)%360-180);
+let course=null,vorige=null,kiesModus=false;
+const map=L.map('map',{zoomControl:false}).setView([53.219,6.566],14);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+const layer=L.layerGroup().addTo(map);
+const me=L.marker([0,0],{icon:L.divIcon({className:'',html:'<div class="me"></div>',iconSize:[24,24]})});
+let pos=null,follow=true,sound=false,lock=null;
+
+function draw(){
+ layer.clearLayers();
+ pts.forEach((p,i)=>{
+  L.circle([p.lat,p.lon],{radius:p.r,color:'#c8102e',weight:1,fillOpacity:.12}).addTo(layer);
+  if(p.dir!=null)L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',html:`<div class="pijl" style="transform:rotate(${p.dir}deg)"></div>`,iconSize:[14,16],iconAnchor:[7,11]})}).addTo(layer).on('click',()=>edit(p));
+  else L.circleMarker([p.lat,p.lon],{radius:8,color:'#fff',weight:2,fillColor:'#c8102e',fillOpacity:1}).addTo(layer).on('click',()=>edit(p));
+ });
+}
+function speak(t){
+ if(!sound||!t)return;
+ try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='nl-NL';const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.startsWith('nl'));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}
+}
+function edit(p,nieuw){const isNieuw=!pts.includes(p);
+ const D=$('dlg');
+ D.innerHTML=`<form><h3>${isNieuw?'Nieuw punt':'Punt wijzigen'}</h3>
+ <label>Gesproken tekst<textarea name="t" required placeholder="Bijv. Let op, scherpe bocht rechts">${esc(p.t)}</textarea></label>
+ <label>Rijrichting<select name="dir"><option value="">Beide richtingen</option>${course!=null?`<option value="${Math.round(course)}" ${nieuw?'selected':''}>Alleen zoals ik nu rij (${windr(course)})</option>`:''}${[0,45,90,135,180,225,270,315].map(g=>`<option value="${g}" ${p.dir===g?'selected':''}>Alleen richting ${windr(g)}</option>`).join('')}${p.dir!=null&&![0,45,90,135,180,225,270,315].includes(p.dir)?`<option value="${p.dir}" selected>Alleen richting ${windr(p.dir)} (opgeslagen)</option>`:''}</select></label>
+ <label>Afstand waarop de melding komt (meter)<input name="r" type="number" min="20" max="2000" step="10" value="${p.r}"></label>
+ <small style="color:var(--mute)">${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}</small>
+ <div class="row"><button type="button" id="dTest">Laat horen</button>${isNieuw?'':'<button type="button" class="danger" id="dDel">Verwijderen</button>'}</div>
+ <div class="row end"><button type="button" id="dCan">Annuleren</button><button class="pri">Bewaar</button></div></form>`;
+ const f=D.querySelector('form');
+ f.onsubmit=e=>{e.preventDefault();p.t=f.t.value.trim();p.r=Math.max(20,+f.r.value||100);p.dir=f.dir.value===''?null:+f.dir.value;p.armed=true;if(isNieuw)pts.push(p);store();draw();D.close()};
+ $('dCan').onclick=()=>D.close();
+ $('dTest').onclick=()=>{const s=sound;sound=true;speak(f.t.value);sound=s};
+ const del=$('dDel');
+ if(del)del.onclick=()=>{if(!del.dataset.s){del.dataset.s=1;del.textContent='Tik nogmaals om te verwijderen';return}pts.splice(pts.indexOf(p),1);store();draw();D.close()};
+ D.showModal();
+}
+const create=(lat,lon,metKoers)=>edit({lat,lon,t:'',r:100,dir:null,armed:true},metKoers);
+
+function list(){
+ const D=$('dlg');
+ const rows=pts.map((p,i)=>({p,i,d:pos?dist(pos,[p.lat,p.lon]):null})).sort((a,b)=>(a.d??0)-(b.d??0));
+ D.innerHTML=`<h3>Punten (${pts.length})</h3>${pts.length?'<ul class="list">'+rows.map(x=>`<li data-i="${x.i}">${esc(x.p.t||'(geen tekst)')}<br><small>${x.d!=null?(x.d<1000?Math.round(x.d)+' m':(x.d/1000).toFixed(1)+' km')+' · ':''}melding op ${x.p.r} m</small></li>`).join('')+'</ul>':'<p>Nog geen punten. Tik op Markeer hier, of houd je vinger op de kaart.</p>'}
+ <div class="row"><button type="button" id="lExp">Exporteren</button><label style="margin:0"><button type="button" id="lImpB">Importeren</button><input id="lImp" type="file" accept=".json,application/json" hidden></label></div>
+ <div class="row end"><button type="button" id="lClose">Sluiten</button></div>`;
+ D.querySelectorAll('li').forEach(li=>li.onclick=()=>{const p=pts[+li.dataset.i];D.close();follow=false;$('bFollow').classList.remove('on');map.setView([p.lat,p.lon],17);edit(p,false)});
+ $('lClose').onclick=()=>D.close();
+ $('lExp').onclick=()=>{const b=new Blob([JSON.stringify(pts,null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='gps-meldingen.json';a.click()};
+ $('lImpB').onclick=()=>$('lImp').click();
+ $('lImp').onchange=async e=>{try{const n=JSON.parse(await e.target.files[0].text());if(!Array.isArray(n))throw 0;n.forEach(p=>{if(typeof p.lat==='number'&&typeof p.lon==='number')pts.push({lat:p.lat,lon:p.lon,t:String(p.t||''),r:+p.r||100,dir:typeof p.dir==='number'?p.dir:null,armed:true})});store();draw();D.close()}catch(err){$('st').textContent='Dit bestand kon niet worden ingelezen.'}};
+ D.showModal();
+}
+
+function onPos(g){
+ pos=[g.coords.latitude,g.coords.longitude];
+ if(g.coords.heading!=null&&!isNaN(g.coords.heading)&&(g.coords.speed||0)>1.5)course=g.coords.heading;
+ else if(vorige&&dist(vorige,pos)>=15){course=peil(vorige,pos)}
+ if(!vorige||dist(vorige,pos)>=15)vorige=pos;
+ me.setLatLng(pos);if(!map.hasLayer(me))me.addTo(map);
+ if(follow)map.setView(pos,Math.max(map.getZoom(),16),{animate:true});
+ let near=null;
+ pts.forEach(p=>{const d=dist(pos,[p.lat,p.lon]);
+  const richtingOk=p.dir==null||(course!=null&&hoekVerschil(course,p.dir)<=60);
+  if(d<=p.r&&p.armed&&richtingOk){p.armed=false;speak(p.t);}
+  else if(d>p.r*1.5+30)p.armed=true;
+  if(!near||d<near.d)near={p,d}});
+ $('st').textContent=(sound?'':'Geluid staat uit · ')+(near?`Volgende punt ${near.d<1000?Math.round(near.d)+' m':(near.d/1000).toFixed(1)+' km'}`:'GPS actief')+` · ±${Math.round(g.coords.accuracy)} m`;
+}
+if('geolocation' in navigator)navigator.geolocation.watchPosition(onPos,e=>{$('st').textContent='Geen GPS: geef deze site toegang tot je locatie.'},{enableHighAccuracy:true,maximumAge:2000,timeout:20000});
+else $('st').textContent='Deze browser heeft geen GPS.';
+
+async function keepAwake(){try{if('wakeLock' in navigator&&!lock){lock=await navigator.wakeLock.request('screen');lock.addEventListener('release',()=>lock=null)}}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&sound)keepAwake()});
+
+$('bSound').onclick=()=>{sound=!sound;$('bSound').textContent=sound?'Geluid aan':'Geluid uit';$('bSound').classList.toggle('on',sound);if(sound){speak('Meldingen staan aan');keepAwake()}else{try{speechSynthesis.cancel()}catch(e){}}};
+$('bFollow').onclick=()=>{follow=!follow;$('bFollow').classList.toggle('on',follow);if(follow&&pos)map.setView(pos,Math.max(map.getZoom(),16))};
+$('bMark').onclick=()=>{if(!pos){$('st').textContent='Nog geen GPS-positie.';return}create(pos[0],pos[1],true)};
+$('bKaart').onclick=()=>{kiesModus=!kiesModus;$('bKaart').classList.toggle('kies',kiesModus);$('bKaart').textContent=kiesModus?'Tik op de kaart…':'Op kaart';if(kiesModus){follow=false;$('bFollow').classList.remove('on')}};
+map.on('click',e=>{if(!kiesModus)return;kiesModus=false;$('bKaart').classList.remove('kies');$('bKaart').textContent='Op kaart';create(e.latlng.lat,e.latlng.lng,false)});
+$('bList').onclick=list;
+map.on('dragstart',()=>{follow=false;$('bFollow').classList.remove('on')});
+map.on('contextmenu',e=>create(e.latlng.lat,e.latlng.lng,false));
+draw();
+if(pts.length){try{map.fitBounds(L.latLngBounds(pts.map(p=>[p.lat,p.lon])).pad(.2),{maxZoom:16})}catch(e){}}
+}</script>
+</body></html>
