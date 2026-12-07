@@ -402,7 +402,7 @@ const acts={
  addT(g){const f=F();form('Nieuwe snelkoppeling',tileFields({name:'',url:'',icon:''},f,g),v=>{f.groups[v.grp!=null?+v.grp:g].tiles.push({name:v.name,url:fixUrl(v.url),icon:iconOf(v),color:v.color})})},
  editT(g,t){const f=F(),T=f.groups[g].tiles[t];form('Snelkoppeling wijzigen',tileFields(T,f,g),v=>{Object.assign(T,{name:v.name,url:fixUrl(v.url),icon:iconOf(v),color:v.color});const ng=v.grp!=null?+v.grp:g;if(ng!==g){f.groups[g].tiles.splice(f.groups[g].tiles.indexOf(T),1);f.groups[ng].tiles.push(T)}},
   [{l:'← Eerder',fn:()=>move(f.groups[g].tiles,t,-1)},{l:'Later →',fn:()=>move(f.groups[g].tiles,t,1)},{l:'Verwijderen',danger:1,fn:()=>f.groups[g].tiles.splice(t,1)}])},
- planAg(i){const d=planLijst()[i];const x=d&&dienstVoor(d,planVan(d));if(!x){alert('Deze dienst geldt niet op '+d);return}openBestand(new Blob([maakIcs(x,d)],{type:'text/calendar'}),'Dienst '+x.dienst.nr+' '+d+'.ics')},
+ planAg(i){const d=planLijst()[i];const x=d&&dienstVoor(d,planVan(d));if(!x){alert('Deze dienst geldt niet op '+d);return}if(!plan[d]&&pakket&&pakket.rooster&&pakket.rooster[d]){location.href=new URL('agenda/'+d+'.ics',location.href).href;return}openBestand(new Blob([maakIcs(x,d)],{type:'text/calendar'}),'Dienst '+x.dienst.nr+' '+d+'.ics')},
  planImg(i){const d=planLijst()[i];const x=d&&dienstVoor(d,planVan(d));if(!x){alert('Deze dienst geldt niet op '+d);return}dienstbladJpg(x,d)},
  planDel(i){const d=planLijst()[i];if(d){if(pakket&&pakket.rooster&&pakket.rooster[d])plan[d]='';else delete plan[d];planSave();planOpen=true;render()}},
  wxSw(){wxMode=wxMode==='kolom'?'strip':'kolom';try{localStorage.setItem('focusdash-weer',wxMode)}catch(e){}render()},
