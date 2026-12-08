@@ -233,11 +233,52 @@ def lees_netex(xml_bytes, conc):
 def veilig(s):
     return re.sub(r'[\\/:*?"<>|]', "-", s).strip()
 
-def gpx(naam, punten):
+def lees_eigen_punten():
+    """Eigen GPS-punten (export van de GPS-meldingen-pagina) uit data/eigen-punten.json."""
+    try:
+        with open(os.path.join(ROOT, "data", "eigen-punten.json"), encoding="utf-8") as f:
+            return [p for p in json.load(f) if isinstance(p, dict) and "lat" in p and "lon" in p]
+    except (OSError, ValueError):
+        return []
+
+def peiling(a, b):
+    k = math.cos(math.radians((a[0] + b[0]) / 2))
+    return math.degrees(math.atan2((b[1] - a[1]) * k, b[0] - a[0])) % 360
+
+def tot_segment(p, a, b):
+    k = math.cos(math.radians(p[0])) * 111320
+    ax, ay, bx, by = (a[1] - p[1]) * k, (a[0] - p[0]) * 111320, (b[1] - p[1]) * k, (b[0] - p[0]) * 111320
+    dx, dy = bx - ax, by - ay
+    t = 0 if dx == dy == 0 else max(0, min(1, -(ax * dx + ay * dy) / (dx * dx + dy * dy)))
+    return math.hypot(ax + t * dx, ay + t * dy)
+
+def eigen_langs(geo, punten, max_m=40):
+    """Eigen punten die op (max_m van) de route liggen; met rijrichting alleen als die klopt."""
+    if not punten or len(geo) < 2:
+        return []
+    la, lo = [a for a, _ in geo], [b for _, b in geo]
+    uit = []
+    for p in punten:
+        if not (min(la) - .001 <= p["lat"] <= max(la) + .001 and min(lo) - .002 <= p["lon"] <= max(lo) + .002):
+            continue
+        best = min(((tot_segment((p["lat"], p["lon"]), geo[i], geo[i + 1]), i) for i in range(len(geo) - 1)))
+        if best[0] > max_m:
+            continue
+        if p.get("dir") is not None:
+            verschil = abs((peiling(geo[best[1]], geo[best[1] + 1]) - float(p["dir"]) + 540) % 360 - 180)
+            if verschil > 60:
+                continue
+        uit.append([round(p["lat"], 6), round(p["lon"], 6), (p.get("t") or "Eigen punt").strip(), "Eigen punt"])
+    return uit
+
+def gpx(naam, punten, wpts=()):
+    """wpts: [lat, lon, naam] (halte) of [lat, lon, naam, soort]; OsmAnd kan ze onderweg aankondigen."""
     esc = lambda s: s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
     r = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">',
          f'  <metadata><name>{esc(naam)}</name></metadata>',
+         *[f'  <wpt lat="{w[0]:.6f}" lon="{w[1]:.6f}"><name>{esc(w[2])}</name><type>{esc(w[3] if len(w) > 3 else "Halte")}</type></wpt>'
+           for w in wpts],
          f'  <trk><name>{esc(naam)}</name><trkseg>']
     r += [f'    <trkpt lat="{a:.7f}" lon="{b:.7f}"/>' for a, b in punten]
     r += ['  </trkseg></trk>', '</gpx>', '']
@@ -252,6 +293,7 @@ def bouw(routes, bronnen):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
         os.makedirs(os.path.join(ROOT, d), exist_ok=True)
 
+    eigen = lees_eigen_punten()
     per_lijn = defaultdict(list)
     nrs = defaultdict(set)
     for r in routes:
@@ -281,12 +323,12 @@ def bouw(routes, bronnen):
             naam = basis + (f" - variant {tellers[basis]}" if tellers[basis] > 1 else "")
             bestand = veilig(naam) + ".gpx"
             with open(os.path.join(map_, bestand), "w", encoding="utf-8") as f:
-                f.write(gpx(naam, r["geo"]))
+                f.write(gpx(naam, r["geo"], r.get("haltes", []) + eigen_langs(r["geo"], eigen)))
             varianten.append({"naam": naam, "richting": r["richting"], "van": r["van"], "naar": r["naar"],
                               "ritten": r["ritten"], "gpx": f"gpx/{regiomap}/{veilig(nr)}/{bestand}",
                               "spoor": [[round(a, 6), round(b, 6)] for a, b in vereenvoudig(r["geo"])],
                               "haltes": r.get("haltes", []),
-                              "_geo": r["geo"]})
+                              "_geo": r["geo"], "_eigen": eigen_langs(r["geo"], eigen)})
 
         # hoofdroute heen en terug: drukste route + drukste route die terugrijdt
         heen_terug = None
@@ -306,12 +348,12 @@ def bouw(routes, bronnen):
                 naam = f"Lijn {nr} - {a['van']} - {a['naar']} (heen en terug)"
                 bestand = veilig(naam) + ".gpx"
                 with open(os.path.join(map_, bestand), "w", encoding="utf-8") as f:
-                    f.write(gpx(naam, geo))
+                    f.write(gpx(naam, geo, a["haltes"] + a["_eigen"] + b["haltes"] + b["_eigen"]))
                 heen_terug = {"naam": naam, "gpx": f"gpx/{regiomap}/{veilig(nr)}/{bestand}",
                               "keer": len(vereenvoudig(a["_geo"])) - 1,
                               "spoor": [[round(x, 6), round(y, 6)] for x, y in vereenvoudig(geo)]}
         for v in varianten:
-            v.pop("_geo")
+            v.pop("_geo"); v.pop("_eigen")
         sleutel = f"{regiomap}-{veilig(nr)}"
         lijnnaam = next((r["lijnnaam"] for r in rs if r["lijnnaam"]), "")
         with open(os.path.join(ROOT, "data", "lijn", sleutel + ".json"), "w", encoding="utf-8") as f:
