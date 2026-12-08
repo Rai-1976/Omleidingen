@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 390 - Heerenveen, Busstation naar Makkum, Sporthal</name></metadata>
+  <wpt lat="52.960016" lon="5.916905"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.963879" lon="5.928484"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="53.018494" lon="5.654550"><name>DUMMY Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="53.018313" lon="5.654509"><name>Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="53.018458" lon="5.654763"><name>Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="53.026463" lon="5.656162"><name>Sneek, Frieswijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.030357" lon="5.661858"><name>Sneek, Grootzand</name><type>Halte</type></wpt>
+  <wpt lat="53.032791" lon="5.662288"><name>Sneek, Oosterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.033968" lon="5.658739"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.031807" lon="5.651639"><name>Sneek, Busstation Uitstaphalte</name><type>Halte</type></wpt>
+  <wpt lat="53.032118" lon="5.651481"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.035865" lon="5.644531"><name>Sneek, Antonius Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.059231" lon="5.537784"><name>Bolsward, Kloosterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.071603" lon="5.531874"><name>Bolsward, Ugolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.073209" lon="5.526418"><name>Bolsward, Koopman Heeresweg</name><type>Halte</type></wpt>
+  <wpt lat="53.066886" lon="5.516743"><name>Bolsward, Gysbert Japicxlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.063110" lon="5.509723"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.062988" lon="5.505073"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.077858" lon="5.476041"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.090949" lon="5.449887"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.087108" lon="5.439896"><name>Wons, Wonserhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.084274" lon="5.423938"><name>Wons, Salverdastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.057419" lon="5.409180"><name>Makkum, Botterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.057258" lon="5.404675"><name>Makkum, Dominee L. Touwenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.058426" lon="5.402349"><name>Makkum, Sporthal</name><type>Halte</type></wpt>
   <trk><name>Lijn 390 - Heerenveen, Busstation naar Makkum, Sporthal</name><trkseg>
     <trkpt lat="52.9600048" lon="5.9168679"/>
     <trkpt lat="52.9600860" lon="5.9167796"/>

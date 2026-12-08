@@ -1,6 +1,124 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 94 - Coevorden, Station - Emmen, Station uitstaphalte (heen en terug)</name></metadata>
+  <wpt lat="52.663282" lon="6.736078"><name>Coevorden, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.663350" lon="6.744816"><name>Coevorden, Kasteel</name><type>Halte</type></wpt>
+  <wpt lat="52.661395" lon="6.748529"><name>Coevorden, Binnenvree</name><type>Halte</type></wpt>
+  <wpt lat="52.659082" lon="6.753947"><name>Coevorden, Nieuwe Veste</name><type>Halte</type></wpt>
+  <wpt lat="52.656085" lon="6.766017"><name>Coevorden, J.Plasweg</name><type>Halte</type></wpt>
+  <wpt lat="52.660465" lon="6.793427"><name>Coevorden, Europaweg 16</name><type>Halte</type></wpt>
+  <wpt lat="52.657018" lon="6.816913"><name>Weijerswold, Weijerswold-Europaweg</name><type>Halte</type></wpt>
+  <wpt lat="52.658999" lon="6.833777"><name>Vlieghuis, Europaweg 40</name><type>Halte</type></wpt>
+  <wpt lat="52.661692" lon="6.851082"><name>Padhuis, Europaweg 64</name><type>Halte</type></wpt>
+  <wpt lat="52.663384" lon="6.863055"><name>Schoonebeek, Europaweg 198</name><type>Halte</type></wpt>
+  <wpt lat="52.664784" lon="6.875829"><name>Schoonebeek, Lauensteinstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.663507" lon="6.880328"><name>Schoonebeek, Europaweg 140</name><type>Halte</type></wpt>
+  <wpt lat="52.660360" lon="6.889098"><name>Schoonebeek, Europaweg 94</name><type>Halte</type></wpt>
+  <wpt lat="52.658644" lon="6.894464"><name>Schoonebeek, Europaweg 64</name><type>Halte</type></wpt>
+  <wpt lat="52.656411" lon="6.901547"><name>Schoonebeek, Europaweg 38</name><type>Halte</type></wpt>
+  <wpt lat="52.652542" lon="6.914663"><name>Nieuw Schoonebeek, Europaweg 30</name><type>Halte</type></wpt>
+  <wpt lat="52.648885" lon="6.939599"><name>Nieuw Schoonebeek, Europaweg 11</name><type>Halte</type></wpt>
+  <wpt lat="52.648250" lon="6.954717"><name>Nieuw Schoonebeek, Hoek Dordseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.648417" lon="6.965930"><name>Nieuw Schoonebeek, Europaweg 77</name><type>Halte</type></wpt>
+  <wpt lat="52.648585" lon="6.975876"><name>Nieuw Schoonebeek, Europaweg 88</name><type>Halte</type></wpt>
+  <wpt lat="52.646954" lon="6.986514"><name>Nieuw Schoonebeek, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.649833" lon="6.988106"><name>Nieuw Schoonebeek, De Vierakkers</name><type>Halte</type></wpt>
+  <wpt lat="52.659439" lon="6.993396"><name>Weiteveen, Boovenen</name><type>Halte</type></wpt>
+  <wpt lat="52.668672" lon="6.998550"><name>Weiteveen, Kerkenweg 28</name><type>Halte</type></wpt>
+  <wpt lat="52.671112" lon="6.998045"><name>Weiteveen, De Singel</name><type>Halte</type></wpt>
+  <wpt lat="52.671431" lon="6.991411"><name>Weiteveen, Zuidersloot 56</name><type>Halte</type></wpt>
+  <wpt lat="52.671713" lon="6.984935"><name>Weiteveen, Vogelwikke</name><type>Halte</type></wpt>
+  <wpt lat="52.671954" lon="6.979308"><name>Weiteveen, Varenhof</name><type>Halte</type></wpt>
+  <wpt lat="52.672099" lon="6.975713"><name>Weiteveen, Zonnedauw</name><type>Halte</type></wpt>
+  <wpt lat="52.688325" lon="6.976798"><name>Barger Oosterveen, Verl. Noordersloot</name><type>Halte</type></wpt>
+  <wpt lat="52.696309" lon="6.977735"><name>Barger Oosterveen, Schutwijk</name><type>Halte</type></wpt>
+  <wpt lat="52.704966" lon="6.983308"><name>Barger Oosterveen, Veenhoeksweg</name><type>Halte</type></wpt>
+  <wpt lat="52.709517" lon="6.983786"><name>Barger Oosterveen, Moorweg</name><type>Halte</type></wpt>
+  <wpt lat="52.714074" lon="6.984304"><name>Klazienaveen, Petatenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.718856" lon="6.984922"><name>Klazienaveen, Broekweg</name><type>Halte</type></wpt>
+  <wpt lat="52.722448" lon="6.985263"><name>Klazienaveen, Dordsedijk 510</name><type>Halte</type></wpt>
+  <wpt lat="52.725750" lon="6.985631"><name>Klazienaveen, Dordsebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.730585" lon="6.980561"><name>Klazienaveen, Koriander</name><type>Halte</type></wpt>
+  <wpt lat="52.734484" lon="6.986599"><name>Klazienaveen, Kazerneweg</name><type>Halte</type></wpt>
+  <wpt lat="52.737334" lon="6.983174"><name>Nieuw Dordrecht, Vastenow 90</name><type>Halte</type></wpt>
+  <wpt lat="52.742746" lon="6.976281"><name>Nieuw Dordrecht, Vastenow 55</name><type>Halte</type></wpt>
+  <wpt lat="52.745756" lon="6.972420"><name>Nieuw Dordrecht, Vastenow 28</name><type>Halte</type></wpt>
+  <wpt lat="52.749401" lon="6.967905"><name>Nieuw Dordrecht, Klazienaveensestr. 6</name><type>Halte</type></wpt>
+  <wpt lat="52.752340" lon="6.965322"><name>Nieuw Dordrecht, Boekweitveld</name><type>Halte</type></wpt>
+  <wpt lat="52.758656" lon="6.964764"><name>Nieuw Dordrecht, Klazienaveensestr. 98</name><type>Halte</type></wpt>
+  <wpt lat="52.763881" lon="6.961135"><name>Barger Oosterveld, Oosterveldsestr. 155</name><type>Halte</type></wpt>
+  <wpt lat="52.767647" lon="6.955490"><name>Barger Oosterveld, Bargerweg West</name><type>Halte</type></wpt>
+  <wpt lat="52.771494" lon="6.948029"><name>Barger Oosterveld, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="52.774297" lon="6.943441"><name>Emmen, Stadion</name><type>Halte</type></wpt>
+  <wpt lat="52.777687" lon="6.939748"><name>Emmen, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="52.780096" lon="6.937464"><name>Emmen, Boerschaplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780802" lon="6.932793"><name>Emmen, Kerspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780300" lon="6.925968"><name>Emmen, Dingspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.779832" lon="6.923917"><name>Emmen, Winkelcentrum Angelslo</name><type>Halte</type></wpt>
+  <wpt lat="52.778908" lon="6.916367"><name>Emmen, Oude Meerdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.779008" lon="6.911362"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.782236" lon="6.910798"><name>Emmen, Boermarkeweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.785055" lon="6.911279"><name>Emmen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
+  <wpt lat="52.790212" lon="6.898826"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.785530" lon="6.910951"><name>Emmen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.781192" lon="6.910344"><name>Emmen, Boermarkeweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.778831" lon="6.911268"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.778811" lon="6.918062"><name>Emmen, Oude Meerdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.779098" lon="6.921738"><name>Emmen, Winkelcentrum Angelslo</name><type>Halte</type></wpt>
+  <wpt lat="52.780285" lon="6.928001"><name>Emmen, Dingspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780482" lon="6.934379"><name>Emmen, Kerspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.779497" lon="6.936895"><name>Emmen, Boerschaplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.774858" lon="6.943154"><name>Emmen, Stadion</name><type>Halte</type></wpt>
+  <wpt lat="52.771423" lon="6.947964"><name>Barger Oosterveld, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="52.767710" lon="6.955147"><name>Barger Oosterveld, Bargerweg West</name><type>Halte</type></wpt>
+  <wpt lat="52.763819" lon="6.961032"><name>Barger Oosterveld, Oosterveldsestr. 155</name><type>Halte</type></wpt>
+  <wpt lat="52.758658" lon="6.964620"><name>Nieuw Dordrecht, Klazienaveensestr. 98</name><type>Halte</type></wpt>
+  <wpt lat="52.752266" lon="6.965247"><name>Nieuw Dordrecht, Boekweitveld</name><type>Halte</type></wpt>
+  <wpt lat="52.749321" lon="6.967816"><name>Nieuw Dordrecht, Klazienaveensestr. 6</name><type>Halte</type></wpt>
+  <wpt lat="52.745434" lon="6.972590"><name>Nieuw Dordrecht, Vastenow 28</name><type>Halte</type></wpt>
+  <wpt lat="52.742939" lon="6.975838"><name>Nieuw Dordrecht, Vastenow 55</name><type>Halte</type></wpt>
+  <wpt lat="52.739812" lon="6.979809"><name>Nieuw Dordrecht, Vastenow 148</name><type>Halte</type></wpt>
+  <wpt lat="52.737239" lon="6.983100"><name>Nieuw Dordrecht, Vastenow 90</name><type>Halte</type></wpt>
+  <wpt lat="52.734333" lon="6.986569"><name>Klazienaveen, Kazerneweg</name><type>Halte</type></wpt>
+  <wpt lat="52.730439" lon="6.980575"><name>Klazienaveen, Koriander</name><type>Halte</type></wpt>
+  <wpt lat="52.724989" lon="6.985119"><name>Klazienaveen, Dordsebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.721915" lon="6.985051"><name>Klazienaveen, Dordsedijk 510</name><type>Halte</type></wpt>
+  <wpt lat="52.718341" lon="6.984619"><name>Klazienaveen, Broekweg</name><type>Halte</type></wpt>
+  <wpt lat="52.713843" lon="6.984066"><name>Klazienaveen, Petatenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.709271" lon="6.983562"><name>Barger Oosterveen, Moorweg</name><type>Halte</type></wpt>
+  <wpt lat="52.704778" lon="6.983084"><name>Barger Oosterveen, Veenhoeksweg</name><type>Halte</type></wpt>
+  <wpt lat="52.696131" lon="6.977521"><name>Barger Oosterveen, Schutwijk</name><type>Halte</type></wpt>
+  <wpt lat="52.688151" lon="6.976616"><name>Barger Oosterveen, Verl. Noordersloot</name><type>Halte</type></wpt>
+  <wpt lat="52.672035" lon="6.974847"><name>Weiteveen, Zonnedauw</name><type>Halte</type></wpt>
+  <wpt lat="52.671793" lon="6.981133"><name>Weiteveen, Varenhof</name><type>Halte</type></wpt>
+  <wpt lat="52.671562" lon="6.985219"><name>Weiteveen, Vogelwikke</name><type>Halte</type></wpt>
+  <wpt lat="52.671253" lon="6.992294"><name>Weiteveen, Zuidersloot 56</name><type>Halte</type></wpt>
+  <wpt lat="52.670997" lon="6.997896"><name>Weiteveen, De Singel</name><type>Halte</type></wpt>
+  <wpt lat="52.668863" lon="6.998472"><name>Weiteveen, Kerkenweg 28</name><type>Halte</type></wpt>
+  <wpt lat="52.659817" lon="6.993431"><name>Weiteveen, Boovenen</name><type>Halte</type></wpt>
+  <wpt lat="52.650097" lon="6.988055"><name>Nieuw Schoonebeek, De Vierakkers</name><type>Halte</type></wpt>
+  <wpt lat="52.647083" lon="6.986406"><name>Nieuw Schoonebeek, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.648740" lon="6.975490"><name>Nieuw Schoonebeek, Europaweg 88</name><type>Halte</type></wpt>
+  <wpt lat="52.648477" lon="6.965090"><name>Nieuw Schoonebeek, Europaweg 77</name><type>Halte</type></wpt>
+  <wpt lat="52.648366" lon="6.954309"><name>Nieuw Schoonebeek, Hoek Dordseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.648996" lon="6.939371"><name>Nieuw Schoonebeek, Europaweg 11</name><type>Halte</type></wpt>
+  <wpt lat="52.652690" lon="6.913984"><name>Nieuw Schoonebeek, Europaweg 30</name><type>Halte</type></wpt>
+  <wpt lat="52.656425" lon="6.901812"><name>Schoonebeek, Europaweg 38</name><type>Halte</type></wpt>
+  <wpt lat="52.658825" lon="6.894220"><name>Schoonebeek, Europaweg 64</name><type>Halte</type></wpt>
+  <wpt lat="52.660433" lon="6.889161"><name>Schoonebeek, Europaweg 94</name><type>Halte</type></wpt>
+  <wpt lat="52.663547" lon="6.880592"><name>Schoonebeek, Europaweg 140</name><type>Halte</type></wpt>
+  <wpt lat="52.664868" lon="6.875732"><name>Schoonebeek, Lauensteinstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.663462" lon="6.862666"><name>Schoonebeek, Europaweg 198</name><type>Halte</type></wpt>
+  <wpt lat="52.661800" lon="6.850757"><name>Padhuis, Europaweg 64</name><type>Halte</type></wpt>
+  <wpt lat="52.659017" lon="6.833401"><name>Vlieghuis, Europaweg 40</name><type>Halte</type></wpt>
+  <wpt lat="52.657185" lon="6.816734"><name>Weijerswold, Weijerswold-Europaweg</name><type>Halte</type></wpt>
+  <wpt lat="52.660594" lon="6.793161"><name>Coevorden, Europaweg 16</name><type>Halte</type></wpt>
+  <wpt lat="52.656154" lon="6.765670"><name>Coevorden, J.Plasweg</name><type>Halte</type></wpt>
+  <wpt lat="52.659168" lon="6.753621"><name>Coevorden, Nieuwe Veste</name><type>Halte</type></wpt>
+  <wpt lat="52.661718" lon="6.748240"><name>Coevorden, Binnenvree</name><type>Halte</type></wpt>
+  <wpt lat="52.664020" lon="6.743384"><name>Coevorden, Kasteel</name><type>Halte</type></wpt>
+  <wpt lat="52.663282" lon="6.736078"><name>Coevorden, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 94 - Coevorden, Station - Emmen, Station uitstaphalte (heen en terug)</name><trkseg>
     <trkpt lat="52.6632775" lon="6.7361188"/>
     <trkpt lat="52.6632597" lon="6.7361035"/>

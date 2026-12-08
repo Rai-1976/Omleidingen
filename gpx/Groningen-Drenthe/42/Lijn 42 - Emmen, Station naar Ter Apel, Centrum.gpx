@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 42 - Emmen, Station naar Ter Apel, Centrum</name></metadata>
+  <wpt lat="52.790265" lon="6.898827"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.789047" lon="6.926223"><name>Emmen, Laan v.d. Eekharst</name><type>Halte</type></wpt>
+  <wpt lat="52.791357" lon="6.933421"><name>Emmen, Laan v.d. Marel</name><type>Halte</type></wpt>
+  <wpt lat="52.792030" lon="6.937487"><name>Emmen, Winkelcentrum Emmerhout</name><type>Halte</type></wpt>
+  <wpt lat="52.793255" lon="6.943691"><name>Emmen, De Schans</name><type>Halte</type></wpt>
+  <wpt lat="52.794524" lon="6.946000"><name>Emmen, Ln v.h. Kwekebos 1</name><type>Halte</type></wpt>
+  <wpt lat="52.796240" lon="6.944249"><name>Emmen, Ln v.h. Kwekebos 2</name><type>Halte</type></wpt>
+  <wpt lat="52.797770" lon="6.939962"><name>Emmen, Ln v.h. Kwekebos 3</name><type>Halte</type></wpt>
+  <wpt lat="52.800440" lon="6.939684"><name>Emmerschans, Emmerhoutstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.802547" lon="6.951521"><name>Emmen, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="52.802586" lon="6.964694"><name>Emmererfsch.veen, Kanaal A 11</name><type>Halte</type></wpt>
+  <wpt lat="52.803434" lon="6.973006"><name>Emmererfsch.veen, Kanaal A 38</name><type>Halte</type></wpt>
+  <wpt lat="52.803949" lon="6.977931"><name>Emmererfsch.veen, Kanaal A 55</name><type>Halte</type></wpt>
+  <wpt lat="52.804806" lon="6.986228"><name>Emmererfsch.veen, Kanaal A 93</name><type>Halte</type></wpt>
+  <wpt lat="52.805168" lon="6.989850"><name>Emmererfsch.veen, Kanaal A 84</name><type>Halte</type></wpt>
+  <wpt lat="52.806115" lon="6.999096"><name>Emmererfsch.veen, Eerste Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.806458" lon="7.002409"><name>Emmererfsch.veen, Tweede Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.807272" lon="7.010387"><name>Emmererfsch.veen, Derde Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.807734" lon="7.014911"><name>Emmererfsch.veen, Kanaal A N.Z. 223</name><type>Halte</type></wpt>
+  <wpt lat="52.810270" lon="7.018903"><name>Emmer Compascuum, Runde ZZ 3</name><type>Halte</type></wpt>
+  <wpt lat="52.811097" lon="7.027345"><name>Emmer Compascuum, Schuttingslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.811498" lon="7.035302"><name>Emmer Compascuum, Gruinten</name><type>Halte</type></wpt>
+  <wpt lat="52.811374" lon="7.040451"><name>Emmer Compascuum, Berkenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.811244" lon="7.044457"><name>Emmer Compascuum, De Spoel</name><type>Halte</type></wpt>
+  <wpt lat="52.813203" lon="7.049946"><name>Emmer Compascuum, Hoofdkanaal WZ</name><type>Halte</type></wpt>
+  <wpt lat="52.815305" lon="7.053746"><name>Emmer Compascuum, Hoofdkan. WZ 38</name><type>Halte</type></wpt>
+  <wpt lat="52.817809" lon="7.058070"><name>Emmer Compascuum, Klein Draaigie</name><type>Halte</type></wpt>
+  <wpt lat="52.820975" lon="7.061940"><name>Munsterscheveld, Brug</name><type>Halte</type></wpt>
+  <wpt lat="52.826509" lon="7.069075"><name>Munsterscheveld, Brug 1</name><type>Halte</type></wpt>
+  <wpt lat="52.830058" lon="7.073313"><name>Munsterscheveld, Brug 2</name><type>Halte</type></wpt>
+  <wpt lat="52.834293" lon="7.078381"><name>Munsterscheveld, Brug 3</name><type>Halte</type></wpt>
+  <wpt lat="52.839553" lon="7.083205"><name>Munnekemoer, Munnekemoer Oost 95</name><type>Halte</type></wpt>
+  <wpt lat="52.843509" lon="7.082970"><name>Munnekemoer, Munnekemoer Oost 56</name><type>Halte</type></wpt>
+  <wpt lat="52.850085" lon="7.082076"><name>Barnflair, Sluis 8</name><type>Halte</type></wpt>
+  <wpt lat="52.854958" lon="7.081870"><name>Barnflair, Barnflair Oost 66</name><type>Halte</type></wpt>
+  <wpt lat="52.862761" lon="7.081387"><name>Barnflair, Sluis 7</name><type>Halte</type></wpt>
+  <wpt lat="52.865870" lon="7.079329"><name>Ter Apel, Oosterstraat 82</name><type>Halte</type></wpt>
+  <wpt lat="52.869599" lon="7.076131"><name>Ter Apel, Ruiten A kanaal</name><type>Halte</type></wpt>
+  <wpt lat="52.873241" lon="7.072964"><name>Ter Apel, Schotslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.875228" lon="7.062402"><name>Ter Apel, Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 42 - Emmen, Station naar Ter Apel, Centrum</name><trkseg>
     <trkpt lat="52.7902740" lon="6.8988315"/>
     <trkpt lat="52.7902553" lon="6.8988902"/>

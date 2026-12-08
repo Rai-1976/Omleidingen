@@ -1,6 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 76 - Groningen, Hoofdstation - Hoogezand, De Vosholen (heen en terug)</name></metadata>
+  <wpt lat="53.209764" lon="6.562622"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.215892" lon="6.570979"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.216993" lon="6.575185"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.220907" lon="6.577693"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.215338" lon="6.582228"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.211971" lon="6.587668"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209245" lon="6.593339"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.207580" lon="6.596832"><name>Groningen, Bornholmstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.203403" lon="6.602806"><name>Groningen, Antwerpenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.205232" lon="6.612066"><name>Groningen, Gotenburgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.188902" lon="6.644154"><name>Waterhuizen, Woortmansdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.187137" lon="6.650114"><name>Waterhuizen, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.178284" lon="6.683146"><name>Westerbroek, Brug Westerbroek</name><type>Halte</type></wpt>
+  <wpt lat="53.175960" lon="6.694207"><name>Westerbroek, Vonderpad</name><type>Halte</type></wpt>
+  <wpt lat="53.173822" lon="6.716242"><name>Foxhol, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.169689" lon="6.727581"><name>Foxhol, Korte Groningerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.167529" lon="6.728684"><name>Foxhol, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="53.162506" lon="6.739229"><name>Hoogezand, Spoorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.156177" lon="6.740076"><name>Hoogezand, Gorechtlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.151663" lon="6.737773"><name>Hoogezand, Raketlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.151654" lon="6.744178"><name>Hoogezand, Dreeslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.151499" lon="6.753108"><name>Hoogezand, Nolensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.151739" lon="6.758678"><name>Hoogezand, Gorecht-Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.151627" lon="6.761442"><name>Hoogezand, De Vosholen</name><type>Halte</type></wpt>
+  <wpt lat="53.151627" lon="6.761442"><name>Hoogezand, De Vosholen</name><type>Halte</type></wpt>
+  <wpt lat="53.151818" lon="6.757423"><name>Hoogezand, Gorecht-Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.151568" lon="6.750433"><name>Hoogezand, Nolensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.151750" lon="6.744046"><name>Hoogezand, Dreeslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.151768" lon="6.737523"><name>Hoogezand, Raketlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.156263" lon="6.740357"><name>Hoogezand, Gorechtlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.163342" lon="6.739388"><name>Hoogezand, Spoorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.167767" lon="6.728399"><name>Foxhol, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="53.169852" lon="6.727920"><name>Foxhol, Korte Groningerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.174196" lon="6.714946"><name>Foxhol, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.176832" lon="6.690674"><name>Westerbroek, Vonderpad</name><type>Halte</type></wpt>
+  <wpt lat="53.179003" lon="6.680234"><name>Westerbroek, Brug Westerbroek</name><type>Halte</type></wpt>
+  <wpt lat="53.187051" lon="6.650542"><name>Waterhuizen, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.189503" lon="6.642705"><name>Waterhuizen, Woortmansdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.205267" lon="6.611891"><name>Groningen, Gotenburgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.204282" lon="6.601574"><name>Groningen, Antwerpenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.207943" lon="6.596911"><name>Groningen, Bornholmstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.210086" lon="6.593543"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.212149" lon="6.587600"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.216129" lon="6.581433"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.220682" lon="6.576677"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.217208" lon="6.574769"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.216472" lon="6.571584"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 76 - Groningen, Hoofdstation - Hoogezand, De Vosholen (heen en terug)</name><trkseg>
     <trkpt lat="53.2097850" lon="6.5626224"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

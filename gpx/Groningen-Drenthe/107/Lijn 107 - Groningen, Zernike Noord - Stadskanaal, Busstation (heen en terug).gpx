@@ -1,6 +1,84 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 107 - Groningen, Zernike Noord - Stadskanaal, Busstation (heen en terug)</name></metadata>
+  <wpt lat="53.244434" lon="6.530893"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.241126" lon="6.534019"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.239937" lon="6.535960"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.238491" lon="6.537014"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.238391" lon="6.594311"><name>Groningen, P+R Kardinge</name><type>Halte</type></wpt>
+  <wpt lat="53.238574" lon="6.598648"><name>Groningen, Parkallee</name><type>Halte</type></wpt>
+  <wpt lat="53.236324" lon="6.603871"><name>Groningen, Eenrumermaar</name><type>Halte</type></wpt>
+  <wpt lat="53.169324" lon="6.754903"><name>Hoogezand, Rijksweg A7</name><type>Halte</type></wpt>
+  <wpt lat="53.162172" lon="6.755825"><name>Hoogezand, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.155974" lon="6.754735"><name>Hoogezand, De Hooge Meeren</name><type>Halte</type></wpt>
+  <wpt lat="53.153203" lon="6.755162"><name>Hoogezand, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.151739" lon="6.758678"><name>Hoogezand, Gorecht-Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.150011" lon="6.762045"><name>Hoogezand, De Vosholen</name><type>Halte</type></wpt>
+  <wpt lat="53.133859" lon="6.774287"><name>Kielwindeweer, Paal 2</name><type>Halte</type></wpt>
+  <wpt lat="53.125023" lon="6.780778"><name>Kielwindeweer, Zuidlaarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.115295" lon="6.787882"><name>Kielwindeweer, Klaplaan</name><type>Halte</type></wpt>
+  <wpt lat="53.106038" lon="6.794727"><name>Kielwindeweer, Veendammerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.090617" lon="6.806344"><name>Annerveenschekanaal, Paal 7</name><type>Halte</type></wpt>
+  <wpt lat="53.073912" lon="6.813451"><name>Annerveenschekanaal, Paal 8</name><type>Halte</type></wpt>
+  <wpt lat="53.062893" lon="6.826824"><name>Eexterveenschekanaal, Paal 9</name><type>Halte</type></wpt>
+  <wpt lat="53.053267" lon="6.848963"><name>Bareveld, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.047667" lon="6.857709"><name>Bareveld, K.J. de Vriezestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.037215" lon="6.874084"><name>Stadskanaal, Unikenstraat 8</name><type>Halte</type></wpt>
+  <wpt lat="53.034287" lon="6.878681"><name>Stadskanaal, Gietermond</name><type>Halte</type></wpt>
+  <wpt lat="53.029047" lon="6.886909"><name>Stadskanaal, Unikenweg 59</name><type>Halte</type></wpt>
+  <wpt lat="53.024577" lon="6.893989"><name>Stadskanaal, 1e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.019980" lon="6.901175"><name>Stadskanaal, Bonnerbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.017741" lon="6.904672"><name>Stadskanaal, Pekelderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.013899" lon="6.910666"><name>Stadskanaal, Boerveenschemond</name><type>Halte</type></wpt>
+  <wpt lat="53.010264" lon="6.916342"><name>Stadskanaal, Badstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.008049" lon="6.919857"><name>Stadskanaal, 2e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.003260" lon="6.927311"><name>Stadskanaal, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.000182" lon="6.932156"><name>Stadskanaal, Gasselterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.997568" lon="6.936239"><name>Stadskanaal, Stationsbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.993243" lon="6.942974"><name>Stadskanaal, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.991274" lon="6.945994"><name>Stadskanaal, Esperantolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.990467" lon="6.952085"><name>Stadskanaal, Navolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.989666" lon="6.955682"><name>Stadskanaal, Raadhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="52.988104" lon="6.956899"><name>Stadskanaal, Spont</name><type>Halte</type></wpt>
+  <wpt lat="52.986917" lon="6.956350"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.986917" lon="6.956350"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.988428" lon="6.956741"><name>Stadskanaal, Spont</name><type>Halte</type></wpt>
+  <wpt lat="52.989878" lon="6.955625"><name>Stadskanaal, Raadhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="52.990714" lon="6.950901"><name>Stadskanaal, Navolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.991618" lon="6.947400"><name>Stadskanaal, Esperantolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.993372" lon="6.942929"><name>Stadskanaal, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.997446" lon="6.936584"><name>Stadskanaal, Stationsbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.000161" lon="6.932322"><name>Stadskanaal, Gasselterbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.003535" lon="6.927050"><name>Stadskanaal, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.008450" lon="6.919400"><name>Stadskanaal, 2e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.010618" lon="6.916010"><name>Stadskanaal, Badstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.013952" lon="6.910774"><name>Stadskanaal, Boerveenschemond</name><type>Halte</type></wpt>
+  <wpt lat="53.017966" lon="6.904501"><name>Stadskanaal, Pekelderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.020294" lon="6.900874"><name>Stadskanaal, Bonnerbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.025621" lon="6.892511"><name>Stadskanaal, 1e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.029110" lon="6.886994"><name>Stadskanaal, Unikenweg 59</name><type>Halte</type></wpt>
+  <wpt lat="53.034608" lon="6.878396"><name>Stadskanaal, Gietermond</name><type>Halte</type></wpt>
+  <wpt lat="53.037707" lon="6.873502"><name>Stadskanaal, Unikenstraat 8</name><type>Halte</type></wpt>
+  <wpt lat="53.047291" lon="6.858490"><name>Bareveld, K.J. de Vriezestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.053498" lon="6.848815"><name>Bareveld, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.063789" lon="6.825731"><name>Eexterveenschekanaal, Paal 9</name><type>Halte</type></wpt>
+  <wpt lat="53.074762" lon="6.813411"><name>Annerveenschekanaal, Paal 8</name><type>Halte</type></wpt>
+  <wpt lat="53.092143" lon="6.805410"><name>Annerveenschekanaal, Paal 7</name><type>Halte</type></wpt>
+  <wpt lat="53.107585" lon="6.793811"><name>Kielwindeweer, Veendammerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.116259" lon="6.787466"><name>Kielwindeweer, Klaplaan</name><type>Halte</type></wpt>
+  <wpt lat="53.127075" lon="6.779549"><name>Kielwindeweer, Zuidlaarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134737" lon="6.773982"><name>Kielwindeweer, Paal 2</name><type>Halte</type></wpt>
+  <wpt lat="53.151627" lon="6.761442"><name>Hoogezand, De Vosholen</name><type>Halte</type></wpt>
+  <wpt lat="53.157309" lon="6.757034"><name>Hoogezand, De Hooge Meeren</name><type>Halte</type></wpt>
+  <wpt lat="53.162462" lon="6.756015"><name>Hoogezand, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.170771" lon="6.757362"><name>Hoogezand, Rijksweg A7</name><type>Halte</type></wpt>
+  <wpt lat="53.236607" lon="6.603338"><name>Groningen, Eenrumermaar</name><type>Halte</type></wpt>
+  <wpt lat="53.238726" lon="6.598572"><name>Groningen, Parkallee</name><type>Halte</type></wpt>
+  <wpt lat="53.238001" lon="6.594431"><name>Groningen, P+R Kardinge</name><type>Halte</type></wpt>
+  <wpt lat="53.237977" lon="6.537562"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.240299" lon="6.535899"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.241429" lon="6.533877"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.244671" lon="6.530275"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
   <trk><name>Lijn 107 - Groningen, Zernike Noord - Stadskanaal, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="53.2444644" lon="6.5308925"/>
     <trkpt lat="53.2444545" lon="6.5309821"/>

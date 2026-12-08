@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 522 - Witteveen, Kerkweg naar Hoogeveen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.813611" lon="6.660695"><name>Witteveen, Kerkweg</name><type>Halte</type></wpt>
+  <wpt lat="52.820009" lon="6.623987"><name>Garminge, Spekdiek</name><type>Halte</type></wpt>
+  <wpt lat="52.811327" lon="6.628639"><name>Balinge, Balinge</name><type>Halte</type></wpt>
+  <wpt lat="52.805063" lon="6.614030"><name>Mantinge, De Palts</name><type>Halte</type></wpt>
+  <wpt lat="52.801070" lon="6.612233"><name>Mantinge, Mantingerdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.789305" lon="6.631976"><name>Mantinge, Verlengde Middenraai</name><type>Halte</type></wpt>
+  <wpt lat="52.766576" lon="6.609162"><name>Nieuw Balinge, Haarweg</name><type>Halte</type></wpt>
+  <wpt lat="52.767938" lon="6.604746"><name>Nieuw Balinge, Lijsterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.725631" lon="6.544958"><name>Noordscheschut, De Steenbaan</name><type>Halte</type></wpt>
+  <wpt lat="52.727103" lon="6.535454"><name>Noordscheschut, Sluis</name><type>Halte</type></wpt>
+  <wpt lat="52.728564" lon="6.526675"><name>Noordscheschut, Noord</name><type>Halte</type></wpt>
+  <wpt lat="52.728927" lon="6.518357"><name>Hoogeveen, Nobelstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.729123" lon="6.512591"><name>Hoogeveen, Pascalstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.720735" lon="6.500061"><name>Hoogeveen, Valkenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.720910" lon="6.491835"><name>Hoogeveen, Wolfsbosstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.721003" lon="6.482911"><name>Hoogeveen, Het Haagje</name><type>Halte</type></wpt>
+  <wpt lat="52.726871" lon="6.481059"><name>Hoogeveen, Tamboerpassage</name><type>Halte</type></wpt>
+  <wpt lat="52.729530" lon="6.477409"><name>Hoogeveen, Willemskade</name><type>Halte</type></wpt>
+  <wpt lat="52.731079" lon="6.477436"><name>Hoogeveen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.732739" lon="6.473937"><name>Hoogeveen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 522 - Witteveen, Kerkweg naar Hoogeveen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.8136568" lon="6.6607248"/>
     <trkpt lat="52.8135814" lon="6.6610490"/>

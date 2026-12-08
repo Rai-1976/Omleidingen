@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 59 - Gieten, P+R Gieten naar Exloo, Gemeentehuis</name></metadata>
+  <wpt lat="53.008642" lon="6.750400"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="53.005640" lon="6.759896"><name>Gieten, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.004804" lon="6.763662"><name>Gieten, Brink</name><type>Halte</type></wpt>
+  <wpt lat="53.001046" lon="6.765051"><name>Gieten, Kerspelstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.997181" lon="6.769244"><name>Gieten, Gasselterweg 36</name><type>Halte</type></wpt>
+  <wpt lat="52.992409" lon="6.774093"><name>Gieten, Kijktuinen</name><type>Halte</type></wpt>
+  <wpt lat="52.989445" lon="6.777231"><name>Gieten, Grensweg</name><type>Halte</type></wpt>
+  <wpt lat="52.983285" lon="6.783715"><name>Gasselte, Gieterweg 14</name><type>Halte</type></wpt>
+  <wpt lat="52.977029" lon="6.791651"><name>Gasselte, Jan Hugeslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.975283" lon="6.794335"><name>Gasselte, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="52.972199" lon="6.790746"><name>Gasselte, Olde Hof</name><type>Halte</type></wpt>
+  <wpt lat="52.967671" lon="6.788443"><name>Gasselte, Borgerweg 11</name><type>Halte</type></wpt>
+  <wpt lat="52.964217" lon="6.788655"><name>Gasselte, Borgerweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.955336" lon="6.789720"><name>Drouwen, Markeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.930948" lon="6.789628"><name>Borger, Bargakkers</name><type>Halte</type></wpt>
+  <wpt lat="52.923966" lon="6.789955"><name>Borger, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.923639" lon="6.786296"><name>Borger, P+R Borger</name><type>Halte</type></wpt>
+  <wpt lat="52.923865" lon="6.790218"><name>Borger, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.923236" lon="6.795895"><name>Borger, Sassenbergen</name><type>Halte</type></wpt>
+  <wpt lat="52.921093" lon="6.795424"><name>Borger, Julianastraat</name><type>Halte</type></wpt>
+  <wpt lat="52.915966" lon="6.796275"><name>Borger, Rozendael</name><type>Halte</type></wpt>
+  <wpt lat="52.908654" lon="6.804974"><name>Ees, Dorpsstraat 6</name><type>Halte</type></wpt>
+  <wpt lat="52.907576" lon="6.807316"><name>Ees, Boerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.906160" lon="6.810158"><name>Ees, Dorpsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.900858" lon="6.813044"><name>Ees, Bodenpad</name><type>Halte</type></wpt>
+  <wpt lat="52.893908" lon="6.817623"><name>Ees, Odoornerstraat 25</name><type>Halte</type></wpt>
+  <wpt lat="52.854112" lon="6.848886"><name>Odoorn, De Goorns</name><type>Halte</type></wpt>
+  <wpt lat="52.861781" lon="6.854622"><name>Odoorn, Odoornerzand</name><type>Halte</type></wpt>
+  <wpt lat="52.870716" lon="6.861892"><name>Exloo, Zuideinde 36</name><type>Halte</type></wpt>
+  <wpt lat="52.873771" lon="6.864199"><name>Exloo, Zuideinde 20</name><type>Halte</type></wpt>
+  <wpt lat="52.879105" lon="6.866293"><name>Exloo, Zuiderhoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.882172" lon="6.864738"><name>Exloo, Gemeentehuis</name><type>Halte</type></wpt>
   <trk><name>Lijn 59 - Gieten, P+R Gieten naar Exloo, Gemeentehuis</name><trkseg>
     <trkpt lat="53.0086109" lon="6.7503756"/>
     <trkpt lat="53.0086206" lon="6.7503163"/>

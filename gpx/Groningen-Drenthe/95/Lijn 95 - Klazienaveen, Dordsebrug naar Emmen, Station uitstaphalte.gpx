@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 95 - Klazienaveen, Dordsebrug naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.725750" lon="6.985631"><name>Klazienaveen, Dordsebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.730585" lon="6.980561"><name>Klazienaveen, Koriander</name><type>Halte</type></wpt>
+  <wpt lat="52.732845" lon="6.973725"><name>Klazienaveen, Tijm</name><type>Halte</type></wpt>
+  <wpt lat="52.732408" lon="6.964486"><name>Klazienaveen, Heemst</name><type>Halte</type></wpt>
+  <wpt lat="52.737358" lon="6.959333"><name>Emmen, Bellstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.739206" lon="6.964674"><name>Emmen, Edisonstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.745598" lon="6.953995"><name>Emmen, James Cookstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.748232" lon="6.943095"><name>Emmen, Roald Amundsenstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.752721" lon="6.938074"><name>Emmen, J. Roggeveenstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.755002" lon="6.934602"><name>Emmen, Karel Doormanstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.763543" lon="6.926951"><name>Emmen, Phileas Foggstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.774297" lon="6.943441"><name>Emmen, Stadion</name><type>Halte</type></wpt>
+  <wpt lat="52.777687" lon="6.939748"><name>Emmen, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="52.780096" lon="6.937464"><name>Emmen, Boerschaplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780802" lon="6.932793"><name>Emmen, Kerspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780300" lon="6.925968"><name>Emmen, Dingspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.779832" lon="6.923917"><name>Emmen, Winkelcentrum Angelslo</name><type>Halte</type></wpt>
+  <wpt lat="52.778908" lon="6.916367"><name>Emmen, Oude Meerdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.779008" lon="6.911362"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.782236" lon="6.910798"><name>Emmen, Boermarkeweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.785055" lon="6.911279"><name>Emmen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 95 - Klazienaveen, Dordsebrug naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.7257478" lon="6.9855389"/>
     <trkpt lat="52.7262057" lon="6.9855704"/>

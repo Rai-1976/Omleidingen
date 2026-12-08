@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 83 - Assen, Station naar Assen, Selma Lagerlöflaan</name></metadata>
+  <wpt lat="52.991987" lon="6.570819"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.993810" lon="6.565652"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.996463" lon="6.567541"><name>Assen, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.002386" lon="6.568954"><name>Assen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="53.002463" lon="6.561878"><name>Assen, Mr. G. v Prinstererlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.999899" lon="6.548054"><name>Assen, Selma Lagerlöflaan</name><type>Halte</type></wpt>
   <trk><name>Lijn 83 - Assen, Station naar Assen, Selma Lagerlöflaan</name><trkseg>
     <trkpt lat="52.9919833" lon="6.5707807"/>
     <trkpt lat="52.9920550" lon="6.5707976"/>

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 350 - Alkmaar, Station naar Leeuwarden, Busstation - variant 2</name></metadata>
+  <wpt lat="52.637974" lon="4.742275"><name>Alkmaar, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.633071" lon="4.750661"><name>Alkmaar, Kanaalkade</name><type>Halte</type></wpt>
+  <wpt lat="52.670339" lon="4.819058"><name>Heerhugowaard, Broekerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.707650" lon="4.822205"><name>Heerhugowaard, Sluis</name><type>Halte</type></wpt>
+  <wpt lat="52.716430" lon="4.841625"><name>Heerhugowaard, Smuigelweg</name><type>Halte</type></wpt>
+  <wpt lat="52.722303" lon="4.857612"><name>Heerhugowaard, Verlaat</name><type>Halte</type></wpt>
+  <wpt lat="52.743508" lon="4.909670"><name>Nieuwe Niedorp, Transferium</name><type>Halte</type></wpt>
+  <wpt lat="52.804635" lon="5.006411"><name>Middenmeer, Alkmaarseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.857330" lon="5.021636"><name>Wieringerwerf, Motel</name><type>Halte</type></wpt>
+  <wpt lat="52.929786" lon="5.032718"><name>Den Oever, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.074278" lon="5.340015"><name>Kornwerderzand, Kornwerderzand</name><type>Halte</type></wpt>
+  <wpt lat="53.098280" lon="5.384224"><name>Zurich, Kop Afsluitdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.098603" lon="5.383825"><name>DUMMY Zurich, Kop Afsluitdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.170738" lon="5.425753"><name>Harlingen, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 350 - Alkmaar, Station naar Leeuwarden, Busstation - variant 2</name><trkseg>
     <trkpt lat="52.6379511" lon="4.7422720"/>
     <trkpt lat="52.6379417" lon="4.7421983"/>

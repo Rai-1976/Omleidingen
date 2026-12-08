@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 127 - Emmen, Station naar Hoogeveen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.790390" lon="6.898821"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.785530" lon="6.910951"><name>Emmen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.781192" lon="6.910344"><name>Emmen, Boermarkeweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.779074" lon="6.909362"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.779240" lon="6.903981"><name>Emmen, Van Schaikweg</name><type>Halte</type></wpt>
+  <wpt lat="52.779350" lon="6.895660"><name>Emmen, Wilhelminastraat</name><type>Halte</type></wpt>
+  <wpt lat="52.774780" lon="6.893124"><name>Emmen, Noordbargerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.770370" lon="6.896577"><name>Emmen, Hoenderkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.761518" lon="6.897872"><name>Emmen, Nijbracht</name><type>Halte</type></wpt>
+  <wpt lat="52.720133" lon="6.514823"><name>Hoogeveen, Mr. Cramerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.720740" lon="6.505543"><name>Hoogeveen, Buizerdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.720735" lon="6.500061"><name>Hoogeveen, Valkenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.720910" lon="6.491835"><name>Hoogeveen, Wolfsbosstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.721003" lon="6.482911"><name>Hoogeveen, Het Haagje</name><type>Halte</type></wpt>
+  <wpt lat="52.720408" lon="6.472379"><name>Hoogeveen, Schutstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.726433" lon="6.472026"><name>Hoogeveen, Jacob Marisstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.727962" lon="6.472026"><name>Hoogeveen, Kemperstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.729530" lon="6.477409"><name>Hoogeveen, Willemskade</name><type>Halte</type></wpt>
+  <wpt lat="52.731079" lon="6.477436"><name>Hoogeveen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.732739" lon="6.473937"><name>Hoogeveen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 127 - Emmen, Station naar Hoogeveen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.7904000" lon="6.8988210"/>
     <trkpt lat="52.7903811" lon="6.8988945"/>

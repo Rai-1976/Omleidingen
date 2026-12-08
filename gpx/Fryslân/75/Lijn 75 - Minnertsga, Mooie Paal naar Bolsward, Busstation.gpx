@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 75 - Minnertsga, Mooie Paal naar Bolsward, Busstation</name></metadata>
+  <wpt lat="53.257215" lon="5.606847"><name>Minnertsga, Mooie Paal</name><type>Halte</type></wpt>
+  <wpt lat="53.253359" lon="5.599439"><name>Minnertsga, Miedleane</name><type>Halte</type></wpt>
+  <wpt lat="53.251236" lon="5.593557"><name>Minnertsga, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.250389" lon="5.589748"><name>Minnertsga, Hermanahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.243021" lon="5.567110"><name>Firdgum, Weg naar Firdgum</name><type>Halte</type></wpt>
+  <wpt lat="53.238929" lon="5.551712"><name>Tzummarum, Swaerderwei</name><type>Halte</type></wpt>
+  <wpt lat="53.237688" lon="5.547172"><name>Tzummarum, Wapen van Barradeel</name><type>Halte</type></wpt>
+  <wpt lat="53.236060" lon="5.542354"><name>Tzummarum, Westerbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.208027" lon="5.542146"><name>Dongjum, Tzummarumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.195380" lon="5.540742"><name>Franeker, Froonacker</name><type>Halte</type></wpt>
+  <wpt lat="53.192909" lon="5.540867"><name>Franeker, Hertog van Saxenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.186514" lon="5.538706"><name>Franeker, Voorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.185005" lon="5.538536"><name>Franeker, Vijverstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.184703" lon="5.542319"><name>Franeker, Theresia</name><type>Halte</type></wpt>
+  <wpt lat="53.184751" lon="5.546987"><name>Franeker, Zuiderkade</name><type>Halte</type></wpt>
+  <wpt lat="53.182557" lon="5.549161"><name>Franeker, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.178043" lon="5.557028"><name>Franeker, Welsrijperhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.166312" lon="5.518824"><name>Hitzum, Hitzum</name><type>Halte</type></wpt>
+  <wpt lat="53.148111" lon="5.484884"><name>Achlum, Jonkerschap</name><type>Halte</type></wpt>
+  <wpt lat="53.147522" lon="5.480085"><name>Achlum, Monnikenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.133709" lon="5.470373"><name>Arum, Hoek Monnikenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.135925" lon="5.461173"><name>Arum, Groene Dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.114963" lon="5.441483"><name>Pingjum, Pingjum</name><type>Halte</type></wpt>
+  <wpt lat="53.102180" lon="5.466296"><name>Witmarsum, Kaatsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.098968" lon="5.459781"><name>Witmarsum, Koudehuisterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.090796" lon="5.449812"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.076931" lon="5.477830"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.063097" lon="5.503965"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.062813" lon="5.509528"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 75 - Minnertsga, Mooie Paal naar Bolsward, Busstation</name><trkseg>
     <trkpt lat="53.2572236" lon="5.6068316"/>
     <trkpt lat="53.2572413" lon="5.6069516"/>

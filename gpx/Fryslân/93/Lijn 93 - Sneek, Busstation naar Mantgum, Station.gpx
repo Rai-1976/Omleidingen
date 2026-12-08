@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 93 - Sneek, Busstation naar Mantgum, Station</name></metadata>
+  <wpt lat="53.032046" lon="5.651761"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.033840" lon="5.658040"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.035228" lon="5.668277"><name>Sneek, Boeierstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.039065" lon="5.671699"><name>Sneek, Nij Nazareth</name><type>Halte</type></wpt>
+  <wpt lat="53.057340" lon="5.680306"><name>Scharnegoutum, Rotonde Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.055166" lon="5.694191"><name>Goënga, It Mediel</name><type>Halte</type></wpt>
+  <wpt lat="53.052041" lon="5.707144"><name>Goënga, Goaijengeamieden</name><type>Halte</type></wpt>
+  <wpt lat="53.056866" lon="5.710968"><name>Gauw, De Eker</name><type>Halte</type></wpt>
+  <wpt lat="53.059678" lon="5.714434"><name>Gauw, Christelijke Basisschool</name><type>Halte</type></wpt>
+  <wpt lat="53.065278" lon="5.717147"><name>Sibrandabuorren, Aesgewei</name><type>Halte</type></wpt>
+  <wpt lat="53.068768" lon="5.722350"><name>Sibrandabuorren, Dr. W. Beekhuisstrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.074093" lon="5.732970"><name>Tersoal, Westerein</name><type>Halte</type></wpt>
+  <wpt lat="53.075203" lon="5.737664"><name>Tersoal, Nij Wigara</name><type>Halte</type></wpt>
+  <wpt lat="53.084655" lon="5.746994"><name>Poppenwier, Poppenwier</name><type>Halte</type></wpt>
+  <wpt lat="53.097524" lon="5.758611"><name>Raerd, Sélânswei</name><type>Halte</type></wpt>
+  <wpt lat="53.102043" lon="5.755917"><name>Raerd, Raerder Hoek</name><type>Halte</type></wpt>
+  <wpt lat="53.109776" lon="5.733885"><name>Easterwierrum, Easterwierrum</name><type>Halte</type></wpt>
+  <wpt lat="53.117397" lon="5.735855"><name>Easterwierrum, Tsjerkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.126680" lon="5.729625"><name>Mantgum, Mantgum Hoek</name><type>Halte</type></wpt>
+  <wpt lat="53.128844" lon="5.720649"><name>Mantgum, Mantgum Café</name><type>Halte</type></wpt>
+  <wpt lat="53.129593" lon="5.712781"><name>Mantgum, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 93 - Sneek, Busstation naar Mantgum, Station</name><trkseg>
     <trkpt lat="53.0320569" lon="5.6517385"/>
     <trkpt lat="53.0321106" lon="5.6518282"/>

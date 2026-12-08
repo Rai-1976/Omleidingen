@@ -1,6 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 94 - Klazienaveen, Koriander naar Coevorden, Station</name></metadata>
+  <wpt lat="52.730439" lon="6.980575"><name>Klazienaveen, Koriander</name><type>Halte</type></wpt>
+  <wpt lat="52.724989" lon="6.985119"><name>Klazienaveen, Dordsebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.721915" lon="6.985051"><name>Klazienaveen, Dordsedijk 510</name><type>Halte</type></wpt>
+  <wpt lat="52.718341" lon="6.984619"><name>Klazienaveen, Broekweg</name><type>Halte</type></wpt>
+  <wpt lat="52.713843" lon="6.984066"><name>Klazienaveen, Petatenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.709271" lon="6.983562"><name>Barger Oosterveen, Moorweg</name><type>Halte</type></wpt>
+  <wpt lat="52.704778" lon="6.983084"><name>Barger Oosterveen, Veenhoeksweg</name><type>Halte</type></wpt>
+  <wpt lat="52.696131" lon="6.977521"><name>Barger Oosterveen, Schutwijk</name><type>Halte</type></wpt>
+  <wpt lat="52.688151" lon="6.976616"><name>Barger Oosterveen, Verl. Noordersloot</name><type>Halte</type></wpt>
+  <wpt lat="52.672035" lon="6.974847"><name>Weiteveen, Zonnedauw</name><type>Halte</type></wpt>
+  <wpt lat="52.671793" lon="6.981133"><name>Weiteveen, Varenhof</name><type>Halte</type></wpt>
+  <wpt lat="52.671562" lon="6.985219"><name>Weiteveen, Vogelwikke</name><type>Halte</type></wpt>
+  <wpt lat="52.671253" lon="6.992294"><name>Weiteveen, Zuidersloot 56</name><type>Halte</type></wpt>
+  <wpt lat="52.670997" lon="6.997896"><name>Weiteveen, De Singel</name><type>Halte</type></wpt>
+  <wpt lat="52.668863" lon="6.998472"><name>Weiteveen, Kerkenweg 28</name><type>Halte</type></wpt>
+  <wpt lat="52.659817" lon="6.993431"><name>Weiteveen, Boovenen</name><type>Halte</type></wpt>
+  <wpt lat="52.650097" lon="6.988055"><name>Nieuw Schoonebeek, De Vierakkers</name><type>Halte</type></wpt>
+  <wpt lat="52.647083" lon="6.986406"><name>Nieuw Schoonebeek, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.648740" lon="6.975490"><name>Nieuw Schoonebeek, Europaweg 88</name><type>Halte</type></wpt>
+  <wpt lat="52.648477" lon="6.965090"><name>Nieuw Schoonebeek, Europaweg 77</name><type>Halte</type></wpt>
+  <wpt lat="52.648366" lon="6.954309"><name>Nieuw Schoonebeek, Hoek Dordseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.648996" lon="6.939371"><name>Nieuw Schoonebeek, Europaweg 11</name><type>Halte</type></wpt>
+  <wpt lat="52.652690" lon="6.913984"><name>Nieuw Schoonebeek, Europaweg 30</name><type>Halte</type></wpt>
+  <wpt lat="52.656425" lon="6.901812"><name>Schoonebeek, Europaweg 38</name><type>Halte</type></wpt>
+  <wpt lat="52.658825" lon="6.894220"><name>Schoonebeek, Europaweg 64</name><type>Halte</type></wpt>
+  <wpt lat="52.660433" lon="6.889161"><name>Schoonebeek, Europaweg 94</name><type>Halte</type></wpt>
+  <wpt lat="52.663547" lon="6.880592"><name>Schoonebeek, Europaweg 140</name><type>Halte</type></wpt>
+  <wpt lat="52.664868" lon="6.875732"><name>Schoonebeek, Lauensteinstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.663462" lon="6.862666"><name>Schoonebeek, Europaweg 198</name><type>Halte</type></wpt>
+  <wpt lat="52.661800" lon="6.850757"><name>Padhuis, Europaweg 64</name><type>Halte</type></wpt>
+  <wpt lat="52.659017" lon="6.833401"><name>Vlieghuis, Europaweg 40</name><type>Halte</type></wpt>
+  <wpt lat="52.657185" lon="6.816734"><name>Weijerswold, Weijerswold-Europaweg</name><type>Halte</type></wpt>
+  <wpt lat="52.660594" lon="6.793161"><name>Coevorden, Europaweg 16</name><type>Halte</type></wpt>
+  <wpt lat="52.656154" lon="6.765670"><name>Coevorden, J.Plasweg</name><type>Halte</type></wpt>
+  <wpt lat="52.659168" lon="6.753621"><name>Coevorden, Nieuwe Veste</name><type>Halte</type></wpt>
+  <wpt lat="52.661718" lon="6.748240"><name>Coevorden, Binnenvree</name><type>Halte</type></wpt>
+  <wpt lat="52.664020" lon="6.743384"><name>Coevorden, Kasteel</name><type>Halte</type></wpt>
+  <wpt lat="52.663282" lon="6.736078"><name>Coevorden, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 94 - Klazienaveen, Koriander naar Coevorden, Station</name><trkseg>
     <trkpt lat="52.7304787" lon="6.9806179"/>
     <trkpt lat="52.7304693" lon="6.9806472"/>

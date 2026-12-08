@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 310 - Assen, Station - Veendam, Station uitstaphalte (heen en terug)</name></metadata>
+  <wpt lat="52.992015" lon="6.570736"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.985896" lon="6.567863"><name>Assen, Port Natalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.982459" lon="6.566915"><name>Assen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.979316" lon="6.563320"><name>Assen, Mandemaat</name><type>Halte</type></wpt>
+  <wpt lat="52.976693" lon="6.556183"><name>Assen, Beilerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.971609" lon="6.554738"><name>Assen, Korenmaat</name><type>Halte</type></wpt>
+  <wpt lat="52.974084" lon="6.651544"><name>Rolde, P+R Rolde</name><type>Halte</type></wpt>
+  <wpt lat="53.008997" lon="6.750759"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="53.050790" lon="6.855151"><name>Bareveld, N33</name><type>Halte</type></wpt>
+  <wpt lat="53.085975" lon="6.865150"><name>Veendam, Apollolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.086785" lon="6.861660"><name>Veendam, Nolensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.089379" lon="6.853529"><name>Wildervank, Langebosschedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.091722" lon="6.854959"><name>Veendam, Gelrelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.094770" lon="6.856815"><name>Veendam, Eems</name><type>Halte</type></wpt>
+  <wpt lat="53.096980" lon="6.859319"><name>Veendam, Skagerrak</name><type>Halte</type></wpt>
+  <wpt lat="53.099259" lon="6.859686"><name>Veendam, Finse Golf</name><type>Halte</type></wpt>
+  <wpt lat="53.103803" lon="6.862366"><name>Veendam, Zeilstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.102754" lon="6.870879"><name>Veendam, Boven Westerdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.101194" lon="6.878541"><name>Veendam, van Stolbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102599" lon="6.884091"><name>Veendam, Station uitstaphalte</name><type>Halte</type></wpt>
+  <wpt lat="53.103753" lon="6.885391"><name>Veendam, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.101335" lon="6.878427"><name>Veendam, van Stolbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102921" lon="6.869689"><name>Veendam, Boven Westerdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.103833" lon="6.861372"><name>Veendam, Zeilstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.099914" lon="6.859479"><name>Veendam, Finse Golf</name><type>Halte</type></wpt>
+  <wpt lat="53.096746" lon="6.858979"><name>Veendam, Skagerrak</name><type>Halte</type></wpt>
+  <wpt lat="53.094077" lon="6.856035"><name>Veendam, Eems</name><type>Halte</type></wpt>
+  <wpt lat="53.090892" lon="6.854122"><name>Veendam, Gelrelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.088357" lon="6.854111"><name>Wildervank, Langebosschedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.086764" lon="6.861148"><name>Veendam, Nolensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.085259" lon="6.865795"><name>Veendam, Apollolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.051869" lon="6.853216"><name>Bareveld, N33</name><type>Halte</type></wpt>
+  <wpt lat="53.009095" lon="6.750635"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="52.975838" lon="6.650304"><name>Rolde, P+R Rolde</name><type>Halte</type></wpt>
+  <wpt lat="52.973107" lon="6.555193"><name>Assen, Korenmaat</name><type>Halte</type></wpt>
+  <wpt lat="52.977199" lon="6.557449"><name>Assen, Beilerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.979900" lon="6.564761"><name>Assen, Mandemaat</name><type>Halte</type></wpt>
+  <wpt lat="52.983805" lon="6.567797"><name>Assen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.987355" lon="6.568466"><name>Assen, Port Natalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.990981" lon="6.569805"><name>Assen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 310 - Assen, Station - Veendam, Station uitstaphalte (heen en terug)</name><trkseg>
     <trkpt lat="52.9920201" lon="6.5706924"/>
     <trkpt lat="52.9920739" lon="6.5707087"/>

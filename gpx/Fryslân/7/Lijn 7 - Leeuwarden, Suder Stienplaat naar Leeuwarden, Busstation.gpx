@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 7 - Leeuwarden, Suder Stienplaat naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.174491" lon="5.848152"><name>Leeuwarden, Suder Stienplaat</name><type>Halte</type></wpt>
+  <wpt lat="53.178595" lon="5.846902"><name>Leeuwarden, Ytsjesân</name><type>Halte</type></wpt>
+  <wpt lat="53.182690" lon="5.847760"><name>Leeuwarden, Noarder Stienplaat</name><type>Halte</type></wpt>
+  <wpt lat="53.184244" lon="5.842542"><name>Leeuwarden, Wite Mar</name><type>Halte</type></wpt>
+  <wpt lat="53.182299" lon="5.831961"><name>Leeuwarden, De Boorne</name><type>Halte</type></wpt>
+  <wpt lat="53.180856" lon="5.830600"><name>Leeuwarden, De Wetering</name><type>Halte</type></wpt>
+  <wpt lat="53.180470" lon="5.828188"><name>Leeuwarden, Het Zool</name><type>Halte</type></wpt>
+  <wpt lat="53.180153" lon="5.826221"><name>Leeuwarden, Het Var</name><type>Halte</type></wpt>
+  <wpt lat="53.180817" lon="5.821698"><name>Leeuwarden, Drachtsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.192030" lon="5.816070"><name>Leeuwarden, Tijnjedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.195375" lon="5.815617"><name>Leeuwarden, Appelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.195708" lon="5.813295"><name>Leeuwarden, Knoopstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.197496" lon="5.813907"><name>Leeuwarden, Fruitstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.198677" lon="5.814372"><name>Leeuwarden, Spoorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.198398" lon="5.811722"><name>Leeuwarden, Verstolkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.197995" lon="5.808389"><name>Leeuwarden, Vegelinstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.198136" lon="5.802793"><name>Leeuwarden, Maria Louisastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.197473" lon="5.800303"><name>Leeuwarden, Klanderij</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 7 - Leeuwarden, Suder Stienplaat naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.1744553" lon="5.8481520"/>
     <trkpt lat="53.1744555" lon="5.8480922"/>

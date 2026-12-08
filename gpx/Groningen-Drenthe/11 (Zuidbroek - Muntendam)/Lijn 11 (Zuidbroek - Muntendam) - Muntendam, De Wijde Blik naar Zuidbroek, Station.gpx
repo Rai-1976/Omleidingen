@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 11 (Zuidbroek - Muntendam) - Muntendam, De Wijde Blik naar Zuidbroek, Station</name></metadata>
+  <wpt lat="53.128056" lon="6.874877"><name>Muntendam, De Wijde Blik</name><type>Halte</type></wpt>
+  <wpt lat="53.130158" lon="6.875222"><name>Muntendam, Singelweg</name><type>Halte</type></wpt>
+  <wpt lat="53.132486" lon="6.875379"><name>Muntendam, Zuiderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.135070" lon="6.870993"><name>Muntendam, Vijverstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.136627" lon="6.868645"><name>Muntendam, Nieuweweg</name><type>Halte</type></wpt>
+  <wpt lat="53.138800" lon="6.868236"><name>Muntendam, Scheeve klap</name><type>Halte</type></wpt>
+  <wpt lat="53.144638" lon="6.866916"><name>Zuidbroek, Eendrachtsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.152197" lon="6.865075"><name>Zuidbroek, Dorpersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.159273" lon="6.865768"><name>Zuidbroek, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 11 (Zuidbroek - Muntendam) - Muntendam, De Wijde Blik naar Zuidbroek, Station</name><trkseg>
     <trkpt lat="53.1280614" lon="6.8747681"/>
     <trkpt lat="53.1284114" lon="6.8748100"/>

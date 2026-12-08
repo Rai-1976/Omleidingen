@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 28 - Meppel, Station naar Beilen, Station</name></metadata>
+  <wpt lat="52.691548" lon="6.197167"><name>Meppel, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.699014" lon="6.197045"><name>Meppel, Burg. Knopperslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.701919" lon="6.186685"><name>Meppel, Hugo de Grootstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.703394" lon="6.182791"><name>Meppel, Steenwijkerstraatweg</name><type>Halte</type></wpt>
+  <wpt lat="52.713778" lon="6.190121"><name>Meppel, Israelitische Begraafplaats</name><type>Halte</type></wpt>
+  <wpt lat="52.717664" lon="6.191917"><name>Meppel, Paradijssluis</name><type>Halte</type></wpt>
+  <wpt lat="52.749534" lon="6.220136"><name>Pijlebrug, Lokbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.761075" lon="6.232200"><name>Havelte, Van Helomaweg</name><type>Halte</type></wpt>
+  <wpt lat="52.770808" lon="6.236662"><name>Havelte, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.766594" lon="6.246572"><name>Havelte, Havelterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.785368" lon="6.281491"><name>Uffelte, Anserweg</name><type>Halte</type></wpt>
+  <wpt lat="52.793361" lon="6.288759"><name>Uffelte, Dorpsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.798613" lon="6.292058"><name>Uffelte, Weg achter de Es</name><type>Halte</type></wpt>
+  <wpt lat="52.824658" lon="6.313581"><name>Wittelte, Wittelterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.846428" lon="6.340980"><name>Dieverbrug, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.842431" lon="6.355838"><name>Dwingeloo, Stevensweg</name><type>Halte</type></wpt>
+  <wpt lat="52.836885" lon="6.365188"><name>Dwingeloo, Brinkweg</name><type>Halte</type></wpt>
+  <wpt lat="52.833887" lon="6.365747"><name>Dwingeloo, Brink</name><type>Halte</type></wpt>
+  <wpt lat="52.834145" lon="6.369887"><name>Dwingeloo, Broeklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.836616" lon="6.372638"><name>Dwingeloo, Weverslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.838498" lon="6.375353"><name>Dwingeloo, Valderseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.829436" lon="6.404042"><name>Lhee, N855</name><type>Halte</type></wpt>
+  <wpt lat="52.823934" lon="6.417830"><name>Lheebroek, Nationaal Park</name><type>Halte</type></wpt>
+  <wpt lat="52.818458" lon="6.457991"><name>Spier, Dwingelderveld</name><type>Halte</type></wpt>
+  <wpt lat="52.817516" lon="6.467541"><name>Spier, Brinkkampen</name><type>Halte</type></wpt>
+  <wpt lat="52.816876" lon="6.479600"><name>Spier, Oosterseveldweg</name><type>Halte</type></wpt>
+  <wpt lat="52.817623" lon="6.486114"><name>Spier, Wijsterseweg 17</name><type>Halte</type></wpt>
+  <wpt lat="52.815190" lon="6.515700"><name>Wijster, Mr. Haddersstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.818055" lon="6.516309"><name>Wijster, Sportweg</name><type>Halte</type></wpt>
+  <wpt lat="52.846574" lon="6.532358"><name>Makkum, Molen</name><type>Halte</type></wpt>
+  <wpt lat="52.851218" lon="6.528367"><name>Beilen, Makkumerweide</name><type>Halte</type></wpt>
+  <wpt lat="52.855429" lon="6.524088"><name>Beilen, Oosterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.855122" lon="6.520913"><name>Beilen, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 28 - Meppel, Station naar Beilen, Station</name><trkseg>
     <trkpt lat="52.6915467" lon="6.1971283"/>
     <trkpt lat="52.6915557" lon="6.1971285"/>

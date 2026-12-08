@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 84 - Assen, Station naar Haulerwijk, Laweijstraat</name></metadata>
+  <wpt lat="52.991987" lon="6.570819"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.985896" lon="6.567863"><name>Assen, Port Natalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.982459" lon="6.566915"><name>Assen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.979316" lon="6.563320"><name>Assen, Mandemaat</name><type>Halte</type></wpt>
+  <wpt lat="52.977508" lon="6.554919"><name>Assen, Beilerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.984790" lon="6.537868"><name>Assen, Rotonde Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.987753" lon="6.535213"><name>Assen, Witterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.994828" lon="6.531385"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.000980" lon="6.530909"><name>Assen, Brandweerkazerne</name><type>Halte</type></wpt>
+  <wpt lat="53.004049" lon="6.518892"><name>Assen, Caro van Eyckrotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.004956" lon="6.512948"><name>Assen, H. van Bingenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.002990" lon="6.506138"><name>Assen, Domeinpad</name><type>Halte</type></wpt>
+  <wpt lat="53.000727" lon="6.491096"><name>Assen, Domeinweg</name><type>Halte</type></wpt>
+  <wpt lat="53.010143" lon="6.486441"><name>Huis ter Heide, Norgervaart 26</name><type>Halte</type></wpt>
+  <wpt lat="53.014401" lon="6.484927"><name>Huis ter Heide, Norgervaart</name><type>Halte</type></wpt>
+  <wpt lat="53.017873" lon="6.464114"><name>Huis ter Heide, Esmeer</name><type>Halte</type></wpt>
+  <wpt lat="53.015054" lon="6.440802"><name>Veenhuizen, De Fledders</name><type>Halte</type></wpt>
+  <wpt lat="53.021894" lon="6.417915"><name>Veenhuizen, Norgerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.029900" lon="6.394602"><name>Veenhuizen, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.033368" lon="6.384694"><name>Veenhuizen, Generaal van den Boschweg</name><type>Halte</type></wpt>
+  <wpt lat="53.037142" lon="6.373880"><name>Veenhuizen, Friesche Schut</name><type>Halte</type></wpt>
+  <wpt lat="53.064962" lon="6.358572"><name>Haulerwijk, De Elleboog</name><type>Halte</type></wpt>
+  <wpt lat="53.065069" lon="6.353196"><name>Haulerwijk, Norgerweg 86</name><type>Halte</type></wpt>
+  <wpt lat="53.065227" lon="6.346113"><name>Haulerwijk, Norgerweg 61</name><type>Halte</type></wpt>
+  <wpt lat="53.065408" lon="6.339213"><name>Haulerwijk, Norgerweg 36</name><type>Halte</type></wpt>
+  <wpt lat="53.065415" lon="6.333299"><name>Haulerwijk, Laweijstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 84 - Assen, Station naar Haulerwijk, Laweijstraat</name><trkseg>
     <trkpt lat="52.9919833" lon="6.5707807"/>
     <trkpt lat="52.9920550" lon="6.5707976"/>

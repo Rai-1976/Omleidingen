@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 101 - Kootstertille, Âlde Dyk naar Stroobos, Hoendiep NZ</name></metadata>
+  <wpt lat="53.213597" lon="6.094799"><name>Kootstertille, Âlde Dyk</name><type>Halte</type></wpt>
+  <wpt lat="53.216495" lon="6.088187"><name>Kootstertille, De Koaten</name><type>Halte</type></wpt>
+  <wpt lat="53.225764" lon="6.084531"><name>Kootstermolen, Kootstermolen</name><type>Halte</type></wpt>
+  <wpt lat="53.230348" lon="6.088975"><name>Twijzel, Mounewei</name><type>Halte</type></wpt>
+  <wpt lat="53.234749" lon="6.093379"><name>Twijzel, Bank</name><type>Halte</type></wpt>
+  <wpt lat="53.238225" lon="6.100467"><name>Twijzel, Drie Witte Kannen</name><type>Halte</type></wpt>
+  <wpt lat="53.242794" lon="6.108142"><name>Twijzel, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.247485" lon="6.120254"><name>Buitenpost, West nr. 27</name><type>Halte</type></wpt>
+  <wpt lat="53.252644" lon="6.136168"><name>Buitenpost, Egypte</name><type>Halte</type></wpt>
+  <wpt lat="53.254482" lon="6.143616"><name>Buitenpost, De Roskam</name><type>Halte</type></wpt>
+  <wpt lat="53.256156" lon="6.144629"><name>Buitenpost, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.254366" lon="6.143610"><name>Buitenpost, De Roskam</name><type>Halte</type></wpt>
+  <wpt lat="53.250036" lon="6.142835"><name>Buitenpost, Haersmahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.249064" lon="6.149301"><name>Buitenpost, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.243821" lon="6.154920"><name>Buitenpost, Oude Dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.229201" lon="6.173256"><name>Augustinusga, Blauwverlaat</name><type>Halte</type></wpt>
+  <wpt lat="53.238058" lon="6.197543"><name>Gerkesklooster, Zuivelfabriek</name><type>Halte</type></wpt>
+  <wpt lat="53.238445" lon="6.203516"><name>Gerkesklooster, West</name><type>Halte</type></wpt>
+  <wpt lat="53.239230" lon="6.208352"><name>Gerkesklooster, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.238301" lon="6.213359"><name>Stroobos, Hoendiep NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 101 - Kootstertille, Âlde Dyk naar Stroobos, Hoendiep NZ</name><trkseg>
     <trkpt lat="53.2136183" lon="6.0947543"/>
     <trkpt lat="53.2138495" lon="6.0951622"/>

@@ -1,6 +1,84 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 171 - Veendam, Station - Groningen, Zernike Noord (heen en terug)</name></metadata>
+  <wpt lat="53.103553" lon="6.885175"><name>Veendam, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.101335" lon="6.878427"><name>Veendam, van Stolbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102118" lon="6.871719"><name>Veendam, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.098742" lon="6.872268"><name>Veendam, Sint Franciscus</name><type>Halte</type></wpt>
+  <wpt lat="53.096786" lon="6.871620"><name>Veendam, Prins Bernhardlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.096647" lon="6.866861"><name>Veendam, Lubecker Bocht</name><type>Halte</type></wpt>
+  <wpt lat="53.096980" lon="6.859319"><name>Veendam, Skagerrak</name><type>Halte</type></wpt>
+  <wpt lat="53.099259" lon="6.859686"><name>Veendam, Finse Golf</name><type>Halte</type></wpt>
+  <wpt lat="53.103803" lon="6.862366"><name>Veendam, Zeilstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.105234" lon="6.863318"><name>Veendam, Aquaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.107443" lon="6.848746"><name>Veendam, Langeleegte</name><type>Halte</type></wpt>
+  <wpt lat="53.108723" lon="6.825566"><name>Borgercompagnie, Viaduct</name><type>Halte</type></wpt>
+  <wpt lat="53.107585" lon="6.793811"><name>Kielwindeweer, Veendammerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.116259" lon="6.787466"><name>Kielwindeweer, Klaplaan</name><type>Halte</type></wpt>
+  <wpt lat="53.127075" lon="6.779549"><name>Kielwindeweer, Zuidlaarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134737" lon="6.773982"><name>Kielwindeweer, Paal 2</name><type>Halte</type></wpt>
+  <wpt lat="53.151627" lon="6.761442"><name>Hoogezand, De Vosholen</name><type>Halte</type></wpt>
+  <wpt lat="53.157309" lon="6.757034"><name>Hoogezand, De Hooge Meeren</name><type>Halte</type></wpt>
+  <wpt lat="53.162462" lon="6.756015"><name>Hoogezand, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.170771" lon="6.757362"><name>Hoogezand, Rijksweg A7</name><type>Halte</type></wpt>
+  <wpt lat="53.205321" lon="6.626194"><name>Groningen, Roodehaan</name><type>Halte</type></wpt>
+  <wpt lat="53.209503" lon="6.593597"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.212149" lon="6.587600"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.216129" lon="6.581433"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.220682" lon="6.576677"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.221476" lon="6.574166"><name>Groningen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.224113" lon="6.569010"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.224589" lon="6.563862"><name>Groningen, Pijpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.227196" lon="6.560943"><name>Groningen, Noorderplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.230233" lon="6.555436"><name>Groningen, Station Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.232578" lon="6.553373"><name>Groningen, Abeelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.232117" lon="6.548765"><name>Groningen, Elzenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.231291" lon="6.541493"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.234397" lon="6.539617"><name>Groningen, Kometenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.237977" lon="6.537562"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.240299" lon="6.535899"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.241429" lon="6.533877"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.244671" lon="6.530275"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.244434" lon="6.530893"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.241126" lon="6.534019"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.239937" lon="6.535960"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.238491" lon="6.537014"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.233359" lon="6.539787"><name>Groningen, Kometenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.230870" lon="6.542891"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.232248" lon="6.550373"><name>Groningen, Elzenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.232125" lon="6.553277"><name>Groningen, Abeelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229976" lon="6.555664"><name>Groningen, Station Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.227402" lon="6.560277"><name>Groningen, Noorderplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.224181" lon="6.564240"><name>Groningen, Pijpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223805" lon="6.569317"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.221096" lon="6.574492"><name>Groningen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.220907" lon="6.577693"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.215338" lon="6.582228"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.211971" lon="6.587668"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.208307" lon="6.593272"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.205047" lon="6.625207"><name>Groningen, Roodehaan</name><type>Halte</type></wpt>
+  <wpt lat="53.169324" lon="6.754903"><name>Hoogezand, Rijksweg A7</name><type>Halte</type></wpt>
+  <wpt lat="53.162172" lon="6.755825"><name>Hoogezand, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.155974" lon="6.754735"><name>Hoogezand, De Hooge Meeren</name><type>Halte</type></wpt>
+  <wpt lat="53.153203" lon="6.755162"><name>Hoogezand, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.151739" lon="6.758678"><name>Hoogezand, Gorecht-Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.150011" lon="6.762045"><name>Hoogezand, De Vosholen</name><type>Halte</type></wpt>
+  <wpt lat="53.133859" lon="6.774287"><name>Kielwindeweer, Paal 2</name><type>Halte</type></wpt>
+  <wpt lat="53.125023" lon="6.780778"><name>Kielwindeweer, Zuidlaarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.115295" lon="6.787882"><name>Kielwindeweer, Klaplaan</name><type>Halte</type></wpt>
+  <wpt lat="53.107101" lon="6.795980"><name>Kielwindeweer, Veendammerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.108591" lon="6.825018"><name>Borgercompagnie, Viaduct</name><type>Halte</type></wpt>
+  <wpt lat="53.107193" lon="6.850133"><name>Veendam, Langeleegte</name><type>Halte</type></wpt>
+  <wpt lat="53.104977" lon="6.863306"><name>Veendam, Aquaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.103833" lon="6.861372"><name>Veendam, Zeilstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.099914" lon="6.859479"><name>Veendam, Finse Golf</name><type>Halte</type></wpt>
+  <wpt lat="53.096746" lon="6.858979"><name>Veendam, Skagerrak</name><type>Halte</type></wpt>
+  <wpt lat="53.096540" lon="6.866517"><name>Veendam, Lubecker Bocht</name><type>Halte</type></wpt>
+  <wpt lat="53.096644" lon="6.871959"><name>Veendam, Prins Bernhardlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.098899" lon="6.872411"><name>Veendam, Sint Franciscus</name><type>Halte</type></wpt>
+  <wpt lat="53.101927" lon="6.871969"><name>Veendam, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.101194" lon="6.878541"><name>Veendam, van Stolbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102599" lon="6.884091"><name>Veendam, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 171 - Veendam, Station - Groningen, Zernike Noord (heen en terug)</name><trkseg>
     <trkpt lat="53.1035682" lon="6.8851129"/>
     <trkpt lat="53.1036213" lon="6.8851745"/>

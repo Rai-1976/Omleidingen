@@ -1,6 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 84 - Drachten, Transferium Oost naar Assen, Station uitstaphalte</name></metadata>
+  <wpt lat="53.105804" lon="6.125492"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.110156" lon="6.134753"><name>Drachten, Noorderend</name><type>Halte</type></wpt>
+  <wpt lat="53.095825" lon="6.156638"><name>Ureterp, Tsjerkeleane</name><type>Halte</type></wpt>
+  <wpt lat="53.095606" lon="6.164372"><name>Ureterp, Skoalleane</name><type>Halte</type></wpt>
+  <wpt lat="53.095371" lon="6.174145"><name>Ureterp, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.095223" lon="6.178855"><name>Ureterp, Mounleane</name><type>Halte</type></wpt>
+  <wpt lat="53.087083" lon="6.175723"><name>Ureterp, Beakendyk</name><type>Halte</type></wpt>
+  <wpt lat="53.071699" lon="6.186031"><name>Ureterp, De Mersken</name><type>Halte</type></wpt>
+  <wpt lat="53.063771" lon="6.196155"><name>Wijnjewoude, Merskenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.058994" lon="6.206253"><name>Wijnjewoude, Merkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.069377" lon="6.230291"><name>Wijnjewoude, De Stripe</name><type>Halte</type></wpt>
+  <wpt lat="53.080431" lon="6.256169"><name>Bakkeveen, Brink</name><type>Halte</type></wpt>
+  <wpt lat="53.078090" lon="6.259680"><name>Bakkeveen, Tsjerkewâl</name><type>Halte</type></wpt>
+  <wpt lat="53.074175" lon="6.264283"><name>Bakkeveen, Nije Drintse Wei</name><type>Halte</type></wpt>
+  <wpt lat="53.067710" lon="6.271959"><name>Bakkeveen, Mandefjild</name><type>Halte</type></wpt>
+  <wpt lat="53.063483" lon="6.280811"><name>Bakkeveen, Sint Baronstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.057556" lon="6.281522"><name>Waskemeer, Waskemeer</name><type>Halte</type></wpt>
+  <wpt lat="53.062228" lon="6.296383"><name>Waskemeer, Compagnonsweg 25</name><type>Halte</type></wpt>
+  <wpt lat="53.062750" lon="6.304751"><name>Waskemeer, Compagnonsweg 43</name><type>Halte</type></wpt>
+  <wpt lat="53.064700" lon="6.313184"><name>Haulerwijk, Smidslaantje</name><type>Halte</type></wpt>
+  <wpt lat="53.065842" lon="6.317180"><name>Haulerwijk, Hoofdweg-Boven 62</name><type>Halte</type></wpt>
+  <wpt lat="53.065728" lon="6.323003"><name>Haulerwijk, Hoofdweg-Boven 41</name><type>Halte</type></wpt>
+  <wpt lat="53.065602" lon="6.328055"><name>Haulerwijk, Hoofdweg-Boven 21</name><type>Halte</type></wpt>
+  <wpt lat="53.065453" lon="6.333618"><name>Haulerwijk, Laweijstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.065354" lon="6.338819"><name>Haulerwijk, Norgerweg 36</name><type>Halte</type></wpt>
+  <wpt lat="53.065167" lon="6.346433"><name>Haulerwijk, Norgerweg 61</name><type>Halte</type></wpt>
+  <wpt lat="53.064994" lon="6.353508"><name>Haulerwijk, Norgerweg 86</name><type>Halte</type></wpt>
+  <wpt lat="53.064858" lon="6.359471"><name>Haulerwijk, De Elleboog</name><type>Halte</type></wpt>
+  <wpt lat="53.036920" lon="6.374094"><name>Veenhuizen, Friesche Schut</name><type>Halte</type></wpt>
+  <wpt lat="53.033425" lon="6.384172"><name>Veenhuizen, Generaal van den Boschweg</name><type>Halte</type></wpt>
+  <wpt lat="53.030007" lon="6.393951"><name>Veenhuizen, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.021656" lon="6.418290"><name>Veenhuizen, Norgerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.015024" lon="6.442164"><name>Veenhuizen, De Fledders</name><type>Halte</type></wpt>
+  <wpt lat="53.017854" lon="6.464402"><name>Huis ter Heide, Esmeer</name><type>Halte</type></wpt>
+  <wpt lat="53.013558" lon="6.485088"><name>Huis ter Heide, Norgervaart</name><type>Halte</type></wpt>
+  <wpt lat="53.008592" lon="6.486850"><name>Huis ter Heide, Norgervaart 26</name><type>Halte</type></wpt>
+  <wpt lat="53.000687" lon="6.491168"><name>Assen, Domeinweg</name><type>Halte</type></wpt>
+  <wpt lat="53.003111" lon="6.506431"><name>Assen, Domeinpad</name><type>Halte</type></wpt>
+  <wpt lat="53.004967" lon="6.513694"><name>Assen, H. van Bingenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.003941" lon="6.519250"><name>Assen, Caro van Eyckrotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.000694" lon="6.530945"><name>Assen, Brandweerkazerne</name><type>Halte</type></wpt>
+  <wpt lat="52.993463" lon="6.531164"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.988749" lon="6.533980"><name>Assen, Witterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.984639" lon="6.537711"><name>Assen, Rotonde Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.977199" lon="6.557449"><name>Assen, Beilerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.979900" lon="6.564761"><name>Assen, Mandemaat</name><type>Halte</type></wpt>
+  <wpt lat="52.983805" lon="6.567797"><name>Assen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.987355" lon="6.568466"><name>Assen, Port Natalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.990981" lon="6.569805"><name>Assen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 84 - Drachten, Transferium Oost naar Assen, Station uitstaphalte</name><trkseg>
     <trkpt lat="53.1058079" lon="6.1253978"/>
     <trkpt lat="53.1058257" lon="6.1254130"/>

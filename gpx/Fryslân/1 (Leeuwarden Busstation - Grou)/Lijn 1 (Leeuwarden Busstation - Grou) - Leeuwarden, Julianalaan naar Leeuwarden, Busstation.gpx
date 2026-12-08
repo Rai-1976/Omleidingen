@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (Leeuwarden Busstation - Grou) - Leeuwarden, Julianalaan naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.189915" lon="5.784821"><name>Leeuwarden, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197070" lon="5.783407"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (Leeuwarden Busstation - Grou) - Leeuwarden, Julianalaan naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.1898771" lon="5.7847774"/>
     <trkpt lat="53.1901398" lon="5.7841365"/>

@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 108 - Scherpenzeel, Centrum - Wolvega, Station (heen en terug)</name></metadata>
+  <wpt lat="52.832516" lon="5.875006"><name>Scherpenzeel, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.830115" lon="5.874999"><name>Scherpenzeel, Landerij</name><type>Halte</type></wpt>
+  <wpt lat="52.824974" lon="5.875114"><name>Scherpenzeel, Hoek Spanga</name><type>Halte</type></wpt>
+  <wpt lat="52.842272" lon="5.844357"><name>Langelille, Speeltuin</name><type>Halte</type></wpt>
+  <wpt lat="52.860570" lon="5.852587"><name>Langelille, De Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="52.857565" lon="5.896801"><name>Oldelamer, Oldelamerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.872456" lon="5.931279"><name>Oldelamer, Oldelamer</name><type>Halte</type></wpt>
+  <wpt lat="52.883798" lon="5.952005"><name>Nijelamer, Schipslootweg</name><type>Halte</type></wpt>
+  <wpt lat="52.872849" lon="5.976323"><name>Sonnega, Sonnegaweg</name><type>Halte</type></wpt>
+  <wpt lat="52.879909" lon="6.004300"><name>Wolvega, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.879909" lon="6.004300"><name>Wolvega, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.875617" lon="5.998916"><name>Wolvega, Van Harenstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.871072" lon="5.988448"><name>Wolvega, Kruistraat</name><type>Halte</type></wpt>
+  <wpt lat="52.862015" lon="5.945916"><name>Oldetrijne, Oldetrijne</name><type>Halte</type></wpt>
+  <wpt lat="52.857456" lon="5.897045"><name>Oldelamer, Oldelamerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.849254" lon="5.886324"><name>Munnekeburen, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.841243" lon="5.875997"><name>Munnekeburen, Kerkeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.832516" lon="5.875006"><name>Scherpenzeel, Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 108 - Scherpenzeel, Centrum - Wolvega, Station (heen en terug)</name><trkseg>
     <trkpt lat="52.8325107" lon="5.8750510"/>
     <trkpt lat="52.8324298" lon="5.8750500"/>

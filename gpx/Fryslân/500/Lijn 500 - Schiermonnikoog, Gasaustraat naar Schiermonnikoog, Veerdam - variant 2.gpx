@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 500 - Schiermonnikoog, Gasaustraat naar Schiermonnikoog, Veerdam - variant 2</name></metadata>
+  <wpt lat="53.477777" lon="6.166444"><name>Schiermonnikoog, Gasaustraat</name><type>Halte</type></wpt>
+  <wpt lat="53.479995" lon="6.165600"><name>Schiermonnikoog, Oosterreeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.479720" lon="6.162554"><name>Schiermonnikoog, Langestreek/Molendijk</name><type>Halte</type></wpt>
+  <wpt lat="53.489973" lon="6.149899"><name>Schiermonnikoog, Strandhotel</name><type>Halte</type></wpt>
+  <wpt lat="53.488037" lon="6.153159"><name>Schiermonnikoog, Vuurtorenpad/Boszicht</name><type>Halte</type></wpt>
+  <wpt lat="53.485963" lon="6.156183"><name>Schiermonnikoog, It Aude Kolonyhûs</name><type>Halte</type></wpt>
+  <wpt lat="53.484250" lon="6.157828"><name>Schiermonnikoog, Vitamaris/Camping</name><type>Halte</type></wpt>
+  <wpt lat="53.481692" lon="6.160238"><name>Schiermonnikoog, Hotel Duinzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.479083" lon="6.158882"><name>Schiermonnikoog, Langestreek/Torenstreek</name><type>Halte</type></wpt>
+  <wpt lat="53.478795" lon="6.155732"><name>Schiermonnikoog, Langestreek West</name><type>Halte</type></wpt>
+  <wpt lat="53.478118" lon="6.157342"><name>Schiermonnikoog, Middenstreek</name><type>Halte</type></wpt>
+  <wpt lat="53.477890" lon="6.160985"><name>Schiermonnikoog, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.476537" lon="6.177834"><name>Schiermonnikoog, Heereweg</name><type>Halte</type></wpt>
+  <wpt lat="53.468710" lon="6.201453"><name>Schiermonnikoog, Veerdam</name><type>Halte</type></wpt>
   <trk><name>Lijn 500 - Schiermonnikoog, Gasaustraat naar Schiermonnikoog, Veerdam - variant 2</name><trkseg>
     <trkpt lat="53.4777711" lon="6.1663882"/>
     <trkpt lat="53.4778972" lon="6.1663303"/>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 4 (Beijum - Roden) - Roden, Kastelenlaan naar Groningen, Hoofdstation</name></metadata>
+  <wpt lat="53.132949" lon="6.404597"><name>Roden, Kastelenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.136479" lon="6.405024"><name>Roden, Vijfde Verloting</name><type>Halte</type></wpt>
+  <wpt lat="53.137347" lon="6.412461"><name>Roden, Statenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.138051" lon="6.417270"><name>Roden, Bevrijdingsplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.142493" lon="6.420578"><name>Roden, Leeksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.139787" lon="6.429823"><name>Roden, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.140351" lon="6.437827"><name>Roden, Kastanjelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.142024" lon="6.441615"><name>Roden, 2e Energieweg</name><type>Halte</type></wpt>
+  <wpt lat="53.144792" lon="6.450911"><name>Roden, Handelsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.147145" lon="6.471482"><name>Peize, Moleneind</name><type>Halte</type></wpt>
+  <wpt lat="53.149128" lon="6.485049"><name>Peize, P+R Peize</name><type>Halte</type></wpt>
+  <wpt lat="53.162633" lon="6.496472"><name>Peizerwold, Peizerwold</name><type>Halte</type></wpt>
+  <wpt lat="53.189652" lon="6.511443"><name>Peizermade, Bruilweering</name><type>Halte</type></wpt>
+  <wpt lat="53.193196" lon="6.511461"><name>Peizermade, Peizermade</name><type>Halte</type></wpt>
+  <wpt lat="53.197687" lon="6.513823"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.200332" lon="6.517374"><name>Groningen, Eemsgolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.203614" lon="6.527886"><name>Groningen, Kranenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.207660" lon="6.543952"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209469" lon="6.550227"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.210220" lon="6.557503"><name>Groningen, Paterswoldseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209827" lon="6.564628"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 4 (Beijum - Roden) - Roden, Kastelenlaan naar Groningen, Hoofdstation</name><trkseg>
     <trkpt lat="53.1329597" lon="6.4044511"/>
     <trkpt lat="53.1329956" lon="6.4044519"/>

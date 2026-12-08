@@ -1,6 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 72 - Ter Apel, Centrum naar Winschoten, Station uitstaphalte</name></metadata>
+  <wpt lat="52.875362" lon="7.062794"><name>Ter Apel, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.877512" lon="7.065506"><name>Ter Apel, Stationsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.881189" lon="7.065461"><name>Ter Apel, Heemborg</name><type>Halte</type></wpt>
+  <wpt lat="52.883634" lon="7.065295"><name>Ter Apel, Vogelheem</name><type>Halte</type></wpt>
+  <wpt lat="52.885508" lon="7.067078"><name>Ter Apel, Heembadweg</name><type>Halte</type></wpt>
+  <wpt lat="52.897439" lon="7.084141"><name>Ter Haar, Roelagerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.903603" lon="7.089759"><name>Ter Haar, Sellingerstraat 12</name><type>Halte</type></wpt>
+  <wpt lat="52.914864" lon="7.100234"><name>Ter Wisch, Schaalbergerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.918461" lon="7.106911"><name>Ter Wisch, Ter Apelerstraat 34</name><type>Halte</type></wpt>
+  <wpt lat="52.927704" lon="7.127586"><name>Laude, Oosterkamperweg</name><type>Halte</type></wpt>
+  <wpt lat="52.938311" lon="7.135464"><name>Ter Borg, Ter Borg</name><type>Halte</type></wpt>
+  <wpt lat="52.945562" lon="7.141313"><name>Sellingen, Westerkamp 6</name><type>Halte</type></wpt>
+  <wpt lat="52.946679" lon="7.147034"><name>Sellingen, Kerkpad</name><type>Halte</type></wpt>
+  <wpt lat="52.946903" lon="7.151108"><name>Sellingen, Hassebergerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.950969" lon="7.152981"><name>Sellingen, Dorigweg</name><type>Halte</type></wpt>
+  <wpt lat="52.958270" lon="7.157275"><name>Leemdobben, Beneden Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.962732" lon="7.154849"><name>Leemdobben, Lammerweg 4</name><type>Halte</type></wpt>
+  <wpt lat="52.970759" lon="7.153240"><name>Jipsinghuizen, Overdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.977661" lon="7.151855"><name>Jipsinghuizen, Droga</name><type>Halte</type></wpt>
+  <wpt lat="52.986785" lon="7.156333"><name>Plaggenborg, Hogebrugweg</name><type>Halte</type></wpt>
+  <wpt lat="53.006086" lon="7.181536"><name>Bourtange, Zwarteweg Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.010184" lon="7.185718"><name>Bourtange, Bakovensweg</name><type>Halte</type></wpt>
+  <wpt lat="53.011824" lon="7.182783"><name>Bourtange, Markegenotenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.021018" lon="7.173265"><name>Bourtange, Vlagtwedderstraat 33</name><type>Halte</type></wpt>
+  <wpt lat="53.023901" lon="7.156540"><name>Vlagtwedde, S.W. de Clercqweg</name><type>Halte</type></wpt>
+  <wpt lat="53.024311" lon="7.137685"><name>Vlagtwedde, Brug Ruiten A Kanaal</name><type>Halte</type></wpt>
+  <wpt lat="53.024968" lon="7.117004"><name>Vlagtwedde, Wollinghuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.026003" lon="7.112454"><name>Vlagtwedde, Kraaikampweg</name><type>Halte</type></wpt>
+  <wpt lat="53.027723" lon="7.108250"><name>Vlagtwedde, Marke</name><type>Halte</type></wpt>
+  <wpt lat="53.031945" lon="7.103795"><name>Vlagtwedde, Wensenkampsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.034737" lon="7.102310"><name>Vlagtwedde, Molenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.117182" lon="7.055698"><name>Blijham, Turfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.132983" lon="7.044686"><name>Winschoten, Blijhamsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.137184" lon="7.042132"><name>Winschoten, Vondellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.139077" lon="7.038565"><name>Winschoten, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 72 - Ter Apel, Centrum naar Winschoten, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.8754022" lon="7.0627805"/>
     <trkpt lat="52.8754001" lon="7.0629290"/>

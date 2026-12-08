@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 68 - Hornhuizen, Kerk naar Winsum, Station</name></metadata>
+  <wpt lat="53.388087" lon="6.359539"><name>Hornhuizen, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.388274" lon="6.365124"><name>Hornhuizen, Tammingastraat 11</name><type>Halte</type></wpt>
+  <wpt lat="53.388030" lon="6.370397"><name>Kruisweg, Julianatocht</name><type>Halte</type></wpt>
+  <wpt lat="53.388115" lon="6.375882"><name>Kruisweg, Hogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.388030" lon="6.383093"><name>Kloosterburen, Westerklooster</name><type>Halte</type></wpt>
+  <wpt lat="53.387723" lon="6.390442"><name>Kloosterburen, Kloostersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.387724" lon="6.396662"><name>Kloosterburen, Hoofdstraat 44</name><type>Halte</type></wpt>
+  <wpt lat="53.387997" lon="6.405524"><name>Kloosterburen, H. v Cappenbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.395252" lon="6.407049"><name>Kleine Huisjes, Dijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.394357" lon="6.424302"><name>Broek, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.402803" lon="6.425760"><name>Wierhuizen, Wierhuisterweg 16</name><type>Halte</type></wpt>
+  <wpt lat="53.401127" lon="6.444371"><name>Pieterburen, Wiebenerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.399964" lon="6.453172"><name>Pieterburen, Pieterplein</name><type>Halte</type></wpt>
+  <wpt lat="53.399873" lon="6.460475"><name>Pieterburen, Oosterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.400067" lon="6.480365"><name>Westernieland, J Heidemastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.393082" lon="6.506098"><name>Den Andel, Boschweg</name><type>Halte</type></wpt>
+  <wpt lat="53.385464" lon="6.509626"><name>Den Andel, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.361405" lon="6.508859"><name>Baflo, Maarhuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.333314" lon="6.511092"><name>Winsum, Rotonde N361</name><type>Halte</type></wpt>
+  <wpt lat="53.328754" lon="6.512675"><name>Winsum, Priorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.324862" lon="6.518697"><name>Winsum, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.329638" lon="6.519975"><name>Winsum, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 68 - Hornhuizen, Kerk naar Winsum, Station</name><trkseg>
     <trkpt lat="53.3881302" lon="6.3595426"/>
     <trkpt lat="53.3881403" lon="6.3616321"/>

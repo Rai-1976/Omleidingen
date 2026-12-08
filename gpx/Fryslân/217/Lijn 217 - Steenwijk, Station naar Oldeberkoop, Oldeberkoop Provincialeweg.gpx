@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 217 - Steenwijk, Station naar Oldeberkoop, Oldeberkoop Provincialeweg</name></metadata>
+  <wpt lat="52.790599" lon="6.118026"><name>Steenwijk, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.794828" lon="6.123411"><name>Steenwijk, Oostermeenthe</name><type>Halte</type></wpt>
+  <wpt lat="52.802541" lon="6.127261"><name>Steenwijk, Hooilanden</name><type>Halte</type></wpt>
+  <wpt lat="52.812864" lon="6.135990"><name>Eesveen, Bultweg</name><type>Halte</type></wpt>
+  <wpt lat="52.823281" lon="6.142051"><name>Eesveen, De Eese</name><type>Halte</type></wpt>
+  <wpt lat="52.827585" lon="6.147030"><name>Eesveen, Gierwal</name><type>Halte</type></wpt>
+  <wpt lat="52.830331" lon="6.155264"><name>Nijensleek, Bosschasteeg</name><type>Halte</type></wpt>
+  <wpt lat="52.836592" lon="6.166408"><name>Nijensleek, Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="52.841353" lon="6.177958"><name>Frederiksoord, De Delle</name><type>Halte</type></wpt>
+  <wpt lat="52.844158" lon="6.185914"><name>Frederiksoord, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.848682" lon="6.184005"><name>Frederiksoord, Prins Hendriklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.859101" lon="6.165152"><name>Wilhelminaoord, De Menning</name><type>Halte</type></wpt>
+  <wpt lat="52.870912" lon="6.154677"><name>Noordwolde-Zuid, Vierdeparten</name><type>Halte</type></wpt>
+  <wpt lat="52.876760" lon="6.151013"><name>Noordwolde-Zuid, Zuiderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.879765" lon="6.148642"><name>Noordwolde-Zuid, Mauritsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.887520" lon="6.142634"><name>Noordwolde, Dwarsvaartweg</name><type>Halte</type></wpt>
+  <wpt lat="52.889190" lon="6.141375"><name>Noordwolde, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.891775" lon="6.143101"><name>Noordwolde, Vlechtmuseum</name><type>Halte</type></wpt>
+  <wpt lat="52.895046" lon="6.147857"><name>Noordwolde, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.911524" lon="6.151508"><name>Zandhuizen, Zandhuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.932850" lon="6.133874"><name>Oldeberkoop, Oldeberkoop Provincialeweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 217 - Steenwijk, Station naar Oldeberkoop, Oldeberkoop Provincialeweg</name><trkseg>
     <trkpt lat="52.7906118" lon="6.1180320"/>
     <trkpt lat="52.7906120" lon="6.1179875"/>

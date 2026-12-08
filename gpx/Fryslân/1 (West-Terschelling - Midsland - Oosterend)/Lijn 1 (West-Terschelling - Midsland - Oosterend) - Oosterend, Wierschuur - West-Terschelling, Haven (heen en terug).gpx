@@ -1,6 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (West-Terschelling - Midsland - Oosterend) - Oosterend, Wierschuur - West-Terschelling, Haven (heen en terug)</name></metadata>
+  <wpt lat="53.405079" lon="5.395517"><name>Oosterend, Wierschuur</name><type>Halte</type></wpt>
+  <wpt lat="53.404277" lon="5.379623"><name>Oosterend, Oosterend</name><type>Halte</type></wpt>
+  <wpt lat="53.402492" lon="5.363945"><name>Oosterend, Tjermelân</name><type>Halte</type></wpt>
+  <wpt lat="53.399294" lon="5.352093"><name>Hoorn, AVV</name><type>Halte</type></wpt>
+  <wpt lat="53.397684" lon="5.345998"><name>Hoorn, Badweg</name><type>Halte</type></wpt>
+  <wpt lat="53.396715" lon="5.341700"><name>Hoorn, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.395886" lon="5.337267"><name>Hoorn, Klein Lies</name><type>Halte</type></wpt>
+  <wpt lat="53.394453" lon="5.329038"><name>Lies, Noordhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.393710" lon="5.325425"><name>Lies, Walvisvaarder</name><type>Halte</type></wpt>
+  <wpt lat="53.390131" lon="5.311503"><name>Formerum, Haantjes/Appelhof</name><type>Halte</type></wpt>
+  <wpt lat="53.388576" lon="5.304971"><name>Formerum, Molen</name><type>Halte</type></wpt>
+  <wpt lat="53.386620" lon="5.299820"><name>Landerum, Landerum</name><type>Halte</type></wpt>
+  <wpt lat="53.385464" lon="5.294394"><name>Midsland, Camping Terpstra</name><type>Halte</type></wpt>
+  <wpt lat="53.391764" lon="5.284419"><name>Midsland-Noord, ET 10</name><type>Halte</type></wpt>
+  <wpt lat="53.389653" lon="5.284720"><name>Midsland-Noord, Rijwielverhuur Zeelen</name><type>Halte</type></wpt>
+  <wpt lat="53.384744" lon="5.285294"><name>Midsland, Onder de Pannen</name><type>Halte</type></wpt>
+  <wpt lat="53.384454" lon="5.287881"><name>Midsland, Noordermiede</name><type>Halte</type></wpt>
+  <wpt lat="53.383312" lon="5.291767"><name>Midsland, Oosterburen</name><type>Halte</type></wpt>
+  <wpt lat="53.381162" lon="5.285806"><name>Midsland, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.378536" lon="5.278332"><name>Baaiduinen, Stormvogel</name><type>Halte</type></wpt>
+  <wpt lat="53.377234" lon="5.273856"><name>Baaiduinen, Kinnum</name><type>Halte</type></wpt>
+  <wpt lat="53.375678" lon="5.260073"><name>Hee, Camping Cupido/De Kooi</name><type>Halte</type></wpt>
+  <wpt lat="53.374965" lon="5.254300"><name>Hee, Westend</name><type>Halte</type></wpt>
+  <wpt lat="53.374246" lon="5.246666"><name>Halfweg, Eldorado</name><type>Halte</type></wpt>
+  <wpt lat="53.372905" lon="5.240775"><name>Halfweg, Camping Wulp</name><type>Halte</type></wpt>
+  <wpt lat="53.370562" lon="5.235872"><name>West-Terschelling, Hotel Bornholm</name><type>Halte</type></wpt>
+  <wpt lat="53.368220" lon="5.230078"><name>West-Terschelling, Resort Dellewal/Stayokay</name><type>Halte</type></wpt>
+  <wpt lat="53.366745" lon="5.222661"><name>West-Terschelling, Hotel Schylge</name><type>Halte</type></wpt>
+  <wpt lat="53.367387" lon="5.220234"><name>West-Terschelling, Landal West-Terschelling</name><type>Halte</type></wpt>
+  <wpt lat="53.368543" lon="5.217814"><name>West-Terschelling, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.364751" lon="5.214907"><name>West-Terschelling, Stilen</name><type>Halte</type></wpt>
+  <wpt lat="53.357942" lon="5.216537"><name>West-Terschelling, Haven</name><type>Halte</type></wpt>
+  <wpt lat="53.357942" lon="5.216537"><name>West-Terschelling, Haven</name><type>Halte</type></wpt>
+  <wpt lat="53.364857" lon="5.215007"><name>West-Terschelling, Stilen</name><type>Halte</type></wpt>
+  <wpt lat="53.368465" lon="5.217795"><name>West-Terschelling, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.367032" lon="5.220438"><name>West-Terschelling, Landal West-Terschelling</name><type>Halte</type></wpt>
+  <wpt lat="53.366699" lon="5.222795"><name>West-Terschelling, Hotel Schylge</name><type>Halte</type></wpt>
+  <wpt lat="53.368160" lon="5.230346"><name>West-Terschelling, Resort Dellewal/Stayokay</name><type>Halte</type></wpt>
+  <wpt lat="53.370553" lon="5.236060"><name>West-Terschelling, Hotel Bornholm</name><type>Halte</type></wpt>
+  <wpt lat="53.372902" lon="5.240943"><name>Halfweg, Camping Wulp</name><type>Halte</type></wpt>
+  <wpt lat="53.374268" lon="5.247013"><name>Halfweg, Eldorado</name><type>Halte</type></wpt>
+  <wpt lat="53.374925" lon="5.254586"><name>Hee, Westend</name><type>Halte</type></wpt>
+  <wpt lat="53.375652" lon="5.260252"><name>Hee, Camping Cupido/De Kooi</name><type>Halte</type></wpt>
+  <wpt lat="53.377208" lon="5.273991"><name>Baaiduinen, Kinnum</name><type>Halte</type></wpt>
+  <wpt lat="53.378486" lon="5.278412"><name>Baaiduinen, Stormvogel</name><type>Halte</type></wpt>
+  <wpt lat="53.381163" lon="5.285807"><name>Midsland, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.383378" lon="5.291949"><name>Midsland, Oosterburen</name><type>Halte</type></wpt>
+  <wpt lat="53.385375" lon="5.294499"><name>Midsland, Camping Terpstra</name><type>Halte</type></wpt>
+  <wpt lat="53.386519" lon="5.299114"><name>Landerum, Landerum</name><type>Halte</type></wpt>
+  <wpt lat="53.388753" lon="5.305841"><name>Formerum, Molen</name><type>Halte</type></wpt>
+  <wpt lat="53.390017" lon="5.311400"><name>Formerum, Haantjes/Appelhof</name><type>Halte</type></wpt>
+  <wpt lat="53.393630" lon="5.325355"><name>Lies, Walvisvaarder</name><type>Halte</type></wpt>
+  <wpt lat="53.394240" lon="5.328737"><name>Lies, Noordhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.395814" lon="5.337349"><name>Hoorn, Klein Lies</name><type>Halte</type></wpt>
+  <wpt lat="53.396552" lon="5.341091"><name>Hoorn, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.397641" lon="5.346115"><name>Hoorn, Badweg</name><type>Halte</type></wpt>
+  <wpt lat="53.399521" lon="5.353226"><name>Hoorn, AVV</name><type>Halte</type></wpt>
+  <wpt lat="53.402460" lon="5.364059"><name>Oosterend, Tjermelân</name><type>Halte</type></wpt>
+  <wpt lat="53.404249" lon="5.379845"><name>Oosterend, Oosterend</name><type>Halte</type></wpt>
+  <wpt lat="53.405079" lon="5.395517"><name>Oosterend, Wierschuur</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (West-Terschelling - Midsland - Oosterend) - Oosterend, Wierschuur - West-Terschelling, Haven (heen en terug)</name><trkseg>
     <trkpt lat="53.4051050" lon="5.3954955"/>
     <trkpt lat="53.4051050" lon="5.3955106"/>

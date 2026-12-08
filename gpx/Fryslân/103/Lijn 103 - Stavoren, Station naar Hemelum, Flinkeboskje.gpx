@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 103 - Stavoren, Station naar Hemelum, Flinkeboskje</name></metadata>
+  <wpt lat="52.886527" lon="5.360051"><name>Stavoren, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.881907" lon="5.359772"><name>Stavoren, Postbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.879751" lon="5.361674"><name>Stavoren, St. Odulphusstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.882061" lon="5.362445"><name>Stavoren, Schans</name><type>Halte</type></wpt>
+  <wpt lat="52.883265" lon="5.364465"><name>Stavoren, Ringstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.884679" lon="5.361908"><name>Stavoren, Supermarkt</name><type>Halte</type></wpt>
+  <wpt lat="52.885970" lon="5.364716"><name>Stavoren, Meerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.882925" lon="5.404724"><name>Warns, 't Noard</name><type>Halte</type></wpt>
+  <wpt lat="52.874602" lon="5.410631"><name>Warns, Buorren</name><type>Halte</type></wpt>
+  <wpt lat="52.869989" lon="5.412855"><name>Warns, Camping Weyde Blick</name><type>Halte</type></wpt>
+  <wpt lat="52.852666" lon="5.412950"><name>Warns, Laaksum</name><type>Halte</type></wpt>
+  <wpt lat="52.861686" lon="5.460366"><name>Mirns, Murnserdyk</name><type>Halte</type></wpt>
+  <wpt lat="52.866766" lon="5.457345"><name>Bakhuizen, Skuniadyk</name><type>Halte</type></wpt>
+  <wpt lat="52.870521" lon="5.459772"><name>Bakhuizen, Bakhuizen</name><type>Halte</type></wpt>
+  <wpt lat="52.880273" lon="5.456431"><name>Hemelum, Hemelum</name><type>Halte</type></wpt>
+  <wpt lat="52.880413" lon="5.461779"><name>Hemelum, Nijbuorren</name><type>Halte</type></wpt>
+  <wpt lat="52.887409" lon="5.481462"><name>Hemelum, Flinkeboskje</name><type>Halte</type></wpt>
   <trk><name>Lijn 103 - Stavoren, Station naar Hemelum, Flinkeboskje</name><trkseg>
     <trkpt lat="52.8864547" lon="5.3600510"/>
     <trkpt lat="52.8863646" lon="5.3591894"/>

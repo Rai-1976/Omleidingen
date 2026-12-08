@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 432 - Meppel, Station naar Ruinen, Centrum</name></metadata>
+  <wpt lat="52.691537" lon="6.197243"><name>Meppel, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.696795" lon="6.193799"><name>Meppel, Prinsenplein</name><type>Halte</type></wpt>
+  <wpt lat="52.701919" lon="6.186685"><name>Meppel, Hugo de Grootstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.703394" lon="6.182791"><name>Meppel, Steenwijkerstraatweg</name><type>Halte</type></wpt>
+  <wpt lat="52.708221" lon="6.210564"><name>Meppel, Ruinerwoldseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.714463" lon="6.225523"><name>Ruinerwold, Boerpad</name><type>Halte</type></wpt>
+  <wpt lat="52.718539" lon="6.236734"><name>Ruinerwold, Haakswold 8</name><type>Halte</type></wpt>
+  <wpt lat="52.722037" lon="6.246853"><name>Ruinerwold, Vorenwolde</name><type>Halte</type></wpt>
+  <wpt lat="52.723502" lon="6.250913"><name>Ruinerwold, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.725174" lon="6.255392"><name>Ruinerwold, Gieser Wildemans</name><type>Halte</type></wpt>
+  <wpt lat="52.731801" lon="6.272311"><name>Ruinerwold, Dijkmansweg</name><type>Halte</type></wpt>
+  <wpt lat="52.737559" lon="6.283867"><name>Oosteinde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.746346" lon="6.295387"><name>Oosteinde, Oosteinde 32</name><type>Halte</type></wpt>
+  <wpt lat="52.752261" lon="6.304111"><name>Oosteinde, Oosteinde 48</name><type>Halte</type></wpt>
+  <wpt lat="52.755412" lon="6.312005"><name>Oosteinde, Oosteinde 70</name><type>Halte</type></wpt>
+  <wpt lat="52.758362" lon="6.329070"><name>Ruinen, Wijkveld</name><type>Halte</type></wpt>
+  <wpt lat="52.759812" lon="6.346711"><name>Ruinen, Huttenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.762671" lon="6.352688"><name>Ruinen, De Stobbe</name><type>Halte</type></wpt>
+  <wpt lat="52.764163" lon="6.360282"><name>Ruinen, Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 432 - Meppel, Station naar Ruinen, Centrum</name><trkseg>
     <trkpt lat="52.6915372" lon="6.1972021"/>
     <trkpt lat="52.6916179" lon="6.1972331"/>

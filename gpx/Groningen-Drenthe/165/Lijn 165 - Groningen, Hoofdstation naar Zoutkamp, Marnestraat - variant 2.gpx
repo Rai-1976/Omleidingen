@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 165 - Groningen, Hoofdstation naar Zoutkamp, Marnestraat - variant 2</name></metadata>
+  <wpt lat="53.209787" lon="6.563353"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.215892" lon="6.570979"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.216993" lon="6.575185"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.220907" lon="6.577693"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.221557" lon="6.579903"><name>Groningen, Prof. Rankestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.222697" lon="6.583276"><name>Groningen, Linnaeusplein</name><type>Halte</type></wpt>
+  <wpt lat="53.225223" lon="6.580856"><name>Groningen, Klaprooslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.227926" lon="6.577347"><name>Groningen, Wielewaalplein</name><type>Halte</type></wpt>
+  <wpt lat="53.231642" lon="6.580355"><name>Groningen, Oliemuldersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.234891" lon="6.589440"><name>Groningen, Pop Dijkemaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.235859" lon="6.593560"><name>Groningen, Beneluxweg</name><type>Halte</type></wpt>
+  <wpt lat="53.238129" lon="6.593846"><name>Groningen, P+R Kardinge</name><type>Halte</type></wpt>
+  <wpt lat="53.240816" lon="6.583544"><name>Groningen, Bakemastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.242652" lon="6.577950"><name>Groningen, Granpre Moliereweg</name><type>Halte</type></wpt>
+  <wpt lat="53.241507" lon="6.576187"><name>Groningen, v. Eesterenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.242396" lon="6.572200"><name>Groningen, Boterdiepbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.254362" lon="6.542839"><name>Adorp, Oude Adorperweg</name><type>Halte</type></wpt>
+  <wpt lat="53.271012" lon="6.536192"><name>Adorp, Harssenslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.276174" lon="6.535031"><name>Adorp, Wierumerschouwsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.292810" lon="6.533345"><name>Sauwerd, Burchtweg</name><type>Halte</type></wpt>
+  <wpt lat="53.301852" lon="6.532837"><name>Wetsinge, Molenstreek</name><type>Halte</type></wpt>
+  <wpt lat="53.309713" lon="6.531827"><name>Wetsinge, Gemaal Tilburg</name><type>Halte</type></wpt>
+  <wpt lat="53.329385" lon="6.512601"><name>Winsum, Priorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.334322" lon="6.511588"><name>Winsum, Rotonde N361</name><type>Halte</type></wpt>
+  <wpt lat="53.342055" lon="6.506299"><name>Winsum, Rotonde Ranum</name><type>Halte</type></wpt>
+  <wpt lat="53.353914" lon="6.465997"><name>Mensingeweer, Eenrummerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.358066" lon="6.414675"><name>Wehe den Hoorn, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.359649" lon="6.399790"><name>Leens, Welgelegen</name><type>Halte</type></wpt>
+  <wpt lat="53.360184" lon="6.392857"><name>Leens, Borg Verhildersum</name><type>Halte</type></wpt>
+  <wpt lat="53.361059" lon="6.385574"><name>Leens, Wierde</name><type>Halte</type></wpt>
+  <wpt lat="53.360772" lon="6.380642"><name>Leens, vd Munniklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.360536" lon="6.375490"><name>Leens, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.361048" lon="6.354570"><name>Ulrum, Westerhouw</name><type>Halte</type></wpt>
+  <wpt lat="53.359343" lon="6.334682"><name>Ulrum, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.358570" lon="6.305790"><name>Vierhuizen, Viersprong</name><type>Halte</type></wpt>
+  <wpt lat="53.346870" lon="6.300477"><name>Zoutkamp, Panserweg 14</name><type>Halte</type></wpt>
+  <wpt lat="53.340628" lon="6.299629"><name>Zoutkamp, Stationsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.339276" lon="6.300439"><name>Zoutkamp, S H Woldringhstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.337841" lon="6.302822"><name>Zoutkamp, Marnestraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 165 - Groningen, Hoofdstation naar Zoutkamp, Marnestraat - variant 2</name><trkseg>
     <trkpt lat="53.2098050" lon="6.5633415"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 178 - Groningen, Roodehaan naar Groningen, Hoofdstation uitstaphalte ZZ</name></metadata>
+  <wpt lat="53.205321" lon="6.626194"><name>Groningen, Roodehaan</name><type>Halte</type></wpt>
+  <wpt lat="53.209503" lon="6.593597"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.212149" lon="6.587600"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.216129" lon="6.581433"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.220682" lon="6.576677"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.217208" lon="6.574769"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.216472" lon="6.571584"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 178 - Groningen, Roodehaan naar Groningen, Hoofdstation uitstaphalte ZZ</name><trkseg>
     <trkpt lat="53.2052363" lon="6.6261855"/>
     <trkpt lat="53.2052368" lon="6.6261406"/>

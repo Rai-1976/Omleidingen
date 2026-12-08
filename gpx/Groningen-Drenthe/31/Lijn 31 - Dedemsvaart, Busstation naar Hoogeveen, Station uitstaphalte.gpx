@@ -1,6 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 31 - Dedemsvaart, Busstation naar Hoogeveen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.599105" lon="6.448923"><name>Dedemsvaart, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.603972" lon="6.450330"><name>Dedemsvaart, Schuttevaer</name><type>Halte</type></wpt>
+  <wpt lat="52.605344" lon="6.456862"><name>Dedemsvaart, Zwiersstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.601014" lon="6.392297"><name>Balkbrug, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.602983" lon="6.393086"><name>Balkbrug, W. ter Haarstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.614761" lon="6.399867"><name>Balkbrug, Den Kaat 7</name><type>Halte</type></wpt>
+  <wpt lat="52.617100" lon="6.410324"><name>Balkbrug, Weg naar den Oosterhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.621216" lon="6.413660"><name>Den Oosterhuis, Nieuwe Dijk</name><type>Halte</type></wpt>
+  <wpt lat="52.641643" lon="6.426731"><name>Linde, Hooiweg</name><type>Halte</type></wpt>
+  <wpt lat="52.646648" lon="6.429955"><name>Linde, Linderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.651349" lon="6.430767"><name>Linde, Bazuinerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.654308" lon="6.431049"><name>Linde, Ommerweg 37</name><type>Halte</type></wpt>
+  <wpt lat="52.660873" lon="6.431422"><name>Linde, Ekelenbergweg</name><type>Halte</type></wpt>
+  <wpt lat="52.664905" lon="6.430489"><name>Zuidwolde, Slagendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.667593" lon="6.428950"><name>Zuidwolde, Nijverheidsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.670462" lon="6.429232"><name>Zuidwolde, Burgerzinstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.671992" lon="6.428421"><name>Zuidwolde, De Vennen 2</name><type>Halte</type></wpt>
+  <wpt lat="52.671631" lon="6.424381"><name>Zuidwolde, Dissel</name><type>Halte</type></wpt>
+  <wpt lat="52.673552" lon="6.422643"><name>Zuidwolde, De Marsen</name><type>Halte</type></wpt>
+  <wpt lat="52.676669" lon="6.424045"><name>Zuidwolde, Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.677072" lon="6.428685"><name>Zuidwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.681861" lon="6.430190"><name>Zuidwolde, Hoofdstraat 2</name><type>Halte</type></wpt>
+  <wpt lat="52.687382" lon="6.429274"><name>Zuidwolde, Stuw</name><type>Halte</type></wpt>
+  <wpt lat="52.690461" lon="6.429963"><name>Zuidwolde, Hoogeveenseweg 9</name><type>Halte</type></wpt>
+  <wpt lat="52.696683" lon="6.433976"><name>Ten Arlo, Spiekampenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.704631" lon="6.435870"><name>Ten Arlo, Hoogeveenseweg 6</name><type>Halte</type></wpt>
+  <wpt lat="52.711593" lon="6.436587"><name>Hoogeveen, Erflanden</name><type>Halte</type></wpt>
+  <wpt lat="52.715495" lon="6.441794"><name>Hoogeveen, Schuttevaer</name><type>Halte</type></wpt>
+  <wpt lat="52.717236" lon="6.449338"><name>Hoogeveen, De Helling</name><type>Halte</type></wpt>
+  <wpt lat="52.719689" lon="6.452960"><name>Hoogeveen, Winkelcentrum De Weide</name><type>Halte</type></wpt>
+  <wpt lat="52.722051" lon="6.452364"><name>Hoogeveen, v Leeuwenhoekstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.724219" lon="6.453686"><name>Hoogeveen, Grittenborgh</name><type>Halte</type></wpt>
+  <wpt lat="52.725519" lon="6.459306"><name>Hoogeveen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.725603" lon="6.469497"><name>Hoogeveen, Griendtsveenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.726433" lon="6.472026"><name>Hoogeveen, Jacob Marisstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.727962" lon="6.472026"><name>Hoogeveen, Kemperstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.729530" lon="6.477409"><name>Hoogeveen, Willemskade</name><type>Halte</type></wpt>
+  <wpt lat="52.731079" lon="6.477436"><name>Hoogeveen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.732739" lon="6.473937"><name>Hoogeveen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 31 - Dedemsvaart, Busstation naar Hoogeveen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.5990776" lon="6.4489237"/>
     <trkpt lat="52.5990521" lon="6.4487607"/>

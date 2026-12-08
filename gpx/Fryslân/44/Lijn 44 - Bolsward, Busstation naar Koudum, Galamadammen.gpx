@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 44 - Bolsward, Busstation naar Koudum, Galamadammen</name></metadata>
+  <wpt lat="53.062968" lon="5.509615"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.043892" lon="5.498904"><name>Tjerkwerd, Tjerkwerd</name><type>Halte</type></wpt>
+  <wpt lat="53.018234" lon="5.475777"><name>Parrega, Parrega Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.976306" lon="5.449038"><name>Workum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="52.977470" lon="5.446994"><name>Workum, Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="52.974439" lon="5.441799"><name>Workum, Lynbaen</name><type>Halte</type></wpt>
+  <wpt lat="52.971971" lon="5.435618"><name>Workum, Thomashof</name><type>Halte</type></wpt>
+  <wpt lat="52.945776" lon="5.436273"><name>Hindeloopen, Hindeloopen Hoek</name><type>Halte</type></wpt>
+  <wpt lat="52.925312" lon="5.457544"><name>Koudum, Koudumerzijl</name><type>Halte</type></wpt>
+  <wpt lat="52.916993" lon="5.454364"><name>Koudum, Chr. Scholengemeenschap</name><type>Halte</type></wpt>
+  <wpt lat="52.914362" lon="5.450301"><name>Koudum, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.912089" lon="5.449644"><name>Koudum, Claerbergen</name><type>Halte</type></wpt>
+  <wpt lat="52.903133" lon="5.458058"><name>Koudum, Galamadammen</name><type>Halte</type></wpt>
   <trk><name>Lijn 44 - Bolsward, Busstation naar Koudum, Galamadammen</name><trkseg>
     <trkpt lat="53.0629382" lon="5.5096482"/>
     <trkpt lat="53.0629203" lon="5.5096183"/>

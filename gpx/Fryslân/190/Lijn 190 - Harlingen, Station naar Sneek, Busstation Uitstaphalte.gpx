@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 190 - Harlingen, Station naar Sneek, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="53.170738" lon="5.425753"><name>Harlingen, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.168097" lon="5.427504"><name>Harlingen, Kimswerderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.165532" lon="5.427342"><name>Harlingen, Grettingalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.162593" lon="5.427369"><name>Harlingen, De Batting</name><type>Halte</type></wpt>
+  <wpt lat="53.159898" lon="5.427561"><name>Harlingen, Groot Ropens</name><type>Halte</type></wpt>
+  <wpt lat="53.144505" lon="5.428309"><name>Kimswerd, Carpe Diem</name><type>Halte</type></wpt>
+  <wpt lat="53.141149" lon="5.438662"><name>Kimswerd, Kimswerd</name><type>Halte</type></wpt>
+  <wpt lat="53.138629" lon="5.447759"><name>Kimswerd, Greate Pierwei</name><type>Halte</type></wpt>
+  <wpt lat="53.133134" lon="5.470611"><name>Arum, Hoek Monnikenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.130147" lon="5.475610"><name>Arum, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.128697" lon="5.479103"><name>Arum, Van Camminghaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.114719" lon="5.486437"><name>Arum, Grauwe Kat</name><type>Halte</type></wpt>
+  <wpt lat="53.110473" lon="5.480140"><name>Witmarsum, Bosplaats</name><type>Halte</type></wpt>
+  <wpt lat="53.102180" lon="5.466296"><name>Witmarsum, Kaatsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.098968" lon="5.459781"><name>Witmarsum, Koudehuisterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.090796" lon="5.449812"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.076931" lon="5.477830"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.063097" lon="5.503965"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.063134" lon="5.509504"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.066789" lon="5.516890"><name>Bolsward, Gysbert Japicxlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.072836" lon="5.527415"><name>Bolsward, Koopman Heeresweg</name><type>Halte</type></wpt>
+  <wpt lat="53.071080" lon="5.533244"><name>Bolsward, Ugolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.059015" lon="5.537738"><name>Bolsward, Kloosterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.046112" lon="5.575136"><name>Nijland, Nijland Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.040935" lon="5.609478"><name>Folsgare, Folsgare Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.035676" lon="5.644515"><name>Sneek, Antonius Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.034871" lon="5.655005"><name>Sneek, Bolswarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.031807" lon="5.651639"><name>Sneek, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 190 - Harlingen, Station naar Sneek, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="53.1707888" lon="5.4257318"/>
     <trkpt lat="53.1708246" lon="5.4261955"/>

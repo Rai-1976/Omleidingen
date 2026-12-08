@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 355 - Leeuwarden, Busstation naar Dokkum, Busstation</name></metadata>
+  <wpt lat="53.196429" lon="5.791206"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197708" lon="5.796701"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.199729" lon="5.799638"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209767" lon="5.808542"><name>Leeuwarden, Anemoonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.311522" lon="5.993618"><name>Dokkum, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.316467" lon="5.991362"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.320669" lon="5.988476"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.328026" lon="5.992394"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.329767" lon="6.001906"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 355 - Leeuwarden, Busstation naar Dokkum, Busstation</name><trkseg>
     <trkpt lat="53.1964421" lon="5.7912270"/>
     <trkpt lat="53.1964151" lon="5.7912417"/>

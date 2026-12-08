@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 11 (Zuidbroek - Muntendam) - Meeden, Hereweg 274 naar Zuidbroek, Station</name></metadata>
+  <wpt lat="53.138275" lon="6.930987"><name>Meeden, Hereweg 274</name><type>Halte</type></wpt>
+  <wpt lat="53.138893" lon="6.926654"><name>Meeden, Vijverlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.139523" lon="6.921568"><name>Meeden, Hereweg 180</name><type>Halte</type></wpt>
+  <wpt lat="53.139658" lon="6.916570"><name>Meeden, Hereweg 132</name><type>Halte</type></wpt>
+  <wpt lat="53.138485" lon="6.910480"><name>Meeden, Hereweg 84</name><type>Halte</type></wpt>
+  <wpt lat="53.136616" lon="6.903884"><name>Meeden, Hereweg 12</name><type>Halte</type></wpt>
+  <wpt lat="53.136616" lon="6.903884"><name>Meeden, Hereweg 12</name><type>Halte</type></wpt>
+  <wpt lat="53.132913" lon="6.890822"><name>Muntendam, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.133256" lon="6.879142"><name>Muntendam, Oude verlaat</name><type>Halte</type></wpt>
+  <wpt lat="53.132160" lon="6.877028"><name>Muntendam, Biefkestreek</name><type>Halte</type></wpt>
+  <wpt lat="53.132486" lon="6.875379"><name>Muntendam, Zuiderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.135070" lon="6.870993"><name>Muntendam, Vijverstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.136627" lon="6.868645"><name>Muntendam, Nieuweweg</name><type>Halte</type></wpt>
+  <wpt lat="53.138800" lon="6.868236"><name>Muntendam, Scheeve klap</name><type>Halte</type></wpt>
+  <wpt lat="53.144638" lon="6.866916"><name>Zuidbroek, Eendrachtsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.152197" lon="6.865075"><name>Zuidbroek, Dorpersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.159273" lon="6.865768"><name>Zuidbroek, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 11 (Zuidbroek - Muntendam) - Meeden, Hereweg 274 naar Zuidbroek, Station</name><trkseg>
     <trkpt lat="53.1383414" lon="6.9310013"/>
     <trkpt lat="53.1382813" lon="6.9314774"/>

@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 515 - Hoogezand, Medisch Centrum naar Sappemeer, Molenraai</name></metadata>
+  <wpt lat="53.159251" lon="6.753051"><name>Hoogezand, Medisch Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.162462" lon="6.756015"><name>Hoogezand, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163608" lon="6.758469"><name>Hoogezand, Jan Huitzingstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163793" lon="6.764422"><name>Hoogezand, Beukemastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.165240" lon="6.765004"><name>Hoogezand, Van Heemskerckstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.165455" lon="6.770536"><name>Hoogezand, Rembrandtplein</name><type>Halte</type></wpt>
+  <wpt lat="53.165214" lon="6.775874"><name>Hoogezand, Burg.Eikemastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.167372" lon="6.780891"><name>Sappemeer, Dahliastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.166530" lon="6.788589"><name>Hoogezand, Arie Boscherstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164250" lon="6.793029"><name>Sappemeer, Compagniesterpoort</name><type>Halte</type></wpt>
+  <wpt lat="53.164305" lon="6.802312"><name>Sappemeer, Herenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164369" lon="6.806717"><name>Sappemeer, Noordbroeksterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.162794" lon="6.810118"><name>Sappemeer, Molenraai</name><type>Halte</type></wpt>
   <trk><name>Lijn 515 - Hoogezand, Medisch Centrum naar Sappemeer, Molenraai</name><trkseg>
     <trkpt lat="53.1592493" lon="6.7529771"/>
     <trkpt lat="53.1593122" lon="6.7529790"/>

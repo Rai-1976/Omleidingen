@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 312 - Groningen, Hoofdstation naar Gieten, P+R Gieten</name></metadata>
+  <wpt lat="53.209715" lon="6.564522"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.192290" lon="6.563833"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.169825" lon="6.590411"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
+  <wpt lat="53.048067" lon="6.713416"><name>Annen, P+R Annen</name><type>Halte</type></wpt>
+  <wpt lat="53.009184" lon="6.750877"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
   <trk><name>Lijn 312 - Groningen, Hoofdstation naar Gieten, P+R Gieten</name><trkseg>
     <trkpt lat="53.2096766" lon="6.5645205"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

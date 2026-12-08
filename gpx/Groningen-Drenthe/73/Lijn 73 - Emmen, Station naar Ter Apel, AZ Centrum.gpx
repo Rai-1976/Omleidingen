@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 73 - Emmen, Station naar Ter Apel, AZ Centrum</name></metadata>
+  <wpt lat="52.790652" lon="6.899257"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.886265" lon="7.038532"><name>Ter Apel, AZ Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 73 - Emmen, Station naar Ter Apel, AZ Centrum</name><trkseg>
     <trkpt lat="52.7906467" lon="6.8992150"/>
     <trkpt lat="52.7907095" lon="6.8992172"/>

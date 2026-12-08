@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 56 - Dokkum, Busstation naar Holwert, Veerdam</name></metadata>
+  <wpt lat="53.329760" lon="6.001468"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.328488" lon="5.993466"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.317290" lon="5.990278"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.320669" lon="5.988476"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.326865" lon="5.987425"><name>Dokkum, Altenastreek</name><type>Halte</type></wpt>
+  <wpt lat="53.329588" lon="5.980078"><name>Dokkum, Betterwird</name><type>Halte</type></wpt>
+  <wpt lat="53.333654" lon="5.960779"><name>Boarnwert, Bornwirderhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.345114" lon="5.940653"><name>Foudgum, F. Haverschmidtwei</name><type>Halte</type></wpt>
+  <wpt lat="53.352913" lon="5.928919"><name>Brantgum, Brantgum</name><type>Halte</type></wpt>
+  <wpt lat="53.357444" lon="5.918637"><name>Waaxens, Waaxens</name><type>Halte</type></wpt>
+  <wpt lat="53.366587" lon="5.902697"><name>Holwert, Molenreed</name><type>Halte</type></wpt>
+  <wpt lat="53.368081" lon="5.895819"><name>Holwert, Holwert Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.394193" lon="5.880345"><name>Holwert, Veerdam</name><type>Halte</type></wpt>
   <trk><name>Lijn 56 - Dokkum, Busstation naar Holwert, Veerdam</name><trkseg>
     <trkpt lat="53.3297504" lon="6.0013943"/>
     <trkpt lat="53.3298855" lon="6.0013212"/>

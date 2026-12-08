@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 2 (Veerhaven - Nes - Buren v.v.) - Nes, Veerhaven naar Nes, Verdekspad</name></metadata>
+  <wpt lat="53.434471" lon="5.774770"><name>Nes, Veerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.443310" lon="5.774236"><name>Nes, Centrum/Reeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.443975" lon="5.768702"><name>Nes, Verdekspad</name><type>Halte</type></wpt>
   <trk><name>Lijn 2 (Veerhaven - Nes - Buren v.v.) - Nes, Veerhaven naar Nes, Verdekspad</name><trkseg>
     <trkpt lat="53.4344818" lon="5.7747929"/>
     <trkpt lat="53.4344457" lon="5.7748377"/>

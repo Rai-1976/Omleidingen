@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 471 - Groningen, Hoofdstation naar Veendam, Gelrelaan</name></metadata>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.215892" lon="6.570979"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.215338" lon="6.582228"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.211971" lon="6.587668"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209245" lon="6.593339"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.207580" lon="6.596832"><name>Groningen, Bornholmstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.203403" lon="6.602806"><name>Groningen, Antwerpenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.205232" lon="6.612066"><name>Groningen, Gotenburgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.188902" lon="6.644154"><name>Waterhuizen, Woortmansdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.187137" lon="6.650114"><name>Waterhuizen, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.178284" lon="6.683146"><name>Westerbroek, Brug Westerbroek</name><type>Halte</type></wpt>
+  <wpt lat="53.175960" lon="6.694207"><name>Westerbroek, Vonderpad</name><type>Halte</type></wpt>
+  <wpt lat="53.173822" lon="6.716242"><name>Foxhol, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.169689" lon="6.727581"><name>Foxhol, Korte Groningerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.167529" lon="6.728684"><name>Foxhol, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="53.162506" lon="6.739229"><name>Hoogezand, Spoorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.156177" lon="6.740076"><name>Hoogezand, Gorechtlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.151663" lon="6.737773"><name>Hoogezand, Raketlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.151654" lon="6.744178"><name>Hoogezand, Dreeslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.151499" lon="6.753108"><name>Hoogezand, Nolensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.151739" lon="6.758678"><name>Hoogezand, Gorecht-Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.157309" lon="6.757034"><name>Hoogezand, De Hooge Meeren</name><type>Halte</type></wpt>
+  <wpt lat="53.162462" lon="6.756015"><name>Hoogezand, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163608" lon="6.758469"><name>Hoogezand, Jan Huitzingstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163793" lon="6.764422"><name>Hoogezand, Beukemastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163727" lon="6.771000"><name>Hoogezand, Rembrandtlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.163935" lon="6.776352"><name>Sappemeer, Winkelhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.164038" lon="6.782085"><name>Sappemeer, Sint Jozefstichting</name><type>Halte</type></wpt>
+  <wpt lat="53.164139" lon="6.786925"><name>Sappemeer, Slochterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164250" lon="6.793029"><name>Sappemeer, Compagniesterpoort</name><type>Halte</type></wpt>
+  <wpt lat="53.164305" lon="6.802312"><name>Sappemeer, Herenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164369" lon="6.806717"><name>Sappemeer, Noordbroeksterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.103753" lon="6.885391"><name>Veendam, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.101335" lon="6.878427"><name>Veendam, van Stolbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102921" lon="6.869689"><name>Veendam, Boven Westerdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.103833" lon="6.861372"><name>Veendam, Zeilstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.099914" lon="6.859479"><name>Veendam, Finse Golf</name><type>Halte</type></wpt>
+  <wpt lat="53.096746" lon="6.858979"><name>Veendam, Skagerrak</name><type>Halte</type></wpt>
+  <wpt lat="53.094077" lon="6.856035"><name>Veendam, Eems</name><type>Halte</type></wpt>
+  <wpt lat="53.090892" lon="6.854122"><name>Veendam, Gelrelaan</name><type>Halte</type></wpt>
   <trk><name>Lijn 471 - Groningen, Hoofdstation naar Veendam, Gelrelaan</name><trkseg>
     <trkpt lat="53.2098748" lon="6.5653791"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

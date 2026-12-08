@@ -1,6 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 55 - Drachten, Transferium Oost - Dokkum, Busstation (heen en terug)</name></metadata>
+  <wpt lat="53.106005" lon="6.125910"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103364" lon="6.100483"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.103141" lon="6.091758"><name>Drachten, Gauke Boelensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.103084" lon="6.084105"><name>Drachten, Zuiderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.108878" lon="6.081071"><name>Drachten, Omloop</name><type>Halte</type></wpt>
+  <wpt lat="53.122151" lon="6.079420"><name>Drachten, Noorderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.127313" lon="6.085442"><name>Drachten, Burmaniapark</name><type>Halte</type></wpt>
+  <wpt lat="53.130179" lon="6.082041"><name>Drachten, Nijtap</name><type>Halte</type></wpt>
+  <wpt lat="53.132330" lon="6.078526"><name>Drachten, Rydwei</name><type>Halte</type></wpt>
+  <wpt lat="53.133723" lon="6.069859"><name>Opeinde, Leidyksreed</name><type>Halte</type></wpt>
+  <wpt lat="53.134172" lon="6.062741"><name>Opeinde, Middelbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.135172" lon="6.055609"><name>Opeinde, Kanaelsloane</name><type>Halte</type></wpt>
+  <wpt lat="53.137403" lon="6.044380"><name>Opeinde, Tsjerkeloane</name><type>Halte</type></wpt>
+  <wpt lat="53.139676" lon="6.033161"><name>Nijega, Nijega</name><type>Halte</type></wpt>
+  <wpt lat="53.140837" lon="6.026569"><name>Nijega, Dorpshuis</name><type>Halte</type></wpt>
+  <wpt lat="53.153924" lon="6.020031"><name>Sumar, Susterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.165755" lon="6.005193"><name>Sumar, Sumarreheide</name><type>Halte</type></wpt>
+  <wpt lat="53.174758" lon="5.994824"><name>Sumar, Achterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.189165" lon="5.990617"><name>Burgum, Gemeentehûs</name><type>Halte</type></wpt>
+  <wpt lat="53.190000" lon="5.998383"><name>Burgum, Kwekerstrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.196579" lon="5.995841"><name>Burgum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.198861" lon="5.986861"><name>Burgum, Noordersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.202931" lon="5.986482"><name>Burgum, Tussendijken</name><type>Halte</type></wpt>
+  <wpt lat="53.219287" lon="5.982371"><name>Quatrebras, Quatrebras Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.231878" lon="5.985731"><name>Feanwâlden, De Swette</name><type>Halte</type></wpt>
+  <wpt lat="53.235478" lon="5.990184"><name>Feanwâlden, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.237145" lon="5.987286"><name>Feanwâlden, Stinswei</name><type>Halte</type></wpt>
+  <wpt lat="53.239340" lon="5.990931"><name>Feanwâlden, De Stins</name><type>Halte</type></wpt>
+  <wpt lat="53.242110" lon="5.996897"><name>Feanwâlden, Oastein</name><type>Halte</type></wpt>
+  <wpt lat="53.276020" lon="6.002623"><name>Broeksterwâld, Haadwei</name><type>Halte</type></wpt>
+  <wpt lat="53.285955" lon="5.999616"><name>Damwâld, Badhúswei</name><type>Halte</type></wpt>
+  <wpt lat="53.291247" lon="5.997892"><name>Damwâld, De Kruisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.311522" lon="5.993618"><name>Dokkum, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.316467" lon="5.991362"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.320669" lon="5.988476"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.328026" lon="5.992394"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.330069" lon="6.001220"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.330037" lon="6.001669"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.328488" lon="5.993466"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.320444" lon="5.988418"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.317290" lon="5.990278"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.311335" lon="5.993390"><name>Dokkum, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.290891" lon="5.997846"><name>Damwâld, De Kruisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.285425" lon="5.999668"><name>Damwâld, Badhúswei</name><type>Halte</type></wpt>
+  <wpt lat="53.274870" lon="6.002547"><name>Broeksterwâld, Haadwei</name><type>Halte</type></wpt>
+  <wpt lat="53.241363" lon="5.995419"><name>Feanwâlden, Oastein</name><type>Halte</type></wpt>
+  <wpt lat="53.239099" lon="5.989980"><name>Feanwâlden, De Stins</name><type>Halte</type></wpt>
+  <wpt lat="53.236248" lon="5.986855"><name>Feanwâlden, Stinswei</name><type>Halte</type></wpt>
+  <wpt lat="53.235442" lon="5.990198"><name>Feanwâlden, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.231223" lon="5.985422"><name>Feanwâlden, De Swette</name><type>Halte</type></wpt>
+  <wpt lat="53.219040" lon="5.982099"><name>Quatrebras, Quatrebras Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.202779" lon="5.986241"><name>Burgum, Tussendijken</name><type>Halte</type></wpt>
+  <wpt lat="53.198243" lon="5.988604"><name>Burgum, Noordersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.196317" lon="5.995767"><name>Burgum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.190167" lon="5.998111"><name>Burgum, Kwekerstrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.189449" lon="5.990063"><name>Burgum, Gemeentehûs</name><type>Halte</type></wpt>
+  <wpt lat="53.174241" lon="5.994764"><name>Sumar, Achterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.163075" lon="6.008018"><name>Sumar, Sumarreheide</name><type>Halte</type></wpt>
+  <wpt lat="53.153642" lon="6.019678"><name>Sumar, Susterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.145400" lon="6.022846"><name>Nijega, Nijega Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.140573" lon="6.027952"><name>Nijega, Dorpshuis</name><type>Halte</type></wpt>
+  <wpt lat="53.139579" lon="6.033378"><name>Nijega, Nijega</name><type>Halte</type></wpt>
+  <wpt lat="53.136982" lon="6.046169"><name>Opeinde, Tsjerkeloane</name><type>Halte</type></wpt>
+  <wpt lat="53.135163" lon="6.055225"><name>Opeinde, Kanaelsloane</name><type>Halte</type></wpt>
+  <wpt lat="53.134088" lon="6.062984"><name>Opeinde, Middelbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.133735" lon="6.068560"><name>Opeinde, Leidyksreed</name><type>Halte</type></wpt>
+  <wpt lat="53.132169" lon="6.078699"><name>Drachten, Rydwei</name><type>Halte</type></wpt>
+  <wpt lat="53.129699" lon="6.082365"><name>Drachten, Nijtap</name><type>Halte</type></wpt>
+  <wpt lat="53.126679" lon="6.086143"><name>Drachten, Burmaniapark</name><type>Halte</type></wpt>
+  <wpt lat="53.122210" lon="6.079391"><name>Drachten, Noorderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.109077" lon="6.080668"><name>Drachten, Omloop</name><type>Halte</type></wpt>
+  <wpt lat="53.102970" lon="6.083506"><name>Drachten, Zuiderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.103024" lon="6.091150"><name>Drachten, Gauke Boelensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.103301" lon="6.100010"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.105975" lon="6.125646"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
   <trk><name>Lijn 55 - Drachten, Transferium Oost - Dokkum, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="53.1060471" lon="6.1259394"/>
     <trkpt lat="53.1060471" lon="6.1259544"/>

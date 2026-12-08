@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 390 - Makkum, Sporthal naar Bolsward, Busstation</name></metadata>
+  <wpt lat="53.058426" lon="5.402349"><name>Makkum, Sporthal</name><type>Halte</type></wpt>
+  <wpt lat="53.057186" lon="5.405182"><name>Makkum, Dominee L. Touwenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.057311" lon="5.408628"><name>Makkum, Botterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.084238" lon="5.424028"><name>Wons, Salverdastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.087152" lon="5.440314"><name>Wons, Wonserhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.090796" lon="5.449812"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.076931" lon="5.477830"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.063097" lon="5.503965"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.063134" lon="5.509504"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 390 - Makkum, Sporthal naar Bolsward, Busstation</name><trkseg>
     <trkpt lat="53.0584711" lon="5.4023339"/>
     <trkpt lat="53.0584800" lon="5.4025576"/>

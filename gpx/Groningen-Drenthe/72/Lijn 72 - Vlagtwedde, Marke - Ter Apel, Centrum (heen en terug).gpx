@@ -1,6 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 72 - Vlagtwedde, Marke - Ter Apel, Centrum (heen en terug)</name></metadata>
+  <wpt lat="53.027723" lon="7.108242"><name>Vlagtwedde, Marke</name><type>Halte</type></wpt>
+  <wpt lat="53.026133" lon="7.111542"><name>Vlagtwedde, Kraaikampweg</name><type>Halte</type></wpt>
+  <wpt lat="53.024805" lon="7.117330"><name>Vlagtwedde, Wollinghuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.024144" lon="7.139902"><name>Vlagtwedde, Brug Ruiten A Kanaal</name><type>Halte</type></wpt>
+  <wpt lat="53.023812" lon="7.156590"><name>Vlagtwedde, S.W. de Clercqweg</name><type>Halte</type></wpt>
+  <wpt lat="53.020569" lon="7.173813"><name>Bourtange, Vlagtwedderstraat 33</name><type>Halte</type></wpt>
+  <wpt lat="53.011965" lon="7.182343"><name>Bourtange, Markegenotenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.010127" lon="7.185663"><name>Bourtange, Bakovensweg</name><type>Halte</type></wpt>
+  <wpt lat="53.006019" lon="7.181171"><name>Bourtange, Zwarteweg Zuid</name><type>Halte</type></wpt>
+  <wpt lat="52.986831" lon="7.156168"><name>Plaggenborg, Hogebrugweg</name><type>Halte</type></wpt>
+  <wpt lat="52.977702" lon="7.151740"><name>Jipsinghuizen, Droga</name><type>Halte</type></wpt>
+  <wpt lat="52.970804" lon="7.153086"><name>Jipsinghuizen, Overdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.962083" lon="7.154884"><name>Leemdobben, Lammerweg 4</name><type>Halte</type></wpt>
+  <wpt lat="52.957563" lon="7.157276"><name>Leemdobben, Beneden Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.950690" lon="7.153015"><name>Sellingen, Dorigweg</name><type>Halte</type></wpt>
+  <wpt lat="52.946847" lon="7.150176"><name>Sellingen, Hassebergerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.946747" lon="7.146880"><name>Sellingen, Kerkpad</name><type>Halte</type></wpt>
+  <wpt lat="52.945659" lon="7.141353"><name>Sellingen, Westerkamp 6</name><type>Halte</type></wpt>
+  <wpt lat="52.937828" lon="7.134865"><name>Ter Borg, Ter Borg</name><type>Halte</type></wpt>
+  <wpt lat="52.927188" lon="7.127074"><name>Laude, Oosterkamperweg</name><type>Halte</type></wpt>
+  <wpt lat="52.918451" lon="7.106638"><name>Ter Wisch, Ter Apelerstraat 34</name><type>Halte</type></wpt>
+  <wpt lat="52.914794" lon="7.099950"><name>Ter Wisch, Schaalbergerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.902899" lon="7.089299"><name>Ter Haar, Sellingerstraat 12</name><type>Halte</type></wpt>
+  <wpt lat="52.897410" lon="7.083848"><name>Ter Haar, Roelagerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.885606" lon="7.066918"><name>Ter Apel, Heembadweg</name><type>Halte</type></wpt>
+  <wpt lat="52.883475" lon="7.065175"><name>Ter Apel, Vogelheem</name><type>Halte</type></wpt>
+  <wpt lat="52.881267" lon="7.065269"><name>Ter Apel, Heemborg</name><type>Halte</type></wpt>
+  <wpt lat="52.877365" lon="7.065368"><name>Ter Apel, Stationsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.875353" lon="7.062354"><name>Ter Apel, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.875362" lon="7.062794"><name>Ter Apel, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.877512" lon="7.065506"><name>Ter Apel, Stationsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.881189" lon="7.065461"><name>Ter Apel, Heemborg</name><type>Halte</type></wpt>
+  <wpt lat="52.883634" lon="7.065295"><name>Ter Apel, Vogelheem</name><type>Halte</type></wpt>
+  <wpt lat="52.885508" lon="7.067078"><name>Ter Apel, Heembadweg</name><type>Halte</type></wpt>
+  <wpt lat="52.897439" lon="7.084141"><name>Ter Haar, Roelagerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.903603" lon="7.089759"><name>Ter Haar, Sellingerstraat 12</name><type>Halte</type></wpt>
+  <wpt lat="52.914864" lon="7.100234"><name>Ter Wisch, Schaalbergerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.918461" lon="7.106911"><name>Ter Wisch, Ter Apelerstraat 34</name><type>Halte</type></wpt>
+  <wpt lat="52.927704" lon="7.127586"><name>Laude, Oosterkamperweg</name><type>Halte</type></wpt>
+  <wpt lat="52.938311" lon="7.135464"><name>Ter Borg, Ter Borg</name><type>Halte</type></wpt>
+  <wpt lat="52.945562" lon="7.141313"><name>Sellingen, Westerkamp 6</name><type>Halte</type></wpt>
+  <wpt lat="52.946679" lon="7.147034"><name>Sellingen, Kerkpad</name><type>Halte</type></wpt>
+  <wpt lat="52.946903" lon="7.151108"><name>Sellingen, Hassebergerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.950969" lon="7.152981"><name>Sellingen, Dorigweg</name><type>Halte</type></wpt>
+  <wpt lat="52.958270" lon="7.157275"><name>Leemdobben, Beneden Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.962732" lon="7.154849"><name>Leemdobben, Lammerweg 4</name><type>Halte</type></wpt>
+  <wpt lat="52.970759" lon="7.153240"><name>Jipsinghuizen, Overdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.977661" lon="7.151855"><name>Jipsinghuizen, Droga</name><type>Halte</type></wpt>
+  <wpt lat="52.986785" lon="7.156333"><name>Plaggenborg, Hogebrugweg</name><type>Halte</type></wpt>
+  <wpt lat="53.006086" lon="7.181536"><name>Bourtange, Zwarteweg Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.010184" lon="7.185718"><name>Bourtange, Bakovensweg</name><type>Halte</type></wpt>
+  <wpt lat="53.011824" lon="7.182783"><name>Bourtange, Markegenotenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.021018" lon="7.173265"><name>Bourtange, Vlagtwedderstraat 33</name><type>Halte</type></wpt>
+  <wpt lat="53.023901" lon="7.156540"><name>Vlagtwedde, S.W. de Clercqweg</name><type>Halte</type></wpt>
+  <wpt lat="53.024311" lon="7.137685"><name>Vlagtwedde, Brug Ruiten A Kanaal</name><type>Halte</type></wpt>
+  <wpt lat="53.024968" lon="7.117004"><name>Vlagtwedde, Wollinghuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.026003" lon="7.112454"><name>Vlagtwedde, Kraaikampweg</name><type>Halte</type></wpt>
+  <wpt lat="53.027723" lon="7.108250"><name>Vlagtwedde, Marke</name><type>Halte</type></wpt>
   <trk><name>Lijn 72 - Vlagtwedde, Marke - Ter Apel, Centrum (heen en terug)</name><trkseg>
     <trkpt lat="53.0277593" lon="7.1082300"/>
     <trkpt lat="53.0277591" lon="7.1082449"/>

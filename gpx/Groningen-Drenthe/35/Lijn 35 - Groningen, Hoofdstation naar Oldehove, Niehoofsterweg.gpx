@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 35 - Groningen, Hoofdstation naar Oldehove, Niehoofsterweg</name></metadata>
+  <wpt lat="53.209875" lon="6.566123"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.216216" lon="6.557354"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.218332" lon="6.555537"><name>Groningen, Verl. Visserstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.217008" lon="6.549602"><name>Groningen, H. Colleniusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.218008" lon="6.544550"><name>Groningen, J. van Goyenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.222280" lon="6.534967"><name>Groningen, Goudlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.221676" lon="6.528611"><name>Groningen, Metaallaan</name><type>Halte</type></wpt>
+  <wpt lat="53.223858" lon="6.527505"><name>Groningen, Pyrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.224809" lon="6.522316"><name>Groningen, Opaalstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.222571" lon="6.517047"><name>Groningen, Het Roege Bos</name><type>Halte</type></wpt>
+  <wpt lat="53.223634" lon="6.513684"><name>Groningen, Hans Lodeizenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.227042" lon="6.513917"><name>Groningen, De Held</name><type>Halte</type></wpt>
+  <wpt lat="53.226469" lon="6.504196"><name>Groningen, Arminiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.227383" lon="6.500188"><name>Groningen, Leegeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.230948" lon="6.500072"><name>Groningen, Lutherstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.235041" lon="6.499755"><name>Groningen, Augustinusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.243056" lon="6.492998"><name>Slaperstil, Zijlvesterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.246021" lon="6.475753"><name>Slaperstil, Nieuwklap</name><type>Halte</type></wpt>
+  <wpt lat="53.249909" lon="6.458662"><name>Aduard, Aduarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.255603" lon="6.460140"><name>Aduard, Bloemstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.259643" lon="6.461537"><name>Aduard, Wierum</name><type>Halte</type></wpt>
+  <wpt lat="53.262132" lon="6.457334"><name>Aduard, Meedenerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.266411" lon="6.440082"><name>Den Ham, Hamstertolhek</name><type>Halte</type></wpt>
+  <wpt lat="53.273008" lon="6.428626"><name>Den Ham, Sietse Veldstraweg</name><type>Halte</type></wpt>
+  <wpt lat="53.277009" lon="6.424416"><name>Den Ham, Fransumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.287581" lon="6.423839"><name>Oldehove, Jensemaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.294611" lon="6.422280"><name>Oldehove, Barnwerd</name><type>Halte</type></wpt>
+  <wpt lat="53.301859" lon="6.420434"><name>Oldehove, Boventilsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.303960" lon="6.399954"><name>Oldehove, Schipvaart</name><type>Halte</type></wpt>
+  <wpt lat="53.305159" lon="6.393749"><name>Oldehove, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.304082" lon="6.390111"><name>Oldehove, Kenwerderlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.302540" lon="6.390926"><name>Oldehove, Hofmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.300063" lon="6.391725"><name>Oldehove, Niehoofsterweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 35 - Groningen, Hoofdstation naar Oldehove, Niehoofsterweg</name><trkseg>
     <trkpt lat="53.2098946" lon="6.5661132"/>
     <trkpt lat="53.2099093" lon="6.5664429"/>

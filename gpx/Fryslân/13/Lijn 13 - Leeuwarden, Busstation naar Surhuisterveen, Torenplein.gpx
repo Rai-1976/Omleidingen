@@ -1,6 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 13 - Leeuwarden, Busstation naar Surhuisterveen, Torenplein</name></metadata>
+  <wpt lat="53.196353" lon="5.790554"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197708" lon="5.796701"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.199729" lon="5.799638"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.202782" lon="5.803131"><name>Leeuwarden, Oosterkade</name><type>Halte</type></wpt>
+  <wpt lat="53.202643" lon="5.809154"><name>Leeuwarden, Bote van Bolswertstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202871" lon="5.812988"><name>Leeuwarden, Vliet</name><type>Halte</type></wpt>
+  <wpt lat="53.202586" lon="5.816927"><name>Leeuwarden, Franklinstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204416" lon="5.820603"><name>Leeuwarden, Esdoornstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204527" lon="5.823925"><name>Leeuwarden, Dennenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204660" lon="5.827498"><name>Leeuwarden, Scholengemeenschap Comenius</name><type>Halte</type></wpt>
+  <wpt lat="53.204247" lon="5.831507"><name>Leeuwarden, Firda/Wilaarderburen</name><type>Halte</type></wpt>
+  <wpt lat="53.217127" lon="5.830412"><name>Leeuwarden, Blitsaerd</name><type>Halte</type></wpt>
+  <wpt lat="53.217590" lon="5.868301"><name>Leeuwarden, Ouddeel</name><type>Halte</type></wpt>
+  <wpt lat="53.217852" lon="5.888115"><name>Leeuwarden, AquaZoo</name><type>Halte</type></wpt>
+  <wpt lat="53.217872" lon="5.910186"><name>Tytsjerk, Swarteweisein</name><type>Halte</type></wpt>
+  <wpt lat="53.219413" lon="5.981785"><name>Quatrebras, Quatrebras West</name><type>Halte</type></wpt>
+  <wpt lat="53.221175" lon="6.006838"><name>Noardburgum, Swarte Mar</name><type>Halte</type></wpt>
+  <wpt lat="53.221568" lon="6.012424"><name>Noardburgum, Nieuw Toutenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.223098" lon="6.026343"><name>Noardburgum, Zomerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.224165" lon="6.041383"><name>Jistrum, Wyldpaed</name><type>Halte</type></wpt>
+  <wpt lat="53.225077" lon="6.056835"><name>Kootstertille, Opper Kooten</name><type>Halte</type></wpt>
+  <wpt lat="53.225794" lon="6.069903"><name>Kootstertille, Harstewei</name><type>Halte</type></wpt>
+  <wpt lat="53.225154" lon="6.084342"><name>Kootstermolen, Kootstermolen</name><type>Halte</type></wpt>
+  <wpt lat="53.215291" lon="6.088626"><name>Kootstertille, De Koaten</name><type>Halte</type></wpt>
+  <wpt lat="53.211640" lon="6.090830"><name>Kootstertille, Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.204262" lon="6.106930"><name>Drogeham, Tillewei</name><type>Halte</type></wpt>
+  <wpt lat="53.202890" lon="6.110981"><name>Drogeham, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.202706" lon="6.117776"><name>Drogeham, Boskloane</name><type>Halte</type></wpt>
+  <wpt lat="53.203230" lon="6.124636"><name>Drogeham, Buweklooster</name><type>Halte</type></wpt>
+  <wpt lat="53.195212" lon="6.124604"><name>Drogeham, Krúswei</name><type>Halte</type></wpt>
+  <wpt lat="53.187451" lon="6.123371"><name>Harkema, Betonwei</name><type>Halte</type></wpt>
+  <wpt lat="53.183597" lon="6.131869"><name>Harkema, Nijebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.183915" lon="6.135432"><name>Harkema, Bouwe Harkemastrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.186899" lon="6.144525"><name>Harkema, Pauloane</name><type>Halte</type></wpt>
+  <wpt lat="53.188741" lon="6.149644"><name>Harkema, Feartswâl</name><type>Halte</type></wpt>
+  <wpt lat="53.183647" lon="6.166382"><name>Surhuisterveen, Nije Jirden</name><type>Halte</type></wpt>
+  <wpt lat="53.184862" lon="6.173881"><name>Surhuisterveen, De Wielewaal</name><type>Halte</type></wpt>
+  <wpt lat="53.185085" lon="6.179852"><name>Surhuisterveen, Zwitserlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.181727" lon="6.178729"><name>Surhuisterveen, Van Duinenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.179887" lon="6.176605"><name>Surhuisterveen, Mr. Klokmanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.180217" lon="6.169168"><name>Surhuisterveen, Schuilengalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.181057" lon="6.162461"><name>Surhuisterveen, Torenplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 13 - Leeuwarden, Busstation naar Surhuisterveen, Torenplein</name><trkseg>
     <trkpt lat="53.1963544" lon="5.7905678"/>
     <trkpt lat="53.1963454" lon="5.7905977"/>

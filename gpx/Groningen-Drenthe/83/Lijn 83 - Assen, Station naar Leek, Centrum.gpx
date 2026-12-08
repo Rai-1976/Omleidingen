@@ -1,6 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 83 - Assen, Station naar Leek, Centrum</name></metadata>
+  <wpt lat="52.991987" lon="6.570819"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.993810" lon="6.565652"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.996463" lon="6.567541"><name>Assen, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.002386" lon="6.568954"><name>Assen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="53.002463" lon="6.561878"><name>Assen, Mr. G. v Prinstererlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.999899" lon="6.548054"><name>Assen, Selma Lagerlöflaan</name><type>Halte</type></wpt>
+  <wpt lat="53.008483" lon="6.549279"><name>Assen, Maasstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.015697" lon="6.551468"><name>Assen, Peelo</name><type>Halte</type></wpt>
+  <wpt lat="53.026546" lon="6.545696"><name>Ter Aard, Ter Aard</name><type>Halte</type></wpt>
+  <wpt lat="53.035410" lon="6.536875"><name>Ter Aard, Minister Cremerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.045104" lon="6.545181"><name>Zeijen, Askampstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.050369" lon="6.545791"><name>Zeijen, Oude Norgerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.060399" lon="6.501372"><name>Peest, Brinkweg</name><type>Halte</type></wpt>
+  <wpt lat="53.059847" lon="6.496364"><name>Peest, Schaapdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.064469" lon="6.471329"><name>Norg, Bonhagen</name><type>Halte</type></wpt>
+  <wpt lat="53.066721" lon="6.466078"><name>Norg, Pompstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.066820" lon="6.458024"><name>Norg, Westeind</name><type>Halte</type></wpt>
+  <wpt lat="53.071406" lon="6.453782"><name>Norg, Meent</name><type>Halte</type></wpt>
+  <wpt lat="53.077984" lon="6.448786"><name>Norg, De Norgerberg</name><type>Halte</type></wpt>
+  <wpt lat="53.089920" lon="6.446494"><name>Langelo, Middenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.094020" lon="6.442980"><name>Langelo, Viskenij</name><type>Halte</type></wpt>
+  <wpt lat="53.108160" lon="6.428172"><name>Alteveer, Markeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.116188" lon="6.426646"><name>Roderesch, Roderesch</name><type>Halte</type></wpt>
+  <wpt lat="53.128566" lon="6.430364"><name>Roden, Noorderkroon</name><type>Halte</type></wpt>
+  <wpt lat="53.131909" lon="6.431658"><name>Roden, J. Fabriciuslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.137072" lon="6.433063"><name>Roden, Raadhuisstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.140011" lon="6.429918"><name>Roden, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.142234" lon="6.421246"><name>Roden, Leeksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.152360" lon="6.411850"><name>Roden, Turfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.158098" lon="6.403650"><name>Nietap, Meerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.164120" lon="6.389215"><name>Leek, Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 83 - Assen, Station naar Leek, Centrum</name><trkseg>
     <trkpt lat="52.9919833" lon="6.5707807"/>
     <trkpt lat="52.9920550" lon="6.5707976"/>

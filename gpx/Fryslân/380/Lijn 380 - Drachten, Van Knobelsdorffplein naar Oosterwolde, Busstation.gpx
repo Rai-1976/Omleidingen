@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 380 - Drachten, Van Knobelsdorffplein naar Oosterwolde, Busstation</name></metadata>
+  <wpt lat="53.103301" lon="6.100010"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.105480" lon="6.125979"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.096475" lon="6.138085"><name>Drachten, Industrieterrein Azeven</name><type>Halte</type></wpt>
+  <wpt lat="53.046401" lon="6.185363"><name>Wijnjewoude, Weinterp</name><type>Halte</type></wpt>
+  <wpt lat="53.016365" lon="6.227863"><name>Donkerbroek, Donkerbroek Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.991885" lon="6.265414"><name>Oosterwolde, Drie Tolhekken</name><type>Halte</type></wpt>
+  <wpt lat="52.992487" lon="6.279736"><name>Oosterwolde, Nanningasluis</name><type>Halte</type></wpt>
+  <wpt lat="52.989649" lon="6.285030"><name>Oosterwolde, Jan Frankensingel</name><type>Halte</type></wpt>
+  <wpt lat="52.988957" lon="6.294234"><name>Oosterwolde, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 380 - Drachten, Van Knobelsdorffplein naar Oosterwolde, Busstation</name><trkseg>
     <trkpt lat="53.1033468" lon="6.0999875"/>
     <trkpt lat="53.1033467" lon="6.1000024"/>

@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 35 - Groningen, P+R Reitdiep naar Oldehove, Niehoofsterweg</name></metadata>
+  <wpt lat="53.236472" lon="6.520220"><name>Groningen, P+R Reitdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.243056" lon="6.492998"><name>Slaperstil, Zijlvesterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.246021" lon="6.475753"><name>Slaperstil, Nieuwklap</name><type>Halte</type></wpt>
+  <wpt lat="53.249909" lon="6.458662"><name>Aduard, Aduarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.255603" lon="6.460140"><name>Aduard, Bloemstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.259643" lon="6.461537"><name>Aduard, Wierum</name><type>Halte</type></wpt>
+  <wpt lat="53.262132" lon="6.457334"><name>Aduard, Meedenerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.266411" lon="6.440082"><name>Den Ham, Hamstertolhek</name><type>Halte</type></wpt>
+  <wpt lat="53.273008" lon="6.428626"><name>Den Ham, Sietse Veldstraweg</name><type>Halte</type></wpt>
+  <wpt lat="53.277009" lon="6.424416"><name>Den Ham, Fransumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.287581" lon="6.423839"><name>Oldehove, Jensemaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.294611" lon="6.422280"><name>Oldehove, Barnwerd</name><type>Halte</type></wpt>
+  <wpt lat="53.301859" lon="6.420434"><name>Oldehove, Boventilsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.303960" lon="6.399954"><name>Oldehove, Schipvaart</name><type>Halte</type></wpt>
+  <wpt lat="53.305159" lon="6.393749"><name>Oldehove, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.304082" lon="6.390111"><name>Oldehove, Kenwerderlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.302540" lon="6.390926"><name>Oldehove, Hofmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.300063" lon="6.391725"><name>Oldehove, Niehoofsterweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 35 - Groningen, P+R Reitdiep naar Oldehove, Niehoofsterweg</name><trkseg>
     <trkpt lat="53.2364502" lon="6.5203005"/>
     <trkpt lat="53.2363341" lon="6.5202225"/>

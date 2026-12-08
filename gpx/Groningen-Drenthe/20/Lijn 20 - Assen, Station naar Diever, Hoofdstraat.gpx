@@ -1,6 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 20 - Assen, Station naar Diever, Hoofdstraat</name></metadata>
+  <wpt lat="52.992089" lon="6.570505"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.992906" lon="6.565496"><name>Assen, Zuidhaege</name><type>Halte</type></wpt>
+  <wpt lat="52.992292" lon="6.559876"><name>Assen, Kerkplein</name><type>Halte</type></wpt>
+  <wpt lat="52.985506" lon="6.541284"><name>Assen, Stadsbroek</name><type>Halte</type></wpt>
+  <wpt lat="52.984790" lon="6.537868"><name>Assen, Rotonde Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.987753" lon="6.535213"><name>Assen, Witterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.994094" lon="6.529505"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.996531" lon="6.519537"><name>Assen, Balkendwarsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.995598" lon="6.512286"><name>Assen, Kloosterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.994747" lon="6.505632"><name>Assen, Polweg</name><type>Halte</type></wpt>
+  <wpt lat="52.985787" lon="6.484812"><name>Bovensmilde, Van Liersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.979403" lon="6.477821"><name>Bovensmilde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.968874" lon="6.466467"><name>Bovensmilde, Grietmansbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.959863" lon="6.456798"><name>Smilde, Jonkersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.951415" lon="6.447682"><name>Smilde, Polakkenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.948135" lon="6.444131"><name>Smilde, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.944199" lon="6.439869"><name>Smilde, Veenhoopsbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.939456" lon="6.434163"><name>Hijkersmilde, Vroomsdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.935309" lon="6.429631"><name>Hijkersmilde, Wittewijk</name><type>Halte</type></wpt>
+  <wpt lat="52.925577" lon="6.419103"><name>Hoogersmilde, Leembrug</name><type>Halte</type></wpt>
+  <wpt lat="52.916640" lon="6.409476"><name>Hoogersmilde, Spiersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.906088" lon="6.398122"><name>Hoogersmilde, Schultestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.898657" lon="6.390062"><name>Hoogersmilde, Hendrik Oostdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.885950" lon="6.376267"><name>Hoogersmilde, Rijksweg 254</name><type>Halte</type></wpt>
+  <wpt lat="52.872438" lon="6.369321"><name>Geeuwenbrug, Geeuwenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.862175" lon="6.354531"><name>Geeuwenbrug, Wildryck</name><type>Halte</type></wpt>
+  <wpt lat="52.846381" lon="6.340734"><name>Dieverbrug, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.849634" lon="6.331714"><name>Diever, Dieverbrug 11</name><type>Halte</type></wpt>
+  <wpt lat="52.853554" lon="6.322110"><name>Diever, Dingspilhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.859745" lon="6.311633"><name>Diever, Hoofdstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 20 - Assen, Station naar Diever, Hoofdstraat</name><trkseg>
     <trkpt lat="52.9920852" lon="6.5704707"/>
     <trkpt lat="52.9921480" lon="6.5704873"/>

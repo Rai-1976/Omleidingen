@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 75 - Franeker, Station naar Minnertsga, Mooie Paal</name></metadata>
+  <wpt lat="53.182558" lon="5.549161"><name>Franeker, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.184779" lon="5.546269"><name>Franeker, Zuiderkade</name><type>Halte</type></wpt>
+  <wpt lat="53.184775" lon="5.542035"><name>Franeker, Theresia</name><type>Halte</type></wpt>
+  <wpt lat="53.185049" lon="5.538655"><name>Franeker, Vijverstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.186397" lon="5.538810"><name>Franeker, Voorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.193115" lon="5.541033"><name>Franeker, Hertog van Saxenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.194445" lon="5.541023"><name>Franeker, Froonacker</name><type>Halte</type></wpt>
+  <wpt lat="53.207750" lon="5.542264"><name>Dongjum, Tzummarumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.236199" lon="5.542332"><name>Tzummarum, Westerbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.237675" lon="5.547353"><name>Tzummarum, Wapen van Barradeel</name><type>Halte</type></wpt>
+  <wpt lat="53.238910" lon="5.551920"><name>Tzummarum, Swaerderwei</name><type>Halte</type></wpt>
+  <wpt lat="53.243100" lon="5.568054"><name>Firdgum, Weg naar Firdgum</name><type>Halte</type></wpt>
+  <wpt lat="53.250460" lon="5.590242"><name>Minnertsga, Hermanahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.250851" lon="5.592866"><name>Minnertsga, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.253490" lon="5.599829"><name>Minnertsga, Miedleane</name><type>Halte</type></wpt>
+  <wpt lat="53.257215" lon="5.606847"><name>Minnertsga, Mooie Paal</name><type>Halte</type></wpt>
   <trk><name>Lijn 75 - Franeker, Station naar Minnertsga, Mooie Paal</name><trkseg>
     <trkpt lat="53.1825735" lon="5.5491475"/>
     <trkpt lat="53.1825914" lon="5.5492223"/>

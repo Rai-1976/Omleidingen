@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 12 - Surhuisterveen, Zwitserlaan naar Drachten, Transferium Oost</name></metadata>
+  <wpt lat="53.185250" lon="6.179703"><name>Surhuisterveen, Zwitserlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.185251" lon="6.174854"><name>Surhuisterveen, De Wielewaal</name><type>Halte</type></wpt>
+  <wpt lat="53.183875" lon="6.165833"><name>Surhuisterveen, Nije Jirden</name><type>Halte</type></wpt>
+  <wpt lat="53.178147" lon="6.155636"><name>Surhuisterveen, Havenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.176749" lon="6.151575"><name>Surhuisterveen, Nieuw Ophuis</name><type>Halte</type></wpt>
+  <wpt lat="53.174450" lon="6.141995"><name>Surhuisterveen, Blauwhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.145784" lon="6.113286"><name>Rottevalle, Foudenswei</name><type>Halte</type></wpt>
+  <wpt lat="53.141356" lon="6.105652"><name>Rottevalle, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134359" lon="6.086164"><name>Drachten, Carpool Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.129699" lon="6.082365"><name>Drachten, Nijtap</name><type>Halte</type></wpt>
+  <wpt lat="53.126679" lon="6.086143"><name>Drachten, Burmaniapark</name><type>Halte</type></wpt>
+  <wpt lat="53.122210" lon="6.079391"><name>Drachten, Noorderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.109077" lon="6.080668"><name>Drachten, Omloop</name><type>Halte</type></wpt>
+  <wpt lat="53.102970" lon="6.083506"><name>Drachten, Zuiderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.103024" lon="6.091150"><name>Drachten, Gauke Boelensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.103301" lon="6.100010"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.105975" lon="6.125646"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
   <trk><name>Lijn 12 - Surhuisterveen, Zwitserlaan naar Drachten, Transferium Oost</name><trkseg>
     <trkpt lat="53.1852040" lon="6.1796644"/>
     <trkpt lat="53.1855162" lon="6.1786528"/>

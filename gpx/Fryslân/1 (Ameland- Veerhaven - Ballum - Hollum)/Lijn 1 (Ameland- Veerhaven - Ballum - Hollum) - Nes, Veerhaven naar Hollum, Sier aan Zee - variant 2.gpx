@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (Ameland: Veerhaven - Ballum - Hollum) - Nes, Veerhaven naar Hollum, Sier aan Zee - variant 2</name></metadata>
+  <wpt lat="53.434471" lon="5.774770"><name>Nes, Veerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.445949" lon="5.763794"><name>Nes, Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.445611" lon="5.726033"><name>Ballum, Zwanewater</name><type>Halte</type></wpt>
+  <wpt lat="53.446614" lon="5.699051"><name>Ballum, Heideveld</name><type>Halte</type></wpt>
+  <wpt lat="53.446648" lon="5.692682"><name>Ballum, Snikkepad</name><type>Halte</type></wpt>
+  <wpt lat="53.448524" lon="5.686831"><name>Ballum, Vliegveld</name><type>Halte</type></wpt>
+  <wpt lat="53.451397" lon="5.688155"><name>Ballum, Roosdûnen</name><type>Halte</type></wpt>
+  <wpt lat="53.444332" lon="5.686521"><name>Ballum, Caminghastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.441615" lon="5.686329"><name>Ballum, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.437172" lon="5.664784"><name>Hollum, Pietje Miedeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.437365" lon="5.655925"><name>Hollum, Weidevilla's</name><type>Halte</type></wpt>
+  <wpt lat="53.438110" lon="5.644096"><name>Hollum, Ridderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.438388" lon="5.640034"><name>Hollum, Herenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.439293" lon="5.636465"><name>Hollum, Westerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.440484" lon="5.635102"><name>Hollum, De Stelp</name><type>Halte</type></wpt>
+  <wpt lat="53.442194" lon="5.637560"><name>Hollum, Yme Dunenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.444713" lon="5.640523"><name>Hollum, Fabrieksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.446716" lon="5.641334"><name>Hollum, Amelander Kaap</name><type>Halte</type></wpt>
+  <wpt lat="53.450151" lon="5.642744"><name>Hollum, Koudenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.449949" lon="5.637408"><name>Hollum, Boomhiemke</name><type>Halte</type></wpt>
+  <wpt lat="53.447516" lon="5.632397"><name>Hollum, De Blieke</name><type>Halte</type></wpt>
+  <wpt lat="53.448765" lon="5.628460"><name>Hollum, Vuurtoren/Landal</name><type>Halte</type></wpt>
+  <wpt lat="53.448619" lon="5.620560"><name>Hollum, Sier aan Zee</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (Ameland: Veerhaven - Ballum - Hollum) - Nes, Veerhaven naar Hollum, Sier aan Zee - variant 2</name><trkseg>
     <trkpt lat="53.4344818" lon="5.7747929"/>
     <trkpt lat="53.4344457" lon="5.7748377"/>

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 75 - Tweede Exloërmond, Nijverheidsstraat naar Exloo, Gemeentehuis</name></metadata>
+  <wpt lat="52.903509" lon="6.922217"><name>Tweede Exloërmond, Nijverheidsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.902509" lon="6.919712"><name>2e Exloërmond, A. de Vriesstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.883407" lon="6.871503"><name>Exloo, De Gloep</name><type>Halte</type></wpt>
+  <wpt lat="52.881765" lon="6.864464"><name>Exloo, Gemeentehuis</name><type>Halte</type></wpt>
   <trk><name>Lijn 75 - Tweede Exloërmond, Nijverheidsstraat naar Exloo, Gemeentehuis</name><trkseg>
     <trkpt lat="52.9034749" lon="6.9222391"/>
     <trkpt lat="52.9033705" lon="6.9219679"/>

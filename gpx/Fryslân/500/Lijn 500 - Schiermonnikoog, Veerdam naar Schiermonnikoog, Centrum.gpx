@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 500 - Schiermonnikoog, Veerdam naar Schiermonnikoog, Centrum</name></metadata>
+  <wpt lat="53.468710" lon="6.201453"><name>Schiermonnikoog, Veerdam</name><type>Halte</type></wpt>
+  <wpt lat="53.477929" lon="6.161118"><name>Schiermonnikoog, Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 500 - Schiermonnikoog, Veerdam naar Schiermonnikoog, Centrum</name><trkseg>
     <trkpt lat="53.4687602" lon="6.2015368"/>
     <trkpt lat="53.4686692" lon="6.2017007"/>

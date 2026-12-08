@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 20 - Leeuwarden, Busstation naar Drachten, Van Knobelsdorffplein</name></metadata>
+  <wpt lat="53.196460" lon="5.791482"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197296" lon="5.800746"><name>Leeuwarden, Klanderij</name><type>Halte</type></wpt>
+  <wpt lat="53.194895" lon="5.801472"><name>Leeuwarden, Huizumerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.190497" lon="5.799826"><name>Leeuwarden, Borniastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.186381" lon="5.800586"><name>Leeuwarden, Aldlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.188219" lon="5.810272"><name>Leeuwarden, Henri Dunantweg</name><type>Halte</type></wpt>
+  <wpt lat="53.180395" lon="5.820599"><name>Leeuwarden, Drachtsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.153414" lon="5.971698"><name>Garyp, Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.144686" lon="6.021483"><name>Nijega, Nijega Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134359" lon="6.086164"><name>Drachten, Carpool Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.129699" lon="6.082365"><name>Drachten, Nijtap</name><type>Halte</type></wpt>
+  <wpt lat="53.126679" lon="6.086143"><name>Drachten, Burmaniapark</name><type>Halte</type></wpt>
+  <wpt lat="53.124248" lon="6.090368"><name>Drachten, De Folgeren</name><type>Halte</type></wpt>
+  <wpt lat="53.120847" lon="6.093825"><name>Drachten, Het Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.118444" lon="6.096189"><name>Drachten, Ringweg</name><type>Halte</type></wpt>
+  <wpt lat="53.119749" lon="6.102549"><name>Drachten, Schuttersveld</name><type>Halte</type></wpt>
+  <wpt lat="53.117503" lon="6.107391"><name>Drachten, De Knobben</name><type>Halte</type></wpt>
+  <wpt lat="53.114427" lon="6.107696"><name>Drachten, Langewijk</name><type>Halte</type></wpt>
+  <wpt lat="53.108195" lon="6.108458"><name>Drachten, Zuidkade</name><type>Halte</type></wpt>
+  <wpt lat="53.103211" lon="6.099830"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 20 - Leeuwarden, Busstation naar Drachten, Van Knobelsdorffplein</name><trkseg>
     <trkpt lat="53.1964681" lon="5.7914966"/>
     <trkpt lat="53.1964591" lon="5.7915115"/>

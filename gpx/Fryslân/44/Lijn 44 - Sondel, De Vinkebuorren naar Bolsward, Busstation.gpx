@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 44 - Sondel, De Vinkebuorren naar Bolsward, Busstation</name></metadata>
+  <wpt lat="52.879508" lon="5.610814"><name>Sondel, De Vinkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="52.871944" lon="5.599470"><name>Sondel, Sondel</name><type>Halte</type></wpt>
+  <wpt lat="52.867873" lon="5.594653"><name>Sondel, Vakantiecentrum</name><type>Halte</type></wpt>
+  <wpt lat="52.865924" lon="5.588957"><name>Sondel, Krûspaed</name><type>Halte</type></wpt>
+  <wpt lat="52.862748" lon="5.579899"><name>Nijemirdum, Nij Amerika</name><type>Halte</type></wpt>
+  <wpt lat="52.857451" lon="5.571057"><name>Nijemirdum, Nijemirdum</name><type>Halte</type></wpt>
+  <wpt lat="52.853318" lon="5.564686"><name>Nijemirdum, Wytlânsdykje</name><type>Halte</type></wpt>
+  <wpt lat="52.848307" lon="5.534329"><name>Oudemirdum, Oudemirdum</name><type>Halte</type></wpt>
+  <wpt lat="52.851467" lon="5.523974"><name>Oudemirdum, Jolderenbos</name><type>Halte</type></wpt>
+  <wpt lat="52.853189" lon="5.519438"><name>Oudemirdum, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.860249" lon="5.504818"><name>Rijs, Jan Schotanuswei</name><type>Halte</type></wpt>
+  <wpt lat="52.862780" lon="5.499078"><name>Rijs, Rijsterbosch</name><type>Halte</type></wpt>
+  <wpt lat="52.866497" lon="5.492851"><name>Rijs, Hotel Jans</name><type>Halte</type></wpt>
+  <wpt lat="52.870422" lon="5.484707"><name>Rijs, Smitsleane</name><type>Halte</type></wpt>
+  <wpt lat="52.863149" lon="5.463205"><name>Mirns, Mirns</name><type>Halte</type></wpt>
+  <wpt lat="52.866766" lon="5.457345"><name>Bakhuizen, Skuniadyk</name><type>Halte</type></wpt>
+  <wpt lat="52.870521" lon="5.459772"><name>Bakhuizen, Bakhuizen</name><type>Halte</type></wpt>
+  <wpt lat="52.880413" lon="5.461779"><name>Hemelum, Nijbuorren</name><type>Halte</type></wpt>
+  <wpt lat="52.887409" lon="5.481462"><name>Hemelum, Flinkeboskje</name><type>Halte</type></wpt>
+  <wpt lat="52.903061" lon="5.458310"><name>Koudum, Galamadammen</name><type>Halte</type></wpt>
+  <wpt lat="52.912187" lon="5.449718"><name>Koudum, Claerbergen</name><type>Halte</type></wpt>
+  <wpt lat="52.914272" lon="5.450271"><name>Koudum, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.916930" lon="5.454393"><name>Koudum, Chr. Scholengemeenschap</name><type>Halte</type></wpt>
+  <wpt lat="52.924817" lon="5.458361"><name>Koudum, Koudumerzijl</name><type>Halte</type></wpt>
+  <wpt lat="52.946585" lon="5.436006"><name>Hindeloopen, Hindeloopen Hoek</name><type>Halte</type></wpt>
+  <wpt lat="52.972105" lon="5.436362"><name>Workum, Thomashof</name><type>Halte</type></wpt>
+  <wpt lat="52.974439" lon="5.441948"><name>Workum, Lynbaen</name><type>Halte</type></wpt>
+  <wpt lat="52.977447" lon="5.446879"><name>Workum, Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="52.975900" lon="5.449616"><name>Workum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.017518" lon="5.475441"><name>Parrega, Parrega Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.043781" lon="5.499106"><name>Tjerkwerd, Tjerkwerd</name><type>Halte</type></wpt>
+  <wpt lat="53.063281" lon="5.509603"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 44 - Sondel, De Vinkebuorren naar Bolsward, Busstation</name><trkseg>
     <trkpt lat="52.8794901" lon="5.6108255"/>
     <trkpt lat="52.8794454" lon="5.6107362"/>

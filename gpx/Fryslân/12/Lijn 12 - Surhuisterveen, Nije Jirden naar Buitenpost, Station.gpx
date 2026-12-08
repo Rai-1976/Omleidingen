@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 12 - Surhuisterveen, Nije Jirden naar Buitenpost, Station</name></metadata>
+  <wpt lat="53.183647" lon="6.166382"><name>Surhuisterveen, Nije Jirden</name><type>Halte</type></wpt>
+  <wpt lat="53.184862" lon="6.173881"><name>Surhuisterveen, De Wielewaal</name><type>Halte</type></wpt>
+  <wpt lat="53.185085" lon="6.179852"><name>Surhuisterveen, Zwitserlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.186255" lon="6.184642"><name>Surhuizum, Koartwâld</name><type>Halte</type></wpt>
+  <wpt lat="53.198401" lon="6.183697"><name>Surhuizum, It Súd</name><type>Halte</type></wpt>
+  <wpt lat="53.204992" lon="6.178322"><name>Surhuizum, Bartemerwei</name><type>Halte</type></wpt>
+  <wpt lat="53.210241" lon="6.173697"><name>Surhuizum, It Noard</name><type>Halte</type></wpt>
+  <wpt lat="53.214940" lon="6.164862"><name>Augustinusga, W.B. van der Kooiwei</name><type>Halte</type></wpt>
+  <wpt lat="53.218694" lon="6.164177"><name>Augustinusga, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.229476" lon="6.172051"><name>Augustinusga, Blauwverlaat</name><type>Halte</type></wpt>
+  <wpt lat="53.243915" lon="6.154959"><name>Buitenpost, Oude Dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.248094" lon="6.148594"><name>Buitenpost, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.246739" lon="6.140890"><name>Buitenpost, Molenerf</name><type>Halte</type></wpt>
+  <wpt lat="53.249321" lon="6.139969"><name>Buitenpost, De Achtkant</name><type>Halte</type></wpt>
+  <wpt lat="53.254482" lon="6.143616"><name>Buitenpost, De Roskam</name><type>Halte</type></wpt>
+  <wpt lat="53.256184" lon="6.144652"><name>Buitenpost, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 12 - Surhuisterveen, Nije Jirden naar Buitenpost, Station</name><trkseg>
     <trkpt lat="53.1837093" lon="6.1664131"/>
     <trkpt lat="53.1836999" lon="6.1664877"/>

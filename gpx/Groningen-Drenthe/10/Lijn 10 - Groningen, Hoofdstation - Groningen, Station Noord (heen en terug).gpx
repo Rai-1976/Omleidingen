@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 10 - Groningen, Hoofdstation - Groningen, Station Noord (heen en terug)</name></metadata>
+  <wpt lat="53.209827" lon="6.564628"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.215733" lon="6.570638"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.221068" lon="6.571116"><name>Groningen, St. Jansbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.224113" lon="6.569010"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.224589" lon="6.563862"><name>Groningen, Pijpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.227402" lon="6.562577"><name>Groningen, Riouwstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229026" lon="6.566186"><name>Groningen, J. C. Kapteynlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.231438" lon="6.571433"><name>Groningen, Floresplein</name><type>Halte</type></wpt>
+  <wpt lat="53.234326" lon="6.576254"><name>Groningen, St. Eustatiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.235139" lon="6.573573"><name>Groningen, Surinamestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.236166" lon="6.570190"><name>Groningen, Paramaribostraat</name><type>Halte</type></wpt>
+  <wpt lat="53.236123" lon="6.566465"><name>Groningen, Curacaostraat</name><type>Halte</type></wpt>
+  <wpt lat="53.236849" lon="6.554607"><name>Groningen, Bottelroosstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.235486" lon="6.555326"><name>Groningen, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.233919" lon="6.556114"><name>Groningen, Eikenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.232125" lon="6.553277"><name>Groningen, Abeelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.230248" lon="6.555890"><name>Groningen, Station Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.230248" lon="6.555890"><name>Groningen, Station Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.232578" lon="6.553373"><name>Groningen, Abeelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.234066" lon="6.556229"><name>Groningen, Eikenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.235469" lon="6.555506"><name>Groningen, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.237709" lon="6.554593"><name>Groningen, Bottelroosstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.236602" lon="6.567658"><name>Groningen, Curacaostraat</name><type>Halte</type></wpt>
+  <wpt lat="53.235914" lon="6.570628"><name>Groningen, Paramaribostraat</name><type>Halte</type></wpt>
+  <wpt lat="53.234831" lon="6.574079"><name>Groningen, Surinamestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.233455" lon="6.575560"><name>Groningen, St. Eustatiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.230878" lon="6.569854"><name>Groningen, Floresplein</name><type>Halte</type></wpt>
+  <wpt lat="53.229038" lon="6.565887"><name>Groningen, J. C. Kapteynlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.227399" lon="6.562345"><name>Groningen, Riouwstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.224181" lon="6.564240"><name>Groningen, Pijpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223805" lon="6.569317"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.220470" lon="6.570991"><name>Groningen, St. Jansbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 10 - Groningen, Hoofdstation - Groningen, Station Noord (heen en terug)</name><trkseg>
     <trkpt lat="53.2098464" lon="6.5646149"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

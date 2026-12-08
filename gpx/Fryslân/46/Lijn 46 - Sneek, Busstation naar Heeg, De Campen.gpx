@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 46 - Sneek, Busstation naar Heeg, De Campen</name></metadata>
+  <wpt lat="53.032075" lon="5.651683"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.033840" lon="5.658040"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.032312" lon="5.662339"><name>Sneek, Oosterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.030384" lon="5.661752"><name>Sneek, Grootzand</name><type>Halte</type></wpt>
+  <wpt lat="53.026329" lon="5.655907"><name>Sneek, Frieswijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.018313" lon="5.654507"><name>Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="52.995000" lon="5.650902"><name>Jutrijp, Jutrijp</name><type>Halte</type></wpt>
+  <wpt lat="52.989074" lon="5.649839"><name>Hommerts, Smidspolle</name><type>Halte</type></wpt>
+  <wpt lat="52.980292" lon="5.649890"><name>Hommerts, Weg naar Heeg</name><type>Halte</type></wpt>
+  <wpt lat="52.978646" lon="5.646382"><name>Hommerts, Nieuwbouw</name><type>Halte</type></wpt>
+  <wpt lat="52.977449" lon="5.620827"><name>Heeg, Osingahuzen</name><type>Halte</type></wpt>
+  <wpt lat="52.977901" lon="5.614551"><name>Heeg, Industrieterrein</name><type>Halte</type></wpt>
+  <wpt lat="52.977713" lon="5.605077"><name>Heeg, Driesprong Lytshuzen</name><type>Halte</type></wpt>
+  <wpt lat="52.971651" lon="5.607772"><name>Heeg, De Campen</name><type>Halte</type></wpt>
   <trk><name>Lijn 46 - Sneek, Busstation naar Heeg, De Campen</name><trkseg>
     <trkpt lat="53.0320840" lon="5.6516492"/>
     <trkpt lat="53.0321288" lon="5.6517240"/>

@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 22 - Assen, Station naar Zweeloo, Busstation</name></metadata>
+  <wpt lat="52.992058" lon="6.570579"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.985896" lon="6.567863"><name>Assen, Port Natalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.982459" lon="6.566915"><name>Assen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.979316" lon="6.563320"><name>Assen, Mandemaat</name><type>Halte</type></wpt>
+  <wpt lat="52.976693" lon="6.556183"><name>Assen, Beilerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.971609" lon="6.554738"><name>Assen, Korenmaat</name><type>Halte</type></wpt>
+  <wpt lat="52.966223" lon="6.554575"><name>Assen, Graswijk 14</name><type>Halte</type></wpt>
+  <wpt lat="52.960583" lon="6.553225"><name>Assen, Graswijk 22</name><type>Halte</type></wpt>
+  <wpt lat="52.952723" lon="6.550590"><name>Assen, Asserweg 32</name><type>Halte</type></wpt>
+  <wpt lat="52.938881" lon="6.546802"><name>Hooghalen, Geelbroekerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.931884" lon="6.544986"><name>Hooghalen, Asserweg 4</name><type>Halte</type></wpt>
+  <wpt lat="52.919559" lon="6.544229"><name>Hooghalen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.907866" lon="6.539590"><name>Hooghalen, Zwiggelterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.895902" lon="6.534701"><name>Hooghalen, Beilerweg 24</name><type>Halte</type></wpt>
+  <wpt lat="52.888738" lon="6.531554"><name>Hooghalen, Hooghalerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.882514" lon="6.527422"><name>Hooghalen, Eursing Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="52.875554" lon="6.522332"><name>Beilen, De Hanekampen</name><type>Halte</type></wpt>
+  <wpt lat="52.870289" lon="6.518629"><name>Beilen, Papenkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.866819" lon="6.516940"><name>Beilen, Eursingerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.861924" lon="6.512931"><name>Beilen, Esweg</name><type>Halte</type></wpt>
+  <wpt lat="52.858561" lon="6.509975"><name>Beilen, Linthorst Homanweg</name><type>Halte</type></wpt>
+  <wpt lat="52.857171" lon="6.510512"><name>Beilen, Het Spiek</name><type>Halte</type></wpt>
+  <wpt lat="52.857727" lon="6.514442"><name>Beilen, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.855122" lon="6.520913"><name>Beilen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.855525" lon="6.523829"><name>Beilen, Oosterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.850964" lon="6.528381"><name>Beilen, Makkumerweide</name><type>Halte</type></wpt>
+  <wpt lat="52.851276" lon="6.534834"><name>Beilen, Makkum</name><type>Halte</type></wpt>
+  <wpt lat="52.851650" lon="6.543715"><name>Beilen, Lieving</name><type>Halte</type></wpt>
+  <wpt lat="52.852461" lon="6.554161"><name>Beilen, Tolmaatsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.855478" lon="6.563397"><name>Westerbork, De Hammen</name><type>Halte</type></wpt>
+  <wpt lat="52.853688" lon="6.573378"><name>Westerbork, Beilerstraat 7</name><type>Halte</type></wpt>
+  <wpt lat="52.852405" lon="6.582389"><name>Westerbork, Beilerstraat 18</name><type>Halte</type></wpt>
+  <wpt lat="52.852619" lon="6.587318"><name>Westerbork, Ruyghe Venne</name><type>Halte</type></wpt>
+  <wpt lat="52.852817" lon="6.599918"><name>Westerbork, Westeinde</name><type>Halte</type></wpt>
+  <wpt lat="52.850627" lon="6.605754"><name>Westerbork, Burg. van Weezelplein</name><type>Halte</type></wpt>
+  <wpt lat="52.849375" lon="6.614132"><name>Westerbork, Wilhelminastraat</name><type>Halte</type></wpt>
+  <wpt lat="52.846838" lon="6.619501"><name>Westerbork, Oosteinde</name><type>Halte</type></wpt>
+  <wpt lat="52.843571" lon="6.627564"><name>Westerbork, Westerborkerveld</name><type>Halte</type></wpt>
+  <wpt lat="52.842935" lon="6.637384"><name>Orvelte, Orvelterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.841914" lon="6.653359"><name>Orvelte, Zuideresweg</name><type>Halte</type></wpt>
+  <wpt lat="52.840045" lon="6.661205"><name>Orvelte, De Wiet</name><type>Halte</type></wpt>
+  <wpt lat="52.838419" lon="6.669084"><name>Orvelte, Mr. J.B. Kanweg</name><type>Halte</type></wpt>
+  <wpt lat="52.831526" lon="6.689875"><name>Wezup, Wezuperweg 1</name><type>Halte</type></wpt>
+  <wpt lat="52.817166" lon="6.708407"><name>Wezup, Wezuperstraat 18</name><type>Halte</type></wpt>
+  <wpt lat="52.811758" lon="6.719579"><name>Wezup, Westeinde</name><type>Halte</type></wpt>
+  <wpt lat="52.796227" lon="6.728006"><name>Zweeloo, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 22 - Assen, Station naar Zweeloo, Busstation</name><trkseg>
     <trkpt lat="52.9920577" lon="6.5705296"/>
     <trkpt lat="52.9921203" lon="6.5705610"/>

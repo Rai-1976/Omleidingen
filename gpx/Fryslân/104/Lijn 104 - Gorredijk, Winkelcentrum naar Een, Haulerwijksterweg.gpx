@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 104 - Gorredijk, Winkelcentrum naar Een, Haulerwijksterweg</name></metadata>
+  <wpt lat="53.003897" lon="6.065673"><name>Gorredijk, Winkelcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.006008" lon="6.064189"><name>Gorredijk, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.009389" lon="6.064543"><name>Gorredijk, Trimbeets</name><type>Halte</type></wpt>
+  <wpt lat="53.010944" lon="6.069164"><name>Gorredijk, Brouwerij</name><type>Halte</type></wpt>
+  <wpt lat="53.011985" lon="6.074392"><name>Gorredijk, Nijlân</name><type>Halte</type></wpt>
+  <wpt lat="53.015633" lon="6.081063"><name>Lippenhuizen, De Driehoek</name><type>Halte</type></wpt>
+  <wpt lat="53.018526" lon="6.093730"><name>Lippenhuizen, De Buorren</name><type>Halte</type></wpt>
+  <wpt lat="53.031656" lon="6.135452"><name>Hemrik, De Manege</name><type>Halte</type></wpt>
+  <wpt lat="53.036340" lon="6.150276"><name>Hemrik, Binnenwei</name><type>Halte</type></wpt>
+  <wpt lat="53.047679" lon="6.186475"><name>Wijnjewoude, Weinterp</name><type>Halte</type></wpt>
+  <wpt lat="53.052573" lon="6.196319"><name>Wijnjewoude, Opperhaudmare</name><type>Halte</type></wpt>
+  <wpt lat="53.057274" lon="6.202835"><name>Wijnjewoude, Duurswoude</name><type>Halte</type></wpt>
+  <wpt lat="53.058994" lon="6.206253"><name>Wijnjewoude, Merkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.069377" lon="6.230291"><name>Wijnjewoude, De Stripe</name><type>Halte</type></wpt>
+  <wpt lat="53.080431" lon="6.256169"><name>Bakkeveen, Brink</name><type>Halte</type></wpt>
+  <wpt lat="53.094510" lon="6.308386"><name>Allardsoog, Hunneschans</name><type>Halte</type></wpt>
+  <wpt lat="53.088959" lon="6.311258"><name>Een-West, De Drie Provinciën</name><type>Halte</type></wpt>
+  <wpt lat="53.083931" lon="6.337959"><name>Een West, Bakkeveenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.080359" lon="6.336013"><name>Een West, Vennootsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.074895" lon="6.332342"><name>Een West, Verl. Scheidingsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.071270" lon="6.332132"><name>Haulerwijk, Leeksterweg 59</name><type>Halte</type></wpt>
+  <wpt lat="53.067793" lon="6.331762"><name>Haulerwijk, Mr. v. Ekstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.065453" lon="6.333618"><name>Haulerwijk, Laweijstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.065354" lon="6.338819"><name>Haulerwijk, Norgerweg 36</name><type>Halte</type></wpt>
+  <wpt lat="53.065167" lon="6.346433"><name>Haulerwijk, Norgerweg 61</name><type>Halte</type></wpt>
+  <wpt lat="53.064994" lon="6.353508"><name>Haulerwijk, Norgerweg 86</name><type>Halte</type></wpt>
+  <wpt lat="53.064858" lon="6.359471"><name>Haulerwijk, De Elleboog</name><type>Halte</type></wpt>
+  <wpt lat="53.071961" lon="6.392577"><name>Een, Haulerwijksterweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 104 - Gorredijk, Winkelcentrum naar Een, Haulerwijksterweg</name><trkseg>
     <trkpt lat="53.0038612" lon="6.0656725"/>
     <trkpt lat="53.0038436" lon="6.0656126"/>

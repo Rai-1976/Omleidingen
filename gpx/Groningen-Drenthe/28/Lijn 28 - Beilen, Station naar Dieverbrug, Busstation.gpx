@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 28 - Beilen, Station naar Dieverbrug, Busstation</name></metadata>
+  <wpt lat="52.855122" lon="6.520913"><name>Beilen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.855525" lon="6.523829"><name>Beilen, Oosterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.850964" lon="6.528381"><name>Beilen, Makkumerweide</name><type>Halte</type></wpt>
+  <wpt lat="52.846443" lon="6.532354"><name>Makkum, Molen</name><type>Halte</type></wpt>
+  <wpt lat="52.817982" lon="6.516190"><name>Wijster, Sportweg</name><type>Halte</type></wpt>
+  <wpt lat="52.815266" lon="6.515643"><name>Wijster, Mr. Haddersstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.817685" lon="6.485706"><name>Spier, Wijsterseweg 17</name><type>Halte</type></wpt>
+  <wpt lat="52.816901" lon="6.479145"><name>Spier, Oosterseveldweg</name><type>Halte</type></wpt>
+  <wpt lat="52.817367" lon="6.467413"><name>Spier, Brinkkampen</name><type>Halte</type></wpt>
+  <wpt lat="52.818576" lon="6.458003"><name>Spier, Dwingelderveld</name><type>Halte</type></wpt>
+  <wpt lat="52.823998" lon="6.417472"><name>Lheebroek, Nationaal Park</name><type>Halte</type></wpt>
+  <wpt lat="52.830311" lon="6.403440"><name>Lhee, N855</name><type>Halte</type></wpt>
+  <wpt lat="52.837957" lon="6.375341"><name>Dwingeloo, Valderseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.836283" lon="6.372446"><name>Dwingeloo, Weverslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.834042" lon="6.369116"><name>Dwingeloo, Broeklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.834026" lon="6.365753"><name>Dwingeloo, Brink</name><type>Halte</type></wpt>
+  <wpt lat="52.836866" lon="6.365321"><name>Dwingeloo, Brinkweg</name><type>Halte</type></wpt>
+  <wpt lat="52.843025" lon="6.354667"><name>Dwingeloo, Stevensweg</name><type>Halte</type></wpt>
+  <wpt lat="52.846381" lon="6.340730"><name>Dieverbrug, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 28 - Beilen, Station naar Dieverbrug, Busstation</name><trkseg>
     <trkpt lat="52.8551258" lon="6.5208526"/>
     <trkpt lat="52.8551350" lon="6.5208380"/>

@@ -1,6 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 410 - Groningen, Zuiderdiep naar Assen, Station</name></metadata>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.209736" lon="6.565233"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204159" lon="6.563547"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.192290" lon="6.563833"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.123010" lon="6.603607"><name>De Punt, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.116523" lon="6.603831"><name>De Punt, Norgerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.109587" lon="6.604260"><name>De Punt, Kampstukkenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.101841" lon="6.601953"><name>De Punt, Halfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.094470" lon="6.593649"><name>Vries, Burg. Aalfsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.084178" lon="6.583503"><name>Vries, Groningerstraat 28</name><type>Halte</type></wpt>
+  <wpt lat="53.079800" lon="6.580165"><name>Vries, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.074163" lon="6.578267"><name>Vries, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.067502" lon="6.577226"><name>Vries, Diepsloot</name><type>Halte</type></wpt>
+  <wpt lat="53.062816" lon="6.576518"><name>Vries, De Fledders</name><type>Halte</type></wpt>
+  <wpt lat="53.051800" lon="6.574588"><name>Ubbena, Vriezerhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.044503" lon="6.572357"><name>Ubbena, Oudemolenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.030380" lon="6.571404"><name>Ubbena, Dr. Joh. Piccardtweg</name><type>Halte</type></wpt>
+  <wpt lat="53.025173" lon="6.571472"><name>Assen, Peelerpark</name><type>Halte</type></wpt>
+  <wpt lat="53.017594" lon="6.572837"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.011938" lon="6.568168"><name>Assen, Noorderstaete</name><type>Halte</type></wpt>
+  <wpt lat="53.012000" lon="6.555274"><name>Assen, Ter Aardseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.007595" lon="6.547928"><name>Assen, Maasstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.001927" lon="6.538664"><name>Assen, Maria in Campislaan</name><type>Halte</type></wpt>
+  <wpt lat="52.993463" lon="6.531164"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.988749" lon="6.533980"><name>Assen, Witterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.984639" lon="6.537711"><name>Assen, Rotonde Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.977199" lon="6.557449"><name>Assen, Beilerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.979900" lon="6.564761"><name>Assen, Mandemaat</name><type>Halte</type></wpt>
+  <wpt lat="52.983805" lon="6.567797"><name>Assen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.987355" lon="6.568466"><name>Assen, Port Natalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.992042" lon="6.570657"><name>Assen, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 410 - Groningen, Zuiderdiep naar Assen, Station</name><trkseg>
     <trkpt lat="53.2152910" lon="6.5692994"/>
     <trkpt lat="53.2152214" lon="6.5690730"/>

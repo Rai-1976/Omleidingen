@@ -1,6 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 21 - Drachten, Transferium Oost naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.106005" lon="6.125910"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.100659" lon="6.109200"><name>Drachten, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.097668" lon="6.107404"><name>Drachten, Martin Luther Kingsingel</name><type>Halte</type></wpt>
+  <wpt lat="53.096092" lon="6.102018"><name>Drachten, John F. Kennedylaan</name><type>Halte</type></wpt>
+  <wpt lat="53.097635" lon="6.099165"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.103423" lon="6.100705"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.109625" lon="6.097670"><name>Drachten, Noorderbuurt</name><type>Halte</type></wpt>
+  <wpt lat="53.116981" lon="6.096331"><name>Drachten, Stationsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.121241" lon="6.093739"><name>Drachten, Het Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.124606" lon="6.089993"><name>Drachten, De Folgeren</name><type>Halte</type></wpt>
+  <wpt lat="53.127313" lon="6.085442"><name>Drachten, Burmaniapark</name><type>Halte</type></wpt>
+  <wpt lat="53.130179" lon="6.082041"><name>Drachten, Nijtap</name><type>Halte</type></wpt>
+  <wpt lat="53.134381" lon="6.086007"><name>Drachten, Carpool Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.153924" lon="6.020031"><name>Sumar, Susterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.165755" lon="6.005193"><name>Sumar, Sumarreheide</name><type>Halte</type></wpt>
+  <wpt lat="53.174758" lon="5.994824"><name>Sumar, Achterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.189165" lon="5.990617"><name>Burgum, Gemeentehûs</name><type>Halte</type></wpt>
+  <wpt lat="53.190000" lon="5.998383"><name>Burgum, Kwekerstrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.196579" lon="5.995841"><name>Burgum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.198861" lon="5.986861"><name>Burgum, Noordersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.202931" lon="5.986482"><name>Burgum, Tussendijken</name><type>Halte</type></wpt>
+  <wpt lat="53.219548" lon="5.981437"><name>Quatrebras, Quatrebras West</name><type>Halte</type></wpt>
+  <wpt lat="53.218411" lon="5.966137"><name>Hurdegaryp, Langedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.218988" lon="5.956363"><name>Hurdegaryp, Bennemastate</name><type>Halte</type></wpt>
+  <wpt lat="53.218151" lon="5.940652"><name>Hurdegaryp, Hotel</name><type>Halte</type></wpt>
+  <wpt lat="53.218165" lon="5.934415"><name>Hurdegaryp, Stationsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.218089" lon="5.907717"><name>Tytsjerk, Swarteweisein</name><type>Halte</type></wpt>
+  <wpt lat="53.218107" lon="5.885830"><name>Leeuwarden, AquaZoo</name><type>Halte</type></wpt>
+  <wpt lat="53.217731" lon="5.865888"><name>Leeuwarden, Ouddeel</name><type>Halte</type></wpt>
+  <wpt lat="53.216766" lon="5.825793"><name>Leeuwarden, Blitsaerd</name><type>Halte</type></wpt>
+  <wpt lat="53.211269" lon="5.811992"><name>Leeuwarden, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.209612" lon="5.807949"><name>Leeuwarden, Anemoonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.206489" lon="5.804059"><name>Leeuwarden, De Bleek</name><type>Halte</type></wpt>
+  <wpt lat="53.200869" lon="5.808635"><name>Leeuwarden, Koepelkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.199586" lon="5.799517"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.198781" lon="5.796985"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 21 - Drachten, Transferium Oost naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.1060471" lon="6.1259394"/>
     <trkpt lat="53.1060471" lon="6.1259544"/>

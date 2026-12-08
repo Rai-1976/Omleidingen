@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (Leeuwarden Busstation - Grou) - Grou, Sporthal ZZ naar Grou, Parkstraat</name></metadata>
+  <wpt lat="53.091278" lon="5.825175"><name>Grou, Sporthal ZZ</name><type>Halte</type></wpt>
+  <wpt lat="53.092100" lon="5.831230"><name>Grou, Ghalinga</name><type>Halte</type></wpt>
+  <wpt lat="53.091764" lon="5.834720"><name>Grou, Oostergoostraat</name><type>Halte</type></wpt>
+  <wpt lat="53.089000" lon="5.838602"><name>Grou, De Boeijer</name><type>Halte</type></wpt>
+  <wpt lat="53.092705" lon="5.840208"><name>Grou, Meester P.J. Troelstrawei</name><type>Halte</type></wpt>
+  <wpt lat="53.094459" lon="5.839584"><name>Grou, Parkstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (Leeuwarden Busstation - Grou) - Grou, Sporthal ZZ naar Grou, Parkstraat</name><trkseg>
     <trkpt lat="53.0913232" lon="5.8251170"/>
     <trkpt lat="53.0914477" lon="5.8254765"/>

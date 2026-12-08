@@ -1,6 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 93 - Leeuwarden, Busstation - Sneek, Busstation Uitstaphalte (heen en terug)</name></metadata>
+  <wpt lat="53.196322" lon="5.790282"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197126" lon="5.782899"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.194446" lon="5.774240"><name>Leeuwarden, Ampèrestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.193200" lon="5.765836"><name>Leeuwarden, Zwettestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.192529" lon="5.752416"><name>Leeuwarden, Newtonlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.179831" lon="5.732618"><name>Boksum, Boksum</name><type>Halte</type></wpt>
+  <wpt lat="53.169235" lon="5.739562"><name>Jellum, Camstra Zathe</name><type>Halte</type></wpt>
+  <wpt lat="53.162144" lon="5.743963"><name>Jellum, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.159121" lon="5.744279"><name>Bears, School</name><type>Halte</type></wpt>
+  <wpt lat="53.153969" lon="5.745208"><name>Weidum, Wielsterdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.148387" lon="5.745700"><name>Weidum, Sânpaed</name><type>Halte</type></wpt>
+  <wpt lat="53.143840" lon="5.742808"><name>Weidum, Skildyk</name><type>Halte</type></wpt>
+  <wpt lat="53.134160" lon="5.731193"><name>Jorwert, Dykshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.143543" lon="5.714455"><name>Jorwert, Hoek Jorwert</name><type>Halte</type></wpt>
+  <wpt lat="53.136376" lon="5.703239"><name>Jorwert, Lucht en veld</name><type>Halte</type></wpt>
+  <wpt lat="53.129136" lon="5.713490"><name>Mantgum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.128789" lon="5.720723"><name>Mantgum, Mantgum Café</name><type>Halte</type></wpt>
+  <wpt lat="53.126617" lon="5.729625"><name>Mantgum, Mantgum Hoek</name><type>Halte</type></wpt>
+  <wpt lat="53.117235" lon="5.735868"><name>Easterwierrum, Tsjerkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.109776" lon="5.733748"><name>Easterwierrum, Easterwierrum</name><type>Halte</type></wpt>
+  <wpt lat="53.101764" lon="5.755960"><name>Raerd, Raerder Hoek</name><type>Halte</type></wpt>
+  <wpt lat="53.097659" lon="5.758597"><name>Raerd, Sélânswei</name><type>Halte</type></wpt>
+  <wpt lat="53.084413" lon="5.746947"><name>Poppenwier, Poppenwier</name><type>Halte</type></wpt>
+  <wpt lat="53.075240" lon="5.737621"><name>Tersoal, Nij Wigara</name><type>Halte</type></wpt>
+  <wpt lat="53.074022" lon="5.732597"><name>Tersoal, Westerein</name><type>Halte</type></wpt>
+  <wpt lat="53.068813" lon="5.722321"><name>Sibrandabuorren, Dr. W. Beekhuisstrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.065466" lon="5.717133"><name>Sibrandabuorren, Aesgewei</name><type>Halte</type></wpt>
+  <wpt lat="53.059723" lon="5.714330"><name>Gauw, Christelijke Basisschool</name><type>Halte</type></wpt>
+  <wpt lat="53.057646" lon="5.711615"><name>Gauw, De Eker</name><type>Halte</type></wpt>
+  <wpt lat="53.051638" lon="5.706738"><name>Goënga, Goaijengeamieden</name><type>Halte</type></wpt>
+  <wpt lat="53.054962" lon="5.693370"><name>Goënga, It Mediel</name><type>Halte</type></wpt>
+  <wpt lat="53.057287" lon="5.679858"><name>Scharnegoutum, Rotonde Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.038904" lon="5.671326"><name>Sneek, Nij Nazareth</name><type>Halte</type></wpt>
+  <wpt lat="53.034623" lon="5.667006"><name>Sneek, Boeierstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.033968" lon="5.658739"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.031807" lon="5.651639"><name>Sneek, Busstation Uitstaphalte</name><type>Halte</type></wpt>
+  <wpt lat="53.032046" lon="5.651761"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.033840" lon="5.658040"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.035228" lon="5.668277"><name>Sneek, Boeierstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.039065" lon="5.671699"><name>Sneek, Nij Nazareth</name><type>Halte</type></wpt>
+  <wpt lat="53.057340" lon="5.680306"><name>Scharnegoutum, Rotonde Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.055166" lon="5.694191"><name>Goënga, It Mediel</name><type>Halte</type></wpt>
+  <wpt lat="53.052041" lon="5.707144"><name>Goënga, Goaijengeamieden</name><type>Halte</type></wpt>
+  <wpt lat="53.056866" lon="5.710968"><name>Gauw, De Eker</name><type>Halte</type></wpt>
+  <wpt lat="53.059678" lon="5.714434"><name>Gauw, Christelijke Basisschool</name><type>Halte</type></wpt>
+  <wpt lat="53.065278" lon="5.717147"><name>Sibrandabuorren, Aesgewei</name><type>Halte</type></wpt>
+  <wpt lat="53.068768" lon="5.722350"><name>Sibrandabuorren, Dr. W. Beekhuisstrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.074093" lon="5.732970"><name>Tersoal, Westerein</name><type>Halte</type></wpt>
+  <wpt lat="53.075203" lon="5.737664"><name>Tersoal, Nij Wigara</name><type>Halte</type></wpt>
+  <wpt lat="53.084655" lon="5.746994"><name>Poppenwier, Poppenwier</name><type>Halte</type></wpt>
+  <wpt lat="53.097524" lon="5.758611"><name>Raerd, Sélânswei</name><type>Halte</type></wpt>
+  <wpt lat="53.102043" lon="5.755917"><name>Raerd, Raerder Hoek</name><type>Halte</type></wpt>
+  <wpt lat="53.109776" lon="5.733885"><name>Easterwierrum, Easterwierrum</name><type>Halte</type></wpt>
+  <wpt lat="53.117397" lon="5.735855"><name>Easterwierrum, Tsjerkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.126680" lon="5.729625"><name>Mantgum, Mantgum Hoek</name><type>Halte</type></wpt>
+  <wpt lat="53.128844" lon="5.720649"><name>Mantgum, Mantgum Café</name><type>Halte</type></wpt>
+  <wpt lat="53.129593" lon="5.712781"><name>Mantgum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.136349" lon="5.703313"><name>Jorwert, Lucht en veld</name><type>Halte</type></wpt>
+  <wpt lat="53.143490" lon="5.714455"><name>Jorwert, Hoek Jorwert</name><type>Halte</type></wpt>
+  <wpt lat="53.134115" lon="5.731148"><name>Jorwert, Dykshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.144045" lon="5.743512"><name>Weidum, Skildyk</name><type>Halte</type></wpt>
+  <wpt lat="53.148226" lon="5.745776"><name>Weidum, Sânpaed</name><type>Halte</type></wpt>
+  <wpt lat="53.153969" lon="5.745328"><name>Weidum, Wielsterdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.159129" lon="5.744354"><name>Bears, School</name><type>Halte</type></wpt>
+  <wpt lat="53.162104" lon="5.744079"><name>Jellum, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.169270" lon="5.739682"><name>Jellum, Camstra Zathe</name><type>Halte</type></wpt>
+  <wpt lat="53.179948" lon="5.732604"><name>Boksum, Boksum</name><type>Halte</type></wpt>
+  <wpt lat="53.192368" lon="5.753052"><name>Leeuwarden, Newtonlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193588" lon="5.768624"><name>Leeuwarden, Zwettestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.194362" lon="5.774604"><name>Leeuwarden, Ampèrestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.197070" lon="5.783407"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 93 - Leeuwarden, Busstation - Sneek, Busstation Uitstaphalte (heen en terug)</name><trkseg>
     <trkpt lat="53.1963284" lon="5.7902982"/>
     <trkpt lat="53.1963194" lon="5.7903131"/>

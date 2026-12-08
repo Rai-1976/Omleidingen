@@ -1,6 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 19 - Groningen, Maartenshof - Groningen, Winkelc P'poel (heen en terug)</name></metadata>
+  <wpt lat="53.191856" lon="6.559207"><name>Groningen, Maartenshof</name><type>Halte</type></wpt>
+  <wpt lat="53.188683" lon="6.556005"><name>Groningen, Eisenhowerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.187537" lon="6.554729"><name>Groningen, Palmelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.188386" lon="6.551019"><name>Groningen, C.G. Wichmannstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.191418" lon="6.548332"><name>Groningen, Martini Ziekenhuis Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.192595" lon="6.552227"><name>Groningen, MartiniZKH Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.194498" lon="6.555644"><name>Groningen, Corpus den Hoorn Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.196968" lon="6.557206"><name>Groningen, Hippocrateslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.198733" lon="6.558627"><name>Groningen, Overwinningsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.201571" lon="6.559798"><name>Groningen, Laan v/d Vrede</name><type>Halte</type></wpt>
+  <wpt lat="53.204424" lon="6.558444"><name>Groningen, L. Springerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.207002" lon="6.559713"><name>Groningen, Kamerlingh Onnesstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.214640" lon="6.566635"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213086" lon="6.562214"><name>Groningen, Emmaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.216216" lon="6.557354"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.218759" lon="6.556144"><name>Groningen, Verl. Visserstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.219776" lon="6.553054"><name>Groningen, Oranjesingel</name><type>Halte</type></wpt>
+  <wpt lat="53.219856" lon="6.548297"><name>Groningen, Regentessestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.221459" lon="6.547675"><name>Groningen, Nassauplein</name><type>Halte</type></wpt>
+  <wpt lat="53.223317" lon="6.548048"><name>Groningen, Stadhouderslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.226990" lon="6.544581"><name>Groningen, Grote Beerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.228701" lon="6.542192"><name>Groningen, Winkelc P'poel</name><type>Halte</type></wpt>
+  <wpt lat="53.228334" lon="6.543109"><name>Groningen, Winkelc P'poel</name><type>Halte</type></wpt>
+  <wpt lat="53.226319" lon="6.544888"><name>Groningen, Grote Beerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223165" lon="6.547650"><name>Groningen, Stadhouderslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.221277" lon="6.547399"><name>Groningen, Nassauplein</name><type>Halte</type></wpt>
+  <wpt lat="53.219678" lon="6.548118"><name>Groningen, Regentessestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.219758" lon="6.552027"><name>Groningen, Oranjesingel</name><type>Halte</type></wpt>
+  <wpt lat="53.217971" lon="6.556401"><name>Groningen, Verl. Visserstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.216163" lon="6.556866"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.213341" lon="6.562465"><name>Groningen, Emmaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.214722" lon="6.567621"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209639" lon="6.562116"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.207348" lon="6.560658"><name>Groningen, Kamerlingh Onnesstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.206172" lon="6.557984"><name>Groningen, Concourslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.203561" lon="6.558472"><name>Groningen, L. Springerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.201460" lon="6.559600"><name>Groningen, Laan v/d Vrede</name><type>Halte</type></wpt>
+  <wpt lat="53.198071" lon="6.557737"><name>Groningen, Overwinningsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.196313" lon="6.556462"><name>Groningen, Hippocrateslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193521" lon="6.554781"><name>Groningen, Corpus den Hoorn Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.192767" lon="6.551729"><name>Groningen, MartiniZKH Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.190629" lon="6.548805"><name>Groningen, Martini Ziekenhuis Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.187975" lon="6.551554"><name>Groningen, C.G. Wichmannstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.187334" lon="6.555073"><name>Groningen, Palmelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.189142" lon="6.556384"><name>Groningen, Eisenhowerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.191962" lon="6.559586"><name>Groningen, Maartenshof</name><type>Halte</type></wpt>
   <trk><name>Lijn 19 - Groningen, Maartenshof - Groningen, Winkelc P'poel (heen en terug)</name><trkseg>
     <trkpt lat="53.1918274" lon="6.5592317"/>
     <trkpt lat="53.1918100" lon="6.5591713"/>

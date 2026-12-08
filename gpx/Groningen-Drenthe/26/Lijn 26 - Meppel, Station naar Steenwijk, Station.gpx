@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 26 - Meppel, Station naar Steenwijk, Station</name></metadata>
+  <wpt lat="52.691537" lon="6.197243"><name>Meppel, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.687668" lon="6.195706"><name>Meppel, Leonard Springerlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.685487" lon="6.193287"><name>Meppel, Reestplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="52.685080" lon="6.190403"><name>Meppel, Randweg</name><type>Halte</type></wpt>
+  <wpt lat="52.689062" lon="6.187025"><name>Meppel, Zuiderlaan Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="52.691272" lon="6.184521"><name>Meppel, J. Tooroplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.692500" lon="6.184537"><name>Meppel, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.692723" lon="6.178786"><name>Meppel, Badweg</name><type>Halte</type></wpt>
+  <wpt lat="52.710518" lon="6.175618"><name>Meppel, Weideblick</name><type>Halte</type></wpt>
+  <wpt lat="52.729558" lon="6.164621"><name>Nijeveen, De Schalle</name><type>Halte</type></wpt>
+  <wpt lat="52.732333" lon="6.165387"><name>Nijeveen, Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.733641" lon="6.170438"><name>Nijeveen, Raadhuislaan</name><type>Halte</type></wpt>
+  <wpt lat="52.735594" lon="6.177281"><name>Nijeveen, Kerkweg</name><type>Halte</type></wpt>
+  <wpt lat="52.737856" lon="6.182987"><name>Nijeveen, Zonneberg</name><type>Halte</type></wpt>
+  <wpt lat="52.740427" lon="6.193138"><name>Veendijk, Veendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.752440" lon="6.186522"><name>Veendijk, Bovenboer</name><type>Halte</type></wpt>
+  <wpt lat="52.772938" lon="6.173728"><name>Havelterberg, Havelterberg</name><type>Halte</type></wpt>
+  <wpt lat="52.774801" lon="6.167795"><name>Havelterberg, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.776223" lon="6.161985"><name>Steenwijk, Onnaseveld</name><type>Halte</type></wpt>
+  <wpt lat="52.779682" lon="6.149519"><name>Steenwijk, Bedelaarspad</name><type>Halte</type></wpt>
+  <wpt lat="52.785404" lon="6.132102"><name>Steenwijk, Kallenkoterallee</name><type>Halte</type></wpt>
+  <wpt lat="52.787795" lon="6.132915"><name>Steenwijk, Gagelsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.790828" lon="6.136329"><name>Steenwijk, Oostercluft</name><type>Halte</type></wpt>
+  <wpt lat="52.793770" lon="6.130226"><name>Steenwijk, 't Schar</name><type>Halte</type></wpt>
+  <wpt lat="52.794222" lon="6.125275"><name>Steenwijk, Westercluft</name><type>Halte</type></wpt>
+  <wpt lat="52.790599" lon="6.118026"><name>Steenwijk, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 26 - Meppel, Station naar Steenwijk, Station</name><trkseg>
     <trkpt lat="52.6915372" lon="6.1972021"/>
     <trkpt lat="52.6916179" lon="6.1972331"/>

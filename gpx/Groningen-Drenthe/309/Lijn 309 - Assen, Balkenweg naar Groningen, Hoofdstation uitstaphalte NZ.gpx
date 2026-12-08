@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 309 - Assen, Balkenweg naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
+  <wpt lat="52.994828" lon="6.531385"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.001979" lon="6.539456"><name>Assen, Maria in Campislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.008483" lon="6.549279"><name>Assen, Maasstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.011874" lon="6.555485"><name>Assen, Ter Aardseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.012283" lon="6.569685"><name>Assen, Noorderstaete</name><type>Halte</type></wpt>
+  <wpt lat="53.017704" lon="6.572445"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.026239" lon="6.571832"><name>Assen, Peelerpark</name><type>Halte</type></wpt>
+  <wpt lat="53.193297" lon="6.564516"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 309 - Assen, Balkenweg naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
     <trkpt lat="52.9948215" lon="6.5312670"/>
     <trkpt lat="52.9950374" lon="6.5312429"/>

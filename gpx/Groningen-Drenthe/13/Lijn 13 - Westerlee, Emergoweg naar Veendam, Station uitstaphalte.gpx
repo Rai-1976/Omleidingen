@@ -1,6 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 13 - Westerlee, Emergoweg naar Veendam, Station uitstaphalte</name></metadata>
+  <wpt lat="53.139934" lon="6.967765"><name>Westerlee, Emergoweg</name><type>Halte</type></wpt>
+  <wpt lat="53.138157" lon="6.958972"><name>Westerlee, Hoofdweg 11</name><type>Halte</type></wpt>
+  <wpt lat="53.136798" lon="6.955345"><name>Westerlee, Tonkensoordlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.137145" lon="6.944772"><name>Meeden, Weth. L. Veemanweg</name><type>Halte</type></wpt>
+  <wpt lat="53.137726" lon="6.938202"><name>Meeden, Hereweg 328</name><type>Halte</type></wpt>
+  <wpt lat="53.138439" lon="6.930510"><name>Meeden, Hereweg 274</name><type>Halte</type></wpt>
+  <wpt lat="53.138893" lon="6.926654"><name>Meeden, Vijverlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.139523" lon="6.921568"><name>Meeden, Hereweg 180</name><type>Halte</type></wpt>
+  <wpt lat="53.139658" lon="6.916570"><name>Meeden, Hereweg 132</name><type>Halte</type></wpt>
+  <wpt lat="53.138485" lon="6.910480"><name>Meeden, Hereweg 84</name><type>Halte</type></wpt>
+  <wpt lat="53.136616" lon="6.903884"><name>Meeden, Hereweg 12</name><type>Halte</type></wpt>
+  <wpt lat="53.132913" lon="6.890822"><name>Muntendam, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.133256" lon="6.879142"><name>Muntendam, Oude verlaat</name><type>Halte</type></wpt>
+  <wpt lat="53.132160" lon="6.877028"><name>Muntendam, Biefkestreek</name><type>Halte</type></wpt>
+  <wpt lat="53.130080" lon="6.875058"><name>Muntendam, Singelweg</name><type>Halte</type></wpt>
+  <wpt lat="53.128218" lon="6.874685"><name>Muntendam, De Wijde Blik</name><type>Halte</type></wpt>
+  <wpt lat="53.126178" lon="6.874367"><name>Veendam, Weth. Venemasingel</name><type>Halte</type></wpt>
+  <wpt lat="53.121557" lon="6.874279"><name>Veendam, Sinnigeslaantje</name><type>Halte</type></wpt>
+  <wpt lat="53.117189" lon="6.874955"><name>Veendam, Scholthuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.112608" lon="6.876262"><name>Veendam, Vredenrustlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.110712" lon="6.878222"><name>Veendam, Ubbo Wilkensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.107820" lon="6.876538"><name>Veendam, Hertenkampstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.107164" lon="6.871258"><name>Veendam, Buitenwoellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.105489" lon="6.866706"><name>Veendam, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.102754" lon="6.870879"><name>Veendam, Boven Westerdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.101194" lon="6.878541"><name>Veendam, van Stolbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102599" lon="6.884091"><name>Veendam, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 13 - Westerlee, Emergoweg naar Veendam, Station uitstaphalte</name><trkseg>
     <trkpt lat="53.1398840" lon="6.9677784"/>
     <trkpt lat="53.1398257" lon="6.9674325"/>

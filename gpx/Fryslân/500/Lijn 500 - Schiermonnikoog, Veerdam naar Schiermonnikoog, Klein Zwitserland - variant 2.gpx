@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 500 - Schiermonnikoog, Veerdam naar Schiermonnikoog, Klein Zwitserland - variant 2</name></metadata>
+  <wpt lat="53.468710" lon="6.201453"><name>Schiermonnikoog, Veerdam</name><type>Halte</type></wpt>
+  <wpt lat="53.481130" lon="6.171534"><name>Schiermonnikoog, Reddingsweg/Aisterbûn</name><type>Halte</type></wpt>
+  <wpt lat="53.479585" lon="6.172085"><name>Schiermonnikoog, De Monnik West</name><type>Halte</type></wpt>
+  <wpt lat="53.478802" lon="6.175053"><name>Schiermonnikoog, De Monnik Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.479112" lon="6.177122"><name>Schiermonnikoog, De Monnik Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.479790" lon="6.175131"><name>Schiermonnikoog, De Monnik Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.481796" lon="6.156809"><name>Schiermonnikoog, Karrepad/Torenvlakte</name><type>Halte</type></wpt>
+  <wpt lat="53.480601" lon="6.154238"><name>Schiermonnikoog, Colijnholte</name><type>Halte</type></wpt>
+  <wpt lat="53.480426" lon="6.151755"><name>Schiermonnikoog, Zwarteduinenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.478997" lon="6.150100"><name>Schiermonnikoog, Klein Zwitserland</name><type>Halte</type></wpt>
   <trk><name>Lijn 500 - Schiermonnikoog, Veerdam naar Schiermonnikoog, Klein Zwitserland - variant 2</name><trkseg>
     <trkpt lat="53.4687602" lon="6.2015368"/>
     <trkpt lat="53.4686692" lon="6.2017007"/>

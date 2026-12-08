@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 190 - Bolsward, Busstation naar Sneek, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="53.063134" lon="5.509504"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.066789" lon="5.516890"><name>Bolsward, Gysbert Japicxlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.072836" lon="5.527415"><name>Bolsward, Koopman Heeresweg</name><type>Halte</type></wpt>
+  <wpt lat="53.071080" lon="5.533244"><name>Bolsward, Ugolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.059015" lon="5.537738"><name>Bolsward, Kloosterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.046112" lon="5.575136"><name>Nijland, Nijland Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.040935" lon="5.609478"><name>Folsgare, Folsgare Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.035676" lon="5.644515"><name>Sneek, Antonius Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.034871" lon="5.655005"><name>Sneek, Bolswarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.031807" lon="5.651639"><name>Sneek, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 190 - Bolsward, Busstation naar Sneek, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="53.0631182" lon="5.5093802"/>
     <trkpt lat="53.0631272" lon="5.5093802"/>

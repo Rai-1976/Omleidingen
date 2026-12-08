@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 23 - Drachten, Transferium Oost naar Heerenveen, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="53.105804" lon="6.125492"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103211" lon="6.099830"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.103141" lon="6.091758"><name>Drachten, Gauke Boelensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.103084" lon="6.084105"><name>Drachten, Zuiderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102945" lon="6.077084"><name>Drachten, Lauwers</name><type>Halte</type></wpt>
+  <wpt lat="53.102919" lon="6.070917"><name>Drachten, Flevo</name><type>Halte</type></wpt>
+  <wpt lat="53.100708" lon="6.065717"><name>Drachten, De Fluessen</name><type>Halte</type></wpt>
+  <wpt lat="53.098382" lon="6.063001"><name>Drachten, De Slinge</name><type>Halte</type></wpt>
+  <wpt lat="53.099884" lon="6.057730"><name>Drachten, Voormalige Manege</name><type>Halte</type></wpt>
+  <wpt lat="53.099807" lon="6.046479"><name>De Wilgen, Jachthaven</name><type>Halte</type></wpt>
+  <wpt lat="53.097317" lon="6.038075"><name>De Wilgen, De Wilgen</name><type>Halte</type></wpt>
+  <wpt lat="53.087879" lon="6.043016"><name>Boornbergum, Middelgaest</name><type>Halte</type></wpt>
+  <wpt lat="53.085230" lon="6.044461"><name>Boornbergum, Nijewei</name><type>Halte</type></wpt>
+  <wpt lat="53.082818" lon="6.045330"><name>Boornbergum, Easterbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.081664" lon="6.039003"><name>Boornbergum, Westerbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.070177" lon="6.032960"><name>Nij Beets, Tolhekbuurt</name><type>Halte</type></wpt>
+  <wpt lat="53.066023" lon="6.017250"><name>Nij Beets, Domela Nieuwenhuisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.060723" lon="6.008211"><name>Nij Beets, Swynswei</name><type>Halte</type></wpt>
+  <wpt lat="53.047477" lon="5.998165"><name>Tijnje, Hanebuert</name><type>Halte</type></wpt>
+  <wpt lat="53.031612" lon="5.993810"><name>Tijnje, Rolbrêgedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.028739" lon="5.993001"><name>Tijnje, Postkantoor</name><type>Halte</type></wpt>
+  <wpt lat="53.025412" lon="5.991966"><name>Tijnje, Breewei</name><type>Halte</type></wpt>
+  <wpt lat="53.011109" lon="5.985480"><name>Luxwoude, Hoek</name><type>Halte</type></wpt>
+  <wpt lat="53.006317" lon="5.964154"><name>Gersloot, Gersloot</name><type>Halte</type></wpt>
+  <wpt lat="52.997664" lon="5.942618"><name>Tjalleberd, Tjalleberd</name><type>Halte</type></wpt>
+  <wpt lat="52.990595" lon="5.921352"><name>Luinjeberd, Luinjeberd</name><type>Halte</type></wpt>
+  <wpt lat="52.972320" lon="5.932699"><name>Heerenveen, Saturnus</name><type>Halte</type></wpt>
+  <wpt lat="52.967006" lon="5.933351"><name>Heerenveen, Mercurius</name><type>Halte</type></wpt>
+  <wpt lat="52.963998" lon="5.928442"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.962204" lon="5.921651"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 23 - Drachten, Transferium Oost naar Heerenveen, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="53.1058079" lon="6.1253978"/>
     <trkpt lat="53.1058257" lon="6.1254130"/>

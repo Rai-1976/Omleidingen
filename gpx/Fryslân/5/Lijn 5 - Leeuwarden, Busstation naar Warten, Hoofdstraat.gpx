@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 5 - Leeuwarden, Busstation naar Warten, Hoofdstraat</name></metadata>
+  <wpt lat="53.196409" lon="5.791025"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.190497" lon="5.799826"><name>Leeuwarden, Borniastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.185856" lon="5.796723"><name>Leeuwarden, Oostergoplein</name><type>Halte</type></wpt>
+  <wpt lat="53.181934" lon="5.796494"><name>Goutum, Goutum</name><type>Halte</type></wpt>
+  <wpt lat="53.181709" lon="5.787432"><name>Leeuwarden, Havenstêd</name><type>Halte</type></wpt>
+  <wpt lat="53.171415" lon="5.797050"><name>Leeuwarden, Techumerdyk/Crematorium</name><type>Halte</type></wpt>
+  <wpt lat="53.169102" lon="5.805940"><name>Leeuwarden, De Klamp</name><type>Halte</type></wpt>
+  <wpt lat="53.161786" lon="5.821553"><name>Goutum, Manege</name><type>Halte</type></wpt>
+  <wpt lat="53.151652" lon="5.842827"><name>Wergea, Leeuwarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.152110" lon="5.847466"><name>Wergea, Kerkbuurt</name><type>Halte</type></wpt>
+  <wpt lat="53.149330" lon="5.888630"><name>Warten, Scheepswerf Bijlsma</name><type>Halte</type></wpt>
+  <wpt lat="53.149572" lon="5.895269"><name>Warten, Hoofdstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 5 - Leeuwarden, Busstation naar Warten, Hoofdstraat</name><trkseg>
     <trkpt lat="53.1964157" lon="5.7910472"/>
     <trkpt lat="53.1963977" lon="5.7910620"/>

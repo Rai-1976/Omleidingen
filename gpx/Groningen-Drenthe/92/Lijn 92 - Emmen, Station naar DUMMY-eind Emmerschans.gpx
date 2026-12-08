@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 92 - Emmen, Station naar DUMMY-eind Emmerschans</name></metadata>
+  <wpt lat="52.790265" lon="6.898827"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.789047" lon="6.926223"><name>Emmen, Laan v.d. Eekharst</name><type>Halte</type></wpt>
+  <wpt lat="52.791357" lon="6.933421"><name>Emmen, Laan v.d. Marel</name><type>Halte</type></wpt>
+  <wpt lat="52.792030" lon="6.937487"><name>Emmen, Winkelcentrum Emmerhout</name><type>Halte</type></wpt>
+  <wpt lat="52.793255" lon="6.943691"><name>Emmen, De Schans</name><type>Halte</type></wpt>
+  <wpt lat="52.794524" lon="6.946000"><name>Emmen, Ln v.h. Kwekebos 1</name><type>Halte</type></wpt>
+  <wpt lat="52.796240" lon="6.944249"><name>Emmen, Ln v.h. Kwekebos 2</name><type>Halte</type></wpt>
+  <wpt lat="52.797770" lon="6.939962"><name>Emmen, Ln v.h. Kwekebos 3</name><type>Halte</type></wpt>
+  <wpt lat="52.800440" lon="6.939684"><name>Emmerschans, Emmerhoutstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.800887" lon="6.940795"><name>DUMMY-eind Emmerschans</name><type>Halte</type></wpt>
   <trk><name>Lijn 92 - Emmen, Station naar DUMMY-eind Emmerschans</name><trkseg>
     <trkpt lat="52.7902740" lon="6.8988315"/>
     <trkpt lat="52.7902553" lon="6.8988902"/>

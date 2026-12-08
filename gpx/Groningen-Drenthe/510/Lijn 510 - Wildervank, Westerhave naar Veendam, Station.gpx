@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 510 - Wildervank, Westerhave naar Veendam, Station</name></metadata>
+  <wpt lat="53.082164" lon="6.859148"><name>Wildervank, Westerhave</name><type>Halte</type></wpt>
+  <wpt lat="53.081859" lon="6.862963"><name>Wildervank, Bijleveldcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.083901" lon="6.864195"><name>Wildervank, Zuideinde</name><type>Halte</type></wpt>
+  <wpt lat="53.085259" lon="6.865795"><name>Veendam, Apollolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.090060" lon="6.869581"><name>Veendam, 5e Laan</name><type>Halte</type></wpt>
+  <wpt lat="53.094153" lon="6.872139"><name>Veendam, Nijverheidsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.097842" lon="6.872431"><name>Veendam, Sint Franciscus</name><type>Halte</type></wpt>
+  <wpt lat="53.099091" lon="6.870266"><name>Veendam, De  Breehorn Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.098323" lon="6.868682"><name>Veendam, De Breehorn</name><type>Halte</type></wpt>
+  <wpt lat="53.096647" lon="6.866861"><name>Veendam, Lubecker Bocht</name><type>Halte</type></wpt>
+  <wpt lat="53.096335" lon="6.860459"><name>Veendam, WCT Skager Rak</name><type>Halte</type></wpt>
+  <wpt lat="53.096980" lon="6.859319"><name>Veendam, Skagerrak</name><type>Halte</type></wpt>
+  <wpt lat="53.099259" lon="6.859686"><name>Veendam, Finse Golf</name><type>Halte</type></wpt>
+  <wpt lat="53.103335" lon="6.859254"><name>Veendam, Oostlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.103803" lon="6.862366"><name>Veendam, Zeilstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.105396" lon="6.867366"><name>Veendam, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.105208" lon="6.871540"><name>Veendam, J Kazemierstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.105297" lon="6.874226"><name>Veendam, JG Pinksterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.105914" lon="6.875573"><name>Veendam, Kerkplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104218" lon="6.877561"><name>Veendam, Raadhuisplein 5</name><type>Halte</type></wpt>
+  <wpt lat="53.104428" lon="6.880135"><name>Veendam, Bocht Oosterdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.103753" lon="6.885391"><name>Veendam, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 510 - Wildervank, Westerhave naar Veendam, Station</name><trkseg>
     <trkpt lat="53.0821491" lon="6.8592237"/>
     <trkpt lat="53.0820954" lon="6.8592069"/>

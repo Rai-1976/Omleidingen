@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 19 - Groningen, MartiniZKH Hoofdingang naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
+  <wpt lat="53.192595" lon="6.552227"><name>Groningen, MartiniZKH Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.194498" lon="6.555644"><name>Groningen, Corpus den Hoorn Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.196968" lon="6.557206"><name>Groningen, Hippocrateslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.198733" lon="6.558627"><name>Groningen, Overwinningsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.201571" lon="6.559798"><name>Groningen, Laan v/d Vrede</name><type>Halte</type></wpt>
+  <wpt lat="53.204424" lon="6.558444"><name>Groningen, L. Springerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.207002" lon="6.559713"><name>Groningen, Kamerlingh Onnesstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 19 - Groningen, MartiniZKH Hoofdingang naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
     <trkpt lat="53.1926235" lon="6.5522356"/>
     <trkpt lat="53.1926140" lon="6.5522802"/>

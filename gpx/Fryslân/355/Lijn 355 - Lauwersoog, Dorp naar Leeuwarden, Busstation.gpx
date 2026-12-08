@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 355 - Lauwersoog, Dorp naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.405899" lon="6.211955"><name>Lauwersoog, Dorp</name><type>Halte</type></wpt>
+  <wpt lat="53.407142" lon="6.200468"><name>Lauwersoog, Visafslag</name><type>Halte</type></wpt>
+  <wpt lat="53.410513" lon="6.196203"><name>Lauwersoog, Veerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.377042" lon="6.124263"><name>Eanjum, Nieuweweg</name><type>Halte</type></wpt>
+  <wpt lat="53.370361" lon="6.092679"><name>Moarre, Keechsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.357642" lon="6.074621"><name>Mitselwier, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.329652" lon="6.001656"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.328488" lon="5.993466"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.320444" lon="5.988418"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.317290" lon="5.990278"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.311335" lon="5.993390"><name>Dokkum, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.209612" lon="5.807949"><name>Leeuwarden, Anemoonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.199586" lon="5.799517"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.198781" lon="5.796985"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 355 - Lauwersoog, Dorp naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.4058917" lon="6.2118934"/>
     <trkpt lat="53.4059097" lon="6.2118787"/>

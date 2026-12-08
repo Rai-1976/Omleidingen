@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 3 (Lewenborg - Leek) - Groningen, Ruischerbrug naar Leek, Oostindie</name></metadata>
+  <wpt lat="53.234108" lon="6.632944"><name>Groningen, Ruischerbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.235515" lon="6.626995"><name>Groningen, Meerpaal</name><type>Halte</type></wpt>
+  <wpt lat="53.235417" lon="6.624768"><name>Groningen, Lijzijde</name><type>Halte</type></wpt>
+  <wpt lat="53.238226" lon="6.625346"><name>Groningen, Winkelc Lewenborg</name><type>Halte</type></wpt>
+  <wpt lat="53.240665" lon="6.624521"><name>Groningen, Wimpel</name><type>Halte</type></wpt>
+  <wpt lat="53.241770" lon="6.621307"><name>Groningen, Mooiland</name><type>Halte</type></wpt>
+  <wpt lat="53.240603" lon="6.616793"><name>Groningen, Waterland</name><type>Halte</type></wpt>
+  <wpt lat="53.237909" lon="6.616317"><name>Groningen, De Boeg</name><type>Halte</type></wpt>
+  <wpt lat="53.235264" lon="6.613950"><name>Groningen, Loefzijde</name><type>Halte</type></wpt>
+  <wpt lat="53.236305" lon="6.606547"><name>Groningen, Langszij</name><type>Halte</type></wpt>
+  <wpt lat="53.236607" lon="6.603338"><name>Groningen, Eenrumermaar</name><type>Halte</type></wpt>
+  <wpt lat="53.238726" lon="6.598572"><name>Groningen, Parkallee</name><type>Halte</type></wpt>
+  <wpt lat="53.238014" lon="6.594341"><name>Groningen, P+R Kardinge</name><type>Halte</type></wpt>
+  <wpt lat="53.235849" lon="6.593111"><name>Groningen, Beneluxweg</name><type>Halte</type></wpt>
+  <wpt lat="53.234925" lon="6.589218"><name>Groningen, Pop Dijkemaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.231545" lon="6.579889"><name>Groningen, Oliemuldersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.229084" lon="6.574521"><name>Groningen, Zaagmuldersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.226667" lon="6.571356"><name>Groningen, W. van Doeverenplein</name><type>Halte</type></wpt>
+  <wpt lat="53.223805" lon="6.569317"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.220470" lon="6.570991"><name>Groningen, St. Jansbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209679" lon="6.563476"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.210270" lon="6.556982"><name>Groningen, Paterswoldseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209434" lon="6.549707"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.207692" lon="6.543714"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.204019" lon="6.528540"><name>Groningen, Kranenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.200212" lon="6.517165"><name>Groningen, Eemsgolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197396" lon="6.513404"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.183611" lon="6.379566"><name>Leek, P+R Leek</name><type>Halte</type></wpt>
+  <wpt lat="53.177624" lon="6.380595"><name>Midwolde, Nienoordsrand</name><type>Halte</type></wpt>
+  <wpt lat="53.167532" lon="6.381042"><name>Leek, Tolberterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164120" lon="6.389215"><name>Leek, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.163696" lon="6.380298"><name>Leek, Euroweg</name><type>Halte</type></wpt>
+  <wpt lat="53.163327" lon="6.375295"><name>Leek, Nijenoertweg</name><type>Halte</type></wpt>
+  <wpt lat="53.162342" lon="6.368435"><name>Leek, Weth. I. Hutstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.157216" lon="6.369002"><name>Leek, B. v Rasquertstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.154468" lon="6.370021"><name>Leek, Kalkoven</name><type>Halte</type></wpt>
+  <wpt lat="53.147356" lon="6.373266"><name>Leek, Oostindie</name><type>Halte</type></wpt>
   <trk><name>Lijn 3 (Lewenborg - Leek) - Groningen, Ruischerbrug naar Leek, Oostindie</name><trkseg>
     <trkpt lat="53.2341115" lon="6.6329745"/>
     <trkpt lat="53.2340664" lon="6.6329882"/>

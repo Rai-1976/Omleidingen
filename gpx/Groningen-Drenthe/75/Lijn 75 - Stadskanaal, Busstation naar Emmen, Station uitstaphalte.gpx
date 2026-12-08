@@ -1,6 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 75 - Stadskanaal, Busstation naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.986748" lon="6.956764"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.983979" lon="6.961234"><name>Stadskanaal, Olmenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.981801" lon="6.964639"><name>Stadskanaal, Cypressenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.979243" lon="6.964807"><name>Stadskanaal, Buinerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.976467" lon="6.969154"><name>Stadskanaal, Oosterstraat 38</name><type>Halte</type></wpt>
+  <wpt lat="52.973790" lon="6.973327"><name>Stadskanaal, 1e Afdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.967798" lon="6.971557"><name>Stadskanaal, 2e Afdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.963598" lon="6.974623"><name>Stadskanaal, Eikenbos</name><type>Halte</type></wpt>
+  <wpt lat="52.959834" lon="6.978970"><name>Musselkanaal, 4e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="52.957048" lon="6.982254"><name>Musselkanaal, Schoolstraat 119</name><type>Halte</type></wpt>
+  <wpt lat="52.954341" lon="6.985423"><name>Musselkanaal, Schoolstraat 122</name><type>Halte</type></wpt>
+  <wpt lat="52.951076" lon="6.989207"><name>Musselkanaal, Brug 1e Exloërmond</name><type>Halte</type></wpt>
+  <wpt lat="52.947925" lon="6.992845"><name>Musselkanaal, Sluisstraat 28</name><type>Halte</type></wpt>
+  <wpt lat="52.944859" lon="6.996428"><name>Musselkanaal, Klein brugje</name><type>Halte</type></wpt>
+  <wpt lat="52.940866" lon="7.001067"><name>Musselkanaal, Sluisstraat 101</name><type>Halte</type></wpt>
+  <wpt lat="52.937540" lon="7.004982"><name>Musselkanaal, Brug 2e Exloërmond</name><type>Halte</type></wpt>
+  <wpt lat="52.936220" lon="7.003895"><name>Musselkanaal, Stadswijk</name><type>Halte</type></wpt>
+  <wpt lat="52.933434" lon="6.996991"><name>2e Exloërmond, Perceel 408</name><type>Halte</type></wpt>
+  <wpt lat="52.929355" lon="6.986774"><name>2e Exloërmond, Zuiderdiep 385</name><type>Halte</type></wpt>
+  <wpt lat="52.926063" lon="6.978555"><name>2e Exloërmond, Zuiderdiep 362</name><type>Halte</type></wpt>
+  <wpt lat="52.924808" lon="6.975359"><name>2e Exloërmond, Zuiderdiep 343</name><type>Halte</type></wpt>
+  <wpt lat="52.921235" lon="6.966448"><name>2e Exloërmond, Zuiderdiep 288</name><type>Halte</type></wpt>
+  <wpt lat="52.918785" lon="6.960376"><name>2e Exloërmond, Zuiderdiep 263</name><type>Halte</type></wpt>
+  <wpt lat="52.916629" lon="6.954964"><name>2e Exloërmond, Zuiderdiep 234</name><type>Halte</type></wpt>
+  <wpt lat="52.914444" lon="6.949518"><name>2e Exloërmond, Drentse Mondenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.912694" lon="6.945134"><name>2e Exloërmond, Zuiderdiep 192</name><type>Halte</type></wpt>
+  <wpt lat="52.910284" lon="6.939134"><name>2e Exloërmond, Zuiderdiep 143</name><type>Halte</type></wpt>
+  <wpt lat="52.907700" lon="6.932677"><name>2e Exloërmond, Poststraat</name><type>Halte</type></wpt>
+  <wpt lat="52.906291" lon="6.929121"><name>2e Exloërmond, W.J.Knotlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.903509" lon="6.922217"><name>Tweede Exloërmond, Nijverheidsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.902509" lon="6.919712"><name>2e Exloërmond, A. de Vriesstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.883407" lon="6.871503"><name>Exloo, De Gloep</name><type>Halte</type></wpt>
+  <wpt lat="52.881765" lon="6.864464"><name>Exloo, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.878914" lon="6.866333"><name>Exloo, Zuiderhoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.873665" lon="6.863991"><name>Exloo, Zuideinde 20</name><type>Halte</type></wpt>
+  <wpt lat="52.870422" lon="6.861508"><name>Exloo, Zuideinde 36</name><type>Halte</type></wpt>
+  <wpt lat="52.861776" lon="6.854460"><name>Odoorn, Odoornerzand</name><type>Halte</type></wpt>
+  <wpt lat="52.854126" lon="6.848739"><name>Odoorn, De Goorns</name><type>Halte</type></wpt>
+  <wpt lat="52.851323" lon="6.846266"><name>Odoorn, Hoofdstraat 14</name><type>Halte</type></wpt>
+  <wpt lat="52.846336" lon="6.849011"><name>Odoorn, Paasbergen</name><type>Halte</type></wpt>
+  <wpt lat="52.839763" lon="6.851820"><name>Klijndijk, Hoofdweg 66</name><type>Halte</type></wpt>
+  <wpt lat="52.830377" lon="6.855084"><name>Klijndijk, Melkweg</name><type>Halte</type></wpt>
+  <wpt lat="52.810194" lon="6.872880"><name>Emmen, Valterbospad</name><type>Halte</type></wpt>
+  <wpt lat="52.804457" lon="6.881248"><name>Emmen, Odoornerweg 81</name><type>Halte</type></wpt>
+  <wpt lat="52.801591" lon="6.886178"><name>Emmen, W.B. Schragestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.801151" lon="6.892089"><name>Emmen, Nijkampenweg 220</name><type>Halte</type></wpt>
+  <wpt lat="52.798297" lon="6.893939"><name>Emmen, Winkelcentrum Emmermeer</name><type>Halte</type></wpt>
+  <wpt lat="52.796508" lon="6.895429"><name>Emmen, Nijkampenweg 67</name><type>Halte</type></wpt>
+  <wpt lat="52.793049" lon="6.897882"><name>Emmen, Nijkampenweg 2</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 75 - Stadskanaal, Busstation naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.9867736" lon="6.9568093"/>
     <trkpt lat="52.9867644" lon="6.9568239"/>

@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 34 - Zuidwolde, Busstation naar Hoogeveen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.677072" lon="6.428685"><name>Zuidwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.681861" lon="6.430190"><name>Zuidwolde, Hoofdstraat 2</name><type>Halte</type></wpt>
+  <wpt lat="52.687382" lon="6.429274"><name>Zuidwolde, Stuw</name><type>Halte</type></wpt>
+  <wpt lat="52.690461" lon="6.429963"><name>Zuidwolde, Hoogeveenseweg 9</name><type>Halte</type></wpt>
+  <wpt lat="52.696683" lon="6.433976"><name>Ten Arlo, Spiekampenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.704631" lon="6.435870"><name>Ten Arlo, Hoogeveenseweg 6</name><type>Halte</type></wpt>
+  <wpt lat="52.711593" lon="6.436587"><name>Hoogeveen, Erflanden</name><type>Halte</type></wpt>
+  <wpt lat="52.715495" lon="6.441794"><name>Hoogeveen, Schuttevaer</name><type>Halte</type></wpt>
+  <wpt lat="52.717236" lon="6.449338"><name>Hoogeveen, De Helling</name><type>Halte</type></wpt>
+  <wpt lat="52.719689" lon="6.452960"><name>Hoogeveen, Winkelcentrum De Weide</name><type>Halte</type></wpt>
+  <wpt lat="52.722051" lon="6.452364"><name>Hoogeveen, v Leeuwenhoekstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.724219" lon="6.453686"><name>Hoogeveen, Grittenborgh</name><type>Halte</type></wpt>
+  <wpt lat="52.725519" lon="6.459306"><name>Hoogeveen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.725603" lon="6.469497"><name>Hoogeveen, Griendtsveenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.726433" lon="6.472026"><name>Hoogeveen, Jacob Marisstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.727962" lon="6.472026"><name>Hoogeveen, Kemperstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.729530" lon="6.477409"><name>Hoogeveen, Willemskade</name><type>Halte</type></wpt>
+  <wpt lat="52.731079" lon="6.477436"><name>Hoogeveen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.732739" lon="6.473937"><name>Hoogeveen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 34 - Zuidwolde, Busstation naar Hoogeveen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.6770732" lon="6.4285685"/>
     <trkpt lat="52.6771181" lon="6.4285696"/>

@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 197 - Leeuwarden, Busstation naar Harlingen, Station - variant 2</name></metadata>
+  <wpt lat="53.196333" lon="5.790370"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.198671" lon="5.785846"><name>Leeuwarden, Tesselschadestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.199358" lon="5.778924"><name>Leeuwarden, Roemer Visscherstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.201068" lon="5.775363"><name>Leeuwarden, WTC/Heliconweg</name><type>Halte</type></wpt>
+  <wpt lat="53.205806" lon="5.769030"><name>Leeuwarden, Westeinde</name><type>Halte</type></wpt>
+  <wpt lat="53.200039" lon="5.647485"><name>Dronryp, Hoek Dronryp</name><type>Halte</type></wpt>
+  <wpt lat="53.198694" lon="5.637629"><name>Dronryp, Rotonde Dronryp</name><type>Halte</type></wpt>
+  <wpt lat="53.197100" lon="5.626158"><name>Dronryp, Skingen</name><type>Halte</type></wpt>
+  <wpt lat="53.194018" lon="5.603398"><name>Zweins, Zweins</name><type>Halte</type></wpt>
+  <wpt lat="53.191479" lon="5.584340"><name>Zweins, Rustenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.188550" lon="5.554705"><name>Franeker, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.192909" lon="5.540867"><name>Franeker, Hertog van Saxenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.186514" lon="5.538706"><name>Franeker, Voorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.184729" lon="5.536022"><name>Franeker, Harlingerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.177250" lon="5.522103"><name>Franeker, Empatec</name><type>Halte</type></wpt>
+  <wpt lat="53.184312" lon="5.523933"><name>Franeker, Groot Lankum</name><type>Halte</type></wpt>
+  <wpt lat="53.183998" lon="5.506760"><name>Herbaijum, Kiesterzijl</name><type>Halte</type></wpt>
+  <wpt lat="53.184315" lon="5.495048"><name>Herbaijum, Herbaijum</name><type>Halte</type></wpt>
+  <wpt lat="53.182964" lon="5.463662"><name>Midlum, Het Oude Station</name><type>Halte</type></wpt>
+  <wpt lat="53.182118" lon="5.449869"><name>Midlum, Midlum</name><type>Halte</type></wpt>
+  <wpt lat="53.182043" lon="5.437978"><name>Midlum, Weg naar Sexbierum</name><type>Halte</type></wpt>
+  <wpt lat="53.181310" lon="5.428867"><name>Midlum, Zorg en Vlijt</name><type>Halte</type></wpt>
+  <wpt lat="53.176624" lon="5.415193"><name>Harlingen, Veerbootterminal</name><type>Halte</type></wpt>
+  <wpt lat="53.175043" lon="5.412291"><name>Harlingen, Havenplein</name><type>Halte</type></wpt>
+  <wpt lat="53.170924" lon="5.418295"><name>Harlingen, Steenhouwersstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.170738" lon="5.425753"><name>Harlingen, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 197 - Leeuwarden, Busstation naar Harlingen, Station - variant 2</name><trkseg>
     <trkpt lat="53.1963371" lon="5.7903881"/>
     <trkpt lat="53.1963280" lon="5.7904179"/>

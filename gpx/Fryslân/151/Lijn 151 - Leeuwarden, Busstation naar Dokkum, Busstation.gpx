@@ -1,6 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 151 - Leeuwarden, Busstation naar Dokkum, Busstation</name></metadata>
+  <wpt lat="53.196440" lon="5.791299"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197708" lon="5.796701"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.199729" lon="5.799638"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.202643" lon="5.809154"><name>Leeuwarden, Bote van Bolswertstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202871" lon="5.812988"><name>Leeuwarden, Vliet</name><type>Halte</type></wpt>
+  <wpt lat="53.202586" lon="5.816927"><name>Leeuwarden, Franklinstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204416" lon="5.820603"><name>Leeuwarden, Esdoornstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204527" lon="5.823925"><name>Leeuwarden, Dennenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204660" lon="5.827498"><name>Leeuwarden, Scholengemeenschap Comenius</name><type>Halte</type></wpt>
+  <wpt lat="53.204247" lon="5.831507"><name>Leeuwarden, Firda/Wilaarderburen</name><type>Halte</type></wpt>
+  <wpt lat="53.217127" lon="5.830412"><name>Leeuwarden, Blitsaerd</name><type>Halte</type></wpt>
+  <wpt lat="53.217590" lon="5.868301"><name>Leeuwarden, Ouddeel</name><type>Halte</type></wpt>
+  <wpt lat="53.217852" lon="5.888115"><name>Leeuwarden, AquaZoo</name><type>Halte</type></wpt>
+  <wpt lat="53.218819" lon="5.909440"><name>Tytsjerk, Swarteweisein</name><type>Halte</type></wpt>
+  <wpt lat="53.221053" lon="5.910123"><name>Ryptsjerk, IJpeijsingel</name><type>Halte</type></wpt>
+  <wpt lat="53.224331" lon="5.906270"><name>Ryptsjerk, Westerdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.232576" lon="5.903050"><name>Ryptsjerk, Breedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.242881" lon="5.897042"><name>Gytsjerk, Nieuwe Straatweg</name><type>Halte</type></wpt>
+  <wpt lat="53.245650" lon="5.896744"><name>Gytsjerk, Trynwâldsterdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.249792" lon="5.896838"><name>Oentsjerk, Douwelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.253595" lon="5.895714"><name>Oentsjerk, Heemstrastate</name><type>Halte</type></wpt>
+  <wpt lat="53.262090" lon="5.890339"><name>Aldtsjerk, Aldtsjerk Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.281441" lon="5.905174"><name>Readtsjerk, Stiennendaam</name><type>Halte</type></wpt>
+  <wpt lat="53.298194" lon="5.951881"><name>Rinsumageast, Melkemawei</name><type>Halte</type></wpt>
+  <wpt lat="53.294120" lon="5.960184"><name>Rinsumageast, De Kapelle</name><type>Halte</type></wpt>
+  <wpt lat="53.290766" lon="5.971882"><name>Damwâld, Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="53.290809" lon="5.979530"><name>Damwâld, Foarwei</name><type>Halte</type></wpt>
+  <wpt lat="53.290898" lon="5.985200"><name>Damwâld, Romkeloane</name><type>Halte</type></wpt>
+  <wpt lat="53.289922" lon="5.993464"><name>Damwâld, Mûnewei</name><type>Halte</type></wpt>
+  <wpt lat="53.290315" lon="5.999213"><name>Damwâld, Doniawei</name><type>Halte</type></wpt>
+  <wpt lat="53.290529" lon="6.004825"><name>Damwâld, Fermanjepaad</name><type>Halte</type></wpt>
+  <wpt lat="53.290585" lon="6.011439"><name>Damwâld, Dantumawâld</name><type>Halte</type></wpt>
+  <wpt lat="53.291454" lon="6.020449"><name>Wâlterswâld, Reinous Reed</name><type>Halte</type></wpt>
+  <wpt lat="53.291608" lon="6.028789"><name>Wâlterswâld, Broekloane</name><type>Halte</type></wpt>
+  <wpt lat="53.293231" lon="6.039832"><name>Driezum, De Sânharst</name><type>Halte</type></wpt>
+  <wpt lat="53.295352" lon="6.044278"><name>Driezum, Dorp</name><type>Halte</type></wpt>
+  <wpt lat="53.297792" lon="6.044975"><name>Driezum, Nijewei</name><type>Halte</type></wpt>
+  <wpt lat="53.300741" lon="6.031415"><name>Wâlterswâld, Efterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.311522" lon="5.993618"><name>Dokkum, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.316467" lon="5.991362"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.320669" lon="5.988476"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.328026" lon="5.992394"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.330069" lon="6.001220"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 151 - Leeuwarden, Busstation naar Dokkum, Busstation</name><trkseg>
     <trkpt lat="53.1964508" lon="5.7913169"/>
     <trkpt lat="53.1964417" lon="5.7913317"/>

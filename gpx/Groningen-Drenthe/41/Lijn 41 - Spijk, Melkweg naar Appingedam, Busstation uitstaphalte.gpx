@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 41 - Spijk, Melkweg naar Appingedam, Busstation uitstaphalte</name></metadata>
+  <wpt lat="53.391693" lon="6.838445"><name>Spijk, Melkweg</name><type>Halte</type></wpt>
+  <wpt lat="53.389280" lon="6.842110"><name>Spijk, Ubbenasingel</name><type>Halte</type></wpt>
+  <wpt lat="53.382225" lon="6.856407"><name>Bierum, Luingaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.382389" lon="6.863419"><name>Bierum, Smidslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.360231" lon="6.866257"><name>Holwierde, Bierumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.357115" lon="6.871249"><name>Holwierde, Bansumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.325683" lon="6.863094"><name>Appingedam, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.320672" lon="6.866782"><name>Appingedam, Busstation uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 41 - Spijk, Melkweg naar Appingedam, Busstation uitstaphalte</name><trkseg>
     <trkpt lat="53.3917446" lon="6.8385118"/>
     <trkpt lat="53.3916609" lon="6.8387495"/>

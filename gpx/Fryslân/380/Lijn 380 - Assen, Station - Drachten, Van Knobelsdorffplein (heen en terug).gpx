@@ -1,6 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 380 - Assen, Station - Drachten, Van Knobelsdorffplein (heen en terug)</name></metadata>
+  <wpt lat="52.992089" lon="6.570505"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.993810" lon="6.565652"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.996463" lon="6.567541"><name>Assen, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.998030" lon="6.558149"><name>Assen, Triade</name><type>Halte</type></wpt>
+  <wpt lat="52.999899" lon="6.548054"><name>Assen, Selma Lagerlöflaan</name><type>Halte</type></wpt>
+  <wpt lat="53.001927" lon="6.538664"><name>Assen, Maria in Campislaan</name><type>Halte</type></wpt>
+  <wpt lat="52.994094" lon="6.529505"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.995598" lon="6.512286"><name>Assen, Kloosterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.979403" lon="6.477821"><name>Bovensmilde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.951415" lon="6.447682"><name>Smilde, Polakkenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.948135" lon="6.444131"><name>Smilde, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.936110" lon="6.429565"><name>Hijkersmilde, Wittewijk</name><type>Halte</type></wpt>
+  <wpt lat="52.945350" lon="6.403683"><name>Appelscha, Damsluis</name><type>Halte</type></wpt>
+  <wpt lat="52.947065" lon="6.386601"><name>Appelscha, Tolhekslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.952195" lon="6.362109"><name>Appelscha, Boslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.955138" lon="6.354279"><name>Appelscha, Smidslaantje</name><type>Halte</type></wpt>
+  <wpt lat="52.959832" lon="6.345590"><name>Appelscha, Café Hulst</name><type>Halte</type></wpt>
+  <wpt lat="52.987027" lon="6.302082"><name>Oosterwolde, Houtwal</name><type>Halte</type></wpt>
+  <wpt lat="52.989079" lon="6.294122"><name>Oosterwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.989626" lon="6.285171"><name>Oosterwolde, Jan Frankensingel</name><type>Halte</type></wpt>
+  <wpt lat="52.992509" lon="6.278922"><name>Oosterwolde, Nanningasluis</name><type>Halte</type></wpt>
+  <wpt lat="52.991939" lon="6.264900"><name>Oosterwolde, Drie Tolhekken</name><type>Halte</type></wpt>
+  <wpt lat="53.016576" lon="6.229537"><name>Donkerbroek, Donkerbroek Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.047088" lon="6.186062"><name>Wijnjewoude, Weinterp</name><type>Halte</type></wpt>
+  <wpt lat="53.096711" lon="6.140262"><name>Drachten, Industrieterrein Azeven</name><type>Halte</type></wpt>
+  <wpt lat="53.105975" lon="6.125646"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103301" lon="6.100010"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.103301" lon="6.100010"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.105480" lon="6.125979"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.096475" lon="6.138085"><name>Drachten, Industrieterrein Azeven</name><type>Halte</type></wpt>
+  <wpt lat="53.046401" lon="6.185363"><name>Wijnjewoude, Weinterp</name><type>Halte</type></wpt>
+  <wpt lat="53.016365" lon="6.227863"><name>Donkerbroek, Donkerbroek Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.991885" lon="6.265414"><name>Oosterwolde, Drie Tolhekken</name><type>Halte</type></wpt>
+  <wpt lat="52.992487" lon="6.279736"><name>Oosterwolde, Nanningasluis</name><type>Halte</type></wpt>
+  <wpt lat="52.989649" lon="6.285030"><name>Oosterwolde, Jan Frankensingel</name><type>Halte</type></wpt>
+  <wpt lat="52.988957" lon="6.294234"><name>Oosterwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.987159" lon="6.301671"><name>Oosterwolde, Houtwal</name><type>Halte</type></wpt>
+  <wpt lat="52.959419" lon="6.346121"><name>Appelscha, Café Hulst</name><type>Halte</type></wpt>
+  <wpt lat="52.954692" lon="6.355273"><name>Appelscha, Smidslaantje</name><type>Halte</type></wpt>
+  <wpt lat="52.951796" lon="6.362967"><name>Appelscha, Boslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.946984" lon="6.386538"><name>Appelscha, Tolhekslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.945352" lon="6.403454"><name>Appelscha, Damsluis</name><type>Halte</type></wpt>
+  <wpt lat="52.935942" lon="6.429652"><name>Hijkersmilde, Wittewijk</name><type>Halte</type></wpt>
+  <wpt lat="52.948025" lon="6.444232"><name>Smilde, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.952553" lon="6.449083"><name>Smilde, Polakkenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.980261" lon="6.478972"><name>Bovensmilde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.995501" lon="6.512090"><name>Assen, Kloosterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.994828" lon="6.531385"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.001979" lon="6.539456"><name>Assen, Maria in Campislaan</name><type>Halte</type></wpt>
+  <wpt lat="52.999723" lon="6.548184"><name>Assen, Selma Lagerlöflaan</name><type>Halte</type></wpt>
+  <wpt lat="52.998470" lon="6.560053"><name>Assen, Triade</name><type>Halte</type></wpt>
+  <wpt lat="52.997679" lon="6.567204"><name>Assen, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.993629" lon="6.565484"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.991756" lon="6.570112"><name>Assen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 380 - Assen, Station - Drachten, Van Knobelsdorffplein (heen en terug)</name><trkseg>
     <trkpt lat="52.9920852" lon="6.5704707"/>
     <trkpt lat="52.9921480" lon="6.5704873"/>

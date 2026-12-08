@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 549 - Scheemda, Ziekenhuis naar Appingedam, Busstation</name></metadata>
+  <wpt lat="53.182418" lon="6.961051"><name>Scheemda, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.190550" lon="6.923265"><name>Scheemda, Scheemderhamrik</name><type>Halte</type></wpt>
+  <wpt lat="53.192642" lon="6.875356"><name>Noordbroek, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.194014" lon="6.874197"><name>Noordbroek, Markt</name><type>Halte</type></wpt>
+  <wpt lat="53.247461" lon="6.868834"><name>Siddeburen, Lougpaadje</name><type>Halte</type></wpt>
+  <wpt lat="53.249541" lon="6.867505"><name>Siddeburen, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.249498" lon="6.862100"><name>Siddeburen, De potterij</name><type>Halte</type></wpt>
+  <wpt lat="53.252965" lon="6.860605"><name>Siddeburen, Noorderholt</name><type>Halte</type></wpt>
+  <wpt lat="53.273475" lon="6.843006"><name>Steendam, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.278509" lon="6.842333"><name>Steendam, Weg naar Tjuchem</name><type>Halte</type></wpt>
+  <wpt lat="53.290916" lon="6.846509"><name>Laskwerd, Viersprong</name><type>Halte</type></wpt>
+  <wpt lat="53.303031" lon="6.855941"><name>Appingedam, Fivelpoort Fivelingo</name><type>Halte</type></wpt>
+  <wpt lat="53.311197" lon="6.855964"><name>Appingedam, Pelikaanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.317028" lon="6.859546"><name>Appingedam, Burg. Klauckelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.318696" lon="6.860731"><name>Appingedam, Oosterdraai</name><type>Halte</type></wpt>
+  <wpt lat="53.320663" lon="6.867386"><name>Appingedam, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 549 - Scheemda, Ziekenhuis naar Appingedam, Busstation</name><trkseg>
     <trkpt lat="53.1823643" lon="6.9611314"/>
     <trkpt lat="53.1822586" lon="6.9609630"/>

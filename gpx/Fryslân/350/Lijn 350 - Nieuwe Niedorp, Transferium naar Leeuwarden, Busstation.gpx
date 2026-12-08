@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 350 - Nieuwe Niedorp, Transferium naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="52.743508" lon="4.909670"><name>Nieuwe Niedorp, Transferium</name><type>Halte</type></wpt>
+  <wpt lat="52.804635" lon="5.006411"><name>Middenmeer, Alkmaarseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.857330" lon="5.021636"><name>Wieringerwerf, Motel</name><type>Halte</type></wpt>
+  <wpt lat="52.929786" lon="5.032718"><name>Den Oever, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 350 - Nieuwe Niedorp, Transferium naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="52.7434672" lon="4.9096271"/>
     <trkpt lat="52.7436270" lon="4.9091515"/>

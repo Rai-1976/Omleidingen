@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 71 - Veendam, Apollolaan naar Veendam, Station uitstaphalte</name></metadata>
+  <wpt lat="53.085975" lon="6.865150"><name>Veendam, Apollolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.086785" lon="6.861660"><name>Veendam, Nolensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.089379" lon="6.853529"><name>Wildervank, Langebosschedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.091722" lon="6.854959"><name>Veendam, Gelrelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.094770" lon="6.856815"><name>Veendam, Eems</name><type>Halte</type></wpt>
+  <wpt lat="53.096980" lon="6.859319"><name>Veendam, Skagerrak</name><type>Halte</type></wpt>
+  <wpt lat="53.099259" lon="6.859686"><name>Veendam, Finse Golf</name><type>Halte</type></wpt>
+  <wpt lat="53.103803" lon="6.862366"><name>Veendam, Zeilstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.102754" lon="6.870879"><name>Veendam, Boven Westerdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.101194" lon="6.878541"><name>Veendam, van Stolbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102599" lon="6.884091"><name>Veendam, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 71 - Veendam, Apollolaan naar Veendam, Station uitstaphalte</name><trkseg>
     <trkpt lat="53.0859143" lon="6.8650983"/>
     <trkpt lat="53.0859517" lon="6.8649802"/>

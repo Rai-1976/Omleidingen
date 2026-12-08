@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 400 - Emmen, Centrum naar Groningen, Zuiderdiep</name></metadata>
+  <wpt lat="52.785458" lon="6.892233"><name>Emmen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.923759" lon="6.785525"><name>Borger, P+R Borger</name><type>Halte</type></wpt>
+  <wpt lat="52.975535" lon="6.776471"><name>Gasselte, N34</name><type>Halte</type></wpt>
+  <wpt lat="53.008918" lon="6.750531"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="53.048452" lon="6.714456"><name>Annen, P+R Annen</name><type>Halte</type></wpt>
+  <wpt lat="53.086074" lon="6.654173"><name>Westlaren, P+R Westlaren</name><type>Halte</type></wpt>
+  <wpt lat="53.169450" lon="6.591407"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
+  <wpt lat="53.193297" lon="6.564516"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.204632" lon="6.563934"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.215733" lon="6.570638"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
   <trk><name>Lijn 400 - Emmen, Centrum naar Groningen, Zuiderdiep</name><trkseg>
     <trkpt lat="52.7854598" lon="6.8921721"/>
     <trkpt lat="52.7855317" lon="6.8921746"/>

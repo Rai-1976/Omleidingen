@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 92 - Zurich, Kop Afsluitdijk naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.098262" lon="5.384635"><name>Zurich, Kop Afsluitdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.090796" lon="5.449812"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.076931" lon="5.477830"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.063097" lon="5.503965"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.063281" lon="5.509603"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.062145" lon="5.512271"><name>Bolsward, 1e Hollandiastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.062786" lon="5.518748"><name>Bolsward, Bargefenne</name><type>Halte</type></wpt>
+  <wpt lat="53.063769" lon="5.521663"><name>Bolsward, Laag Bolwerk</name><type>Halte</type></wpt>
+  <wpt lat="53.068216" lon="5.530848"><name>Bolsward, Eekwerdlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.071603" lon="5.531874"><name>Bolsward, Ugolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.073209" lon="5.526418"><name>Bolsward, Koopman Heeresweg</name><type>Halte</type></wpt>
+  <wpt lat="53.092253" lon="5.534644"><name>Burgwerd, Burgwerderhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.108079" lon="5.581258"><name>Wommels, Wommels Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.136314" lon="5.618287"><name>Spannum, Laekwerterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.151183" lon="5.639835"><name>Winsum Fr, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.157535" lon="5.668292"><name>Húns, Húns Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.167201" lon="5.701852"><name>Hilaard, Hilaard Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.179416" lon="5.727591"><name>Boksum, Boksum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.192368" lon="5.753052"><name>Leeuwarden, Newtonlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193588" lon="5.768624"><name>Leeuwarden, Zwettestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.194362" lon="5.774604"><name>Leeuwarden, Ampèrestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.197070" lon="5.783407"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 92 - Zurich, Kop Afsluitdijk naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.0982797" lon="5.3846420"/>
     <trkpt lat="53.0982797" lon="5.3846868"/>

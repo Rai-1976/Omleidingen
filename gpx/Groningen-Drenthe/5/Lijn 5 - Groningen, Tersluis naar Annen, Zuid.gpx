@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 5 - Groningen, Tersluis naar Annen, Zuid</name></metadata>
+  <wpt lat="53.233603" lon="6.660697"><name>Groningen, Tersluis</name><type>Halte</type></wpt>
+  <wpt lat="53.233690" lon="6.657621"><name>Groningen, Het Spui</name><type>Halte</type></wpt>
+  <wpt lat="53.231597" lon="6.651556"><name>Groningen, Lammetjesplein</name><type>Halte</type></wpt>
+  <wpt lat="53.228654" lon="6.647043"><name>Groningen, Meeroevers Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.226438" lon="6.637797"><name>Groningen, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.225119" lon="6.615457"><name>Groningen, P+R Meerstad</name><type>Halte</type></wpt>
+  <wpt lat="53.223040" lon="6.608976"><name>Groningen, Odenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.220881" lon="6.601132"><name>Groningen, Stettinweg</name><type>Halte</type></wpt>
+  <wpt lat="53.218894" lon="6.590566"><name>Groningen, Brandweer</name><type>Halte</type></wpt>
+  <wpt lat="53.217543" lon="6.586742"><name>Groningen, IKEA</name><type>Halte</type></wpt>
+  <wpt lat="53.216129" lon="6.581433"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.220682" lon="6.576677"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.217208" lon="6.574769"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209660" lon="6.562821"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204159" lon="6.563547"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.192290" lon="6.563833"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.169825" lon="6.590411"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
+  <wpt lat="53.085489" lon="6.652908"><name>Westlaren, P+R Westlaren</name><type>Halte</type></wpt>
+  <wpt lat="53.089153" lon="6.666439"><name>Westlaren, Tienelsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.091195" lon="6.676919"><name>Zuidlaren, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.089801" lon="6.681290"><name>Zuidlaren, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.089956" lon="6.684721"><name>Zuidlaren, Leemkuilenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.090736" lon="6.691165"><name>Zuidlaren, Emmalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.086455" lon="6.693705"><name>Zuidlaren, Infanterielaan</name><type>Halte</type></wpt>
+  <wpt lat="53.080644" lon="6.696481"><name>Zuidlaren, Havezathelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.078076" lon="6.696714"><name>Zuidlaren, De Hilde</name><type>Halte</type></wpt>
+  <wpt lat="53.073819" lon="6.700104"><name>Schuilingsoord, Entinge</name><type>Halte</type></wpt>
+  <wpt lat="53.066365" lon="6.708649"><name>Schuilingsoord, Zuidlaarderweg 20</name><type>Halte</type></wpt>
+  <wpt lat="53.062079" lon="6.714374"><name>Annen, Hunebed</name><type>Halte</type></wpt>
+  <wpt lat="53.059631" lon="6.720338"><name>Annen, Zuidlaarderweg 90</name><type>Halte</type></wpt>
+  <wpt lat="53.057787" lon="6.724968"><name>Annen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.053264" lon="6.725302"><name>Annen, Eexterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.051435" lon="6.722643"><name>Annen, Zuid</name><type>Halte</type></wpt>
   <trk><name>Lijn 5 - Groningen, Tersluis naar Annen, Zuid</name><trkseg>
     <trkpt lat="53.2335869" lon="6.6606977"/>
     <trkpt lat="53.2335780" lon="6.6606824"/>

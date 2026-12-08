@@ -1,6 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 418 - Groningen, Zuiderdiep naar Annen, Rotonde</name></metadata>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.209736" lon="6.565233"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.205087" lon="6.574274"><name>Groningen, Zuiderplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.201863" lon="6.576634"><name>Groningen, Thomsonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.199883" lon="6.578706"><name>Groningen, Van Iddekingeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.195103" lon="6.581792"><name>Groningen, v. K. Verschuurlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.192176" lon="6.583353"><name>Groningen, Hilghepad</name><type>Halte</type></wpt>
+  <wpt lat="53.190247" lon="6.584367"><name>Groningen, Quintuslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.186711" lon="6.586820"><name>Groningen, Esserweg</name><type>Halte</type></wpt>
+  <wpt lat="53.184226" lon="6.589449"><name>Haren, Sportpark Esserberg</name><type>Halte</type></wpt>
+  <wpt lat="53.180584" lon="6.593922"><name>Haren, Dilgtweg</name><type>Halte</type></wpt>
+  <wpt lat="53.176775" lon="6.599558"><name>Haren, Botanicuslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.173620" lon="6.602353"><name>Haren, Raadhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.170699" lon="6.606233"><name>Haren, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.166986" lon="6.608976"><name>Haren, Hertenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.163403" lon="6.611376"><name>Haren, Rijksstraatweg 279</name><type>Halte</type></wpt>
+  <wpt lat="53.159200" lon="6.614480"><name>Haren, Holsteinlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.154396" lon="6.619554"><name>Harendermolen, Rijksstraatweg 356</name><type>Halte</type></wpt>
+  <wpt lat="53.148687" lon="6.624438"><name>Harendermolen, Hoge Hereweg</name><type>Halte</type></wpt>
+  <wpt lat="53.139661" lon="6.627646"><name>Glimmen, Nieuwe Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134753" lon="6.629031"><name>Glimmen, Oude Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="53.130572" lon="6.622308"><name>Glimmen, Rijksstraatweg 136</name><type>Halte</type></wpt>
+  <wpt lat="53.085489" lon="6.652908"><name>Westlaren, P+R Westlaren</name><type>Halte</type></wpt>
+  <wpt lat="53.089153" lon="6.666439"><name>Westlaren, Tienelsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.091195" lon="6.676919"><name>Zuidlaren, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.089801" lon="6.681290"><name>Zuidlaren, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.089956" lon="6.684721"><name>Zuidlaren, Leemkuilenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.090736" lon="6.691165"><name>Zuidlaren, Emmalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.086455" lon="6.693705"><name>Zuidlaren, Infanterielaan</name><type>Halte</type></wpt>
+  <wpt lat="53.080644" lon="6.696481"><name>Zuidlaren, Havezathelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.078076" lon="6.696714"><name>Zuidlaren, De Hilde</name><type>Halte</type></wpt>
+  <wpt lat="53.073819" lon="6.700104"><name>Schuilingsoord, Entinge</name><type>Halte</type></wpt>
+  <wpt lat="53.066365" lon="6.708649"><name>Schuilingsoord, Zuidlaarderweg 20</name><type>Halte</type></wpt>
+  <wpt lat="53.062079" lon="6.714374"><name>Annen, Hunebed</name><type>Halte</type></wpt>
+  <wpt lat="53.059631" lon="6.720338"><name>Annen, Zuidlaarderweg 90</name><type>Halte</type></wpt>
+  <wpt lat="53.057787" lon="6.724968"><name>Annen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.053264" lon="6.725302"><name>Annen, Eexterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.051537" lon="6.721503"><name>Annen, Rotonde</name><type>Halte</type></wpt>
   <trk><name>Lijn 418 - Groningen, Zuiderdiep naar Annen, Rotonde</name><trkseg>
     <trkpt lat="53.2152910" lon="6.5692994"/>
     <trkpt lat="53.2152214" lon="6.5690730"/>

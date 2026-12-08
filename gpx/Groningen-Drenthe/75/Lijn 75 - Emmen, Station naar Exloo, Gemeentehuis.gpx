@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 75 - Emmen, Station naar Exloo, Gemeentehuis</name></metadata>
+  <wpt lat="52.790325" lon="6.898825"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.793346" lon="6.897848"><name>Emmen, Nijkampenweg 2</name><type>Halte</type></wpt>
+  <wpt lat="52.796470" lon="6.895599"><name>Emmen, Nijkampenweg 67</name><type>Halte</type></wpt>
+  <wpt lat="52.798853" lon="6.893935"><name>Emmen, Winkelcentrum Emmermeer</name><type>Halte</type></wpt>
+  <wpt lat="52.801756" lon="6.891998"><name>Emmen, Nijkampenweg 220</name><type>Halte</type></wpt>
+  <wpt lat="52.801973" lon="6.887386"><name>Emmen, W.B. Schragestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.805047" lon="6.880666"><name>Emmen, Odoornerweg 81</name><type>Halte</type></wpt>
+  <wpt lat="52.809549" lon="6.874062"><name>Emmen, Valterbospad</name><type>Halte</type></wpt>
+  <wpt lat="52.830614" lon="6.855056"><name>Klijndijk, Melkweg</name><type>Halte</type></wpt>
+  <wpt lat="52.839930" lon="6.851922"><name>Klijndijk, Hoofdweg 66</name><type>Halte</type></wpt>
+  <wpt lat="52.846636" lon="6.848988"><name>Odoorn, Paasbergen</name><type>Halte</type></wpt>
+  <wpt lat="52.851404" lon="6.846417"><name>Odoorn, Hoofdstraat 14</name><type>Halte</type></wpt>
+  <wpt lat="52.854112" lon="6.848886"><name>Odoorn, De Goorns</name><type>Halte</type></wpt>
+  <wpt lat="52.861781" lon="6.854622"><name>Odoorn, Odoornerzand</name><type>Halte</type></wpt>
+  <wpt lat="52.870716" lon="6.861892"><name>Exloo, Zuideinde 36</name><type>Halte</type></wpt>
+  <wpt lat="52.873771" lon="6.864199"><name>Exloo, Zuideinde 20</name><type>Halte</type></wpt>
+  <wpt lat="52.879105" lon="6.866293"><name>Exloo, Zuiderhoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.882172" lon="6.864738"><name>Exloo, Gemeentehuis</name><type>Halte</type></wpt>
   <trk><name>Lijn 75 - Emmen, Station naar Exloo, Gemeentehuis</name><trkseg>
     <trkpt lat="52.7903369" lon="6.8988337"/>
     <trkpt lat="52.7903182" lon="6.8988923"/>

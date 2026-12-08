@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 97 - Leeuwarden, Busstation naar Franeker, Froonacker</name></metadata>
+  <wpt lat="53.196333" lon="5.790370"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.198671" lon="5.785846"><name>Leeuwarden, Tesselschadestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.199358" lon="5.778924"><name>Leeuwarden, Roemer Visscherstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.201068" lon="5.775363"><name>Leeuwarden, WTC/Heliconweg</name><type>Halte</type></wpt>
+  <wpt lat="53.205806" lon="5.769030"><name>Leeuwarden, Westeinde</name><type>Halte</type></wpt>
+  <wpt lat="53.209314" lon="5.715544"><name>Marsum, It Aldlân</name><type>Halte</type></wpt>
+  <wpt lat="53.204588" lon="5.681453"><name>Menaam, Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.213174" lon="5.668324"><name>Menaam, Mieddyk</name><type>Halte</type></wpt>
+  <wpt lat="53.213023" lon="5.664210"><name>Menaam, Dobbehof</name><type>Halte</type></wpt>
+  <wpt lat="53.214909" lon="5.660387"><name>Menaam, Orxmasingel</name><type>Halte</type></wpt>
+  <wpt lat="53.206809" lon="5.653765"><name>Menaam, Schatzenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.200039" lon="5.647485"><name>Dronryp, Hoek Dronryp</name><type>Halte</type></wpt>
+  <wpt lat="53.198694" lon="5.637629"><name>Dronryp, Rotonde Dronryp</name><type>Halte</type></wpt>
+  <wpt lat="53.197100" lon="5.626158"><name>Dronryp, Skingen</name><type>Halte</type></wpt>
+  <wpt lat="53.194018" lon="5.603398"><name>Zweins, Zweins</name><type>Halte</type></wpt>
+  <wpt lat="53.191479" lon="5.584340"><name>Zweins, Rustenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.188550" lon="5.554705"><name>Franeker, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.193923" lon="5.539761"><name>Franeker, Froonacker</name><type>Halte</type></wpt>
   <trk><name>Lijn 97 - Leeuwarden, Busstation naar Franeker, Froonacker</name><trkseg>
     <trkpt lat="53.1963371" lon="5.7903881"/>
     <trkpt lat="53.1963280" lon="5.7904179"/>

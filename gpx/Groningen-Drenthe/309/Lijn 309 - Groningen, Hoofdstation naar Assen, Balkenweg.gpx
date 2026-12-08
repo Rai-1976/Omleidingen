@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 309 - Groningen, Hoofdstation naar Assen, Balkenweg</name></metadata>
+  <wpt lat="53.209736" lon="6.565233"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.192290" lon="6.563833"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.025173" lon="6.571472"><name>Assen, Peelerpark</name><type>Halte</type></wpt>
+  <wpt lat="53.017649" lon="6.572634"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.011938" lon="6.568168"><name>Assen, Noorderstaete</name><type>Halte</type></wpt>
+  <wpt lat="53.012000" lon="6.555274"><name>Assen, Ter Aardseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.007595" lon="6.547928"><name>Assen, Maasstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.001927" lon="6.538664"><name>Assen, Maria in Campislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.000980" lon="6.530909"><name>Assen, Brandweerkazerne</name><type>Halte</type></wpt>
+  <wpt lat="53.004049" lon="6.518892"><name>Assen, Caro van Eyckrotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.004956" lon="6.512948"><name>Assen, H. van Bingenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.002990" lon="6.506138"><name>Assen, Domeinpad</name><type>Halte</type></wpt>
+  <wpt lat="52.998534" lon="6.507790"><name>Assen, Aletta Jacobsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.992937" lon="6.512028"><name>Assen, Torenrotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.994828" lon="6.531385"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 309 - Groningen, Hoofdstation naar Assen, Balkenweg</name><trkseg>
     <trkpt lat="53.2096966" lon="6.5652246"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

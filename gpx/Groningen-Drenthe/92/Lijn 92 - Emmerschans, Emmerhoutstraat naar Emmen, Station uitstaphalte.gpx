@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 92 - Emmerschans, Emmerhoutstraat naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.800478" lon="6.939511"><name>Emmerschans, Emmerhoutstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.797334" lon="6.939547"><name>Emmen, Ln v.h. Kwekebos 3</name><type>Halte</type></wpt>
+  <wpt lat="52.796183" lon="6.944431"><name>Emmen, Ln v.h. Kwekebos 2</name><type>Halte</type></wpt>
+  <wpt lat="52.794537" lon="6.945812"><name>Emmen, Ln v.h. Kwekebos 1</name><type>Halte</type></wpt>
+  <wpt lat="52.793369" lon="6.943610"><name>Emmen, De Schans</name><type>Halte</type></wpt>
+  <wpt lat="52.792913" lon="6.937500"><name>Emmen, Winkelcentrum Emmerhout</name><type>Halte</type></wpt>
+  <wpt lat="52.791392" lon="6.931585"><name>Emmen, Laan v.d. Marel</name><type>Halte</type></wpt>
+  <wpt lat="52.789189" lon="6.924914"><name>Emmen, Laan v.d. Eekharst</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 92 - Emmerschans, Emmerhoutstraat naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.8004375" lon="6.9395344"/>
     <trkpt lat="52.8002898" lon="6.9391436"/>

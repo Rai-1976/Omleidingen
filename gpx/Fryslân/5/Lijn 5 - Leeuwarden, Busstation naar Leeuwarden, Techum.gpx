@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 5 - Leeuwarden, Busstation naar Leeuwarden, Techum</name></metadata>
+  <wpt lat="53.196409" lon="5.791025"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197126" lon="5.782899"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.189793" lon="5.779850"><name>Leeuwarden, Bordineweg</name><type>Halte</type></wpt>
+  <wpt lat="53.187626" lon="5.780777"><name>Leeuwarden, Uiterdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.185220" lon="5.782939"><name>Leeuwarden, Nijlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.184719" lon="5.787617"><name>Leeuwarden, Margrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.184704" lon="5.792227"><name>Leeuwarden, Nijlânstate</name><type>Halte</type></wpt>
+  <wpt lat="53.185856" lon="5.796723"><name>Leeuwarden, Oostergoplein</name><type>Halte</type></wpt>
+  <wpt lat="53.181934" lon="5.796494"><name>Goutum, Goutum</name><type>Halte</type></wpt>
+  <wpt lat="53.181709" lon="5.787432"><name>Leeuwarden, Havenstêd</name><type>Halte</type></wpt>
+  <wpt lat="53.172270" lon="5.791435"><name>Leeuwarden, Goutum Súd</name><type>Halte</type></wpt>
+  <wpt lat="53.167109" lon="5.792172"><name>Leeuwarden, Techum</name><type>Halte</type></wpt>
   <trk><name>Lijn 5 - Leeuwarden, Busstation naar Leeuwarden, Techum</name><trkseg>
     <trkpt lat="53.1964157" lon="5.7910472"/>
     <trkpt lat="53.1963977" lon="5.7910620"/>

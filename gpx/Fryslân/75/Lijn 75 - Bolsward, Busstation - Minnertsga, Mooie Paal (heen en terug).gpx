@@ -1,6 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 75 - Bolsward, Busstation - Minnertsga, Mooie Paal (heen en terug)</name></metadata>
+  <wpt lat="53.063110" lon="5.509723"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.062988" lon="5.505073"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.077858" lon="5.476041"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.090949" lon="5.449887"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.098923" lon="5.459886"><name>Witmarsum, Koudehuisterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.101922" lon="5.465974"><name>Witmarsum, Kaatsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.114963" lon="5.441483"><name>Pingjum, Pingjum</name><type>Halte</type></wpt>
+  <wpt lat="53.135889" lon="5.461308"><name>Arum, Groene Dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.133673" lon="5.470508"><name>Arum, Hoek Monnikenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.147567" lon="5.480234"><name>Achlum, Monnikenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.148039" lon="5.484929"><name>Achlum, Jonkerschap</name><type>Halte</type></wpt>
+  <wpt lat="53.166231" lon="5.518934"><name>Hitzum, Hitzum</name><type>Halte</type></wpt>
+  <wpt lat="53.178518" lon="5.557568"><name>Franeker, Welsrijperhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.182558" lon="5.549161"><name>Franeker, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.184779" lon="5.546269"><name>Franeker, Zuiderkade</name><type>Halte</type></wpt>
+  <wpt lat="53.184775" lon="5.542035"><name>Franeker, Theresia</name><type>Halte</type></wpt>
+  <wpt lat="53.185049" lon="5.538655"><name>Franeker, Vijverstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.186397" lon="5.538810"><name>Franeker, Voorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.193115" lon="5.541033"><name>Franeker, Hertog van Saxenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.194445" lon="5.541023"><name>Franeker, Froonacker</name><type>Halte</type></wpt>
+  <wpt lat="53.207750" lon="5.542264"><name>Dongjum, Tzummarumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.236199" lon="5.542332"><name>Tzummarum, Westerbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.237675" lon="5.547353"><name>Tzummarum, Wapen van Barradeel</name><type>Halte</type></wpt>
+  <wpt lat="53.238910" lon="5.551920"><name>Tzummarum, Swaerderwei</name><type>Halte</type></wpt>
+  <wpt lat="53.243100" lon="5.568054"><name>Firdgum, Weg naar Firdgum</name><type>Halte</type></wpt>
+  <wpt lat="53.250460" lon="5.590242"><name>Minnertsga, Hermanahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.250851" lon="5.592866"><name>Minnertsga, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.253490" lon="5.599829"><name>Minnertsga, Miedleane</name><type>Halte</type></wpt>
+  <wpt lat="53.257215" lon="5.606847"><name>Minnertsga, Mooie Paal</name><type>Halte</type></wpt>
+  <wpt lat="53.257215" lon="5.606847"><name>Minnertsga, Mooie Paal</name><type>Halte</type></wpt>
+  <wpt lat="53.253359" lon="5.599439"><name>Minnertsga, Miedleane</name><type>Halte</type></wpt>
+  <wpt lat="53.251236" lon="5.593557"><name>Minnertsga, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.250389" lon="5.589748"><name>Minnertsga, Hermanahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.243021" lon="5.567110"><name>Firdgum, Weg naar Firdgum</name><type>Halte</type></wpt>
+  <wpt lat="53.238929" lon="5.551712"><name>Tzummarum, Swaerderwei</name><type>Halte</type></wpt>
+  <wpt lat="53.237688" lon="5.547172"><name>Tzummarum, Wapen van Barradeel</name><type>Halte</type></wpt>
+  <wpt lat="53.236060" lon="5.542354"><name>Tzummarum, Westerbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.208027" lon="5.542146"><name>Dongjum, Tzummarumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.195380" lon="5.540742"><name>Franeker, Froonacker</name><type>Halte</type></wpt>
+  <wpt lat="53.192909" lon="5.540867"><name>Franeker, Hertog van Saxenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.186514" lon="5.538706"><name>Franeker, Voorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.185005" lon="5.538536"><name>Franeker, Vijverstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.184703" lon="5.542319"><name>Franeker, Theresia</name><type>Halte</type></wpt>
+  <wpt lat="53.184751" lon="5.546987"><name>Franeker, Zuiderkade</name><type>Halte</type></wpt>
+  <wpt lat="53.182557" lon="5.549161"><name>Franeker, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.178043" lon="5.557028"><name>Franeker, Welsrijperhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.166312" lon="5.518824"><name>Hitzum, Hitzum</name><type>Halte</type></wpt>
+  <wpt lat="53.148111" lon="5.484884"><name>Achlum, Jonkerschap</name><type>Halte</type></wpt>
+  <wpt lat="53.147522" lon="5.480085"><name>Achlum, Monnikenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.133709" lon="5.470373"><name>Arum, Hoek Monnikenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.135925" lon="5.461173"><name>Arum, Groene Dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.114963" lon="5.441483"><name>Pingjum, Pingjum</name><type>Halte</type></wpt>
+  <wpt lat="53.102180" lon="5.466296"><name>Witmarsum, Kaatsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.098968" lon="5.459781"><name>Witmarsum, Koudehuisterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.090796" lon="5.449812"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.076931" lon="5.477830"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.063097" lon="5.503965"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.062813" lon="5.509528"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 75 - Bolsward, Busstation - Minnertsga, Mooie Paal (heen en terug)</name><trkseg>
     <trkpt lat="53.0631087" lon="5.5098277"/>
     <trkpt lat="53.0630638" lon="5.5098275"/>

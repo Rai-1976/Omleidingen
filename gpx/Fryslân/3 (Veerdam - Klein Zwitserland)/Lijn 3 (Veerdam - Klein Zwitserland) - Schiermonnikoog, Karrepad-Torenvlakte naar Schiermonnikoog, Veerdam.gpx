@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 3 (Veerdam - Klein Zwitserland) - Schiermonnikoog, Karrepad/Torenvlakte naar Schiermonnikoog, Veerdam</name></metadata>
+  <wpt lat="53.481796" lon="6.156809"><name>Schiermonnikoog, Karrepad/Torenvlakte</name><type>Halte</type></wpt>
+  <wpt lat="53.480601" lon="6.154238"><name>Schiermonnikoog, Colijnholte</name><type>Halte</type></wpt>
+  <wpt lat="53.480426" lon="6.151755"><name>Schiermonnikoog, Zwarteduinenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.478997" lon="6.150100"><name>Schiermonnikoog, Klein Zwitserland</name><type>Halte</type></wpt>
+  <wpt lat="53.468710" lon="6.201453"><name>Schiermonnikoog, Veerdam</name><type>Halte</type></wpt>
   <trk><name>Lijn 3 (Veerdam - Klein Zwitserland) - Schiermonnikoog, Karrepad/Torenvlakte naar Schiermonnikoog, Veerdam</name><trkseg>
     <trkpt lat="53.4817679" lon="6.1568356"/>
     <trkpt lat="53.4817502" lon="6.1567901"/>

@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 85 - Oosterwolde, Busstation naar Leek, Centrum</name></metadata>
+  <wpt lat="52.988949" lon="6.294560"><name>Oosterwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.987159" lon="6.301671"><name>Oosterwolde, Houtwal</name><type>Halte</type></wpt>
+  <wpt lat="52.993961" lon="6.306011"><name>Oosterwolde, Schottelenburgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.006177" lon="6.302924"><name>Weper, Weper</name><type>Halte</type></wpt>
+  <wpt lat="53.014810" lon="6.327035"><name>Weper, Nieuw Weper</name><type>Halte</type></wpt>
+  <wpt lat="53.040267" lon="6.331093"><name>Haule, Rolpaal</name><type>Halte</type></wpt>
+  <wpt lat="53.057813" lon="6.333390"><name>Haulerwijk, Scheidingsreed</name><type>Halte</type></wpt>
+  <wpt lat="53.063151" lon="6.331134"><name>Haulerwijk, Valckeniersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.065415" lon="6.333299"><name>Haulerwijk, Laweijstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.068073" lon="6.331943"><name>Haulerwijk, Mr. v. Ekstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.071385" lon="6.332260"><name>Haulerwijk, Leeksterweg 59</name><type>Halte</type></wpt>
+  <wpt lat="53.075724" lon="6.333190"><name>Een West, Verl. Scheidingsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.081293" lon="6.336506"><name>Een West,  Vennootsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.085022" lon="6.338676"><name>Een West, Bakkeveenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.091305" lon="6.340360"><name>Zevenhuizen, Grensweg</name><type>Halte</type></wpt>
+  <wpt lat="53.096753" lon="6.341815"><name>Zevenhuizen, Dwarshaspel</name><type>Halte</type></wpt>
+  <wpt lat="53.105360" lon="6.344408"><name>Zevenhuizen, De Haspel</name><type>Halte</type></wpt>
+  <wpt lat="53.109533" lon="6.345465"><name>Zevenhuizen, Oudestreek 47</name><type>Halte</type></wpt>
+  <wpt lat="53.114830" lon="6.346149"><name>Zevenhuizen, Oudewijk</name><type>Halte</type></wpt>
+  <wpt lat="53.118780" lon="6.346633"><name>Zevenhuizen, Oudestreek 9</name><type>Halte</type></wpt>
+  <wpt lat="53.122147" lon="6.347075"><name>Zevenhuizen, Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.124980" lon="6.348899"><name>Zevenhuizen, Hoofddiep</name><type>Halte</type></wpt>
+  <wpt lat="53.127637" lon="6.351557"><name>Zevenhuizen, Evertswijk</name><type>Halte</type></wpt>
+  <wpt lat="53.136145" lon="6.360291"><name>Zevenhuizen, Jonkersvaart</name><type>Halte</type></wpt>
+  <wpt lat="53.137890" lon="6.360641"><name>Zevenhuizen, Oostindischewijk</name><type>Halte</type></wpt>
+  <wpt lat="53.147356" lon="6.373266"><name>Leek, Oostindie</name><type>Halte</type></wpt>
+  <wpt lat="53.153887" lon="6.370354"><name>Leek, Kalkoven</name><type>Halte</type></wpt>
+  <wpt lat="53.157906" lon="6.368895"><name>Leek, B. v Rasquertstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.162328" lon="6.368747"><name>Leek, Weth. I. Hutstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163269" lon="6.375487"><name>Leek, Nijenoertweg</name><type>Halte</type></wpt>
+  <wpt lat="53.163597" lon="6.380065"><name>Leek, Euroweg</name><type>Halte</type></wpt>
+  <wpt lat="53.163765" lon="6.389395"><name>Leek, Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 85 - Oosterwolde, Busstation naar Leek, Centrum</name><trkseg>
     <trkpt lat="52.9889981" lon="6.2945584"/>
     <trkpt lat="52.9889969" lon="6.2947073"/>

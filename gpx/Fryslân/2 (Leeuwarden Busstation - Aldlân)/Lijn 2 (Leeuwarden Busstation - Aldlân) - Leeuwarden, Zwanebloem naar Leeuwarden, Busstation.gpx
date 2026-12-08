@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 2 (Leeuwarden Busstation - Aldlân) - Leeuwarden, Zwanebloem naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.190759" lon="5.832976"><name>Leeuwarden, Zwanebloem</name><type>Halte</type></wpt>
+  <wpt lat="53.188740" lon="5.832087"><name>Leeuwarden, Maagdepalm</name><type>Halte</type></wpt>
+  <wpt lat="53.188433" lon="5.827880"><name>Leeuwarden, Winkelcentrum Aldlân</name><type>Halte</type></wpt>
+  <wpt lat="53.187630" lon="5.823668"><name>Leeuwarden, Daslook</name><type>Halte</type></wpt>
+  <wpt lat="53.187108" lon="5.821389"><name>Leeuwarden, Ereprijs</name><type>Halte</type></wpt>
+  <wpt lat="53.186720" lon="5.814399"><name>Leeuwarden, Raaigras</name><type>Halte</type></wpt>
+  <wpt lat="53.186636" lon="5.810314"><name>Leeuwarden, Rietgras</name><type>Halte</type></wpt>
+  <wpt lat="53.189591" lon="5.808592"><name>Leeuwarden, Frisius MC</name><type>Halte</type></wpt>
+  <wpt lat="53.191064" lon="5.806552"><name>Leeuwarden, Jansoniusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.191059" lon="5.802069"><name>Leeuwarden, Sierksmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.192132" lon="5.798159"><name>Leeuwarden, Verlengde Schrans</name><type>Halte</type></wpt>
+  <wpt lat="53.194583" lon="5.798766"><name>Leeuwarden, Emmanuel Murandstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.195790" lon="5.798426"><name>Leeuwarden, Schrans</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 2 (Leeuwarden Busstation - Aldlân) - Leeuwarden, Zwanebloem naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.1907501" lon="5.8329305"/>
     <trkpt lat="53.1907682" lon="5.8329158"/>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 4 (Leeuwarden Busstation - Nijlân) - Leeuwarden, Busstation naar Leeuwarden, Mauritsplein</name></metadata>
+  <wpt lat="53.196386" lon="5.790834"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197126" lon="5.782899"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.189793" lon="5.779850"><name>Leeuwarden, Bordineweg</name><type>Halte</type></wpt>
+  <wpt lat="53.187626" lon="5.780777"><name>Leeuwarden, Uiterdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.185220" lon="5.782939"><name>Leeuwarden, Nijlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.184719" lon="5.787617"><name>Leeuwarden, Margrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.184704" lon="5.792227"><name>Leeuwarden, Nijlânstate</name><type>Halte</type></wpt>
+  <wpt lat="53.184829" lon="5.795187"><name>Leeuwarden, Mauritsplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 4 (Leeuwarden Busstation - Nijlân) - Leeuwarden, Busstation naar Leeuwarden, Mauritsplein</name><trkseg>
     <trkpt lat="53.1963984" lon="5.7908525"/>
     <trkpt lat="53.1963803" lon="5.7908823"/>

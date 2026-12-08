@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 44 - Schoonebeek, Lauensteinstraat naar Zuidbarge, Rietlandenstraat</name></metadata>
+  <wpt lat="52.664784" lon="6.875829"><name>Schoonebeek, Lauensteinstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.663507" lon="6.880328"><name>Schoonebeek, Europaweg 140</name><type>Halte</type></wpt>
+  <wpt lat="52.666541" lon="6.887510"><name>Schoonebeek, Burg. Osselaan</name><type>Halte</type></wpt>
+  <wpt lat="52.679707" lon="6.900286"><name>Schoonebeek, Kanaalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.687363" lon="6.913965"><name>Amsterdamscheveld, Brug de Peel</name><type>Halte</type></wpt>
+  <wpt lat="52.694233" lon="6.919393"><name>Schoonebeek, Beekweg</name><type>Halte</type></wpt>
+  <wpt lat="52.699775" lon="6.923201"><name>Amsterdamscheveld, Noordersloot</name><type>Halte</type></wpt>
+  <wpt lat="52.708105" lon="6.925104"><name>Erica, Pannekoekendijk 10</name><type>Halte</type></wpt>
+  <wpt lat="52.712276" lon="6.926009"><name>Erica, Brug</name><type>Halte</type></wpt>
+  <wpt lat="52.715409" lon="6.926812"><name>Erica, Veenschapswijk</name><type>Halte</type></wpt>
+  <wpt lat="52.719605" lon="6.927806"><name>Erica, Havenstr. 121</name><type>Halte</type></wpt>
+  <wpt lat="52.723350" lon="6.926503"><name>Erica, Ericasestr. 82</name><type>Halte</type></wpt>
+  <wpt lat="52.728306" lon="6.923036"><name>Zuidbarge, Verl. Herendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.735216" lon="6.918168"><name>Zuidbarge, Rhodonietdreef</name><type>Halte</type></wpt>
+  <wpt lat="52.740496" lon="6.914036"><name>Zuidbarge, Ericasestr. 15</name><type>Halte</type></wpt>
+  <wpt lat="52.745411" lon="6.909901"><name>Zuidbarge, Veldstukken</name><type>Halte</type></wpt>
+  <wpt lat="52.751056" lon="6.917943"><name>Zuidbarge, C. Houtmanstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.757109" lon="6.913086"><name>Zuidbarge, Rietlandenstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 44 - Schoonebeek, Lauensteinstraat naar Zuidbarge, Rietlandenstraat</name><trkseg>
     <trkpt lat="52.6648285" lon="6.8757984"/>
     <trkpt lat="52.6648356" lon="6.8759465"/>

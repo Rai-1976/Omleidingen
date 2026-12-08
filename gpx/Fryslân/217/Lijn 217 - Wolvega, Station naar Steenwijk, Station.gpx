@@ -1,6 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 217 - Wolvega, Station naar Steenwijk, Station</name></metadata>
+  <wpt lat="52.879508" lon="6.005078"><name>Wolvega, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.884449" lon="6.004707"><name>Wolvega, Om den Noort</name><type>Halte</type></wpt>
+  <wpt lat="52.891191" lon="6.053832"><name>Oldeholtpade, Oldeholtpade Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.909567" lon="6.080792"><name>Nijeholtpade, Nijeholtpade Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.876786" lon="6.007699"><name>Wolvega, Hoofdstraat Oost</name><type>Halte</type></wpt>
+  <wpt lat="52.872943" lon="6.005572"><name>Wolvega, Lindenoord</name><type>Halte</type></wpt>
+  <wpt lat="52.858003" lon="6.023620"><name>De Blesse, De Linde</name><type>Halte</type></wpt>
+  <wpt lat="52.845468" lon="6.037341"><name>De Blesse, Noord</name><type>Halte</type></wpt>
+  <wpt lat="52.844780" lon="6.039942"><name>De Blesse, Nieuwstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.846812" lon="6.044058"><name>De Blesse, Spoorlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.850692" lon="6.057510"><name>Peperga, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.855603" lon="6.070297"><name>Steggerda, Vaartweg</name><type>Halte</type></wpt>
+  <wpt lat="52.857446" lon="6.075850"><name>Steggerda, Mulderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.861607" lon="6.086687"><name>Steggerda, Zevenroeden</name><type>Halte</type></wpt>
+  <wpt lat="52.866762" lon="6.099397"><name>Steggerda, Hoeveweg</name><type>Halte</type></wpt>
+  <wpt lat="52.869646" lon="6.107290"><name>Steggerda, Oost</name><type>Halte</type></wpt>
+  <wpt lat="52.873307" lon="6.115524"><name>Vinkega, Schoollaan</name><type>Halte</type></wpt>
+  <wpt lat="52.879321" lon="6.126987"><name>Vinkega, Molenburen</name><type>Halte</type></wpt>
+  <wpt lat="52.886462" lon="6.134917"><name>Noordwolde, Haenepolle</name><type>Halte</type></wpt>
+  <wpt lat="52.890807" lon="6.134963"><name>Noordwolde, De Gelde</name><type>Halte</type></wpt>
+  <wpt lat="52.932728" lon="6.133858"><name>Oldeberkoop, Oldeberkoop Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.911150" lon="6.151634"><name>Zandhuizen, Zandhuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.894749" lon="6.147961"><name>Noordwolde, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.892287" lon="6.144158"><name>Noordwolde, Vlechtmuseum</name><type>Halte</type></wpt>
+  <wpt lat="52.889233" lon="6.141230"><name>Noordwolde, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.887527" lon="6.142505"><name>Noordwolde, Dwarsvaartweg</name><type>Halte</type></wpt>
+  <wpt lat="52.879586" lon="6.148678"><name>Noordwolde-Zuid, Mauritsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.875463" lon="6.151909"><name>Noordwolde-Zuid, Zuiderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.870292" lon="6.154639"><name>Noordwolde-Zuid, Vierdeparten</name><type>Halte</type></wpt>
+  <wpt lat="52.858400" lon="6.165685"><name>Wilhelminaoord, De Menning</name><type>Halte</type></wpt>
+  <wpt lat="52.848281" lon="6.184606"><name>Frederiksoord, Prins Hendriklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.843995" lon="6.185419"><name>Frederiksoord, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.841335" lon="6.177266"><name>Frederiksoord, De Delle</name><type>Halte</type></wpt>
+  <wpt lat="52.836700" lon="6.166307"><name>Nijensleek, Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="52.830043" lon="6.154551"><name>Nijensleek, Bosschasteeg</name><type>Halte</type></wpt>
+  <wpt lat="52.826937" lon="6.145592"><name>Eesveen, Gierwal</name><type>Halte</type></wpt>
+  <wpt lat="52.822926" lon="6.141558"><name>Eesveen, De Eese</name><type>Halte</type></wpt>
+  <wpt lat="52.811694" lon="6.134739"><name>Eesveen, Bultweg</name><type>Halte</type></wpt>
+  <wpt lat="52.802907" lon="6.127310"><name>Steenwijk, Hooilanden</name><type>Halte</type></wpt>
+  <wpt lat="52.793566" lon="6.122608"><name>Steenwijk, Oostermeenthe</name><type>Halte</type></wpt>
+  <wpt lat="52.790599" lon="6.118026"><name>Steenwijk, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 217 - Wolvega, Station naar Steenwijk, Station</name><trkseg>
     <trkpt lat="52.8794571" lon="6.0049885"/>
     <trkpt lat="52.8796109" lon="6.0047827"/>

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 110 - Groningen, Hoofdstation naar Groningen, Jan Luykenstraat</name></metadata>
+  <wpt lat="53.209639" lon="6.562116"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204159" lon="6.563547"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.200140" lon="6.566596"><name>Groningen, H. R. Holststraat</name><type>Halte</type></wpt>
+  <wpt lat="53.197744" lon="6.569882"><name>Groningen, Jan Luykenstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 110 - Groningen, Hoofdstation naar Groningen, Jan Luykenstraat</name><trkseg>
     <trkpt lat="53.2096104" lon="6.5621087"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 11 (P+R Reitdiep - Hoofdstation (Via Ring Noord)) - Groningen, P+R Reitdiep naar Groningen, Hoofdstation uitstaphalte ZZ</name></metadata>
+  <wpt lat="53.236472" lon="6.520220"><name>Groningen, P+R Reitdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.233359" lon="6.539787"><name>Groningen, Kometenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.230870" lon="6.542891"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.232248" lon="6.550373"><name>Groningen, Elzenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.232125" lon="6.553277"><name>Groningen, Abeelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229976" lon="6.555664"><name>Groningen, Station Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.227402" lon="6.560277"><name>Groningen, Noorderplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.224181" lon="6.564240"><name>Groningen, Pijpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223805" lon="6.569317"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.220470" lon="6.570991"><name>Groningen, St. Jansbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 11 (P+R Reitdiep - Hoofdstation (Via Ring Noord)) - Groningen, P+R Reitdiep naar Groningen, Hoofdstation uitstaphalte ZZ</name><trkseg>
     <trkpt lat="53.2364502" lon="6.5203005"/>
     <trkpt lat="53.2363341" lon="6.5202225"/>

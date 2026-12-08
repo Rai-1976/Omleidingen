@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 12 - Drachten, Transferium Oost - Buitenpost, Station (heen en terug)</name></metadata>
+  <wpt lat="53.105450" lon="6.125734"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103364" lon="6.100483"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.103141" lon="6.091758"><name>Drachten, Gauke Boelensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.103084" lon="6.084105"><name>Drachten, Zuiderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.108878" lon="6.081071"><name>Drachten, Omloop</name><type>Halte</type></wpt>
+  <wpt lat="53.122151" lon="6.079420"><name>Drachten, Noorderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.127313" lon="6.085442"><name>Drachten, Burmaniapark</name><type>Halte</type></wpt>
+  <wpt lat="53.130179" lon="6.082041"><name>Drachten, Nijtap</name><type>Halte</type></wpt>
+  <wpt lat="53.134381" lon="6.086007"><name>Drachten, Carpool Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.141485" lon="6.106782"><name>Rottevalle, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="53.147438" lon="6.114050"><name>Rottevalle, Foudenswei</name><type>Halte</type></wpt>
+  <wpt lat="53.174226" lon="6.141057"><name>Surhuisterveen, Blauwhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.177071" lon="6.152735"><name>Surhuisterveen, Nieuw Ophuis</name><type>Halte</type></wpt>
+  <wpt lat="53.178426" lon="6.156667"><name>Surhuisterveen, Havenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.183647" lon="6.166382"><name>Surhuisterveen, Nije Jirden</name><type>Halte</type></wpt>
+  <wpt lat="53.184862" lon="6.173881"><name>Surhuisterveen, De Wielewaal</name><type>Halte</type></wpt>
+  <wpt lat="53.185085" lon="6.179852"><name>Surhuisterveen, Zwitserlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.186255" lon="6.184642"><name>Surhuizum, Koartwâld</name><type>Halte</type></wpt>
+  <wpt lat="53.198401" lon="6.183697"><name>Surhuizum, It Súd</name><type>Halte</type></wpt>
+  <wpt lat="53.204992" lon="6.178322"><name>Surhuizum, Bartemerwei</name><type>Halte</type></wpt>
+  <wpt lat="53.210241" lon="6.173697"><name>Surhuizum, It Noard</name><type>Halte</type></wpt>
+  <wpt lat="53.214940" lon="6.164862"><name>Augustinusga, W.B. van der Kooiwei</name><type>Halte</type></wpt>
+  <wpt lat="53.218694" lon="6.164177"><name>Augustinusga, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.229476" lon="6.172051"><name>Augustinusga, Blauwverlaat</name><type>Halte</type></wpt>
+  <wpt lat="53.243915" lon="6.154959"><name>Buitenpost, Oude Dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.248094" lon="6.148594"><name>Buitenpost, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.246739" lon="6.140890"><name>Buitenpost, Molenerf</name><type>Halte</type></wpt>
+  <wpt lat="53.249321" lon="6.139969"><name>Buitenpost, De Achtkant</name><type>Halte</type></wpt>
+  <wpt lat="53.254482" lon="6.143616"><name>Buitenpost, De Roskam</name><type>Halte</type></wpt>
+  <wpt lat="53.256184" lon="6.144652"><name>Buitenpost, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.256184" lon="6.144652"><name>Buitenpost, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.254366" lon="6.143610"><name>Buitenpost, De Roskam</name><type>Halte</type></wpt>
+  <wpt lat="53.249347" lon="6.139818"><name>Buitenpost, De Achtkant</name><type>Halte</type></wpt>
+  <wpt lat="53.246637" lon="6.140924"><name>Buitenpost, Molenerf</name><type>Halte</type></wpt>
+  <wpt lat="53.248426" lon="6.149546"><name>Buitenpost, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.243821" lon="6.154920"><name>Buitenpost, Oude Dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.228810" lon="6.172346"><name>Augustinusga, Blauwverlaat</name><type>Halte</type></wpt>
+  <wpt lat="53.218791" lon="6.164039"><name>Augustinusga, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.214833" lon="6.164769"><name>Augustinusga, W.B. van der Kooiwei</name><type>Halte</type></wpt>
+  <wpt lat="53.210090" lon="6.173759"><name>Surhuizum, It Noard</name><type>Halte</type></wpt>
+  <wpt lat="53.204906" lon="6.178262"><name>Surhuizum, Bartemerwei</name><type>Halte</type></wpt>
+  <wpt lat="53.198322" lon="6.183508"><name>Surhuizum, It Súd</name><type>Halte</type></wpt>
+  <wpt lat="53.185729" lon="6.183800"><name>Surhuizum, Koartwâld</name><type>Halte</type></wpt>
+  <wpt lat="53.185250" lon="6.179703"><name>Surhuisterveen, Zwitserlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.185251" lon="6.174854"><name>Surhuisterveen, De Wielewaal</name><type>Halte</type></wpt>
+  <wpt lat="53.183875" lon="6.165833"><name>Surhuisterveen, Nije Jirden</name><type>Halte</type></wpt>
+  <wpt lat="53.178147" lon="6.155636"><name>Surhuisterveen, Havenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.176749" lon="6.151575"><name>Surhuisterveen, Nieuw Ophuis</name><type>Halte</type></wpt>
+  <wpt lat="53.174450" lon="6.141995"><name>Surhuisterveen, Blauwhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.145784" lon="6.113286"><name>Rottevalle, Foudenswei</name><type>Halte</type></wpt>
+  <wpt lat="53.141356" lon="6.105652"><name>Rottevalle, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134359" lon="6.086164"><name>Drachten, Carpool Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.129699" lon="6.082365"><name>Drachten, Nijtap</name><type>Halte</type></wpt>
+  <wpt lat="53.126679" lon="6.086143"><name>Drachten, Burmaniapark</name><type>Halte</type></wpt>
+  <wpt lat="53.122210" lon="6.079391"><name>Drachten, Noorderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.109077" lon="6.080668"><name>Drachten, Omloop</name><type>Halte</type></wpt>
+  <wpt lat="53.102970" lon="6.083506"><name>Drachten, Zuiderhogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.103024" lon="6.091150"><name>Drachten, Gauke Boelensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.103301" lon="6.100010"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.105975" lon="6.125646"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
   <trk><name>Lijn 12 - Drachten, Transferium Oost - Buitenpost, Station (heen en terug)</name><trkseg>
     <trkpt lat="53.1053748" lon="6.1256741"/>
     <trkpt lat="53.1053839" lon="6.1256594"/>

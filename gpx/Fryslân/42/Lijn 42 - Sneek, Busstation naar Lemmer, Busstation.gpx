@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 42 - Sneek, Busstation naar Lemmer, Busstation</name></metadata>
+  <wpt lat="53.032075" lon="5.651683"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.014159" lon="5.615437"><name>IJlst, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.977830" lon="5.614680"><name>Heeg, Industrieterrein</name><type>Halte</type></wpt>
+  <wpt lat="52.977411" lon="5.622003"><name>Heeg, Osingahuzen</name><type>Halte</type></wpt>
+  <wpt lat="52.978537" lon="5.646813"><name>Hommerts, Nieuwbouw</name><type>Halte</type></wpt>
+  <wpt lat="52.974334" lon="5.649735"><name>Hommerts, Zuid</name><type>Halte</type></wpt>
+  <wpt lat="52.957083" lon="5.652399"><name>Koufurderrige, Koufurderrige</name><type>Halte</type></wpt>
+  <wpt lat="52.942546" lon="5.647372"><name>Woudsend, Wellebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.927128" lon="5.673363"><name>Tjerkgaast, Strjitwei</name><type>Halte</type></wpt>
+  <wpt lat="52.910978" lon="5.699181"><name>Spannenburg, Spannenburg</name><type>Halte</type></wpt>
+  <wpt lat="52.889325" lon="5.736031"><name>Follega, Follega</name><type>Halte</type></wpt>
+  <wpt lat="52.875456" lon="5.734382"><name>Follega, Zeldenrust</name><type>Halte</type></wpt>
+  <wpt lat="52.862813" lon="5.724704"><name>Easterga, Easterga</name><type>Halte</type></wpt>
+  <wpt lat="52.855087" lon="5.717340"><name>Lemmer, Begraafplaats</name><type>Halte</type></wpt>
+  <wpt lat="52.851761" lon="5.711184"><name>Lemmer, Orion</name><type>Halte</type></wpt>
+  <wpt lat="52.852788" lon="5.703680"><name>Lemmer, Gemini</name><type>Halte</type></wpt>
+  <wpt lat="52.849640" lon="5.701015"><name>Lemmer, Frieslandpark</name><type>Halte</type></wpt>
+  <wpt lat="52.847537" lon="5.705696"><name>Lemmer, Urkerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.846396" lon="5.710565"><name>Lemmer, Pampusstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.847870" lon="5.721207"><name>Lemmer, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 42 - Sneek, Busstation naar Lemmer, Busstation</name><trkseg>
     <trkpt lat="53.0320840" lon="5.6516492"/>
     <trkpt lat="53.0321288" lon="5.6517240"/>

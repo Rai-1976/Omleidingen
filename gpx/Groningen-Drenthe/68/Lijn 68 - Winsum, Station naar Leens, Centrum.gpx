@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 68 - Winsum, Station naar Leens, Centrum</name></metadata>
+  <wpt lat="53.329642" lon="6.519980"><name>Winsum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.324837" lon="6.518534"><name>Winsum, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.329385" lon="6.512601"><name>Winsum, Priorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.334322" lon="6.511588"><name>Winsum, Rotonde N361</name><type>Halte</type></wpt>
+  <wpt lat="53.361513" lon="6.509208"><name>Baflo, Maarhuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.385418" lon="6.509906"><name>Den Andel, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.393415" lon="6.507060"><name>Den Andel, Boschweg</name><type>Halte</type></wpt>
+  <wpt lat="53.400180" lon="6.479777"><name>Westernieland, J Heidemastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.399977" lon="6.460478"><name>Pieterburen, Oosterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.400029" lon="6.453589"><name>Pieterburen, Pieterplein</name><type>Halte</type></wpt>
+  <wpt lat="53.401234" lon="6.444417"><name>Pieterburen, Wiebenerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.402766" lon="6.425624"><name>Wierhuizen, Wierhuisterweg 16</name><type>Halte</type></wpt>
+  <wpt lat="53.394375" lon="6.424155"><name>Broek, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.395214" lon="6.406893"><name>Kleine Huisjes, Dijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.387890" lon="6.405182"><name>Kloosterburen, H. v Cappenbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.387716" lon="6.396223"><name>Kloosterburen, Hoofdstraat 44</name><type>Halte</type></wpt>
+  <wpt lat="53.387759" lon="6.391058"><name>Kloosterburen, Kloostersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.388108" lon="6.383111"><name>Kloosterburen, Westerklooster</name><type>Halte</type></wpt>
+  <wpt lat="53.388157" lon="6.374956"><name>Kruisweg, Hogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.388117" lon="6.370465"><name>Kruisweg, Julianatocht</name><type>Halte</type></wpt>
+  <wpt lat="53.388368" lon="6.365237"><name>Hornhuizen, Tammingastraat 11</name><type>Halte</type></wpt>
+  <wpt lat="53.388178" lon="6.359518"><name>Hornhuizen, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.360484" lon="6.374728"><name>Leens, Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 68 - Winsum, Station naar Leens, Centrum</name><trkseg>
     <trkpt lat="53.3296488" lon="6.5199439"/>
     <trkpt lat="53.3296577" lon="6.5199442"/>

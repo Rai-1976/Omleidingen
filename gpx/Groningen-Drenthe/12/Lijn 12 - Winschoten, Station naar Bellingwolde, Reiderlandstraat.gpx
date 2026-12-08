@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 12 - Winschoten, Station naar Bellingwolde, Reiderlandstraat</name></metadata>
+  <wpt lat="53.139226" lon="7.036948"><name>Winschoten, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.135795" lon="7.042709"><name>Winschoten, Vondellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.133786" lon="7.043728"><name>Winschoten, Blijhamsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.115467" lon="7.057297"><name>Blijham, Turfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.112425" lon="7.073206"><name>Blijham, Oosteinde</name><type>Halte</type></wpt>
+  <wpt lat="53.112671" lon="7.082955"><name>Blijham, Oosterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.108295" lon="7.094070"><name>Blijham, Voorwoldweg</name><type>Halte</type></wpt>
+  <wpt lat="53.100003" lon="7.140797"><name>Bellingwolde, Groene Kruislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.100465" lon="7.144906"><name>Bellingwolde, Merellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.102169" lon="7.147400"><name>Bellingwolde, Heemhof</name><type>Halte</type></wpt>
+  <wpt lat="53.106149" lon="7.153513"><name>Bellingwolde, Sportweg</name><type>Halte</type></wpt>
+  <wpt lat="53.107871" lon="7.156288"><name>Bellingwolde, Meerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.112347" lon="7.162211"><name>Bellingwolde, Tweekarspelenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.115187" lon="7.164780"><name>Bellingwolde, Koloniesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.118900" lon="7.166435"><name>Bellingwolde, Hoofdweg 246</name><type>Halte</type></wpt>
+  <wpt lat="53.119780" lon="7.168441"><name>Bellingwolde, Kerkweg</name><type>Halte</type></wpt>
+  <wpt lat="53.117717" lon="7.175028"><name>Bellingwolde, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.122833" lon="7.174600"><name>Bellingwolde, Noorderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.124093" lon="7.169487"><name>Bellingwolde, Reiderlandstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 12 - Winschoten, Station naar Bellingwolde, Reiderlandstraat</name><trkseg>
     <trkpt lat="53.1391947" lon="7.0369227"/>
     <trkpt lat="53.1391784" lon="7.0368025"/>

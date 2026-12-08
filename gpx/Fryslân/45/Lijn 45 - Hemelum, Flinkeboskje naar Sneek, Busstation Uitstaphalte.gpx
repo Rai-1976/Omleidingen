@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 45 - Hemelum, Flinkeboskje naar Sneek, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="52.887409" lon="5.481462"><name>Hemelum, Flinkeboskje</name><type>Halte</type></wpt>
+  <wpt lat="52.896811" lon="5.508587"><name>Kolderwolde, Kolderwolde</name><type>Halte</type></wpt>
+  <wpt lat="52.902594" lon="5.521266"><name>Oudega DFM, Oudega</name><type>Halte</type></wpt>
+  <wpt lat="52.910640" lon="5.533361"><name>Oudega DFM, Sportveld</name><type>Halte</type></wpt>
+  <wpt lat="52.918079" lon="5.542232"><name>Elahuizen, Oudega Elahuizen</name><type>Halte</type></wpt>
+  <wpt lat="52.923546" lon="5.539411"><name>Elahuizen, Elahuizen</name><type>Halte</type></wpt>
+  <wpt lat="52.928590" lon="5.543205"><name>Elahuizen, Watersportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="52.934823" lon="5.572052"><name>Elahuizen, Trophorne</name><type>Halte</type></wpt>
+  <wpt lat="52.927262" lon="5.596022"><name>Ypecolsgea, Waterloo</name><type>Halte</type></wpt>
+  <wpt lat="52.933991" lon="5.607708"><name>Ypecolsgea, Ypecolsgea</name><type>Halte</type></wpt>
+  <wpt lat="52.943772" lon="5.626670"><name>Woudsend, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.943078" lon="5.633772"><name>Woudsend, Brug</name><type>Halte</type></wpt>
+  <wpt lat="52.942706" lon="5.647983"><name>Woudsend, Wellebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.955699" lon="5.652867"><name>Koufurderrige, Koufurderrige</name><type>Halte</type></wpt>
+  <wpt lat="52.975250" lon="5.649949"><name>Hommerts, Zuid</name><type>Halte</type></wpt>
+  <wpt lat="52.980839" lon="5.650102"><name>Hommerts, Weg naar Heeg</name><type>Halte</type></wpt>
+  <wpt lat="52.990320" lon="5.650010"><name>Hommerts, Smidspolle</name><type>Halte</type></wpt>
+  <wpt lat="52.996329" lon="5.651360"><name>Jutrijp, Jutrijp</name><type>Halte</type></wpt>
+  <wpt lat="53.018455" lon="5.654760"><name>Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="53.026463" lon="5.656162"><name>Sneek, Frieswijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.030357" lon="5.661858"><name>Sneek, Grootzand</name><type>Halte</type></wpt>
+  <wpt lat="53.032791" lon="5.662288"><name>Sneek, Oosterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.033968" lon="5.658739"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.031807" lon="5.651639"><name>Sneek, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 45 - Hemelum, Flinkeboskje naar Sneek, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="52.8874179" lon="5.4814171"/>
     <trkpt lat="52.8874359" lon="5.4814320"/>

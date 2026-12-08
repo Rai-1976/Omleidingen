@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 29 - Schoonloo, Olle Hullenweg naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.900721" lon="6.703317"><name>Schoonloo, Olle Hullenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.891104" lon="6.711052"><name>Ellertshaar, Ellertshaar</name><type>Halte</type></wpt>
+  <wpt lat="52.878685" lon="6.720937"><name>Schoonloo, Hoofdstraat 38</name><type>Halte</type></wpt>
+  <wpt lat="52.871960" lon="6.728668"><name>De Kiel, Rolderstraat 57</name><type>Halte</type></wpt>
+  <wpt lat="52.867627" lon="6.739464"><name>De Kiel, Noorderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.862326" lon="6.746376"><name>De Kiel, Eeserstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.857317" lon="6.749633"><name>De Kiel, De Tip</name><type>Halte</type></wpt>
+  <wpt lat="52.853055" lon="6.752413"><name>Schoonoord, Ellert en Brammert</name><type>Halte</type></wpt>
+  <wpt lat="52.849348" lon="6.754819"><name>Schoonoord, Tramstraat 43</name><type>Halte</type></wpt>
+  <wpt lat="52.845757" lon="6.757203"><name>Schoonoord, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.841542" lon="6.760020"><name>Schoonoord, Sportparklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.836479" lon="6.764239"><name>Schoonoord, Slenerweg 80</name><type>Halte</type></wpt>
+  <wpt lat="52.832654" lon="6.767436"><name>Schoonoord, Slenerweg 86</name><type>Halte</type></wpt>
+  <wpt lat="52.828853" lon="6.770631"><name>Schoonoord, Slenerweg 79</name><type>Halte</type></wpt>
+  <wpt lat="52.821164" lon="6.777120"><name>Schoonoord, Papeloze Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.812025" lon="6.786747"><name>Noord Sleen, Kibbelveen</name><type>Halte</type></wpt>
+  <wpt lat="52.804726" lon="6.792343"><name>Noord Sleen, De Kibbelkoele</name><type>Halte</type></wpt>
+  <wpt lat="52.797460" lon="6.794881"><name>Noord Sleen, 't Haantje</name><type>Halte</type></wpt>
+  <wpt lat="52.793559" lon="6.794725"><name>Noord Sleen, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.774462" lon="6.807476"><name>Sleen, Boelkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.767859" lon="6.808502"><name>Sleen, Bannerschultestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.755973" lon="6.819042"><name>Erm, Oosterlangen</name><type>Halte</type></wpt>
+  <wpt lat="52.751993" lon="6.819765"><name>Erm, Esweg</name><type>Halte</type></wpt>
+  <wpt lat="52.788420" lon="6.889562"><name>Emmen, Frieslandweg</name><type>Halte</type></wpt>
+  <wpt lat="52.788797" lon="6.892619"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 29 - Schoonloo, Olle Hullenweg naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.9007413" lon="6.7033811"/>
     <trkpt lat="52.9006144" lon="6.7034813"/>

@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 2 (Veerhaven - Nes - Buren v.v.) - Buren, Pastoor Scholtenweg naar Nes, Veerhaven</name></metadata>
+  <wpt lat="53.447208" lon="5.797184"><name>Buren, Pastoor Scholtenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.447579" lon="5.799552"><name>Buren, Centrum Buren</name><type>Halte</type></wpt>
+  <wpt lat="53.449640" lon="5.800371"><name>Buren, Waddenresidentie Ameland</name><type>Halte</type></wpt>
+  <wpt lat="53.453956" lon="5.803048"><name>Buren, Kiekduun/Klein Vaarwater</name><type>Halte</type></wpt>
+  <wpt lat="53.456478" lon="5.804045"><name>Buren, Grauwe Duun</name><type>Halte</type></wpt>
+  <wpt lat="53.456883" lon="5.801144"><name>Buren, Brouwerspad</name><type>Halte</type></wpt>
+  <wpt lat="53.455715" lon="5.795999"><name>Buren, Willemspad</name><type>Halte</type></wpt>
+  <wpt lat="53.455520" lon="5.792913"><name>Buren, Binnenduinweg</name><type>Halte</type></wpt>
+  <wpt lat="53.454913" lon="5.786072"><name>Nes, Zwarteweg</name><type>Halte</type></wpt>
+  <wpt lat="53.455399" lon="5.777419"><name>Nes, Ostrea</name><type>Halte</type></wpt>
+  <wpt lat="53.457677" lon="5.777355"><name>Nes, Strand Nes</name><type>Halte</type></wpt>
+  <wpt lat="53.457384" lon="5.774940"><name>Nes, Duinoord</name><type>Halte</type></wpt>
+  <wpt lat="53.455448" lon="5.777329"><name>Nes, Ostrea</name><type>Halte</type></wpt>
+  <wpt lat="53.451936" lon="5.775944"><name>Nes, Hotels Nes/Ameland/Noordsee</name><type>Halte</type></wpt>
+  <wpt lat="53.450044" lon="5.773877"><name>Nes, Natuurcentrum/Bos en Duinzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.448412" lon="5.771315"><name>Nes, Noorderlicht</name><type>Halte</type></wpt>
+  <wpt lat="53.446435" lon="5.769185"><name>Nes, Centrum Nes</name><type>Halte</type></wpt>
+  <wpt lat="53.446215" lon="5.766802"><name>Nes, Ballumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.434544" lon="5.774793"><name>Nes, Veerhaven</name><type>Halte</type></wpt>
   <trk><name>Lijn 2 (Veerhaven - Nes - Buren v.v.) - Buren, Pastoor Scholtenweg naar Nes, Veerhaven</name><trkseg>
     <trkpt lat="53.4472473" lon="5.7971528"/>
     <trkpt lat="53.4472472" lon="5.7971678"/>

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 2 (West-Terschelling - Midsland - West aan Zee) - West-Terschelling, Haven naar West aan Zee, Hotel Paal 8 - variant 2</name></metadata>
+  <wpt lat="53.357942" lon="5.216537"><name>West-Terschelling, Haven</name><type>Halte</type></wpt>
+  <wpt lat="53.366699" lon="5.222795"><name>West-Terschelling, Hotel Schylge</name><type>Halte</type></wpt>
+  <wpt lat="53.368160" lon="5.230346"><name>West-Terschelling, Resort Dellewal/Stayokay</name><type>Halte</type></wpt>
+  <wpt lat="53.370553" lon="5.236060"><name>West-Terschelling, Hotel Bornholm</name><type>Halte</type></wpt>
+  <wpt lat="53.372902" lon="5.240943"><name>Halfweg, Camping Wulp</name><type>Halte</type></wpt>
+  <wpt lat="53.398395" lon="5.253788"><name>West aan Zee, Hotel Paal 8</name><type>Halte</type></wpt>
   <trk><name>Lijn 2 (West-Terschelling - Midsland - West aan Zee) - West-Terschelling, Haven naar West aan Zee, Hotel Paal 8 - variant 2</name><trkseg>
     <trkpt lat="53.3579480" lon="5.2166390"/>
     <trkpt lat="53.3577234" lon="5.2167150"/>

@@ -1,6 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 20 - Heerenveen, Busstation - Leeuwarden, Busstation (heen en terug)</name></metadata>
+  <wpt lat="52.959939" lon="5.916787"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962001" lon="5.921332"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.963879" lon="5.928484"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.964267" lon="5.938539"><name>Heerenveen, Industrieterrein</name><type>Halte</type></wpt>
+  <wpt lat="52.967891" lon="5.957273"><name>Heerenveen, Veensluis</name><type>Halte</type></wpt>
+  <wpt lat="52.968472" lon="5.967294"><name>De Knipe, Tramweg</name><type>Halte</type></wpt>
+  <wpt lat="52.968430" lon="5.973284"><name>De Knipe, It Slúske</name><type>Halte</type></wpt>
+  <wpt lat="52.988331" lon="6.003509"><name>Langezwaag, De Plasse</name><type>Halte</type></wpt>
+  <wpt lat="52.985814" lon="6.020982"><name>Langezwaag, Nieuwevaart</name><type>Halte</type></wpt>
+  <wpt lat="52.986150" lon="6.033492"><name>Langezwaag, Hegedyk</name><type>Halte</type></wpt>
+  <wpt lat="52.990652" lon="6.048607"><name>Gorredijk, Dekemaleane</name><type>Halte</type></wpt>
+  <wpt lat="52.994934" lon="6.054911"><name>Gorredijk, Kerkzicht</name><type>Halte</type></wpt>
+  <wpt lat="52.999135" lon="6.059783"><name>Gorredijk, De Miente</name><type>Halte</type></wpt>
+  <wpt lat="53.000568" lon="6.061455"><name>Gorredijk, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.006961" lon="6.052965"><name>Gorredijk, Kalkovens</name><type>Halte</type></wpt>
+  <wpt lat="53.010453" lon="6.057877"><name>Gorredijk, Wetterwille</name><type>Halte</type></wpt>
+  <wpt lat="53.006008" lon="6.064186"><name>Gorredijk, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.009389" lon="6.064543"><name>Gorredijk, Trimbeets</name><type>Halte</type></wpt>
+  <wpt lat="53.010944" lon="6.069164"><name>Gorredijk, Brouwerij</name><type>Halte</type></wpt>
+  <wpt lat="53.011985" lon="6.074392"><name>Gorredijk, Nijlân</name><type>Halte</type></wpt>
+  <wpt lat="53.015633" lon="6.081063"><name>Lippenhuizen, De Driehoek</name><type>Halte</type></wpt>
+  <wpt lat="53.022912" lon="6.077480"><name>Lippenhuizen, Buitenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.035292" lon="6.069933"><name>Lippenhuizen, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.045832" lon="6.070889"><name>Beetsterzwaag, Koefenne</name><type>Halte</type></wpt>
+  <wpt lat="53.055683" lon="6.071783"><name>Beetsterzwaag, It Merkelân</name><type>Halte</type></wpt>
+  <wpt lat="53.059165" lon="6.073328"><name>Beetsterzwaag, Overtuin</name><type>Halte</type></wpt>
+  <wpt lat="53.059227" lon="6.078357"><name>Beetsterzwaag, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.059200" lon="6.088945"><name>Beetsterzwaag, Lauswolt</name><type>Halte</type></wpt>
+  <wpt lat="53.060976" lon="6.095625"><name>Beetsterzwaag, De Horst</name><type>Halte</type></wpt>
+  <wpt lat="53.066797" lon="6.104056"><name>Olterterp, Olterterp</name><type>Halte</type></wpt>
+  <wpt lat="53.077986" lon="6.098765"><name>Drachten, Welgelegen</name><type>Halte</type></wpt>
+  <wpt lat="53.087649" lon="6.099870"><name>Drachten, Suderheide</name><type>Halte</type></wpt>
+  <wpt lat="53.097635" lon="6.099165"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.103423" lon="6.100705"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.107981" lon="6.108664"><name>Drachten, Zuidkade</name><type>Halte</type></wpt>
+  <wpt lat="53.114489" lon="6.107861"><name>Drachten, Langewijk</name><type>Halte</type></wpt>
+  <wpt lat="53.117678" lon="6.107485"><name>Drachten, De Knobben</name><type>Halte</type></wpt>
+  <wpt lat="53.119620" lon="6.101309"><name>Drachten, Schuttersveld</name><type>Halte</type></wpt>
+  <wpt lat="53.118467" lon="6.095980"><name>Drachten, Ringweg</name><type>Halte</type></wpt>
+  <wpt lat="53.121241" lon="6.093739"><name>Drachten, Het Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.124606" lon="6.089993"><name>Drachten, De Folgeren</name><type>Halte</type></wpt>
+  <wpt lat="53.127313" lon="6.085442"><name>Drachten, Burmaniapark</name><type>Halte</type></wpt>
+  <wpt lat="53.130179" lon="6.082041"><name>Drachten, Nijtap</name><type>Halte</type></wpt>
+  <wpt lat="53.134381" lon="6.086007"><name>Drachten, Carpool Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.146291" lon="6.021173"><name>Nijega, Nijega Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.154983" lon="5.968571"><name>Garyp, Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.180817" lon="5.821698"><name>Leeuwarden, Drachtsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.188397" lon="5.809834"><name>Leeuwarden, Henri Dunantweg</name><type>Halte</type></wpt>
+  <wpt lat="53.187221" lon="5.799773"><name>Leeuwarden, Aldlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.190077" lon="5.800144"><name>Leeuwarden, Borniastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.195066" lon="5.801945"><name>Leeuwarden, Huizumerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197473" lon="5.800303"><name>Leeuwarden, Klanderij</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196460" lon="5.791482"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197296" lon="5.800746"><name>Leeuwarden, Klanderij</name><type>Halte</type></wpt>
+  <wpt lat="53.194895" lon="5.801472"><name>Leeuwarden, Huizumerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.190497" lon="5.799826"><name>Leeuwarden, Borniastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.186381" lon="5.800586"><name>Leeuwarden, Aldlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.188219" lon="5.810272"><name>Leeuwarden, Henri Dunantweg</name><type>Halte</type></wpt>
+  <wpt lat="53.180395" lon="5.820599"><name>Leeuwarden, Drachtsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.153414" lon="5.971698"><name>Garyp, Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.144686" lon="6.021483"><name>Nijega, Nijega Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134359" lon="6.086164"><name>Drachten, Carpool Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.129699" lon="6.082365"><name>Drachten, Nijtap</name><type>Halte</type></wpt>
+  <wpt lat="53.126679" lon="6.086143"><name>Drachten, Burmaniapark</name><type>Halte</type></wpt>
+  <wpt lat="53.124248" lon="6.090368"><name>Drachten, De Folgeren</name><type>Halte</type></wpt>
+  <wpt lat="53.120847" lon="6.093825"><name>Drachten, Het Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.118444" lon="6.096189"><name>Drachten, Ringweg</name><type>Halte</type></wpt>
+  <wpt lat="53.119749" lon="6.102549"><name>Drachten, Schuttersveld</name><type>Halte</type></wpt>
+  <wpt lat="53.117503" lon="6.107391"><name>Drachten, De Knobben</name><type>Halte</type></wpt>
+  <wpt lat="53.114427" lon="6.107696"><name>Drachten, Langewijk</name><type>Halte</type></wpt>
+  <wpt lat="53.108195" lon="6.108458"><name>Drachten, Zuidkade</name><type>Halte</type></wpt>
+  <wpt lat="53.103211" lon="6.099830"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.097560" lon="6.099005"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.088369" lon="6.099697"><name>Drachten, Suderheide</name><type>Halte</type></wpt>
+  <wpt lat="53.077162" lon="6.098334"><name>Drachten, Welgelegen</name><type>Halte</type></wpt>
+  <wpt lat="53.066427" lon="6.103459"><name>Olterterp, Olterterp</name><type>Halte</type></wpt>
+  <wpt lat="53.060838" lon="6.095052"><name>Beetsterzwaag, De Horst</name><type>Halte</type></wpt>
+  <wpt lat="53.059254" lon="6.088525"><name>Beetsterzwaag, Lauswolt</name><type>Halte</type></wpt>
+  <wpt lat="53.059310" lon="6.077460"><name>Beetsterzwaag, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.059216" lon="6.073169"><name>Beetsterzwaag, Overtuin</name><type>Halte</type></wpt>
+  <wpt lat="53.055463" lon="6.072015"><name>Beetsterzwaag, It Merkelân</name><type>Halte</type></wpt>
+  <wpt lat="53.045397" lon="6.070729"><name>Beetsterzwaag, Koefenne</name><type>Halte</type></wpt>
+  <wpt lat="53.035175" lon="6.069923"><name>Lippenhuizen, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.022371" lon="6.077649"><name>Lippenhuizen, Buitenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.015669" lon="6.080849"><name>Lippenhuizen, De Driehoek</name><type>Halte</type></wpt>
+  <wpt lat="53.011922" lon="6.074257"><name>Gorredijk, Nijlân</name><type>Halte</type></wpt>
+  <wpt lat="53.010768" lon="6.068955"><name>Gorredijk, Brouwerij</name><type>Halte</type></wpt>
+  <wpt lat="53.009330" lon="6.063472"><name>Gorredijk, Trimbeets</name><type>Halte</type></wpt>
+  <wpt lat="53.006008" lon="6.064189"><name>Gorredijk, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.010472" lon="6.057691"><name>Gorredijk, Wetterwille</name><type>Halte</type></wpt>
+  <wpt lat="53.007034" lon="6.052908"><name>Gorredijk, Kalkovens</name><type>Halte</type></wpt>
+  <wpt lat="53.000672" lon="6.061452"><name>Gorredijk, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.998514" lon="6.058919"><name>Gorredijk, De Miente</name><type>Halte</type></wpt>
+  <wpt lat="52.994740" lon="6.054553"><name>Gorredijk, Kerkzicht</name><type>Halte</type></wpt>
+  <wpt lat="52.990195" lon="6.047463"><name>Gorredijk, Dekemaleane</name><type>Halte</type></wpt>
+  <wpt lat="52.986180" lon="6.032747"><name>Langezwaag, Hegedyk</name><type>Halte</type></wpt>
+  <wpt lat="52.985890" lon="6.021054"><name>Langezwaag, Nieuwevaart</name><type>Halte</type></wpt>
+  <wpt lat="52.988386" lon="6.003378"><name>Langezwaag, De Plasse</name><type>Halte</type></wpt>
+  <wpt lat="52.968565" lon="5.972694"><name>De Knipe, It Slúske</name><type>Halte</type></wpt>
+  <wpt lat="52.968503" lon="5.966333"><name>De Knipe, Tramweg</name><type>Halte</type></wpt>
+  <wpt lat="52.967791" lon="5.956276"><name>Heerenveen, Veensluis</name><type>Halte</type></wpt>
+  <wpt lat="52.964184" lon="5.937939"><name>Heerenveen, Industrieterrein</name><type>Halte</type></wpt>
+  <wpt lat="52.963998" lon="5.928442"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.962204" lon="5.921651"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 20 - Heerenveen, Busstation - Leeuwarden, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="52.9599243" lon="5.9167627"/>
     <trkpt lat="52.9600147" lon="5.9166597"/>

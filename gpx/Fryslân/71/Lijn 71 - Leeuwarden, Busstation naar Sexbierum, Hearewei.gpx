@@ -1,6 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 71 - Leeuwarden, Busstation naar Sexbierum, Hearewei</name></metadata>
+  <wpt lat="53.196314" lon="5.790186"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.203697" lon="5.787643"><name>Leeuwarden, Harlingersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.204878" lon="5.778106"><name>Leeuwarden, Europaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.205806" lon="5.769030"><name>Leeuwarden, Westeinde</name><type>Halte</type></wpt>
+  <wpt lat="53.206368" lon="5.767448"><name>Leeuwarden, Douwe Kalmaleane</name><type>Halte</type></wpt>
+  <wpt lat="53.209325" lon="5.759773"><name>Leeuwarden, Poptawei</name><type>Halte</type></wpt>
+  <wpt lat="53.211168" lon="5.731073"><name>Marsum, Buorren</name><type>Halte</type></wpt>
+  <wpt lat="53.211837" lon="5.729761"><name>Marsum, Marsum</name><type>Halte</type></wpt>
+  <wpt lat="53.220583" lon="5.728782"><name>Marsum, Franjumbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.224742" lon="5.729264"><name>Ingelum, Weg naar Ingelum</name><type>Halte</type></wpt>
+  <wpt lat="53.233494" lon="5.720580"><name>Bitgummole, Dyksterhuzen</name><type>Halte</type></wpt>
+  <wpt lat="53.234913" lon="5.707815"><name>Bitgummole, J.H. van Aismawei</name><type>Halte</type></wpt>
+  <wpt lat="53.235361" lon="5.703708"><name>Bitgummole, Terhornestrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.237417" lon="5.690513"><name>Bitgum, Bitgum</name><type>Halte</type></wpt>
+  <wpt lat="53.243716" lon="5.656345"><name>Berltsum, Ing. C.M. v/d Slikkeleane</name><type>Halte</type></wpt>
+  <wpt lat="53.243451" lon="5.650531"><name>Berltsum, Berlingahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.241418" lon="5.643269"><name>Berltsum, Veiling</name><type>Halte</type></wpt>
+  <wpt lat="53.242122" lon="5.632953"><name>Wier, Gernierswei</name><type>Halte</type></wpt>
+  <wpt lat="53.250901" lon="5.619624"><name>Wier, Wier</name><type>Halte</type></wpt>
+  <wpt lat="53.257215" lon="5.606847"><name>Minnertsga, Mooie Paal</name><type>Halte</type></wpt>
+  <wpt lat="53.253359" lon="5.599439"><name>Minnertsga, Miedleane</name><type>Halte</type></wpt>
+  <wpt lat="53.251236" lon="5.593557"><name>Minnertsga, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.250389" lon="5.589748"><name>Minnertsga, Hermanahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.243021" lon="5.567110"><name>Firdgum, Weg naar Firdgum</name><type>Halte</type></wpt>
+  <wpt lat="53.238929" lon="5.551712"><name>Tzummarum, Swaerderwei</name><type>Halte</type></wpt>
+  <wpt lat="53.237688" lon="5.547172"><name>Tzummarum, Wapen van Barradeel</name><type>Halte</type></wpt>
+  <wpt lat="53.236677" lon="5.541896"><name>Tzummarum, Westerbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.236036" lon="5.529025"><name>Tzummarum, Kapellewei</name><type>Halte</type></wpt>
+  <wpt lat="53.235128" lon="5.521668"><name>Klooster-Lidlum, Muntsewei</name><type>Halte</type></wpt>
+  <wpt lat="53.234350" lon="5.512264"><name>Oosterbierum, Keatsebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.232780" lon="5.507901"><name>Oosterbierum, Haerdawei</name><type>Halte</type></wpt>
+  <wpt lat="53.230673" lon="5.502681"><name>Oosterbierum, Slachtedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.226511" lon="5.495318"><name>Sexbierum, Ottemaleane</name><type>Halte</type></wpt>
+  <wpt lat="53.221049" lon="5.483643"><name>Sexbierum, Hearewei</name><type>Halte</type></wpt>
   <trk><name>Lijn 71 - Leeuwarden, Busstation naar Sexbierum, Hearewei</name><trkseg>
     <trkpt lat="53.1963198" lon="5.7901934"/>
     <trkpt lat="53.1963017" lon="5.7902232"/>

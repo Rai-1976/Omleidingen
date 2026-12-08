@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 320 - Drachten, Transferium Oost naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.105846" lon="6.126117"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.188397" lon="5.809834"><name>Leeuwarden, Henri Dunantweg</name><type>Halte</type></wpt>
+  <wpt lat="53.187221" lon="5.799773"><name>Leeuwarden, Aldlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.190077" lon="5.800144"><name>Leeuwarden, Borniastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.195066" lon="5.801945"><name>Leeuwarden, Huizumerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197473" lon="5.800303"><name>Leeuwarden, Klanderij</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 320 - Drachten, Transferium Oost naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.1058569" lon="6.1261900"/>
     <trkpt lat="53.1058479" lon="6.1261899"/>

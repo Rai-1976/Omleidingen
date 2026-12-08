@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 7 - Groningen, Winkelc P'poel naar Groningen, Hoofdstation uitstaphalte ZZ</name></metadata>
+  <wpt lat="53.228701" lon="6.542192"><name>Groningen, Winkelc P'poel</name><type>Halte</type></wpt>
+  <wpt lat="53.227850" lon="6.537648"><name>Groningen, Voermanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.226961" lon="6.531784"><name>Groningen, Siersteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.230086" lon="6.529552"><name>Groningen, Edelsteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.229581" lon="6.525112"><name>Groningen, Diamantlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.226555" lon="6.525975"><name>Groningen, Barnsteenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223746" lon="6.527417"><name>Groningen, Pyrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.221193" lon="6.529542"><name>Groningen, Metaallaan</name><type>Halte</type></wpt>
+  <wpt lat="53.222226" lon="6.535167"><name>Groningen, Goudlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.217509" lon="6.545236"><name>Groningen, J. van Goyenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.217272" lon="6.551052"><name>Groningen, H. Colleniusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.217971" lon="6.556401"><name>Groningen, Verl. Visserstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.216163" lon="6.556866"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.213341" lon="6.562465"><name>Groningen, Emmaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.214722" lon="6.567621"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 7 - Groningen, Winkelc P'poel naar Groningen, Hoofdstation uitstaphalte ZZ</name><trkseg>
     <trkpt lat="53.2286570" lon="6.5421999"/>
     <trkpt lat="53.2286144" lon="6.5419592"/>

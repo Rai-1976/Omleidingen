@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 4 (Leeuwarden Busstation - Nijlân) - Leeuwarden, Mauritsplein - Leeuwarden, Busstation (heen en terug)</name></metadata>
+  <wpt lat="53.184829" lon="5.795187"><name>Leeuwarden, Mauritsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.185297" lon="5.794728"><name>Leeuwarden, Soestdijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.184770" lon="5.792050"><name>Leeuwarden, Nijlânstate</name><type>Halte</type></wpt>
+  <wpt lat="53.184789" lon="5.788096"><name>Leeuwarden, Margrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.185328" lon="5.782866"><name>Leeuwarden, Nijlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.187958" lon="5.780795"><name>Leeuwarden, Uiterdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.189929" lon="5.779960"><name>Leeuwarden, Bordineweg</name><type>Halte</type></wpt>
+  <wpt lat="53.197070" lon="5.783407"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196386" lon="5.790834"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197126" lon="5.782899"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.189793" lon="5.779850"><name>Leeuwarden, Bordineweg</name><type>Halte</type></wpt>
+  <wpt lat="53.187626" lon="5.780777"><name>Leeuwarden, Uiterdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.185220" lon="5.782939"><name>Leeuwarden, Nijlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.184719" lon="5.787617"><name>Leeuwarden, Margrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.184704" lon="5.792227"><name>Leeuwarden, Nijlânstate</name><type>Halte</type></wpt>
+  <wpt lat="53.184829" lon="5.795187"><name>Leeuwarden, Mauritsplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 4 (Leeuwarden Busstation - Nijlân) - Leeuwarden, Mauritsplein - Leeuwarden, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="53.1848642" lon="5.7951579"/>
     <trkpt lat="53.1848819" lon="5.7952179"/>

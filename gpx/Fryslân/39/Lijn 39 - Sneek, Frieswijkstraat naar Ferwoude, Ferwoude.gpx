@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 39 - Sneek, Frieswijkstraat naar Ferwoude, Ferwoude</name></metadata>
+  <wpt lat="53.026463" lon="5.656162"><name>Sneek, Frieswijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.030357" lon="5.661858"><name>Sneek, Grootzand</name><type>Halte</type></wpt>
+  <wpt lat="53.032791" lon="5.662288"><name>Sneek, Oosterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.033968" lon="5.658739"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.032007" lon="5.651836"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.014159" lon="5.615437"><name>IJlst, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.010362" lon="5.584720"><name>IJlst, Piekemeer</name><type>Halte</type></wpt>
+  <wpt lat="53.018153" lon="5.570946"><name>Abbega, Abbega</name><type>Halte</type></wpt>
+  <wpt lat="53.016334" lon="5.549258"><name>Westhem, De Kat</name><type>Halte</type></wpt>
+  <wpt lat="53.022773" lon="5.531890"><name>Blauwhuis, Dorp</name><type>Halte</type></wpt>
+  <wpt lat="53.033458" lon="5.506241"><name>Dedgum, Jonkershuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.023272" lon="5.492368"><name>Dedgum, Arkum</name><type>Halte</type></wpt>
+  <wpt lat="53.018054" lon="5.478064"><name>Parrega, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.014074" lon="5.476804"><name>Parrega, Postkantoor</name><type>Halte</type></wpt>
+  <wpt lat="53.006038" lon="5.433749"><name>Ferwoude, Ferwoude</name><type>Halte</type></wpt>
   <trk><name>Lijn 39 - Sneek, Frieswijkstraat naar Ferwoude, Ferwoude</name><trkseg>
     <trkpt lat="53.0264668" lon="5.6560715"/>
     <trkpt lat="53.0267272" lon="5.6561476"/>

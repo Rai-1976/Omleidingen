@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 44 - Emmen, Station naar Schoonebeek, Lauensteinstraat</name></metadata>
+  <wpt lat="52.790265" lon="6.898827"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.785530" lon="6.910951"><name>Emmen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.781192" lon="6.910344"><name>Emmen, Boermarkeweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.779074" lon="6.909362"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.779240" lon="6.903981"><name>Emmen, Van Schaikweg</name><type>Halte</type></wpt>
+  <wpt lat="52.779350" lon="6.895660"><name>Emmen, Wilhelminastraat</name><type>Halte</type></wpt>
+  <wpt lat="52.774780" lon="6.893124"><name>Emmen, Noordbargerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.771756" lon="6.898387"><name>Emmen, Hoenderkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.769240" lon="6.900532"><name>Emmen, Oosterbracht</name><type>Halte</type></wpt>
+  <wpt lat="52.762843" lon="6.902788"><name>Emmen, Nijbracht 25</name><type>Halte</type></wpt>
+  <wpt lat="52.759926" lon="6.910740"><name>Zuidbarge, Abel Tasmanstraat 1</name><type>Halte</type></wpt>
+  <wpt lat="52.756489" lon="6.913385"><name>Zuidbarge, Rietlandenstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.751277" lon="6.917788"><name>Zuidbarge, C. Houtmanstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.745577" lon="6.909623"><name>Zuidbarge, Veldstukken</name><type>Halte</type></wpt>
+  <wpt lat="52.740189" lon="6.914140"><name>Zuidbarge, Ericasestr. 15</name><type>Halte</type></wpt>
+  <wpt lat="52.735060" lon="6.918143"><name>Zuidbarge, Rhodonietdreef</name><type>Halte</type></wpt>
+  <wpt lat="52.728148" lon="6.923002"><name>Zuidbarge, Verl. Herendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.723234" lon="6.926457"><name>Erica, Ericasestr. 82</name><type>Halte</type></wpt>
+  <wpt lat="52.718952" lon="6.927510"><name>Erica, Havenstr. 121</name><type>Halte</type></wpt>
+  <wpt lat="52.715245" lon="6.926622"><name>Erica, Veenschapswijk</name><type>Halte</type></wpt>
+  <wpt lat="52.711689" lon="6.925761"><name>Erica, Brug</name><type>Halte</type></wpt>
+  <wpt lat="52.708204" lon="6.924998"><name>Erica, Pannekoekendijk 10</name><type>Halte</type></wpt>
+  <wpt lat="52.698052" lon="6.922241"><name>Amsterdamscheveld, Noordersloot</name><type>Halte</type></wpt>
+  <wpt lat="52.693071" lon="6.918349"><name>Schoonebeek, Beekweg</name><type>Halte</type></wpt>
+  <wpt lat="52.687337" lon="6.913796"><name>Amsterdamscheveld, Brug de Peel</name><type>Halte</type></wpt>
+  <wpt lat="52.679695" lon="6.900102"><name>Schoonebeek, Kanaalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.666403" lon="6.887218"><name>Schoonebeek, Burg. Osselaan</name><type>Halte</type></wpt>
+  <wpt lat="52.663547" lon="6.880592"><name>Schoonebeek, Europaweg 140</name><type>Halte</type></wpt>
+  <wpt lat="52.664868" lon="6.875732"><name>Schoonebeek, Lauensteinstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 44 - Emmen, Station naar Schoonebeek, Lauensteinstraat</name><trkseg>
     <trkpt lat="52.7902740" lon="6.8988315"/>
     <trkpt lat="52.7902553" lon="6.8988902"/>

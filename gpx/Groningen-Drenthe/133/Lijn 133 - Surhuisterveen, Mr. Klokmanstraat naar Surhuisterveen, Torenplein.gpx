@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 133 - Surhuisterveen, Mr. Klokmanstraat naar Surhuisterveen, Torenplein</name></metadata>
+  <wpt lat="53.179512" lon="6.176370"><name>Surhuisterveen, Mr. Klokmanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.181994" lon="6.179194"><name>Surhuisterveen, Van Duinenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.185250" lon="6.179703"><name>Surhuisterveen, Zwitserlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.185251" lon="6.174854"><name>Surhuisterveen, De Wielewaal</name><type>Halte</type></wpt>
+  <wpt lat="53.183875" lon="6.165833"><name>Surhuisterveen, Nije Jirden</name><type>Halte</type></wpt>
+  <wpt lat="53.180908" lon="6.162490"><name>Surhuisterveen, Torenplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 133 - Surhuisterveen, Mr. Klokmanstraat naar Surhuisterveen, Torenplein</name><trkseg>
     <trkpt lat="53.1795381" lon="6.1762998"/>
     <trkpt lat="53.1800550" lon="6.1769525"/>

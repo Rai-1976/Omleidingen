@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 13 - Veendam, Station naar Meeden, Hereweg 274</name></metadata>
+  <wpt lat="53.103956" lon="6.885622"><name>Veendam, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.101335" lon="6.878427"><name>Veendam, van Stolbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102921" lon="6.869689"><name>Veendam, Boven Westerdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.105396" lon="6.867366"><name>Veendam, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.107078" lon="6.871651"><name>Veendam, Buitenwoellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.107769" lon="6.875812"><name>Veendam, Hertenkampstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.110800" lon="6.878386"><name>Veendam, Ubbo Wilkensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.112746" lon="6.876220"><name>Veendam, Vredenrustlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.117492" lon="6.875082"><name>Veendam, Scholthuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.121241" lon="6.874497"><name>Veendam, Sinnigeslaantje</name><type>Halte</type></wpt>
+  <wpt lat="53.125961" lon="6.874512"><name>Veendam, Weth. Venemasingel</name><type>Halte</type></wpt>
+  <wpt lat="53.128056" lon="6.874877"><name>Muntendam, De Wijde Blik</name><type>Halte</type></wpt>
+  <wpt lat="53.130158" lon="6.875222"><name>Muntendam, Singelweg</name><type>Halte</type></wpt>
+  <wpt lat="53.132101" lon="6.876213"><name>Muntendam, Biefkestreek</name><type>Halte</type></wpt>
+  <wpt lat="53.133158" lon="6.879209"><name>Muntendam, Oude verlaat</name><type>Halte</type></wpt>
+  <wpt lat="53.132780" lon="6.891423"><name>Muntendam, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.136498" lon="6.903935"><name>Meeden, Hereweg 12</name><type>Halte</type></wpt>
+  <wpt lat="53.138461" lon="6.910808"><name>Meeden, Hereweg 84</name><type>Halte</type></wpt>
+  <wpt lat="53.139476" lon="6.916355"><name>Meeden, Hereweg 132</name><type>Halte</type></wpt>
+  <wpt lat="53.139343" lon="6.922083"><name>Meeden, Hereweg 180</name><type>Halte</type></wpt>
+  <wpt lat="53.138772" lon="6.926838"><name>Meeden, Vijverlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.138275" lon="6.930987"><name>Meeden, Hereweg 274</name><type>Halte</type></wpt>
   <trk><name>Lijn 13 - Veendam, Station naar Meeden, Hereweg 274</name><trkseg>
     <trkpt lat="53.1039670" lon="6.8855598"/>
     <trkpt lat="53.1039760" lon="6.8855601"/>

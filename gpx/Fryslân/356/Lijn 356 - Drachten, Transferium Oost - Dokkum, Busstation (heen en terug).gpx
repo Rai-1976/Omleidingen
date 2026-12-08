@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 356 - Drachten, Transferium Oost - Dokkum, Busstation (heen en terug)</name></metadata>
+  <wpt lat="53.105846" lon="6.126117"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.219413" lon="5.981785"><name>Quatrebras, Quatrebras West</name><type>Halte</type></wpt>
+  <wpt lat="53.235478" lon="5.990184"><name>Feanwâlden, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.311522" lon="5.993618"><name>Dokkum, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.316467" lon="5.991362"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.320669" lon="5.988476"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.328026" lon="5.992394"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.330069" lon="6.001220"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.329906" lon="6.001393"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.328488" lon="5.993466"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.320444" lon="5.988418"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.317290" lon="5.990278"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.311335" lon="5.993390"><name>Dokkum, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.235511" lon="5.990455"><name>Feanwâlden, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.219548" lon="5.981437"><name>Quatrebras, Quatrebras West</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.126117"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
   <trk><name>Lijn 356 - Drachten, Transferium Oost - Dokkum, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="53.1058569" lon="6.1261900"/>
     <trkpt lat="53.1058479" lon="6.1261899"/>

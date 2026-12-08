@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 512 - Stadskanaal, Busstation - Sellingen, Kerkpad (heen en terug)</name></metadata>
+  <wpt lat="52.986777" lon="6.956580"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.983979" lon="6.961234"><name>Stadskanaal, Olmenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.981801" lon="6.964639"><name>Stadskanaal, Cypressenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.973721" lon="6.977341"><name>Stadskanaal, Ambachtstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.984241" lon="7.004416"><name>Vledderveen, Waterschapsweg 7</name><type>Halte</type></wpt>
+  <wpt lat="52.954952" lon="7.037660"><name>Mussel, Wagenspoor</name><type>Halte</type></wpt>
+  <wpt lat="52.955569" lon="7.061905"><name>Kopstukken, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.966060" lon="7.104437"><name>Jipsingboertange, Jipsingboertangerweg 81</name><type>Halte</type></wpt>
+  <wpt lat="52.968100" lon="7.111834"><name>Jipsingboertange, Jipsingboertangerweg 35</name><type>Halte</type></wpt>
+  <wpt lat="52.978297" lon="7.149144"><name>Jipsinghuizen, Heidensleger</name><type>Halte</type></wpt>
+  <wpt lat="52.970804" lon="7.153086"><name>Jipsinghuizen, Overdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.962083" lon="7.154884"><name>Leemdobben, Lammerweg 4</name><type>Halte</type></wpt>
+  <wpt lat="52.957563" lon="7.157276"><name>Leemdobben, Beneden Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.950690" lon="7.153015"><name>Sellingen, Dorigweg</name><type>Halte</type></wpt>
+  <wpt lat="52.946847" lon="7.150176"><name>Sellingen, Hassebergerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.946747" lon="7.146880"><name>Sellingen, Kerkpad</name><type>Halte</type></wpt>
+  <wpt lat="52.946679" lon="7.147034"><name>Sellingen, Kerkpad</name><type>Halte</type></wpt>
+  <wpt lat="52.946903" lon="7.151108"><name>Sellingen, Hassebergerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.950969" lon="7.152981"><name>Sellingen, Dorigweg</name><type>Halte</type></wpt>
+  <wpt lat="52.958270" lon="7.157275"><name>Leemdobben, Beneden Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.962732" lon="7.154849"><name>Leemdobben, Lammerweg 4</name><type>Halte</type></wpt>
+  <wpt lat="52.970759" lon="7.153240"><name>Jipsinghuizen, Overdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.978339" lon="7.149222"><name>Jipsinghuizen, Heidensleger</name><type>Halte</type></wpt>
+  <wpt lat="52.968109" lon="7.111528"><name>Jipsingboertange, Jipsingboertangerweg 35</name><type>Halte</type></wpt>
+  <wpt lat="52.966090" lon="7.104234"><name>Jipsingboertange, Jipsingboertangerweg 81</name><type>Halte</type></wpt>
+  <wpt lat="52.955649" lon="7.061807"><name>Kopstukken, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.955080" lon="7.037471"><name>Mussel, Wagenspoor</name><type>Halte</type></wpt>
+  <wpt lat="52.984240" lon="7.004539"><name>Vledderveen, Waterschapsweg 7</name><type>Halte</type></wpt>
+  <wpt lat="52.973838" lon="6.977329"><name>Stadskanaal, Ambachtstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.982175" lon="6.964286"><name>Stadskanaal, Cypressenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.984244" lon="6.961032"><name>Stadskanaal, Olmenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.986777" lon="6.956580"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 512 - Stadskanaal, Busstation - Sellingen, Kerkpad (heen en terug)</name><trkseg>
     <trkpt lat="52.9867416" lon="6.9565103"/>
     <trkpt lat="52.9868060" lon="6.9563934"/>

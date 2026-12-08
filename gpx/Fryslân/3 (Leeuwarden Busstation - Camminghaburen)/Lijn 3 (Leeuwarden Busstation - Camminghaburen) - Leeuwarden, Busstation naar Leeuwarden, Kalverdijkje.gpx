@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 3 (Leeuwarden Busstation - Camminghaburen) - Leeuwarden, Busstation naar Leeuwarden, Kalverdijkje</name></metadata>
+  <wpt lat="53.196386" lon="5.790834"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197905" lon="5.796764"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.199729" lon="5.799638"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.202782" lon="5.803131"><name>Leeuwarden, Oosterkade</name><type>Halte</type></wpt>
+  <wpt lat="53.202643" lon="5.809154"><name>Leeuwarden, Bote van Bolswertstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202871" lon="5.812988"><name>Leeuwarden, Vliet</name><type>Halte</type></wpt>
+  <wpt lat="53.202586" lon="5.816927"><name>Leeuwarden, Franklinstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.205275" lon="5.820073"><name>Leeuwarden, Archipelweg</name><type>Halte</type></wpt>
+  <wpt lat="53.208967" lon="5.822312"><name>Leeuwarden, Wijkcentrum Schieringen</name><type>Halte</type></wpt>
+  <wpt lat="53.209902" lon="5.824581"><name>Leeuwarden, Egelantierstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.211172" lon="5.828770"><name>Leeuwarden, Kalverdijkje</name><type>Halte</type></wpt>
   <trk><name>Lijn 3 (Leeuwarden Busstation - Camminghaburen) - Leeuwarden, Busstation naar Leeuwarden, Kalverdijkje</name><trkseg>
     <trkpt lat="53.1963984" lon="5.7908525"/>
     <trkpt lat="53.1963803" lon="5.7908823"/>

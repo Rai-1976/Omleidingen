@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 512 - Stadskanaal, Busstation naar Sellingen, Kerkpad</name></metadata>
+  <wpt lat="52.986777" lon="6.956580"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.983979" lon="6.961234"><name>Stadskanaal, Olmenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.981801" lon="6.964639"><name>Stadskanaal, Cypressenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.973721" lon="6.977341"><name>Stadskanaal, Ambachtstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.984241" lon="7.004416"><name>Vledderveen, Waterschapsweg 7</name><type>Halte</type></wpt>
+  <wpt lat="52.954952" lon="7.037660"><name>Mussel, Wagenspoor</name><type>Halte</type></wpt>
+  <wpt lat="52.955569" lon="7.061905"><name>Kopstukken, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.966060" lon="7.104437"><name>Jipsingboertange, Jipsingboertangerweg 81</name><type>Halte</type></wpt>
+  <wpt lat="52.968100" lon="7.111834"><name>Jipsingboertange, Jipsingboertangerweg 35</name><type>Halte</type></wpt>
+  <wpt lat="52.978297" lon="7.149144"><name>Jipsinghuizen, Heidensleger</name><type>Halte</type></wpt>
+  <wpt lat="52.970804" lon="7.153086"><name>Jipsinghuizen, Overdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.962083" lon="7.154884"><name>Leemdobben, Lammerweg 4</name><type>Halte</type></wpt>
+  <wpt lat="52.957563" lon="7.157276"><name>Leemdobben, Beneden Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.950690" lon="7.153015"><name>Sellingen, Dorigweg</name><type>Halte</type></wpt>
+  <wpt lat="52.946847" lon="7.150176"><name>Sellingen, Hassebergerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.946747" lon="7.146880"><name>Sellingen, Kerkpad</name><type>Halte</type></wpt>
   <trk><name>Lijn 512 - Stadskanaal, Busstation naar Sellingen, Kerkpad</name><trkseg>
     <trkpt lat="52.9867416" lon="6.9565103"/>
     <trkpt lat="52.9868060" lon="6.9563934"/>

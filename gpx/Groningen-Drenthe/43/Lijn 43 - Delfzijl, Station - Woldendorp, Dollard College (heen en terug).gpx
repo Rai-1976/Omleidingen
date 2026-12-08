@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 43 - Delfzijl, Station - Woldendorp, Dollard College (heen en terug)</name></metadata>
+  <wpt lat="53.333704" lon="6.924811"><name>Delfzijl, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.326272" lon="6.926384"><name>Farmsum, Nieuwstad</name><type>Halte</type></wpt>
+  <wpt lat="53.323110" lon="6.928661"><name>Farmsum, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.319972" lon="6.926919"><name>Farmsum, H. Jagerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.319714" lon="6.933130"><name>Farmsum, Rengersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.319660" lon="6.941503"><name>Farmsum, Eemssluis</name><type>Halte</type></wpt>
+  <wpt lat="53.318717" lon="6.944729"><name>Heveskes, Oosterhorn AKZO</name><type>Halte</type></wpt>
+  <wpt lat="53.313088" lon="6.961776"><name>Farmsum, Bocht Oosterhorn</name><type>Halte</type></wpt>
+  <wpt lat="53.304789" lon="6.975562"><name>Heveskes, Heemskesbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.302686" lon="6.983739"><name>Farmsum, Oosterhorn</name><type>Halte</type></wpt>
+  <wpt lat="53.306027" lon="6.988490"><name>Borgsweer, Valgenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.300339" lon="7.019411"><name>Borgsweer, Schoolpad</name><type>Halte</type></wpt>
+  <wpt lat="53.301315" lon="7.033213"><name>Termunterzijl, Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.298669" lon="7.040787"><name>Termunterzijl, Kerkpad</name><type>Halte</type></wpt>
+  <wpt lat="53.296158" lon="7.041711"><name>Termunten, Abel Olsderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.283837" lon="7.041316"><name>Termunten, Baamsum 15</name><type>Halte</type></wpt>
+  <wpt lat="53.275747" lon="7.031529"><name>Woldendorp, A E Gorterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.273016" lon="7.029894"><name>Woldendorp, Dollard College</name><type>Halte</type></wpt>
+  <wpt lat="53.273016" lon="7.029894"><name>Woldendorp, Dollard College</name><type>Halte</type></wpt>
+  <wpt lat="53.275703" lon="7.031671"><name>Woldendorp, A E Gorterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.283724" lon="7.041412"><name>Termunten, Baamsum 15</name><type>Halte</type></wpt>
+  <wpt lat="53.296098" lon="7.041920"><name>Termunten, Abel Olsderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.298272" lon="7.041178"><name>Termunterzijl, Kerkpad</name><type>Halte</type></wpt>
+  <wpt lat="53.301332" lon="7.033059"><name>Termunterzijl, Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.300425" lon="7.019336"><name>Borgsweer, Schoolpad</name><type>Halte</type></wpt>
+  <wpt lat="53.306062" lon="6.988332"><name>Borgsweer, Valgenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.302822" lon="6.983609"><name>Farmsum, Oosterhorn</name><type>Halte</type></wpt>
+  <wpt lat="53.304903" lon="6.975508"><name>Heveskes, Heemskesbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.312886" lon="6.963861"><name>Farmsum, Bocht Oosterhorn</name><type>Halte</type></wpt>
+  <wpt lat="53.318419" lon="6.945638"><name>Heveskes, Oosterhorn AKZO</name><type>Halte</type></wpt>
+  <wpt lat="53.319640" lon="6.941235"><name>Farmsum, Eemssluis</name><type>Halte</type></wpt>
+  <wpt lat="53.319873" lon="6.933247"><name>Farmsum, Rengersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.320573" lon="6.927215"><name>Farmsum, H. Jagerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.323549" lon="6.928924"><name>Farmsum, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.325869" lon="6.926681"><name>Farmsum, Nieuwstad</name><type>Halte</type></wpt>
+  <wpt lat="53.333704" lon="6.924811"><name>Delfzijl, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 43 - Delfzijl, Station - Woldendorp, Dollard College (heen en terug)</name><trkseg>
     <trkpt lat="53.3336802" lon="6.9248010"/>
     <trkpt lat="53.3336919" lon="6.9245912"/>

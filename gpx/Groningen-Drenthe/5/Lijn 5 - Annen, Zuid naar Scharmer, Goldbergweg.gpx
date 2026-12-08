@@ -1,6 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 5 - Annen, Zuid naar Scharmer, Goldbergweg</name></metadata>
+  <wpt lat="53.051718" lon="6.722927"><name>Annen, Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.053248" lon="6.725453"><name>Annen, Eexterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.057559" lon="6.725698"><name>Annen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.059607" lon="6.720616"><name>Annen, Zuidlaarderweg 90</name><type>Halte</type></wpt>
+  <wpt lat="53.061622" lon="6.715744"><name>Annen, Hunebed</name><type>Halte</type></wpt>
+  <wpt lat="53.066708" lon="6.708389"><name>Schuilingsoord, Zuidlaarderweg 20</name><type>Halte</type></wpt>
+  <wpt lat="53.074284" lon="6.699774"><name>Schuilingsoord, Entinge</name><type>Halte</type></wpt>
+  <wpt lat="53.078463" lon="6.696685"><name>Zuidlaren, De Hilde</name><type>Halte</type></wpt>
+  <wpt lat="53.081454" lon="6.696644"><name>Zuidlaren, Havezathelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.087463" lon="6.693239"><name>Zuidlaren, Infanterielaan</name><type>Halte</type></wpt>
+  <wpt lat="53.090869" lon="6.691229"><name>Zuidlaren, Emmalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.090026" lon="6.684544"><name>Zuidlaren, Leemkuilenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.089877" lon="6.681190"><name>Zuidlaren, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.091318" lon="6.676880"><name>Zuidlaren, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.089131" lon="6.665820"><name>Westlaren, Tienelsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.086074" lon="6.654173"><name>Westlaren, P+R Westlaren</name><type>Halte</type></wpt>
+  <wpt lat="53.169450" lon="6.591407"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
+  <wpt lat="53.193297" lon="6.564516"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.204632" lon="6.563934"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.215733" lon="6.570638"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.216993" lon="6.575185"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.220907" lon="6.577693"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.215866" lon="6.582425"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.217671" lon="6.587612"><name>Groningen, IKEA</name><type>Halte</type></wpt>
+  <wpt lat="53.218849" lon="6.590919"><name>Groningen, Brandweer</name><type>Halte</type></wpt>
+  <wpt lat="53.221112" lon="6.602833"><name>Groningen, Stettinweg</name><type>Halte</type></wpt>
+  <wpt lat="53.223115" lon="6.610278"><name>Groningen, Odenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.225250" lon="6.616216"><name>Groningen, P+R Meerstad</name><type>Halte</type></wpt>
+  <wpt lat="53.229421" lon="6.632372"><name>Groningen, Driebondsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.225225" lon="6.634340"><name>Middelbert, Meerstadlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.222186" lon="6.636283"><name>Middelbert, Kerkpad</name><type>Halte</type></wpt>
+  <wpt lat="53.216955" lon="6.640899"><name>Middelbert, Middelberterweg 54</name><type>Halte</type></wpt>
+  <wpt lat="53.214720" lon="6.641355"><name>Engelbert, Olgerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209671" lon="6.645891"><name>Engelbert, Lintdal</name><type>Halte</type></wpt>
+  <wpt lat="53.207473" lon="6.649313"><name>Engelbert, Sportveld</name><type>Halte</type></wpt>
+  <wpt lat="53.210868" lon="6.663201"><name>Harkstede, Grunostrand</name><type>Halte</type></wpt>
+  <wpt lat="53.209299" lon="6.670065"><name>Harkstede, Veldzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.209710" lon="6.681676"><name>Harkstede, Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.211630" lon="6.689555"><name>Harkstede, Pilotenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.212563" lon="6.694034"><name>Harkstede, Dorpshuisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.213533" lon="6.700826"><name>Harkstede, Hertenkamp</name><type>Halte</type></wpt>
+  <wpt lat="53.211249" lon="6.705270"><name>Harkstede, Hoofdweg 3</name><type>Halte</type></wpt>
+  <wpt lat="53.206883" lon="6.706927"><name>Scharmer, Woudbloemlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.204184" lon="6.706858"><name>Scharmer, Herenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.198511" lon="6.708714"><name>Scharmer, Borgmeren</name><type>Halte</type></wpt>
+  <wpt lat="53.193532" lon="6.711776"><name>Scharmer, Goldbergweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 5 - Annen, Zuid naar Scharmer, Goldbergweg</name><trkseg>
     <trkpt lat="53.0517091" lon="6.7228822"/>
     <trkpt lat="53.0517997" lon="6.7228104"/>

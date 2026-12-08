@@ -1,6 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 320 - Heerenveen, Busstation - Leeuwarden, Busstation (heen en terug)</name></metadata>
+  <wpt lat="52.960016" lon="5.916905"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.963879" lon="5.928484"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.966915" lon="5.933692"><name>Heerenveen, Mercurius</name><type>Halte</type></wpt>
+  <wpt lat="52.972326" lon="5.932889"><name>Heerenveen, Saturnus</name><type>Halte</type></wpt>
+  <wpt lat="52.977937" lon="5.946154"><name>Heerenveen, Minerva</name><type>Halte</type></wpt>
+  <wpt lat="53.095646" lon="6.088000"><name>Drachten, Eikesingel</name><type>Halte</type></wpt>
+  <wpt lat="53.097635" lon="6.099165"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.103423" lon="6.100705"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.126117"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.188397" lon="5.809834"><name>Leeuwarden, Henri Dunantweg</name><type>Halte</type></wpt>
+  <wpt lat="53.187221" lon="5.799773"><name>Leeuwarden, Aldlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.190077" lon="5.800144"><name>Leeuwarden, Borniastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.195066" lon="5.801945"><name>Leeuwarden, Huizumerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197473" lon="5.800303"><name>Leeuwarden, Klanderij</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196460" lon="5.791482"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197296" lon="5.800746"><name>Leeuwarden, Klanderij</name><type>Halte</type></wpt>
+  <wpt lat="53.194895" lon="5.801472"><name>Leeuwarden, Huizumerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.190497" lon="5.799826"><name>Leeuwarden, Borniastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.186381" lon="5.800586"><name>Leeuwarden, Aldlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.188219" lon="5.810272"><name>Leeuwarden, Henri Dunantweg</name><type>Halte</type></wpt>
+  <wpt lat="53.105606" lon="6.125520"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103211" lon="6.099830"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.097560" lon="6.099005"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.095809" lon="6.087562"><name>Drachten, Eikesingel</name><type>Halte</type></wpt>
+  <wpt lat="52.977764" lon="5.944724"><name>Heerenveen, Minerva</name><type>Halte</type></wpt>
+  <wpt lat="52.972320" lon="5.932699"><name>Heerenveen, Saturnus</name><type>Halte</type></wpt>
+  <wpt lat="52.967006" lon="5.933351"><name>Heerenveen, Mercurius</name><type>Halte</type></wpt>
+  <wpt lat="52.963998" lon="5.928442"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 320 - Heerenveen, Busstation - Leeuwarden, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="52.9600048" lon="5.9168679"/>
     <trkpt lat="52.9600860" lon="5.9167796"/>

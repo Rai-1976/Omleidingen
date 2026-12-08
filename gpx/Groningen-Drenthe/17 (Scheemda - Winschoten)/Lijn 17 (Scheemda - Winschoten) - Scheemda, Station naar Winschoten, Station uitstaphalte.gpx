@@ -1,6 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 17 (Scheemda - Winschoten) - Scheemda, Station naar Winschoten, Station uitstaphalte</name></metadata>
+  <wpt lat="53.165561" lon="6.978830"><name>Scheemda, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.163591" lon="6.994579"><name>Scheemda, Haven Zuidzijde</name><type>Halte</type></wpt>
+  <wpt lat="53.169209" lon="6.987881"><name>Scheemda, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.170993" lon="6.983853"><name>Scheemda, Scheemdermeerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.174182" lon="6.970406"><name>Scheemda, Eexterbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.173976" lon="6.964699"><name>Scheemda, Oude Rijksweg 94</name><type>Halte</type></wpt>
+  <wpt lat="53.179251" lon="6.964439"><name>Scheemda, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.182418" lon="6.961051"><name>Scheemda, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.188919" lon="6.983121"><name>Midwolda, Kruispunt Gereweg</name><type>Halte</type></wpt>
+  <wpt lat="53.189336" lon="6.986855"><name>Midwolda, Koedieplaantje</name><type>Halte</type></wpt>
+  <wpt lat="53.192665" lon="6.995146"><name>Midwolda, Kerkelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193878" lon="7.004794"><name>Midwolda, Homerilaan</name><type>Halte</type></wpt>
+  <wpt lat="53.194733" lon="7.011328"><name>Midwolda, Hoethslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.195719" lon="7.017439"><name>Midwolda, Dr. Oortwijn Botjeslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.196423" lon="7.021624"><name>Midwolda, Hoofdweg 225</name><type>Halte</type></wpt>
+  <wpt lat="53.197486" lon="7.027563"><name>Midwolda, Dollardweg</name><type>Halte</type></wpt>
+  <wpt lat="53.200127" lon="7.036639"><name>Oostwold, Huningaweg 18</name><type>Halte</type></wpt>
+  <wpt lat="53.202167" lon="7.043490"><name>Oostwold, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.201007" lon="7.046340"><name>Oostwold, Beatrixstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.195152" lon="7.055271"><name>Finsterwolde, Parallelweg</name><type>Halte</type></wpt>
+  <wpt lat="53.192481" lon="7.070985"><name>Finsterwolde, Kromme Elleboog / 3e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.184873" lon="7.078288"><name>Finsterwolde, Langeland</name><type>Halte</type></wpt>
+  <wpt lat="53.186002" lon="7.080752"><name>Finsterwolde, Dwarsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.191504" lon="7.081104"><name>Finsterwolde, F.P. Posmaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.194568" lon="7.081305"><name>Finsterwolde, Klinkerweg 82</name><type>Halte</type></wpt>
+  <wpt lat="53.196580" lon="7.081441"><name>Finsterwolde, J. Hakenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.198263" lon="7.083516"><name>Finsterwolde, Meijerslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197525" lon="7.088130"><name>Finsterwolde, Leeuwerkeslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197497" lon="7.094719"><name>Finsterwolde, Hoofdweg 46</name><type>Halte</type></wpt>
+  <wpt lat="53.197380" lon="7.099768"><name>Finsterwolde, Kerkeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.195188" lon="7.102233"><name>Finsterwolde, CG Wiegersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.178012" lon="7.102094"><name>Beerta, Wilhelminaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.175115" lon="7.097799"><name>Beerta, Tjamme</name><type>Halte</type></wpt>
+  <wpt lat="53.173520" lon="7.095912"><name>Beerta, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.169575" lon="7.091137"><name>Beerta, Hoofdstraat 153</name><type>Halte</type></wpt>
+  <wpt lat="53.166435" lon="7.087403"><name>Beerta, Bouwtelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.161663" lon="7.081596"><name>Beerta, Hoofdstraat 31</name><type>Halte</type></wpt>
+  <wpt lat="53.155814" lon="7.074022"><name>Winschoten, Zijlkerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.156722" lon="7.056578"><name>Winschoten, Blauwe Roos</name><type>Halte</type></wpt>
+  <wpt lat="53.150881" lon="7.048452"><name>Winschoten, Beertsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.152986" lon="7.038209"><name>Winschoten, Hoorntjesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.153334" lon="7.030627"><name>Winschoten, Jachtlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.152543" lon="7.028679"><name>Winschoten, Tromplaan</name><type>Halte</type></wpt>
+  <wpt lat="53.150019" lon="7.030114"><name>Winschoten, Tulpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.146717" lon="7.032227"><name>Winschoten, Oldambtplein</name><type>Halte</type></wpt>
+  <wpt lat="53.146834" lon="7.036943"><name>Winschoten, Gassingel</name><type>Halte</type></wpt>
+  <wpt lat="53.146783" lon="7.043994"><name>Winschoten, Mr. D.U. Stikkerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.142693" lon="7.043839"><name>Winschoten, Posttil</name><type>Halte</type></wpt>
+  <wpt lat="53.139077" lon="7.038565"><name>Winschoten, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 17 (Scheemda - Winschoten) - Scheemda, Station naar Winschoten, Station uitstaphalte</name><trkseg>
     <trkpt lat="53.1655846" lon="6.9788710"/>
     <trkpt lat="53.1655102" lon="6.9790627"/>

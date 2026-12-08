@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 101 - Buitenpost, Station - Grootegast, Centrum (heen en terug)</name></metadata>
+  <wpt lat="53.256156" lon="6.144629"><name>Buitenpost, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.254366" lon="6.143610"><name>Buitenpost, De Roskam</name><type>Halte</type></wpt>
+  <wpt lat="53.250036" lon="6.142835"><name>Buitenpost, Haersmahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.249064" lon="6.149301"><name>Buitenpost, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.243821" lon="6.154920"><name>Buitenpost, Oude Dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.229201" lon="6.173256"><name>Augustinusga, Blauwverlaat</name><type>Halte</type></wpt>
+  <wpt lat="53.238058" lon="6.197543"><name>Gerkesklooster, Zuivelfabriek</name><type>Halte</type></wpt>
+  <wpt lat="53.238445" lon="6.203516"><name>Gerkesklooster, West</name><type>Halte</type></wpt>
+  <wpt lat="53.239230" lon="6.208352"><name>Gerkesklooster, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.238301" lon="6.213359"><name>Stroobos, Hoendiep NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.243276" lon="6.252754"><name>Eibersburen, De Snoekbaars</name><type>Halte</type></wpt>
+  <wpt lat="53.234831" lon="6.256003"><name>Lutjegast, Stationsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.233444" lon="6.257148"><name>Lutjegast, De Wieren</name><type>Halte</type></wpt>
+  <wpt lat="53.229613" lon="6.257454"><name>Lutjegast, Mieden</name><type>Halte</type></wpt>
+  <wpt lat="53.220496" lon="6.260195"><name>Lutjegast, Bombaij</name><type>Halte</type></wpt>
+  <wpt lat="53.212116" lon="6.267658"><name>Grootegast, Legolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.213042" lon="6.273074"><name>Grootegast, G.P. Beukemalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.213390" lon="6.276706"><name>Grootegast, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.213442" lon="6.276342"><name>Grootegast, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.213094" lon="6.272687"><name>Grootegast, G.P. Beukemalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.212131" lon="6.267148"><name>Grootegast, Legolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.220605" lon="6.260287"><name>Lutjegast, Bombaij</name><type>Halte</type></wpt>
+  <wpt lat="53.229517" lon="6.257579"><name>Lutjegast, Mieden</name><type>Halte</type></wpt>
+  <wpt lat="53.233444" lon="6.257247"><name>Lutjegast, De Wieren</name><type>Halte</type></wpt>
+  <wpt lat="53.234882" lon="6.255643"><name>Lutjegast, Stationsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.243190" lon="6.252676"><name>Eibersburen, De Snoekbaars</name><type>Halte</type></wpt>
+  <wpt lat="53.238328" lon="6.212848"><name>Stroobos, Hoendiep NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.239301" lon="6.208340"><name>Gerkesklooster, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.238429" lon="6.203385"><name>Gerkesklooster, West</name><type>Halte</type></wpt>
+  <wpt lat="53.238144" lon="6.197397"><name>Gerkesklooster, Zuivelfabriek</name><type>Halte</type></wpt>
+  <wpt lat="53.229203" lon="6.173255"><name>Augustinusga, Blauwverlaat</name><type>Halte</type></wpt>
+  <wpt lat="53.243915" lon="6.154959"><name>Buitenpost, Oude Dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.249243" lon="6.149269"><name>Buitenpost, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.250238" lon="6.142755"><name>Buitenpost, Haersmahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.254482" lon="6.143616"><name>Buitenpost, De Roskam</name><type>Halte</type></wpt>
+  <wpt lat="53.256155" lon="6.144631"><name>Buitenpost, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 101 - Buitenpost, Station - Grootegast, Centrum (heen en terug)</name><trkseg>
     <trkpt lat="53.2561314" lon="6.1446290"/>
     <trkpt lat="53.2561237" lon="6.1444191"/>

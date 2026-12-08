@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 109 - Assen, Maasstraat naar Groningen, Zernike Noord</name></metadata>
+  <wpt lat="53.008483" lon="6.549279"><name>Assen, Maasstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.011874" lon="6.555485"><name>Assen, Ter Aardseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.012283" lon="6.569685"><name>Assen, Noorderstaete</name><type>Halte</type></wpt>
+  <wpt lat="53.017672" lon="6.572519"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.026239" lon="6.571832"><name>Assen, Peelerpark</name><type>Halte</type></wpt>
+  <wpt lat="53.068350" lon="6.577599"><name>Vries, Diepsloot</name><type>Halte</type></wpt>
+  <wpt lat="53.075117" lon="6.578756"><name>Vries, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.079047" lon="6.579955"><name>Vries, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.096002" lon="6.548114"><name>Donderen, Oosterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.112272" lon="6.517190"><name>Bunne, Bunnerveenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.149128" lon="6.485049"><name>Peize, P+R Peize</name><type>Halte</type></wpt>
+  <wpt lat="53.197682" lon="6.513112"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.207660" lon="6.543952"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.231291" lon="6.541493"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.237977" lon="6.537562"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.240299" lon="6.535899"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.241429" lon="6.533877"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.244603" lon="6.530352"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
   <trk><name>Lijn 109 - Assen, Maasstraat naar Groningen, Zernike Noord</name><trkseg>
     <trkpt lat="53.0085063" lon="6.5492085"/>
     <trkpt lat="53.0086398" lon="6.5493462"/>

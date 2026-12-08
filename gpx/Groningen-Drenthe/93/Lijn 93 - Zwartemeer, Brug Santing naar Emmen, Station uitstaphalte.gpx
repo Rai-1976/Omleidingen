@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 93 - Zwartemeer, Brug Santing naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.722660" lon="7.038775"><name>Zwartemeer, Brug Santing</name><type>Halte</type></wpt>
+  <wpt lat="52.722884" lon="7.033429"><name>Zwartemeer, Kluinstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.723139" lon="7.027480"><name>Zwartemeer, Eemslandweg</name><type>Halte</type></wpt>
+  <wpt lat="52.723381" lon="7.021859"><name>Klazienaveen, Langestraat 270</name><type>Halte</type></wpt>
+  <wpt lat="52.723755" lon="7.012655"><name>Klazienaveen, Langestraat 213</name><type>Halte</type></wpt>
+  <wpt lat="52.724101" lon="7.004550"><name>Klazienaveen, Kloostermanswijk</name><type>Halte</type></wpt>
+  <wpt lat="52.724612" lon="7.000524"><name>Klazienaveen, Roedestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.724862" lon="6.994708"><name>Klazienaveen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.725750" lon="6.985631"><name>Klazienaveen, Dordsebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.730585" lon="6.980561"><name>Klazienaveen, Koriander</name><type>Halte</type></wpt>
+  <wpt lat="52.734484" lon="6.986599"><name>Klazienaveen, Kazerneweg</name><type>Halte</type></wpt>
+  <wpt lat="52.737334" lon="6.983174"><name>Nieuw Dordrecht, Vastenow 90</name><type>Halte</type></wpt>
+  <wpt lat="52.740002" lon="6.979758"><name>Nieuw Dordrecht, Vastenow 148</name><type>Halte</type></wpt>
+  <wpt lat="52.742746" lon="6.976281"><name>Nieuw Dordrecht, Vastenow 55</name><type>Halte</type></wpt>
+  <wpt lat="52.745756" lon="6.972420"><name>Nieuw Dordrecht, Vastenow 28</name><type>Halte</type></wpt>
+  <wpt lat="52.749401" lon="6.967905"><name>Nieuw Dordrecht, Klazienaveensestr. 6</name><type>Halte</type></wpt>
+  <wpt lat="52.752340" lon="6.965322"><name>Nieuw Dordrecht, Boekweitveld</name><type>Halte</type></wpt>
+  <wpt lat="52.758656" lon="6.964764"><name>Nieuw Dordrecht, Klazienaveensestr. 98</name><type>Halte</type></wpt>
+  <wpt lat="52.763881" lon="6.961135"><name>Barger Oosterveld, Oosterveldsestr. 155</name><type>Halte</type></wpt>
+  <wpt lat="52.767647" lon="6.955490"><name>Barger Oosterveld, Bargerweg West</name><type>Halte</type></wpt>
+  <wpt lat="52.771494" lon="6.948029"><name>Barger Oosterveld, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="52.774297" lon="6.943441"><name>Emmen, Stadion</name><type>Halte</type></wpt>
+  <wpt lat="52.777687" lon="6.939748"><name>Emmen, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="52.780096" lon="6.937464"><name>Emmen, Boerschaplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780802" lon="6.932793"><name>Emmen, Kerspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780300" lon="6.925968"><name>Emmen, Dingspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.779832" lon="6.923917"><name>Emmen, Winkelcentrum Angelslo</name><type>Halte</type></wpt>
+  <wpt lat="52.778908" lon="6.916367"><name>Emmen, Oude Meerdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.779008" lon="6.911362"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.782236" lon="6.910798"><name>Emmen, Boermarkeweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.785055" lon="6.911279"><name>Emmen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 93 - Zwartemeer, Brug Santing naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.7226121" lon="7.0387627"/>
     <trkpt lat="52.7226283" lon="7.0382452"/>

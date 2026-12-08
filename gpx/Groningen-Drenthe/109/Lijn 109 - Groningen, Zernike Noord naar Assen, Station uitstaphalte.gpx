@@ -1,6 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 109 - Groningen, Zernike Noord naar Assen, Station uitstaphalte</name></metadata>
+  <wpt lat="53.244434" lon="6.530893"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.241126" lon="6.534019"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.239937" lon="6.535960"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.238491" lon="6.537014"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.230244" lon="6.542082"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.207692" lon="6.543714"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.197396" lon="6.513404"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.148872" lon="6.484569"><name>Peize, P+R Peize</name><type>Halte</type></wpt>
+  <wpt lat="53.112033" lon="6.517229"><name>Bunne, Bunnerveenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.095275" lon="6.548768"><name>Donderen, Oosterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.079800" lon="6.580165"><name>Vries, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.074163" lon="6.578267"><name>Vries, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.067502" lon="6.577226"><name>Vries, Diepsloot</name><type>Halte</type></wpt>
+  <wpt lat="53.025173" lon="6.571472"><name>Assen, Peelerpark</name><type>Halte</type></wpt>
+  <wpt lat="53.017594" lon="6.572837"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.011938" lon="6.568168"><name>Assen, Noorderstaete</name><type>Halte</type></wpt>
+  <wpt lat="53.012000" lon="6.555274"><name>Assen, Ter Aardseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.007595" lon="6.547928"><name>Assen, Maasstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.001927" lon="6.538664"><name>Assen, Maria in Campislaan</name><type>Halte</type></wpt>
+  <wpt lat="52.993463" lon="6.531164"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.988749" lon="6.533980"><name>Assen, Witterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.984639" lon="6.537711"><name>Assen, Rotonde Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.977199" lon="6.557449"><name>Assen, Beilerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.979900" lon="6.564761"><name>Assen, Mandemaat</name><type>Halte</type></wpt>
+  <wpt lat="52.983805" lon="6.567797"><name>Assen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.987355" lon="6.568466"><name>Assen, Port Natalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.990981" lon="6.569805"><name>Assen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 109 - Groningen, Zernike Noord naar Assen, Station uitstaphalte</name><trkseg>
     <trkpt lat="53.2444644" lon="6.5308925"/>
     <trkpt lat="53.2444545" lon="6.5309821"/>

@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 61 - Groningen, P+R Kardinge naar Groningen, Hoofdstation uitstaphalte ZZ</name></metadata>
+  <wpt lat="53.238001" lon="6.594431"><name>Groningen, P+R Kardinge</name><type>Halte</type></wpt>
+  <wpt lat="53.235849" lon="6.593111"><name>Groningen, Beneluxweg</name><type>Halte</type></wpt>
+  <wpt lat="53.234925" lon="6.589218"><name>Groningen, Pop Dijkemaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.231545" lon="6.579889"><name>Groningen, Oliemuldersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.228809" lon="6.576046"><name>Groningen, Wielewaalplein</name><type>Halte</type></wpt>
+  <wpt lat="53.225129" lon="6.580756"><name>Groningen, Klaprooslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.222690" lon="6.582957"><name>Groningen, Linnaeusplein</name><type>Halte</type></wpt>
+  <wpt lat="53.221656" lon="6.580022"><name>Groningen, Prof. Rankestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.220682" lon="6.576677"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.217208" lon="6.574769"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.216472" lon="6.571584"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 61 - Groningen, P+R Kardinge naar Groningen, Hoofdstation uitstaphalte ZZ</name><trkseg>
     <trkpt lat="53.2379912" lon="6.5945157"/>
     <trkpt lat="53.2379286" lon="6.5944840"/>

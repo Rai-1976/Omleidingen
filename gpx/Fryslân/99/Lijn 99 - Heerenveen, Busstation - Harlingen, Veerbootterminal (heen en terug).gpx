@@ -1,6 +1,109 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 99 - Heerenveen, Busstation - Harlingen, Veerbootterminal (heen en terug)</name></metadata>
+  <wpt lat="52.959980" lon="5.916847"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962001" lon="5.921332"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.963879" lon="5.928484"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.958982" lon="5.813116"><name>Joure, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962448" lon="5.806615"><name>Joure, Koningin Wilhelminalaan</name><type>Halte</type></wpt>
+  <wpt lat="52.964231" lon="5.800363"><name>Joure, Scheen</name><type>Halte</type></wpt>
+  <wpt lat="52.966892" lon="5.794469"><name>Joure, Brugstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.967743" lon="5.789877"><name>Joure, Butsingel</name><type>Halte</type></wpt>
+  <wpt lat="52.962048" lon="5.782971"><name>Joure, Kooilaan</name><type>Halte</type></wpt>
+  <wpt lat="52.974997" lon="5.756158"><name>Broek, Oudeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.980518" lon="5.745835"><name>Broek, Bloksleat</name><type>Halte</type></wpt>
+  <wpt lat="52.992889" lon="5.715615"><name>Uitwellingerga, Horseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.006931" lon="5.696860"><name>Uitwellingerga, Uitwellingerga</name><type>Halte</type></wpt>
+  <wpt lat="53.012609" lon="5.690225"><name>Oppenhuizen, Oppenhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.019894" lon="5.688041"><name>Sneek, Edisonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.023770" lon="5.679933"><name>Sneek, Pieter Zeemanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.028264" lon="5.671696"><name>Sneek, Oppenhuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.032462" lon="5.667125"><name>Sneek, Jousterkade</name><type>Halte</type></wpt>
+  <wpt lat="53.033968" lon="5.658739"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.032118" lon="5.651481"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.035196" lon="5.654262"><name>Sneek, Bolswarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.035865" lon="5.644531"><name>Sneek, Antonius Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.033137" lon="5.634006"><name>Sneek, Smidsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.034486" lon="5.629213"><name>Sneek, Zeilmakersstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.041335" lon="5.610351"><name>Folsgare, Folsgare Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.047678" lon="5.573890"><name>Nijland, Nijland Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.059231" lon="5.537784"><name>Bolsward, Kloosterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.062065" lon="5.527695"><name>Bolsward, Gasthuissingel</name><type>Halte</type></wpt>
+  <wpt lat="53.062239" lon="5.516403"><name>Bolsward, Bargefenne</name><type>Halte</type></wpt>
+  <wpt lat="53.062225" lon="5.512376"><name>Bolsward, 1e Hollandiastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.063110" lon="5.509723"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.062988" lon="5.505073"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.077858" lon="5.476041"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.090949" lon="5.449887"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.098923" lon="5.459886"><name>Witmarsum, Koudehuisterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.101922" lon="5.465974"><name>Witmarsum, Kaatsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.110581" lon="5.480603"><name>Witmarsum, Bosplaats</name><type>Halte</type></wpt>
+  <wpt lat="53.114898" lon="5.486780"><name>Arum, Grauwe Kat</name><type>Halte</type></wpt>
+  <wpt lat="53.128976" lon="5.478835"><name>Arum, Van Camminghaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.130282" lon="5.475536"><name>Arum, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.133304" lon="5.470477"><name>Arum, Hoek Monnikenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.138710" lon="5.447834"><name>Kimswerd, Greate Pierwei</name><type>Halte</type></wpt>
+  <wpt lat="53.141136" lon="5.438968"><name>Kimswerd, Kimswerd</name><type>Halte</type></wpt>
+  <wpt lat="53.144568" lon="5.428443"><name>Kimswerd, Carpe Diem</name><type>Halte</type></wpt>
+  <wpt lat="53.160041" lon="5.427666"><name>Harlingen, Groot Ropens</name><type>Halte</type></wpt>
+  <wpt lat="53.163968" lon="5.427475"><name>Harlingen, De Batting</name><type>Halte</type></wpt>
+  <wpt lat="53.168587" lon="5.427704"><name>Harlingen, Kimswerderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.170759" lon="5.424340"><name>Harlingen, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.170989" lon="5.416444"><name>Harlingen, Steenhouwersstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.174936" lon="5.412769"><name>Harlingen, Havenplein</name><type>Halte</type></wpt>
+  <wpt lat="53.176444" lon="5.413892"><name>Harlingen, Veerbootterminal</name><type>Halte</type></wpt>
+  <wpt lat="53.176444" lon="5.413892"><name>Harlingen, Veerbootterminal</name><type>Halte</type></wpt>
+  <wpt lat="53.175043" lon="5.412291"><name>Harlingen, Havenplein</name><type>Halte</type></wpt>
+  <wpt lat="53.170924" lon="5.418295"><name>Harlingen, Steenhouwersstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.170738" lon="5.425753"><name>Harlingen, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.168097" lon="5.427504"><name>Harlingen, Kimswerderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.165532" lon="5.427342"><name>Harlingen, Grettingalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.162593" lon="5.427369"><name>Harlingen, De Batting</name><type>Halte</type></wpt>
+  <wpt lat="53.159898" lon="5.427561"><name>Harlingen, Groot Ropens</name><type>Halte</type></wpt>
+  <wpt lat="53.144505" lon="5.428309"><name>Kimswerd, Carpe Diem</name><type>Halte</type></wpt>
+  <wpt lat="53.141149" lon="5.438662"><name>Kimswerd, Kimswerd</name><type>Halte</type></wpt>
+  <wpt lat="53.138629" lon="5.447759"><name>Kimswerd, Greate Pierwei</name><type>Halte</type></wpt>
+  <wpt lat="53.133134" lon="5.470611"><name>Arum, Hoek Monnikenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.130147" lon="5.475610"><name>Arum, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.128697" lon="5.479103"><name>Arum, Van Camminghaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.114719" lon="5.486437"><name>Arum, Grauwe Kat</name><type>Halte</type></wpt>
+  <wpt lat="53.110473" lon="5.480140"><name>Witmarsum, Bosplaats</name><type>Halte</type></wpt>
+  <wpt lat="53.102180" lon="5.466296"><name>Witmarsum, Kaatsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.098968" lon="5.459781"><name>Witmarsum, Koudehuisterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.090796" lon="5.449812"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.076931" lon="5.477830"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.063097" lon="5.503965"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.063134" lon="5.509504"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.062145" lon="5.512271"><name>Bolsward, 1e Hollandiastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.061851" lon="5.517834"><name>Bolsward, Bargefenne</name><type>Halte</type></wpt>
+  <wpt lat="53.061398" lon="5.528990"><name>Bolsward, Gasthuissingel</name><type>Halte</type></wpt>
+  <wpt lat="53.059015" lon="5.537738"><name>Bolsward, Kloosterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.046112" lon="5.575136"><name>Nijland, Nijland Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.040935" lon="5.609478"><name>Folsgare, Folsgare Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.034578" lon="5.628305"><name>Sneek, Zeilmakersstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.032776" lon="5.635077"><name>Sneek, Smidsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.035676" lon="5.644515"><name>Sneek, Antonius Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.034871" lon="5.655005"><name>Sneek, Bolswarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.032140" lon="5.651389"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.033840" lon="5.658040"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.031850" lon="5.667598"><name>Sneek, Jousterkade</name><type>Halte</type></wpt>
+  <wpt lat="53.028021" lon="5.671702"><name>Sneek, Oppenhuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.023661" lon="5.679930"><name>Sneek, Pieter Zeemanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.020092" lon="5.687792"><name>Sneek, Edisonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.012295" lon="5.690298"><name>Oppenhuizen, Oppenhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.005661" lon="5.698073"><name>Uitwellingerga, Uitwellingerga</name><type>Halte</type></wpt>
+  <wpt lat="52.992926" lon="5.715287"><name>Uitwellingerga, Horseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.980981" lon="5.744410"><name>Broek, Bloksleat</name><type>Halte</type></wpt>
+  <wpt lat="52.974111" lon="5.757573"><name>Broek, Oudeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.962471" lon="5.783588"><name>Joure, Kooilaan</name><type>Halte</type></wpt>
+  <wpt lat="52.967036" lon="5.789216"><name>Joure, Butsingel</name><type>Halte</type></wpt>
+  <wpt lat="52.966721" lon="5.794571"><name>Joure, Brugstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.964115" lon="5.800492"><name>Joure, Scheen</name><type>Halte</type></wpt>
+  <wpt lat="52.962131" lon="5.806970"><name>Joure, Koningin Wilhelminalaan</name><type>Halte</type></wpt>
+  <wpt lat="52.959207" lon="5.812984"><name>Joure, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.963998" lon="5.928442"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.962204" lon="5.921651"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 99 - Heerenveen, Busstation - Harlingen, Veerbootterminal (heen en terug)</name><trkseg>
     <trkpt lat="52.9599690" lon="5.9168228"/>
     <trkpt lat="52.9600593" lon="5.9167197"/>

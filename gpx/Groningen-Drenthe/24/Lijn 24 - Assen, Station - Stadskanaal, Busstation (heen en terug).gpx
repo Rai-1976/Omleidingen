@@ -1,6 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 24 - Assen, Station - Stadskanaal, Busstation (heen en terug)</name></metadata>
+  <wpt lat="52.992058" lon="6.570579"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.993810" lon="6.565652"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.995132" lon="6.580542"><name>Assen, Rembrandtlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.991027" lon="6.593486"><name>Assen, Amelte</name><type>Halte</type></wpt>
+  <wpt lat="52.989207" lon="6.609833"><name>Deurze, Bezoekerscentrum</name><type>Halte</type></wpt>
+  <wpt lat="52.990149" lon="6.622453"><name>Rolde, Weg naar Balloo</name><type>Halte</type></wpt>
+  <wpt lat="52.988518" lon="6.634169"><name>Rolde, Ruigeveld</name><type>Halte</type></wpt>
+  <wpt lat="52.988306" lon="6.644856"><name>Rolde, Kerkbrink</name><type>Halte</type></wpt>
+  <wpt lat="52.984940" lon="6.648608"><name>Rolde, Grote Brink</name><type>Halte</type></wpt>
+  <wpt lat="52.981115" lon="6.649168"><name>Rolde, Grolloërstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.977210" lon="6.650557"><name>Rolde, Rotonde Rolde</name><type>Halte</type></wpt>
+  <wpt lat="52.974790" lon="6.652183"><name>Rolde, P+R Rolde</name><type>Halte</type></wpt>
+  <wpt lat="52.975159" lon="6.664744"><name>Rolde, Stroetenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.969748" lon="6.678182"><name>Nooitgedacht, Veldweg</name><type>Halte</type></wpt>
+  <wpt lat="52.963129" lon="6.687891"><name>Papenvoort, Hoornse bulten</name><type>Halte</type></wpt>
+  <wpt lat="52.950961" lon="6.703368"><name>Papenvoort, De Minhaar</name><type>Halte</type></wpt>
+  <wpt lat="52.944772" lon="6.715143"><name>Papenvoort, Oostereind</name><type>Halte</type></wpt>
+  <wpt lat="52.940856" lon="6.726479"><name>Papenvoort, Papenvoort 31</name><type>Halte</type></wpt>
+  <wpt lat="52.938237" lon="6.736912"><name>Borger, Stroetendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.933656" lon="6.749343"><name>Borger, Camping</name><type>Halte</type></wpt>
+  <wpt lat="52.932020" lon="6.757251"><name>Borger, Lunsveen</name><type>Halte</type></wpt>
+  <wpt lat="52.929661" lon="6.765365"><name>Borger, Rolderstraat 6</name><type>Halte</type></wpt>
+  <wpt lat="52.921833" lon="6.779427"><name>Borger, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.923252" lon="6.786461"><name>Borger, P+R Borger</name><type>Halte</type></wpt>
+  <wpt lat="52.923865" lon="6.790218"><name>Borger, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.925564" lon="6.805973"><name>Borger, De Drift</name><type>Halte</type></wpt>
+  <wpt lat="52.931216" lon="6.828520"><name>Buinen, Eeserweg</name><type>Halte</type></wpt>
+  <wpt lat="52.931672" lon="6.834582"><name>Buinen, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.931065" lon="6.841040"><name>Buinen, Kanaalstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.934782" lon="6.881183"><name>Buinerveen, Noorderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.936681" lon="6.885638"><name>Buinerveen, Hoofdkade</name><type>Halte</type></wpt>
+  <wpt lat="52.938897" lon="6.891129"><name>Nieuw Buinen, Molenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.940280" lon="6.894603"><name>Nieuw Buinen, Lindenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.942955" lon="6.901275"><name>Nieuw Buinen, Hollandialaan</name><type>Halte</type></wpt>
+  <wpt lat="52.944819" lon="6.905979"><name>Nieuw Buinen, Eikenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.948026" lon="6.913943"><name>Nieuw Buinen, Iepenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.950378" lon="6.919917"><name>Nieuw Buinen, Zuiderdiep 74</name><type>Halte</type></wpt>
+  <wpt lat="52.952673" lon="6.925619"><name>Nieuw Buinen, Kastanjelaan</name><type>Halte</type></wpt>
+  <wpt lat="52.954724" lon="6.930783"><name>Nieuw Buinen, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.959020" lon="6.936453"><name>Nieuw Buinen, Wilgenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.961124" lon="6.941691"><name>Nieuw Buinen, Moeskerslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.964044" lon="6.948991"><name>Nieuw Buinen, Esdoornlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.966316" lon="6.954709"><name>Nieuw Buinen, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.967851" lon="6.958527"><name>Nieuw Buinen, Sportlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.969982" lon="6.961366"><name>Nieuw Buinen, Noorderdiep</name><type>Halte</type></wpt>
+  <wpt lat="52.973912" lon="6.957083"><name>Nieuw Buinen, Jasmijnstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.977338" lon="6.960220"><name>Stadskanaal, Kathodeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.979242" lon="6.963611"><name>Stadskanaal, Buinerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.982175" lon="6.964286"><name>Stadskanaal, Cypressenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.984244" lon="6.961032"><name>Stadskanaal, Olmenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.986917" lon="6.956350"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.986748" lon="6.956764"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.983979" lon="6.961234"><name>Stadskanaal, Olmenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.981801" lon="6.964639"><name>Stadskanaal, Cypressenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.979281" lon="6.963323"><name>Stadskanaal, Buinerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.976571" lon="6.958541"><name>Stadskanaal, Kathodeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.973792" lon="6.957056"><name>Nieuw Buinen, Jasmijnstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.969520" lon="6.961685"><name>Nieuw Buinen, Noorderdiep</name><type>Halte</type></wpt>
+  <wpt lat="52.967645" lon="6.957796"><name>Nieuw Buinen, Sportlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.966029" lon="6.953748"><name>Nieuw Buinen, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.963837" lon="6.948251"><name>Nieuw Buinen, Esdoornlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.960952" lon="6.941009"><name>Nieuw Buinen, Moeskerslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.959094" lon="6.936348"><name>Nieuw Buinen, Wilgenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.954550" lon="6.930128"><name>Nieuw Buinen, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.952688" lon="6.925453"><name>Nieuw Buinen, Kastanjelaan</name><type>Halte</type></wpt>
+  <wpt lat="52.950366" lon="6.919568"><name>Nieuw Buinen, Zuiderdiep 74</name><type>Halte</type></wpt>
+  <wpt lat="52.948072" lon="6.913855"><name>Nieuw Buinen, Iepenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.944643" lon="6.905268"><name>Nieuw Buinen, Eikenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.942638" lon="6.900267"><name>Nieuw Buinen, Hollandialaan</name><type>Halte</type></wpt>
+  <wpt lat="52.940119" lon="6.893949"><name>Nieuw Buinen, Lindenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.938785" lon="6.890603"><name>Nieuw Buinen, Molenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.936477" lon="6.884903"><name>Buinerveen, Hoofdkade</name><type>Halte</type></wpt>
+  <wpt lat="52.934790" lon="6.880991"><name>Buinerveen, Noorderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.931379" lon="6.840931"><name>Buinen, Kanaalstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.931608" lon="6.834214"><name>Buinen, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.931336" lon="6.827994"><name>Buinen, Eeserweg</name><type>Halte</type></wpt>
+  <wpt lat="52.925608" lon="6.805677"><name>Borger, De Drift</name><type>Halte</type></wpt>
+  <wpt lat="52.923966" lon="6.789955"><name>Borger, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.923405" lon="6.786118"><name>Borger, P+R Borger</name><type>Halte</type></wpt>
+  <wpt lat="52.921862" lon="6.779040"><name>Borger, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.929900" lon="6.764959"><name>Borger, Rolderstraat 6</name><type>Halte</type></wpt>
+  <wpt lat="52.932365" lon="6.756150"><name>Borger, Lunsveen</name><type>Halte</type></wpt>
+  <wpt lat="52.934044" lon="6.748653"><name>Borger, Camping</name><type>Halte</type></wpt>
+  <wpt lat="52.938391" lon="6.736406"><name>Borger, Stroetendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.941085" lon="6.726000"><name>Papenvoort, Papenvoort 31</name><type>Halte</type></wpt>
+  <wpt lat="52.945224" lon="6.714248"><name>Papenvoort, Oostereind</name><type>Halte</type></wpt>
+  <wpt lat="52.951377" lon="6.702943"><name>Papenvoort, De Minhaar</name><type>Halte</type></wpt>
+  <wpt lat="52.963435" lon="6.687735"><name>Papenvoort, Hoornse bulten</name><type>Halte</type></wpt>
+  <wpt lat="52.969878" lon="6.678267"><name>Nooitgedacht, Veldweg</name><type>Halte</type></wpt>
+  <wpt lat="52.975355" lon="6.663855"><name>Rolde, Stroetenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.975013" lon="6.652317"><name>Rolde, P+R Rolde</name><type>Halte</type></wpt>
+  <wpt lat="52.977362" lon="6.650746"><name>Rolde, Rotonde Rolde</name><type>Halte</type></wpt>
+  <wpt lat="52.982858" lon="6.649108"><name>Rolde, Grolloërstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.985061" lon="6.648721"><name>Rolde, Grote Brink</name><type>Halte</type></wpt>
+  <wpt lat="52.988421" lon="6.644909"><name>Rolde, Kerkbrink</name><type>Halte</type></wpt>
+  <wpt lat="52.988594" lon="6.633787"><name>Rolde, Ruigeveld</name><type>Halte</type></wpt>
+  <wpt lat="52.990292" lon="6.622043"><name>Rolde, Weg naar Balloo</name><type>Halte</type></wpt>
+  <wpt lat="52.989269" lon="6.609603"><name>Deurze, Bezoekerscentrum</name><type>Halte</type></wpt>
+  <wpt lat="52.992204" lon="6.591594"><name>Assen, Amelte</name><type>Halte</type></wpt>
+  <wpt lat="52.995286" lon="6.578606"><name>Assen, Rembrandtlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.993629" lon="6.565484"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.991756" lon="6.570112"><name>Assen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 24 - Assen, Station - Stadskanaal, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="52.9920577" lon="6.5705296"/>
     <trkpt lat="52.9921203" lon="6.5705610"/>

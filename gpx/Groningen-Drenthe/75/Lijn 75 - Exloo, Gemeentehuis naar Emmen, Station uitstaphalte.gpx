@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 75 - Exloo, Gemeentehuis naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.881765" lon="6.864464"><name>Exloo, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.878914" lon="6.866333"><name>Exloo, Zuiderhoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.873665" lon="6.863991"><name>Exloo, Zuideinde 20</name><type>Halte</type></wpt>
+  <wpt lat="52.870422" lon="6.861508"><name>Exloo, Zuideinde 36</name><type>Halte</type></wpt>
+  <wpt lat="52.861776" lon="6.854460"><name>Odoorn, Odoornerzand</name><type>Halte</type></wpt>
+  <wpt lat="52.854126" lon="6.848739"><name>Odoorn, De Goorns</name><type>Halte</type></wpt>
+  <wpt lat="52.851323" lon="6.846266"><name>Odoorn, Hoofdstraat 14</name><type>Halte</type></wpt>
+  <wpt lat="52.846336" lon="6.849011"><name>Odoorn, Paasbergen</name><type>Halte</type></wpt>
+  <wpt lat="52.839763" lon="6.851820"><name>Klijndijk, Hoofdweg 66</name><type>Halte</type></wpt>
+  <wpt lat="52.830377" lon="6.855084"><name>Klijndijk, Melkweg</name><type>Halte</type></wpt>
+  <wpt lat="52.810194" lon="6.872880"><name>Emmen, Valterbospad</name><type>Halte</type></wpt>
+  <wpt lat="52.804457" lon="6.881248"><name>Emmen, Odoornerweg 81</name><type>Halte</type></wpt>
+  <wpt lat="52.801591" lon="6.886178"><name>Emmen, W.B. Schragestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.801151" lon="6.892089"><name>Emmen, Nijkampenweg 220</name><type>Halte</type></wpt>
+  <wpt lat="52.798297" lon="6.893939"><name>Emmen, Winkelcentrum Emmermeer</name><type>Halte</type></wpt>
+  <wpt lat="52.796508" lon="6.895429"><name>Emmen, Nijkampenweg 67</name><type>Halte</type></wpt>
+  <wpt lat="52.793049" lon="6.897882"><name>Emmen, Nijkampenweg 2</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 75 - Exloo, Gemeentehuis naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.8817605" lon="6.8645424"/>
     <trkpt lat="52.8817516" lon="6.8645421"/>

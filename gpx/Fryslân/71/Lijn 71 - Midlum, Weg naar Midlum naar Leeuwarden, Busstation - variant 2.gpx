@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 71 - Midlum, Weg naar Midlum naar Leeuwarden, Busstation - variant 2</name></metadata>
+  <wpt lat="53.185762" lon="5.439927"><name>Midlum, Weg naar Midlum</name><type>Halte</type></wpt>
+  <wpt lat="53.189814" lon="5.441308"><name>Midlum, De Blijnse</name><type>Halte</type></wpt>
+  <wpt lat="53.195079" lon="5.443095"><name>Wijnaldum, Swingmaleane</name><type>Halte</type></wpt>
+  <wpt lat="53.201545" lon="5.450616"><name>Wijnaldum, Weg naar Wijnaldum</name><type>Halte</type></wpt>
+  <wpt lat="53.212478" lon="5.469223"><name>Pietersbierum, Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="53.215943" lon="5.474618"><name>Pietersbierum, Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.221024" lon="5.483776"><name>Sexbierum, Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="53.226986" lon="5.496083"><name>Sexbierum, Ottemaleane</name><type>Halte</type></wpt>
+  <wpt lat="53.230861" lon="5.503386"><name>Oosterbierum, Slachtedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.232618" lon="5.507745"><name>Oosterbierum, Haerdawei</name><type>Halte</type></wpt>
+  <wpt lat="53.234299" lon="5.512397"><name>Oosterbierum, Keatsebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.235208" lon="5.522941"><name>Klooster-Lidlum, Muntsewei</name><type>Halte</type></wpt>
+  <wpt lat="53.235981" lon="5.529818"><name>Tzummarum, Kapellewei</name><type>Halte</type></wpt>
+  <wpt lat="53.236486" lon="5.541957"><name>Tzummarum, Westerbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.237675" lon="5.547353"><name>Tzummarum, Wapen van Barradeel</name><type>Halte</type></wpt>
+  <wpt lat="53.238910" lon="5.551920"><name>Tzummarum, Swaerderwei</name><type>Halte</type></wpt>
+  <wpt lat="53.243100" lon="5.568054"><name>Firdgum, Weg naar Firdgum</name><type>Halte</type></wpt>
+  <wpt lat="53.250460" lon="5.590242"><name>Minnertsga, Hermanahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.250851" lon="5.592866"><name>Minnertsga, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.253490" lon="5.599829"><name>Minnertsga, Miedleane</name><type>Halte</type></wpt>
+  <wpt lat="53.257254" lon="5.606719"><name>Minnertsga, Mooie Paal</name><type>Halte</type></wpt>
+  <wpt lat="53.250667" lon="5.619817"><name>Wier, Wier</name><type>Halte</type></wpt>
+  <wpt lat="53.242114" lon="5.632803"><name>Wier, Gernierswei</name><type>Halte</type></wpt>
+  <wpt lat="53.241649" lon="5.644214"><name>Berltsum, Veiling</name><type>Halte</type></wpt>
+  <wpt lat="53.243066" lon="5.649645"><name>Berltsum, Berlingahiem</name><type>Halte</type></wpt>
+  <wpt lat="53.243518" lon="5.656763"><name>Berltsum, Ing. C.M. v/d Slikkeleane</name><type>Halte</type></wpt>
+  <wpt lat="53.237291" lon="5.690662"><name>Bitgum, Bitgum</name><type>Halte</type></wpt>
+  <wpt lat="53.235087" lon="5.705339"><name>Bitgummole, Terhornestrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.234846" lon="5.707874"><name>Bitgummole, J.H. van Aismawei</name><type>Halte</type></wpt>
+  <wpt lat="53.233432" lon="5.720583"><name>Bitgummole, Dyksterhuzen</name><type>Halte</type></wpt>
+  <wpt lat="53.224706" lon="5.729144"><name>Ingelum, Weg naar Ingelum</name><type>Halte</type></wpt>
+  <wpt lat="53.220484" lon="5.728706"><name>Marsum, Franjumbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.212485" lon="5.729407"><name>Marsum, Marsum</name><type>Halte</type></wpt>
+  <wpt lat="53.211078" lon="5.731177"><name>Marsum, Buorren</name><type>Halte</type></wpt>
+  <wpt lat="53.208402" lon="5.760844"><name>Leeuwarden, Poptawei</name><type>Halte</type></wpt>
+  <wpt lat="53.206211" lon="5.767330"><name>Leeuwarden, Douwe Kalmaleane</name><type>Halte</type></wpt>
+  <wpt lat="53.205483" lon="5.768952"><name>Leeuwarden, Westeinde</name><type>Halte</type></wpt>
+  <wpt lat="53.204723" lon="5.778898"><name>Leeuwarden, Europaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.203490" lon="5.787566"><name>Leeuwarden, Harlingersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 71 - Midlum, Weg naar Midlum naar Leeuwarden, Busstation - variant 2</name><trkseg>
     <trkpt lat="53.1857715" lon="5.4398369"/>
     <trkpt lat="53.1858343" lon="5.4398669"/>

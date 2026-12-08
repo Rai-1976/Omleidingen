@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 520 - Beilen, Station naar Hoogersmilde, Drostenstraat</name></metadata>
+  <wpt lat="52.855075" lon="6.520737"><name>Beilen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.857246" lon="6.510339"><name>Beilen, Het Spiek</name><type>Halte</type></wpt>
+  <wpt lat="52.861033" lon="6.515528"><name>Beilen, Karspelstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.864101" lon="6.514023"><name>Beilen, Sportlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.864059" lon="6.510284"><name>Beilen, Berkenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.894899" lon="6.498493"><name>Hijken, Westeinde</name><type>Halte</type></wpt>
+  <wpt lat="52.908178" lon="6.445792"><name>Oranje, Oranje 8</name><type>Halte</type></wpt>
+  <wpt lat="52.915825" lon="6.409830"><name>Hoogersmilde, Spiersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.905640" lon="6.396335"><name>Hoogersmilde, Drostenstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 520 - Beilen, Station naar Hoogersmilde, Drostenstraat</name><trkseg>
     <trkpt lat="52.8550916" lon="6.5206735"/>
     <trkpt lat="52.8551718" lon="6.5207498"/>

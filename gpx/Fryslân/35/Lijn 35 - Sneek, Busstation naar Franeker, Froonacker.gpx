@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 35 - Sneek, Busstation naar Franeker, Froonacker</name></metadata>
+  <wpt lat="53.032046" lon="5.651761"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.033840" lon="5.658040"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.035228" lon="5.668277"><name>Sneek, Boeierstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.039065" lon="5.671699"><name>Sneek, Nij Nazareth</name><type>Halte</type></wpt>
+  <wpt lat="53.057340" lon="5.680306"><name>Scharnegoutum, Rotonde Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.060933" lon="5.677108"><name>Scharnegoutum, Legedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.087684" lon="5.695406"><name>Boazum, Boazum</name><type>Halte</type></wpt>
+  <wpt lat="53.095007" lon="5.709312"><name>Boazum, Yndyk</name><type>Halte</type></wpt>
+  <wpt lat="53.109130" lon="5.689645"><name>Wiuwert, Wiuwert</name><type>Halte</type></wpt>
+  <wpt lat="53.115315" lon="5.681355"><name>Britswert, Froonackerdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.127101" lon="5.663822"><name>Easterlittens, Wammert</name><type>Halte</type></wpt>
+  <wpt lat="53.135336" lon="5.650187"><name>Easterlittens, Easterlittens</name><type>Halte</type></wpt>
+  <wpt lat="53.142279" lon="5.668118"><name>Baard, Baard</name><type>Halte</type></wpt>
+  <wpt lat="53.151070" lon="5.640019"><name>Winsum Fr, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.152702" lon="5.634762"><name>Winsum Fr, Tsjerkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.152816" lon="5.632027"><name>Winsum Fr, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.154574" lon="5.628943"><name>Winsum Fr, Kleasterdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.163872" lon="5.603596"><name>Wjelsryp, Wjelsryp</name><type>Halte</type></wpt>
+  <wpt lat="53.163605" lon="5.595726"><name>Wjelsryp, Westerein</name><type>Halte</type></wpt>
+  <wpt lat="53.158749" lon="5.565668"><name>Tzum, Meester Vrijburgstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.159464" lon="5.560438"><name>Tzum, Franekerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.178518" lon="5.557568"><name>Franeker, Welsrijperhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.182557" lon="5.549161"><name>Franeker, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.184779" lon="5.546269"><name>Franeker, Zuiderkade</name><type>Halte</type></wpt>
+  <wpt lat="53.184775" lon="5.542035"><name>Franeker, Theresia</name><type>Halte</type></wpt>
+  <wpt lat="53.185049" lon="5.538655"><name>Franeker, Vijverstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.186397" lon="5.538810"><name>Franeker, Voorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.193115" lon="5.541033"><name>Franeker, Hertog van Saxenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.194445" lon="5.541023"><name>Franeker, Froonacker</name><type>Halte</type></wpt>
   <trk><name>Lijn 35 - Sneek, Busstation naar Franeker, Froonacker</name><trkseg>
     <trkpt lat="53.0320569" lon="5.6517385"/>
     <trkpt lat="53.0321106" lon="5.6518282"/>

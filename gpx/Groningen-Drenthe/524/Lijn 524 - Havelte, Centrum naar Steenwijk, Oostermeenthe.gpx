@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 524 - Havelte, Centrum naar Steenwijk, Oostermeenthe</name></metadata>
+  <wpt lat="52.770808" lon="6.236662"><name>Havelte, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.773186" lon="6.239917"><name>Havelte, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="52.773676" lon="6.234389"><name>Havelte, De Veldkei</name><type>Halte</type></wpt>
+  <wpt lat="52.771207" lon="6.235535"><name>Havelte, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.779418" lon="6.218850"><name>Darp, Schierbosweg</name><type>Halte</type></wpt>
+  <wpt lat="52.776446" lon="6.204151"><name>Darp, Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="52.774822" lon="6.203677"><name>Darp, De Stobbe</name><type>Halte</type></wpt>
+  <wpt lat="52.774087" lon="6.186496"><name>Havelterberg, Bisschopsbergweg</name><type>Halte</type></wpt>
+  <wpt lat="52.774801" lon="6.167795"><name>Havelterberg, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.776223" lon="6.161985"><name>Steenwijk, Onnaseveld</name><type>Halte</type></wpt>
+  <wpt lat="52.779682" lon="6.149519"><name>Steenwijk, Bedelaarspad</name><type>Halte</type></wpt>
+  <wpt lat="52.782018" lon="6.116424"><name>Steenwijk, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.784658" lon="6.114120"><name>Steenwijk, Vendelweg</name><type>Halte</type></wpt>
+  <wpt lat="52.787837" lon="6.112639"><name>Steenwijk, Woldpoort</name><type>Halte</type></wpt>
+  <wpt lat="52.790512" lon="6.117949"><name>Steenwijk, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.793566" lon="6.122608"><name>Steenwijk, Oostermeenthe</name><type>Halte</type></wpt>
   <trk><name>Lijn 524 - Havelte, Centrum naar Steenwijk, Oostermeenthe</name><trkseg>
     <trkpt lat="52.7708349" lon="6.2367059"/>
     <trkpt lat="52.7707894" lon="6.2367791"/>

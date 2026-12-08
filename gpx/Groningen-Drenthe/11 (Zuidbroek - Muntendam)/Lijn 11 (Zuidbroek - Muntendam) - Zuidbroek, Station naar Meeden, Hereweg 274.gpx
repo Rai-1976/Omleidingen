@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 11 (Zuidbroek - Muntendam) - Zuidbroek, Station naar Meeden, Hereweg 274</name></metadata>
+  <wpt lat="53.159273" lon="6.865768"><name>Zuidbroek, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.152186" lon="6.864960"><name>Zuidbroek, Dorpersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.144579" lon="6.866806"><name>Zuidbroek, Eendrachtsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.138967" lon="6.867997"><name>Muntendam, Scheeve klap</name><type>Halte</type></wpt>
+  <wpt lat="53.136625" lon="6.868464"><name>Muntendam, Nieuweweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134658" lon="6.872037"><name>Muntendam, Vijverstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.132459" lon="6.875188"><name>Muntendam, Zuiderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.132101" lon="6.876213"><name>Muntendam, Biefkestreek</name><type>Halte</type></wpt>
+  <wpt lat="53.133158" lon="6.879209"><name>Muntendam, Oude verlaat</name><type>Halte</type></wpt>
+  <wpt lat="53.132780" lon="6.891423"><name>Muntendam, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.136498" lon="6.903935"><name>Meeden, Hereweg 12</name><type>Halte</type></wpt>
+  <wpt lat="53.138461" lon="6.910808"><name>Meeden, Hereweg 84</name><type>Halte</type></wpt>
+  <wpt lat="53.139476" lon="6.916355"><name>Meeden, Hereweg 132</name><type>Halte</type></wpt>
+  <wpt lat="53.139343" lon="6.922083"><name>Meeden, Hereweg 180</name><type>Halte</type></wpt>
+  <wpt lat="53.138772" lon="6.926838"><name>Meeden, Vijverlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.138275" lon="6.930987"><name>Meeden, Hereweg 274</name><type>Halte</type></wpt>
   <trk><name>Lijn 11 (Zuidbroek - Muntendam) - Zuidbroek, Station naar Meeden, Hereweg 274</name><trkseg>
     <trkpt lat="53.1593133" lon="6.8657487"/>
     <trkpt lat="53.1593384" lon="6.8658991"/>

@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 5 - Warten, Hoofdstraat naar Leeuwarden, Busstation - variant 2</name></metadata>
+  <wpt lat="53.149572" lon="5.895269"><name>Warten, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.149430" lon="5.888332"><name>Warten, Scheepswerf Bijlsma</name><type>Halte</type></wpt>
+  <wpt lat="53.152173" lon="5.847362"><name>Wergea, Kerkbuurt</name><type>Halte</type></wpt>
+  <wpt lat="53.151715" lon="5.842648"><name>Wergea, Leeuwarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.161523" lon="5.822074"><name>Goutum, Manege</name><type>Halte</type></wpt>
+  <wpt lat="53.169489" lon="5.805765"><name>Leeuwarden, De Klamp</name><type>Halte</type></wpt>
+  <wpt lat="53.171420" lon="5.797458"><name>Leeuwarden, Techumerdyk/Crematorium</name><type>Halte</type></wpt>
+  <wpt lat="53.172270" lon="5.791435"><name>Leeuwarden, Goutum Súd</name><type>Halte</type></wpt>
+  <wpt lat="53.167109" lon="5.792172"><name>Leeuwarden, Techum</name><type>Halte</type></wpt>
+  <wpt lat="53.181584" lon="5.787687"><name>Leeuwarden, Havenstêd</name><type>Halte</type></wpt>
+  <wpt lat="53.181225" lon="5.796753"><name>Goutum, Goutum</name><type>Halte</type></wpt>
+  <wpt lat="53.186100" lon="5.797117"><name>Leeuwarden, Oostergoplein</name><type>Halte</type></wpt>
+  <wpt lat="53.184770" lon="5.792050"><name>Leeuwarden, Nijlânstate</name><type>Halte</type></wpt>
+  <wpt lat="53.184789" lon="5.788096"><name>Leeuwarden, Margrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.185328" lon="5.782866"><name>Leeuwarden, Nijlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.187958" lon="5.780795"><name>Leeuwarden, Uiterdijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.189929" lon="5.779960"><name>Leeuwarden, Bordineweg</name><type>Halte</type></wpt>
+  <wpt lat="53.197070" lon="5.783407"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 5 - Warten, Hoofdstraat naar Leeuwarden, Busstation - variant 2</name><trkseg>
     <trkpt lat="53.1495268" lon="5.8952687"/>
     <trkpt lat="53.1495269" lon="5.8952538"/>

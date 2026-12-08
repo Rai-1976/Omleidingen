@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 44 - Sondel, De Vinkebuorren naar Sneek, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="52.879565" lon="5.610903"><name>Sondel, De Vinkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="52.890094" lon="5.620389"><name>Wijckel, Du Toursstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.891041" lon="5.608819"><name>Wijckel, Unrest</name><type>Halte</type></wpt>
+  <wpt lat="52.890691" lon="5.603900"><name>Wijckel, Bargebek</name><type>Halte</type></wpt>
+  <wpt lat="52.894355" lon="5.595389"><name>Wijckel, Meerzicht</name><type>Halte</type></wpt>
+  <wpt lat="52.896668" lon="5.587925"><name>Balk, Meineszleane</name><type>Halte</type></wpt>
+  <wpt lat="52.894945" lon="5.581037"><name>Balk, Talmahiem</name><type>Halte</type></wpt>
+  <wpt lat="52.897437" lon="5.577691"><name>Balk, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.902206" lon="5.569730"><name>Harich, Harich Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.927262" lon="5.596022"><name>Ypecolsgea, Waterloo</name><type>Halte</type></wpt>
+  <wpt lat="52.933991" lon="5.607708"><name>Ypecolsgea, Ypecolsgea</name><type>Halte</type></wpt>
+  <wpt lat="52.943772" lon="5.626670"><name>Woudsend, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.943078" lon="5.633772"><name>Woudsend, Brug</name><type>Halte</type></wpt>
+  <wpt lat="52.942706" lon="5.647983"><name>Woudsend, Wellebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.955699" lon="5.652867"><name>Koufurderrige, Koufurderrige</name><type>Halte</type></wpt>
+  <wpt lat="52.975250" lon="5.649949"><name>Hommerts, Zuid</name><type>Halte</type></wpt>
+  <wpt lat="52.980839" lon="5.650102"><name>Hommerts, Weg naar Heeg</name><type>Halte</type></wpt>
+  <wpt lat="52.990320" lon="5.650010"><name>Hommerts, Smidspolle</name><type>Halte</type></wpt>
+  <wpt lat="52.996329" lon="5.651360"><name>Jutrijp, Jutrijp</name><type>Halte</type></wpt>
+  <wpt lat="53.018455" lon="5.654760"><name>Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="53.026463" lon="5.656162"><name>Sneek, Frieswijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.030357" lon="5.661858"><name>Sneek, Grootzand</name><type>Halte</type></wpt>
+  <wpt lat="53.032791" lon="5.662288"><name>Sneek, Oosterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.033968" lon="5.658739"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.031807" lon="5.651639"><name>Sneek, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 44 - Sondel, De Vinkebuorren naar Sneek, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="52.8795799" lon="5.6108706"/>
     <trkpt lat="52.8796157" lon="5.6109450"/>

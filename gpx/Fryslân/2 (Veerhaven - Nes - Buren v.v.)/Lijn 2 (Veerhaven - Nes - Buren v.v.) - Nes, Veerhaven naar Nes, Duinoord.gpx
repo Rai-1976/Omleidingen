@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 2 (Veerhaven - Nes - Buren v.v.) - Nes, Veerhaven naar Nes, Duinoord</name></metadata>
+  <wpt lat="53.434544" lon="5.774793"><name>Nes, Veerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.443317" lon="5.774120"><name>Nes, Centrum/Reeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.441976" lon="5.772782"><name>Nes, Wagenborg</name><type>Halte</type></wpt>
+  <wpt lat="53.445569" lon="5.764841"><name>Nes, Achterdijken</name><type>Halte</type></wpt>
+  <wpt lat="53.446157" lon="5.766854"><name>Nes, Ballumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.446386" lon="5.769445"><name>Nes, Centrum Nes</name><type>Halte</type></wpt>
+  <wpt lat="53.448707" lon="5.772018"><name>Nes, Noorderlicht</name><type>Halte</type></wpt>
+  <wpt lat="53.450200" lon="5.774438"><name>Nes, Natuurcentrum/Bos en Duinzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.451573" lon="5.776175"><name>Nes, Hotels Nes/Ameland/Noordsee</name><type>Halte</type></wpt>
+  <wpt lat="53.455400" lon="5.777419"><name>Nes, Ostrea</name><type>Halte</type></wpt>
+  <wpt lat="53.457677" lon="5.777354"><name>Nes, Strand Nes</name><type>Halte</type></wpt>
+  <wpt lat="53.457384" lon="5.774940"><name>Nes, Duinoord</name><type>Halte</type></wpt>
   <trk><name>Lijn 2 (Veerhaven - Nes - Buren v.v.) - Nes, Veerhaven naar Nes, Duinoord</name><trkseg>
     <trkpt lat="53.4345536" lon="5.7748236"/>
     <trkpt lat="53.4345266" lon="5.7748535"/>

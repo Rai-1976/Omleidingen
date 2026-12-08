@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 390 - Bolsward, Busstation naar Heerenveen, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="53.063134" lon="5.509504"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.066789" lon="5.516890"><name>Bolsward, Gysbert Japicxlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.072836" lon="5.527415"><name>Bolsward, Koopman Heeresweg</name><type>Halte</type></wpt>
+  <wpt lat="53.071080" lon="5.533244"><name>Bolsward, Ugolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.059015" lon="5.537738"><name>Bolsward, Kloosterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.035676" lon="5.644515"><name>Sneek, Antonius Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.032140" lon="5.651389"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.033840" lon="5.658040"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.032312" lon="5.662339"><name>Sneek, Oosterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.030384" lon="5.661752"><name>Sneek, Grootzand</name><type>Halte</type></wpt>
+  <wpt lat="53.026329" lon="5.655907"><name>Sneek, Frieswijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.018494" lon="5.654550"><name>DUMMY Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="53.018313" lon="5.654507"><name>Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="53.018455" lon="5.654760"><name>Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="52.963998" lon="5.928442"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 390 - Bolsward, Busstation naar Heerenveen, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="53.0631182" lon="5.5093802"/>
     <trkpt lat="53.0631272" lon="5.5093802"/>

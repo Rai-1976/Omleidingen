@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 10 - Leeuwarden, Busstation naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.196379" lon="5.790007"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204664" lon="5.795964"><name>Leeuwarden, Wissesdwinger</name><type>Halte</type></wpt>
+  <wpt lat="53.211719" lon="5.797152"><name>Leeuwarden, NHL Stenden</name><type>Halte</type></wpt>
+  <wpt lat="53.200952" lon="5.775077"><name>Leeuwarden, WTC/Heliconweg</name><type>Halte</type></wpt>
+  <wpt lat="53.199277" lon="5.779088"><name>Leeuwarden, Roemer Visscherstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.198554" lon="5.785890"><name>Leeuwarden, Tesselschadestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 10 - Leeuwarden, Busstation naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.1963834" lon="5.7899696"/>
     <trkpt lat="53.1964103" lon="5.7899848"/>

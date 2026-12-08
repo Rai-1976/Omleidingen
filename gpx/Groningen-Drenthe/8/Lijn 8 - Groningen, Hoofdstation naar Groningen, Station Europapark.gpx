@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 8 - Groningen, Hoofdstation naar Groningen, Station Europapark</name></metadata>
+  <wpt lat="53.209639" lon="6.562116"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204159" lon="6.563547"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.200140" lon="6.566596"><name>Groningen, H. R. Holststraat</name><type>Halte</type></wpt>
+  <wpt lat="53.196994" lon="6.570016"><name>Groningen, Jan Luykenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.195010" lon="6.569309"><name>Groningen, P.C. Hooftlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.192615" lon="6.569347"><name>Groningen, Van Lenneplaan</name><type>Halte</type></wpt>
+  <wpt lat="53.190639" lon="6.570797"><name>Groningen, Vestdijklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.191228" lon="6.575086"><name>Groningen, Bordewijklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.192704" lon="6.574914"><name>Groningen, Geert Teispad</name><type>Halte</type></wpt>
+  <wpt lat="53.193885" lon="6.577603"><name>Groningen, H. Siccamasingel</name><type>Halte</type></wpt>
+  <wpt lat="53.192981" lon="6.587081"><name>Groningen, Troelstralaan</name><type>Halte</type></wpt>
+  <wpt lat="53.192447" lon="6.593268"><name>Groningen, Esserhaag</name><type>Halte</type></wpt>
+  <wpt lat="53.193418" lon="6.595203"><name>Groningen, Saaksumborg</name><type>Halte</type></wpt>
+  <wpt lat="53.196141" lon="6.593803"><name>Groningen, Nolenslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.199505" lon="6.591598"><name>Groningen, Händellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.202339" lon="6.592988"><name>Groningen, Sportcentrum Europapark</name><type>Halte</type></wpt>
+  <wpt lat="53.205056" lon="6.587269"><name>Groningen, Station Europapark</name><type>Halte</type></wpt>
   <trk><name>Lijn 8 - Groningen, Hoofdstation naar Groningen, Station Europapark</name><trkseg>
     <trkpt lat="53.2096104" lon="6.5621087"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

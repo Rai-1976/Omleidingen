@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 12 - Bellingwolde, Kerkweg naar Bellingwolde, Reiderlandstraat</name></metadata>
+  <wpt lat="53.119780" lon="7.168441"><name>Bellingwolde, Kerkweg</name><type>Halte</type></wpt>
+  <wpt lat="53.117717" lon="7.175028"><name>Bellingwolde, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.122833" lon="7.174600"><name>Bellingwolde, Noorderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.124093" lon="7.169487"><name>Bellingwolde, Reiderlandstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 12 - Bellingwolde, Kerkweg naar Bellingwolde, Reiderlandstraat</name><trkseg>
     <trkpt lat="53.1197768" lon="7.1684283"/>
     <trkpt lat="53.1192280" lon="7.1696757"/>

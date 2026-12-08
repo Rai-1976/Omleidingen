@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 36 - Winsum, Station naar Oldehove, Niehoofsterweg</name></metadata>
+  <wpt lat="53.329642" lon="6.519980"><name>Winsum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.324837" lon="6.518534"><name>Winsum, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.304619" lon="6.491515"><name>Garnwerd, Krassumerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.306748" lon="6.478700"><name>Feerwerd, Aduarderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.305676" lon="6.465338"><name>Feerwerd, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.305673" lon="6.446632"><name>Ezinge, Nieuwestreek</name><type>Halte</type></wpt>
+  <wpt lat="53.308632" lon="6.440780"><name>Ezinge, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.310146" lon="6.431354"><name>Ezinge, Oldijk</name><type>Halte</type></wpt>
+  <wpt lat="53.311525" lon="6.422169"><name>Saaksum, Brug Saaksum</name><type>Halte</type></wpt>
+  <wpt lat="53.303959" lon="6.399954"><name>Oldehove, Schipvaart</name><type>Halte</type></wpt>
+  <wpt lat="53.305161" lon="6.393749"><name>Oldehove, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.304084" lon="6.390112"><name>Oldehove, Kenwerderlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.302540" lon="6.390929"><name>Oldehove, Hofmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.300063" lon="6.391725"><name>Oldehove, Niehoofsterweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 36 - Winsum, Station naar Oldehove, Niehoofsterweg</name><trkseg>
     <trkpt lat="53.3296488" lon="6.5199439"/>
     <trkpt lat="53.3296577" lon="6.5199442"/>

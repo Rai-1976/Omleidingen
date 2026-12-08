@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 102 - Hindeloopen, Museum Hidde Nijland - Makkum, Sporthal (heen en terug)</name></metadata>
+  <wpt lat="52.943377" lon="5.398396"><name>Hindeloopen, Museum Hidde Nijland</name><type>Halte</type></wpt>
+  <wpt lat="52.946427" lon="5.422795"><name>Hindeloopen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.945776" lon="5.436273"><name>Hindeloopen, Hindeloopen Hoek</name><type>Halte</type></wpt>
+  <wpt lat="52.925312" lon="5.457544"><name>Koudum, Koudumerzijl</name><type>Halte</type></wpt>
+  <wpt lat="52.951186" lon="5.500868"><name>It Heidenskip, Brânburren</name><type>Halte</type></wpt>
+  <wpt lat="52.972330" lon="5.456240"><name>Workum, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.976306" lon="5.449038"><name>Workum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="52.977470" lon="5.446994"><name>Workum, Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="52.974439" lon="5.441799"><name>Workum, Lynbaen</name><type>Halte</type></wpt>
+  <wpt lat="52.976292" lon="5.439047"><name>Workum, Súd</name><type>Halte</type></wpt>
+  <wpt lat="52.978896" lon="5.442206"><name>Workum, Merk</name><type>Halte</type></wpt>
+  <wpt lat="52.983216" lon="5.447736"><name>Workum, Brouwersdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.000240" lon="5.431316"><name>Ferwoude, Doniaburen</name><type>Halte</type></wpt>
+  <wpt lat="53.005993" lon="5.433779"><name>Ferwoude, Ferwoude</name><type>Halte</type></wpt>
+  <wpt lat="53.014898" lon="5.438500"><name>Ferwoude, Wonneburen</name><type>Halte</type></wpt>
+  <wpt lat="53.025187" lon="5.446246"><name>Gaast, Fokkenoord</name><type>Halte</type></wpt>
+  <wpt lat="53.017207" lon="5.408670"><name>Gaast, Gaast</name><type>Halte</type></wpt>
+  <wpt lat="53.038036" lon="5.405413"><name>Piaam, Piaam</name><type>Halte</type></wpt>
+  <wpt lat="53.043201" lon="5.417701"><name>Idsegahuizum, Dorp</name><type>Halte</type></wpt>
+  <wpt lat="53.044616" lon="5.434038"><name>Idsegahuizum, Brekkerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.057419" lon="5.409180"><name>Makkum, Botterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.057258" lon="5.404675"><name>Makkum, Dominee L. Touwenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.058372" lon="5.402468"><name>Makkum, Sporthal</name><type>Halte</type></wpt>
+  <wpt lat="53.058372" lon="5.402468"><name>Makkum, Sporthal</name><type>Halte</type></wpt>
+  <wpt lat="53.057186" lon="5.405182"><name>Makkum, Dominee L. Touwenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.057311" lon="5.408628"><name>Makkum, Botterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.044669" lon="5.433941"><name>Idsegahuizum, Brekkerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.043219" lon="5.417790"><name>Idsegahuizum, Dorp</name><type>Halte</type></wpt>
+  <wpt lat="53.038036" lon="5.405308"><name>Piaam, Piaam</name><type>Halte</type></wpt>
+  <wpt lat="53.017136" lon="5.408618"><name>Gaast, Gaast</name><type>Halte</type></wpt>
+  <wpt lat="53.025197" lon="5.446147"><name>Gaast, Fokkenoord</name><type>Halte</type></wpt>
+  <wpt lat="53.014899" lon="5.438425"><name>Ferwoude, Wonneburen</name><type>Halte</type></wpt>
+  <wpt lat="53.006038" lon="5.433749"><name>Ferwoude, Ferwoude</name><type>Halte</type></wpt>
+  <wpt lat="53.000226" lon="5.431194"><name>Ferwoude, Doniaburen</name><type>Halte</type></wpt>
+  <wpt lat="52.983180" lon="5.447661"><name>Workum, Brouwersdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.978923" lon="5.442102"><name>Workum, Merk</name><type>Halte</type></wpt>
+  <wpt lat="52.976328" lon="5.438972"><name>Workum, Súd</name><type>Halte</type></wpt>
+  <wpt lat="52.974439" lon="5.441948"><name>Workum, Lynbaen</name><type>Halte</type></wpt>
+  <wpt lat="52.977447" lon="5.446879"><name>Workum, Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="52.975900" lon="5.449616"><name>Workum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="52.972230" lon="5.456354"><name>Workum, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.951213" lon="5.500793"><name>It Heidenskip, Brânburren</name><type>Halte</type></wpt>
+  <wpt lat="52.924817" lon="5.458361"><name>Koudum, Koudumerzijl</name><type>Halte</type></wpt>
+  <wpt lat="52.946585" lon="5.436006"><name>Hindeloopen, Hindeloopen Hoek</name><type>Halte</type></wpt>
+  <wpt lat="52.946427" lon="5.422795"><name>Hindeloopen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.943377" lon="5.398396"><name>Hindeloopen, Museum Hidde Nijland</name><type>Halte</type></wpt>
   <trk><name>Lijn 102 - Hindeloopen, Museum Hidde Nijland - Makkum, Sporthal (heen en terug)</name><trkseg>
     <trkpt lat="52.9433769" lon="5.3983216"/>
     <trkpt lat="52.9434308" lon="5.3983513"/>

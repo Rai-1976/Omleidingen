@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 72 - Winschoten, Station naar Bourtange, Bakovensweg</name></metadata>
+  <wpt lat="53.139229" lon="7.037071"><name>Winschoten, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.135795" lon="7.042709"><name>Winschoten, Vondellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.133786" lon="7.043728"><name>Winschoten, Blijhamsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.115467" lon="7.057297"><name>Blijham, Turfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.034510" lon="7.102318"><name>Vlagtwedde, Molenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.031525" lon="7.103855"><name>Vlagtwedde, Wensenkampsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.027723" lon="7.108242"><name>Vlagtwedde, Marke</name><type>Halte</type></wpt>
+  <wpt lat="52.977661" lon="7.151855"><name>Jipsinghuizen, Droga</name><type>Halte</type></wpt>
+  <wpt lat="52.986785" lon="7.156333"><name>Plaggenborg, Hogebrugweg</name><type>Halte</type></wpt>
+  <wpt lat="53.006086" lon="7.181536"><name>Bourtange, Zwarteweg Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.010184" lon="7.185718"><name>Bourtange, Bakovensweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 72 - Winschoten, Station naar Bourtange, Bakovensweg</name><trkseg>
     <trkpt lat="53.1392465" lon="7.0370742"/>
     <trkpt lat="53.1392463" lon="7.0370891"/>

@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 95 - Joure, Busstation naar Heerenveen, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="52.959071" lon="5.813221"><name>Joure, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.965896" lon="5.817098"><name>Joure, Yndustrywei</name><type>Halte</type></wpt>
+  <wpt lat="52.964685" lon="5.823843"><name>Joure, De Ekers</name><type>Halte</type></wpt>
+  <wpt lat="52.953393" lon="5.830351"><name>Haskerhorne, Haskerhorne</name><type>Halte</type></wpt>
+  <wpt lat="52.953836" lon="5.846247"><name>Haskerhorne, Yn de Delte</name><type>Halte</type></wpt>
+  <wpt lat="52.957289" lon="5.863873"><name>Oudehaske, Camping</name><type>Halte</type></wpt>
+  <wpt lat="52.957274" lon="5.871047"><name>Oudehaske, Badweg</name><type>Halte</type></wpt>
+  <wpt lat="52.957446" lon="5.876196"><name>Oudehaske, Toel</name><type>Halte</type></wpt>
+  <wpt lat="52.957514" lon="5.879322"><name>Oudehaske, Groene Kruis</name><type>Halte</type></wpt>
+  <wpt lat="52.960798" lon="5.893005"><name>Nijehaske, Nijehaske</name><type>Halte</type></wpt>
+  <wpt lat="52.964142" lon="5.903732"><name>Heerenveen, Trekschuit</name><type>Halte</type></wpt>
+  <wpt lat="52.966669" lon="5.905324"><name>Heerenveen, Haskeruitgang</name><type>Halte</type></wpt>
+  <wpt lat="52.971155" lon="5.912173"><name>Heerenveen, Motel</name><type>Halte</type></wpt>
+  <wpt lat="52.967448" lon="5.911530"><name>Heerenveen, Schans</name><type>Halte</type></wpt>
+  <wpt lat="52.965645" lon="5.913351"><name>Heerenveen, Thialfweg/Frisius MC</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 95 - Joure, Busstation naar Heerenveen, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="52.9590893" lon="5.8132508"/>
     <trkpt lat="52.9590803" lon="5.8132507"/>

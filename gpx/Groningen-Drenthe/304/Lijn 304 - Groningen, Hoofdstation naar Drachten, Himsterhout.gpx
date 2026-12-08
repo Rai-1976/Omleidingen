@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 304 - Groningen, Hoofdstation naar Drachten, Himsterhout</name></metadata>
+  <wpt lat="53.209715" lon="6.564522"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.209434" lon="6.549707"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.207692" lon="6.543714"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.197396" lon="6.513404"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.202757" lon="6.472835"><name>Groningen, Westpoort</name><type>Halte</type></wpt>
+  <wpt lat="53.185153" lon="6.375966"><name>Leek, P+R Leek</name><type>Halte</type></wpt>
+  <wpt lat="53.171527" lon="6.332166"><name>Boerakker, P+R Boerakker</name><type>Halte</type></wpt>
+  <wpt lat="53.154318" lon="6.268625"><name>Marum, P+R Marum</name><type>Halte</type></wpt>
+  <wpt lat="53.105648" lon="6.126142"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103282" lon="6.100148"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.097560" lon="6.099005"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.095876" lon="6.086578"><name>Drachten, Eikesingel</name><type>Halte</type></wpt>
+  <wpt lat="53.096302" lon="6.076693"><name>Drachten, Eems</name><type>Halte</type></wpt>
+  <wpt lat="53.094344" lon="6.070446"><name>Drachten, Morra</name><type>Halte</type></wpt>
+  <wpt lat="53.093319" lon="6.067429"><name>Drachten, Zwemmer</name><type>Halte</type></wpt>
+  <wpt lat="53.090842" lon="6.062456"><name>Drachten, Himsterhout</name><type>Halte</type></wpt>
   <trk><name>Lijn 304 - Groningen, Hoofdstation naar Drachten, Himsterhout</name><trkseg>
     <trkpt lat="53.2096766" lon="6.5645205"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

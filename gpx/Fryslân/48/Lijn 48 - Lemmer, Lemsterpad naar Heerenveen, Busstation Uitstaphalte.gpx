@@ -1,6 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 48 - Lemmer, Lemsterpad naar Heerenveen, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="52.838398" lon="5.717822"><name>Lemmer, Lemsterpad</name><type>Halte</type></wpt>
+  <wpt lat="52.840277" lon="5.720627"><name>Lemmer, Schouw</name><type>Halte</type></wpt>
+  <wpt lat="52.843753" lon="5.718071"><name>Lemmer, Houtmolen</name><type>Halte</type></wpt>
+  <wpt lat="52.847762" lon="5.721369"><name>Lemmer, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.869128" lon="5.750103"><name>Oosterzee, Buren</name><type>Halte</type></wpt>
+  <wpt lat="52.870306" lon="5.755459"><name>Oosterzee, Veendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.872401" lon="5.766632"><name>Oosterzee, Landlust</name><type>Halte</type></wpt>
+  <wpt lat="52.873649" lon="5.775598"><name>Oosterzee, Gietersebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.873805" lon="5.782773"><name>Oosterzee, Oost</name><type>Halte</type></wpt>
+  <wpt lat="52.873514" lon="5.791994"><name>Oosterzee, Marsicht</name><type>Halte</type></wpt>
+  <wpt lat="52.873288" lon="5.797323"><name>Echten, Middenvaart</name><type>Halte</type></wpt>
+  <wpt lat="52.872096" lon="5.814377"><name>Echtenerbrug, Bouwvereniging</name><type>Halte</type></wpt>
+  <wpt lat="52.871330" lon="5.820863"><name>Echtenerbrug, Zuster Jacobsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.874423" lon="5.824544"><name>Delfstrahuizen, Brug</name><type>Halte</type></wpt>
+  <wpt lat="52.876587" lon="5.827507"><name>Delfstrahuizen, De Kampen</name><type>Halte</type></wpt>
+  <wpt lat="52.884594" lon="5.839517"><name>Delfstrahuizen, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.889447" lon="5.848690"><name>Delfstrahuizen, Westersedijk</name><type>Halte</type></wpt>
+  <wpt lat="52.906518" lon="5.845021"><name>Rohel, Vierhuistervaart</name><type>Halte</type></wpt>
+  <wpt lat="52.913020" lon="5.848345"><name>Rohel, Vierhuisterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.919462" lon="5.851164"><name>Rotsterhaule, Polle</name><type>Halte</type></wpt>
+  <wpt lat="52.923222" lon="5.845494"><name>Rotsterhaule, Kampweg</name><type>Halte</type></wpt>
+  <wpt lat="52.927866" lon="5.850614"><name>Rotsterhaule, Nieuwe Weg</name><type>Halte</type></wpt>
+  <wpt lat="52.930723" lon="5.855507"><name>Sintjohannesga, Molenstelle</name><type>Halte</type></wpt>
+  <wpt lat="52.924652" lon="5.863457"><name>Sintjohannesga, Hoge Dijk</name><type>Halte</type></wpt>
+  <wpt lat="52.928326" lon="5.875067"><name>Sintjohannesga, Scharweg</name><type>Halte</type></wpt>
+  <wpt lat="52.932355" lon="5.885493"><name>Rottum, Badweg</name><type>Halte</type></wpt>
+  <wpt lat="52.936220" lon="5.891368"><name>Rottum, Molenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.941567" lon="5.910084"><name>Rottum, Sydtakke</name><type>Halte</type></wpt>
+  <wpt lat="52.945498" lon="5.918262"><name>Heerenveen, Roerdomplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.947772" lon="5.921111"><name>Heerenveen, Coornhertstate</name><type>Halte</type></wpt>
+  <wpt lat="52.950478" lon="5.917469"><name>Heerenveen, De Valk</name><type>Halte</type></wpt>
+  <wpt lat="52.953236" lon="5.917411"><name>Heerenveen, De Munt</name><type>Halte</type></wpt>
+  <wpt lat="52.957502" lon="5.928582"><name>Heerenveen, Burg. Kuperusplein</name><type>Halte</type></wpt>
+  <wpt lat="52.960006" lon="5.934571"><name>Heerenveen, Abe Lenstraboulevard</name><type>Halte</type></wpt>
+  <wpt lat="52.963998" lon="5.928442"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.962204" lon="5.921651"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 48 - Lemmer, Lemsterpad naar Heerenveen, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="52.8384245" lon="5.7178225"/>
     <trkpt lat="52.8384243" lon="5.7178670"/>

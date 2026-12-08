@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 6 (Leeuwarden Busstation - Bilgaard) - Leeuwarden, De Kei - Leeuwarden, Busstation (heen en terug)</name></metadata>
+  <wpt lat="53.217400" lon="5.800794"><name>Leeuwarden, De Kei</name><type>Halte</type></wpt>
+  <wpt lat="53.215720" lon="5.800838"><name>Leeuwarden, De Fennen</name><type>Halte</type></wpt>
+  <wpt lat="53.214624" lon="5.797834"><name>Leeuwarden, Luchtenrek</name><type>Halte</type></wpt>
+  <wpt lat="53.211833" lon="5.796887"><name>Leeuwarden, NHL Stenden</name><type>Halte</type></wpt>
+  <wpt lat="53.207986" lon="5.794792"><name>Leeuwarden, Dirk Zeperweg</name><type>Halte</type></wpt>
+  <wpt lat="53.206572" lon="5.796204"><name>Leeuwarden, Noorderbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.204863" lon="5.796396"><name>Leeuwarden, Wissesdwinger</name><type>Halte</type></wpt>
+  <wpt lat="53.203432" lon="5.790899"><name>Leeuwarden, Boterhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196409" lon="5.791025"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.203432" lon="5.791746"><name>Leeuwarden, Boterhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.204664" lon="5.795964"><name>Leeuwarden, Wissesdwinger</name><type>Halte</type></wpt>
+  <wpt lat="53.206677" lon="5.796055"><name>Leeuwarden, Noorderbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.208039" lon="5.794957"><name>Leeuwarden, Dirk Zeperweg</name><type>Halte</type></wpt>
+  <wpt lat="53.211719" lon="5.797152"><name>Leeuwarden, NHL Stenden</name><type>Halte</type></wpt>
+  <wpt lat="53.214279" lon="5.788535"><name>Leeuwarden, Wollegaast</name><type>Halte</type></wpt>
+  <wpt lat="53.215638" lon="5.787664"><name>Leeuwarden, Gezondheidscentrum Bilgaard</name><type>Halte</type></wpt>
+  <wpt lat="53.215650" lon="5.792215"><name>Leeuwarden, Ludinga</name><type>Halte</type></wpt>
+  <wpt lat="53.215628" lon="5.796167"><name>Leeuwarden, Winkelcentrum Bilgaard</name><type>Halte</type></wpt>
+  <wpt lat="53.215029" lon="5.800323"><name>Leeuwarden, De Fennen</name><type>Halte</type></wpt>
+  <wpt lat="53.217400" lon="5.800794"><name>Leeuwarden, De Kei</name><type>Halte</type></wpt>
   <trk><name>Lijn 6 (Leeuwarden Busstation - Bilgaard) - Leeuwarden, De Kei - Leeuwarden, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="53.2173998" lon="5.8008543"/>
     <trkpt lat="53.2172381" lon="5.8008527"/>

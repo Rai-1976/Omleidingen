@@ -1,6 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 63 - Dokkum, Busstation - Buitenpost, Station (heen en terug)</name></metadata>
+  <wpt lat="53.329896" lon="6.001854"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.347859" lon="6.031775"><name>Wetsens, Wetsens</name><type>Halte</type></wpt>
+  <wpt lat="53.360511" lon="6.065925"><name>Mitselwier, Mitselwier</name><type>Halte</type></wpt>
+  <wpt lat="53.358530" lon="6.074560"><name>Mitselwier, Lauwersseewei</name><type>Halte</type></wpt>
+  <wpt lat="53.351864" lon="6.077340"><name>Jouswier, Jouswier</name><type>Halte</type></wpt>
+  <wpt lat="53.345080" lon="6.085307"><name>Jouswier, Winia's Reed</name><type>Halte</type></wpt>
+  <wpt lat="53.341016" lon="6.088769"><name>Ie, Medhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.331956" lon="6.098950"><name>Ie, Ie</name><type>Halte</type></wpt>
+  <wpt lat="53.329941" lon="6.104736"><name>Ie, Brânbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.323682" lon="6.125060"><name>Ingwierrum, Fjellingsreed</name><type>Halte</type></wpt>
+  <wpt lat="53.321107" lon="6.137457"><name>Ingwierrum, Ingwierrum</name><type>Halte</type></wpt>
+  <wpt lat="53.323340" lon="6.146771"><name>Ingwierrum, Mûnebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.318960" lon="6.157438"><name>Ingwierrum, Dokkumer Nwe Zijlenbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.307181" lon="6.158427"><name>Kollumerpomp, Pompsterhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.284154" lon="6.153698"><name>Kollum, Nieuw Oostenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.283815" lon="6.148385"><name>Kollum, Nij Meckama</name><type>Halte</type></wpt>
+  <wpt lat="53.281100" lon="6.147235"><name>Kollum, De Colle</name><type>Halte</type></wpt>
+  <wpt lat="53.278857" lon="6.141448"><name>Kollum, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.277844" lon="6.137541"><name>Kollum, De Anjen</name><type>Halte</type></wpt>
+  <wpt lat="53.277668" lon="6.130492"><name>Kollum, Krúshoeke</name><type>Halte</type></wpt>
+  <wpt lat="53.260870" lon="6.136471"><name>Buitenpost, Jeltingalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.256184" lon="6.144652"><name>Buitenpost, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.256184" lon="6.144652"><name>Buitenpost, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.261030" lon="6.136426"><name>Buitenpost, Jeltingalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.277771" lon="6.131225"><name>Kollum, Krúshoeke</name><type>Halte</type></wpt>
+  <wpt lat="53.277788" lon="6.137994"><name>Kollum, De Anjen</name><type>Halte</type></wpt>
+  <wpt lat="53.279016" lon="6.141717"><name>Kollum, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.281260" lon="6.147505"><name>Kollum, De Colle</name><type>Halte</type></wpt>
+  <wpt lat="53.283842" lon="6.148522"><name>Kollum, Nij Meckama</name><type>Halte</type></wpt>
+  <wpt lat="53.284134" lon="6.153982"><name>Kollum, Nieuw Oostenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.307144" lon="6.158622"><name>Kollumerpomp, Pompsterhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.319048" lon="6.157574"><name>Ingwierrum, Dokkumer Nwe Zijlenbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.323624" lon="6.147256"><name>Ingwierrum, Mûnebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.321197" lon="6.137339"><name>Ingwierrum, Ingwierrum</name><type>Halte</type></wpt>
+  <wpt lat="53.324410" lon="6.123512"><name>Ingwierrum, Fjellingsreed</name><type>Halte</type></wpt>
+  <wpt lat="53.329915" lon="6.104973"><name>Ie, Brânbuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.331782" lon="6.099444"><name>Ie, Ie</name><type>Halte</type></wpt>
+  <wpt lat="53.341322" lon="6.088774"><name>Ie, Medhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.346496" lon="6.084297"><name>Jouswier, Winia's Reed</name><type>Halte</type></wpt>
+  <wpt lat="53.357866" lon="6.076022"><name>Mitselwier, Lauwersseewei</name><type>Halte</type></wpt>
+  <wpt lat="53.360469" lon="6.065339"><name>Mitselwier, Mitselwier</name><type>Halte</type></wpt>
+  <wpt lat="53.347772" lon="6.031527"><name>Wetsens, Wetsens</name><type>Halte</type></wpt>
+  <wpt lat="53.330069" lon="6.001220"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 63 - Dokkum, Busstation - Buitenpost, Station (heen en terug)</name><trkseg>
     <trkpt lat="53.3299006" lon="6.0018917"/>
     <trkpt lat="53.3298105" lon="6.0019355"/>

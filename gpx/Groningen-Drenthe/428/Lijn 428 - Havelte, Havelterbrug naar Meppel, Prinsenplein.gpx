@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 428 - Havelte, Havelterbrug naar Meppel, Prinsenplein</name></metadata>
+  <wpt lat="52.766594" lon="6.246572"><name>Havelte, Havelterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.750091" lon="6.220515"><name>Pijlebrug, Lokbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.717411" lon="6.191455"><name>Meppel, Paradijssluis</name><type>Halte</type></wpt>
+  <wpt lat="52.713714" lon="6.189954"><name>Meppel, Israelitische Begraafplaats</name><type>Halte</type></wpt>
+  <wpt lat="52.703197" lon="6.182695"><name>Meppel, Steenwijkerstraatweg</name><type>Halte</type></wpt>
+  <wpt lat="52.701797" lon="6.187078"><name>Meppel, Hugo de Grootstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.696795" lon="6.193799"><name>Meppel, Prinsenplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 428 - Havelte, Havelterbrug naar Meppel, Prinsenplein</name><trkseg>
     <trkpt lat="52.7666297" lon="6.2466108"/>
     <trkpt lat="52.7665746" lon="6.2467728"/>

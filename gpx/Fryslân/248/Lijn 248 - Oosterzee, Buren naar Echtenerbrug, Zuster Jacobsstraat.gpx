@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 248 - Oosterzee, Buren naar Echtenerbrug, Zuster Jacobsstraat</name></metadata>
+  <wpt lat="52.869128" lon="5.750103"><name>Oosterzee, Buren</name><type>Halte</type></wpt>
+  <wpt lat="52.870306" lon="5.755459"><name>Oosterzee, Veendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.872401" lon="5.766632"><name>Oosterzee, Landlust</name><type>Halte</type></wpt>
+  <wpt lat="52.873649" lon="5.775598"><name>Oosterzee, Gietersebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.873805" lon="5.782773"><name>Oosterzee, Oost</name><type>Halte</type></wpt>
+  <wpt lat="52.873514" lon="5.791994"><name>Oosterzee, Marsicht</name><type>Halte</type></wpt>
+  <wpt lat="52.873288" lon="5.797323"><name>Echten, Middenvaart</name><type>Halte</type></wpt>
+  <wpt lat="52.872096" lon="5.814377"><name>Echtenerbrug, Bouwvereniging</name><type>Halte</type></wpt>
+  <wpt lat="52.871330" lon="5.820863"><name>Echtenerbrug, Zuster Jacobsstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 248 - Oosterzee, Buren naar Echtenerbrug, Zuster Jacobsstraat</name><trkseg>
     <trkpt lat="52.8691637" lon="5.7500737"/>
     <trkpt lat="52.8693499" lon="5.7508920"/>

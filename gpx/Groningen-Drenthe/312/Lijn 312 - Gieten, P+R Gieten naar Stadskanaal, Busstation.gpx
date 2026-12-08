@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 312 - Gieten, P+R Gieten naar Stadskanaal, Busstation</name></metadata>
+  <wpt lat="53.009184" lon="6.750877"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="52.975175" lon="6.778076"><name>Gasselte, N34</name><type>Halte</type></wpt>
+  <wpt lat="52.976175" lon="6.793087"><name>Gasselte, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.988045" lon="6.844554"><name>Gasselternijveen, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.991882" lon="6.866715"><name>Gasselternijveen, Dideldomweg</name><type>Halte</type></wpt>
+  <wpt lat="52.997100" lon="6.896784"><name>Gasselternijveenschemond, Tweede Dwarsdiep</name><type>Halte</type></wpt>
+  <wpt lat="52.998911" lon="6.923396"><name>Gasselternijveenschemond, Paterslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.000182" lon="6.932156"><name>Stadskanaal, Gasselterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.997568" lon="6.936239"><name>Stadskanaal, Stationsbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.993243" lon="6.942974"><name>Stadskanaal, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.991274" lon="6.945994"><name>Stadskanaal, Esperantolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.992396" lon="6.950853"><name>Stadskanaal, Maarsdreef</name><type>Halte</type></wpt>
+  <wpt lat="52.994317" lon="6.956421"><name>Stadskanaal, Delflandlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.994899" lon="6.960216"><name>Stadskanaal, Henegouwenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.991113" lon="6.963773"><name>Stadskanaal, Europalaan</name><type>Halte</type></wpt>
+  <wpt lat="52.987102" lon="6.965653"><name>Stadskanaal, Eikenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.985526" lon="6.961043"><name>Stadskanaal, Luxemburglaan</name><type>Halte</type></wpt>
+  <wpt lat="52.986917" lon="6.956350"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 312 - Gieten, P+R Gieten naar Stadskanaal, Busstation</name><trkseg>
     <trkpt lat="53.0091710" lon="6.7509147"/>
     <trkpt lat="53.0090901" lon="6.7509122"/>

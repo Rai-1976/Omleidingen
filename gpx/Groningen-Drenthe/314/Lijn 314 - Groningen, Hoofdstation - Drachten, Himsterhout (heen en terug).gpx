@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 314 - Groningen, Hoofdstation - Drachten, Himsterhout (heen en terug)</name></metadata>
+  <wpt lat="53.209715" lon="6.564522"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.209434" lon="6.549707"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.207692" lon="6.543714"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.197396" lon="6.513404"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.105648" lon="6.126142"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103282" lon="6.100148"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.097560" lon="6.099005"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.095876" lon="6.086578"><name>Drachten, Eikesingel</name><type>Halte</type></wpt>
+  <wpt lat="53.096302" lon="6.076693"><name>Drachten, Eems</name><type>Halte</type></wpt>
+  <wpt lat="53.094344" lon="6.070446"><name>Drachten, Morra</name><type>Halte</type></wpt>
+  <wpt lat="53.093319" lon="6.067429"><name>Drachten, Zwemmer</name><type>Halte</type></wpt>
+  <wpt lat="53.090842" lon="6.062456"><name>Drachten, Himsterhout</name><type>Halte</type></wpt>
+  <wpt lat="53.090842" lon="6.062456"><name>Drachten, Himsterhout</name><type>Halte</type></wpt>
+  <wpt lat="53.093335" lon="6.067803"><name>Drachten, Zwemmer</name><type>Halte</type></wpt>
+  <wpt lat="53.094332" lon="6.070770"><name>Drachten, Morra</name><type>Halte</type></wpt>
+  <wpt lat="53.096265" lon="6.077126"><name>Drachten, Eems</name><type>Halte</type></wpt>
+  <wpt lat="53.095646" lon="6.088000"><name>Drachten, Eikesingel</name><type>Halte</type></wpt>
+  <wpt lat="53.097635" lon="6.099165"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.103354" lon="6.100350"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.106370" lon="6.126124"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.197736" lon="6.513890"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.207660" lon="6.543952"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209469" lon="6.550227"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 314 - Groningen, Hoofdstation - Drachten, Himsterhout (heen en terug)</name><trkseg>
     <trkpt lat="53.2096766" lon="6.5645205"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

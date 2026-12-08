@@ -1,6 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 14 - Winschoten, Station naar Alteveer, Iepenlaan</name></metadata>
+  <wpt lat="53.139229" lon="7.037071"><name>Winschoten, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.135795" lon="7.042709"><name>Winschoten, Vondellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.133786" lon="7.043728"><name>Winschoten, Blijhamsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.115467" lon="7.057297"><name>Blijham, Turfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.109996" lon="7.071195"><name>Blijham, Kochspad</name><type>Halte</type></wpt>
+  <wpt lat="53.106521" lon="7.073907"><name>Blijham, Raadhuisstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.101009" lon="7.074333"><name>Blijham, Lutjeloosterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.097363" lon="7.073001"><name>Blijham, Briolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.093835" lon="7.071808"><name>Blijham, Louwdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.088617" lon="7.070521"><name>Wedderveer, Albert Wubsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.086159" lon="7.069146"><name>Wedderveer, Eltjo Mulderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.080522" lon="7.064653"><name>Wedderveen, Oerdeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.076588" lon="7.062958"><name>Wedderveer, Hoornderweg 9</name><type>Halte</type></wpt>
+  <wpt lat="53.069773" lon="7.061749"><name>Wedde, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.068175" lon="7.071075"><name>Wedde, De Burcht</name><type>Halte</type></wpt>
+  <wpt lat="53.068668" lon="7.074191"><name>Wedde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.067382" lon="7.079034"><name>Wedde, Lageweg</name><type>Halte</type></wpt>
+  <wpt lat="53.034510" lon="7.102318"><name>Vlagtwedde, Molenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.031525" lon="7.103855"><name>Vlagtwedde, Wensenkampsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.027723" lon="7.108250"><name>Vlagtwedde, Marke</name><type>Halte</type></wpt>
+  <wpt lat="53.025368" lon="7.101585"><name>Vlagtwedde, Prof. Scheershof</name><type>Halte</type></wpt>
+  <wpt lat="53.024675" lon="7.094543"><name>Smeerling, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.025125" lon="7.077923"><name>Smeerling, Smeerling</name><type>Halte</type></wpt>
+  <wpt lat="53.024006" lon="7.066388"><name>Smeerling, Onstwedderbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.025139" lon="7.057651"><name>Barlage, 2e Barlagerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.026913" lon="7.055275"><name>Barlage, Oosterholtsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.030995" lon="7.050413"><name>Barlage, Barkhoornweg</name><type>Halte</type></wpt>
+  <wpt lat="53.033039" lon="7.043229"><name>Onstwedde, Brink</name><type>Halte</type></wpt>
+  <wpt lat="53.033912" lon="7.041887"><name>Onstwedde, Dorpsstraat 12</name><type>Halte</type></wpt>
+  <wpt lat="53.036429" lon="7.043038"><name>Onstwedde, Jabbingelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.038982" lon="7.040097"><name>Onstwedde, Boslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.038934" lon="7.034365"><name>Onstwedde, Verlengde Luringstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.044494" lon="7.023794"><name>Tange, Nieuwlandsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.046546" lon="7.017050"><name>Alteveer, Hochterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.048136" lon="7.011783"><name>Alteveer, Beumeesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.049827" lon="7.006186"><name>Alteveer, Keiweg</name><type>Halte</type></wpt>
+  <wpt lat="53.051404" lon="7.000998"><name>Alteveer, Groene kruis</name><type>Halte</type></wpt>
+  <wpt lat="53.053037" lon="6.995583"><name>Alteveer, Iepenlaan</name><type>Halte</type></wpt>
   <trk><name>Lijn 14 - Winschoten, Station naar Alteveer, Iepenlaan</name><trkseg>
     <trkpt lat="53.1392465" lon="7.0370742"/>
     <trkpt lat="53.1392463" lon="7.0370891"/>

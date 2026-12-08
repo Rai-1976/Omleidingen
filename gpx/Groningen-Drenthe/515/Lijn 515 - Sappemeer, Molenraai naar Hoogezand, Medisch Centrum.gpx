@@ -1,6 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 515 - Sappemeer, Molenraai naar Hoogezand, Medisch Centrum</name></metadata>
+  <wpt lat="53.162794" lon="6.810118"><name>Sappemeer, Molenraai</name><type>Halte</type></wpt>
+  <wpt lat="53.164600" lon="6.806348"><name>Sappemeer, Noordbroeksterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164458" lon="6.798857"><name>Sappemeer, Herenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164374" lon="6.794516"><name>Sappemeer, Compagniesterpoort</name><type>Halte</type></wpt>
+  <wpt lat="53.164216" lon="6.786850"><name>Sappemeer, Slochterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.167472" lon="6.780936"><name>Sappemeer, Dahliastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.165303" lon="6.776069"><name>Hoogezand, Burg.Eikemastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.165537" lon="6.770987"><name>Hoogezand, Rembrandtplein</name><type>Halte</type></wpt>
+  <wpt lat="53.165317" lon="6.764755"><name>Hoogezand, Van Heemskerckstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163902" lon="6.764153"><name>Hoogezand, Beukemastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.159941" lon="6.770623"><name>Hoogezand, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.155685" lon="6.761458"><name>Hoogezand, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.157309" lon="6.757034"><name>Hoogezand, De Hooge Meeren</name><type>Halte</type></wpt>
+  <wpt lat="53.159267" lon="6.753055"><name>Hoogezand, Medisch Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.155974" lon="6.754735"><name>Hoogezand, De Hooge Meeren</name><type>Halte</type></wpt>
+  <wpt lat="53.155578" lon="6.752643"><name>Hoogezand, Tak van Poortvlietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.155520" lon="6.749736"><name>Hoogezand, Donker Curtiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.155454" lon="6.744618"><name>Hoogezand, Troelstralaan</name><type>Halte</type></wpt>
+  <wpt lat="53.156263" lon="6.740357"><name>Hoogezand, Gorechtlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.162874" lon="6.740172"><name>Hoogezand, Spoorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163363" lon="6.742755"><name>Hoogezand, Sluiskade</name><type>Halte</type></wpt>
+  <wpt lat="53.162506" lon="6.739229"><name>Hoogezand, Spoorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.156177" lon="6.740076"><name>Hoogezand, Gorechtlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.153563" lon="6.741383"><name>Hoogezand, Talmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.149376" lon="6.741683"><name>Hoogezand, Van Limburg Stirumlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.153656" lon="6.741485"><name>Hoogezand, Talmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.155347" lon="6.745377"><name>Hoogezand, Troelstralaan</name><type>Halte</type></wpt>
+  <wpt lat="53.155414" lon="6.750488"><name>Hoogezand, Donker Curtiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.155450" lon="6.752633"><name>Hoogezand, Tak van Poortvlietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.155350" lon="6.754765"><name>Hoogezand, van Hogendorpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.153203" lon="6.755162"><name>Hoogezand, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.153304" lon="6.758904"><name>Hoogezand, P.S.Gerbrandyhof 1</name><type>Halte</type></wpt>
+  <wpt lat="53.157312" lon="6.757031"><name>Hoogezand, De Hooge Meeren</name><type>Halte</type></wpt>
+  <wpt lat="53.159296" lon="6.753055"><name>Hoogezand, Medisch Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 515 - Sappemeer, Molenraai naar Hoogezand, Medisch Centrum</name><trkseg>
     <trkpt lat="53.1627801" lon="6.8102401"/>
     <trkpt lat="53.1625561" lon="6.8101878"/>

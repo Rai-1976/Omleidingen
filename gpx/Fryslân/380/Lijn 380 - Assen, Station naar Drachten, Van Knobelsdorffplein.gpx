@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 380 - Assen, Station naar Drachten, Van Knobelsdorffplein</name></metadata>
+  <wpt lat="52.992089" lon="6.570505"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.993810" lon="6.565652"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.996463" lon="6.567541"><name>Assen, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.998030" lon="6.558149"><name>Assen, Triade</name><type>Halte</type></wpt>
+  <wpt lat="52.999899" lon="6.548054"><name>Assen, Selma Lagerlöflaan</name><type>Halte</type></wpt>
+  <wpt lat="53.001927" lon="6.538664"><name>Assen, Maria in Campislaan</name><type>Halte</type></wpt>
+  <wpt lat="52.994094" lon="6.529505"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.995598" lon="6.512286"><name>Assen, Kloosterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.979403" lon="6.477821"><name>Bovensmilde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.951415" lon="6.447682"><name>Smilde, Polakkenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.948135" lon="6.444131"><name>Smilde, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.936110" lon="6.429565"><name>Hijkersmilde, Wittewijk</name><type>Halte</type></wpt>
+  <wpt lat="52.945350" lon="6.403683"><name>Appelscha, Damsluis</name><type>Halte</type></wpt>
+  <wpt lat="52.947065" lon="6.386601"><name>Appelscha, Tolhekslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.952195" lon="6.362109"><name>Appelscha, Boslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.955138" lon="6.354279"><name>Appelscha, Smidslaantje</name><type>Halte</type></wpt>
+  <wpt lat="52.959832" lon="6.345590"><name>Appelscha, Café Hulst</name><type>Halte</type></wpt>
+  <wpt lat="52.987027" lon="6.302082"><name>Oosterwolde, Houtwal</name><type>Halte</type></wpt>
+  <wpt lat="52.989079" lon="6.294122"><name>Oosterwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.989626" lon="6.285171"><name>Oosterwolde, Jan Frankensingel</name><type>Halte</type></wpt>
+  <wpt lat="52.992509" lon="6.278922"><name>Oosterwolde, Nanningasluis</name><type>Halte</type></wpt>
+  <wpt lat="52.991939" lon="6.264900"><name>Oosterwolde, Drie Tolhekken</name><type>Halte</type></wpt>
+  <wpt lat="53.016576" lon="6.229537"><name>Donkerbroek, Donkerbroek Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.047088" lon="6.186062"><name>Wijnjewoude, Weinterp</name><type>Halte</type></wpt>
+  <wpt lat="53.096711" lon="6.140262"><name>Drachten, Industrieterrein Azeven</name><type>Halte</type></wpt>
+  <wpt lat="53.105975" lon="6.125646"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103301" lon="6.100010"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 380 - Assen, Station naar Drachten, Van Knobelsdorffplein</name><trkseg>
     <trkpt lat="52.9920852" lon="6.5704707"/>
     <trkpt lat="52.9921480" lon="6.5704873"/>

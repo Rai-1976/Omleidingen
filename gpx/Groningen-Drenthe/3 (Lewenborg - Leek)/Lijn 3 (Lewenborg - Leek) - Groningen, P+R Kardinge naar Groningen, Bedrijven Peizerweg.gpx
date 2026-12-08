@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 3 (Lewenborg - Leek) - Groningen, P+R Kardinge naar Groningen, Bedrijven Peizerweg</name></metadata>
+  <wpt lat="53.238014" lon="6.594341"><name>Groningen, P+R Kardinge</name><type>Halte</type></wpt>
+  <wpt lat="53.235849" lon="6.593111"><name>Groningen, Beneluxweg</name><type>Halte</type></wpt>
+  <wpt lat="53.234925" lon="6.589218"><name>Groningen, Pop Dijkemaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.231545" lon="6.579889"><name>Groningen, Oliemuldersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.229084" lon="6.574521"><name>Groningen, Zaagmuldersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.226667" lon="6.571356"><name>Groningen, W. van Doeverenplein</name><type>Halte</type></wpt>
+  <wpt lat="53.223805" lon="6.569317"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.220470" lon="6.570991"><name>Groningen, St. Jansbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209679" lon="6.563476"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.210270" lon="6.556982"><name>Groningen, Paterswoldseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209434" lon="6.549707"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.207692" lon="6.543714"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 3 (Lewenborg - Leek) - Groningen, P+R Kardinge naar Groningen, Bedrijven Peizerweg</name><trkseg>
     <trkpt lat="53.2380108" lon="6.5943515"/>
     <trkpt lat="53.2379571" lon="6.5943350"/>

@@ -1,6 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (P+R Reitdiep - Zernike - Hoofdstation) - Groningen, Hoofdstation - Groningen, P+R Reitdiep (heen en terug)</name></metadata>
+  <wpt lat="53.209875" lon="6.566123"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.215733" lon="6.570638"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.221068" lon="6.571116"><name>Groningen, St. Jansbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.224113" lon="6.569010"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.224589" lon="6.563862"><name>Groningen, Pijpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.227196" lon="6.560943"><name>Groningen, Noorderplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.230233" lon="6.555436"><name>Groningen, Station Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.232578" lon="6.553373"><name>Groningen, Abeelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.232117" lon="6.548765"><name>Groningen, Elzenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.231291" lon="6.541493"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.234397" lon="6.539617"><name>Groningen, Kometenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.237977" lon="6.537562"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.240299" lon="6.535899"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.241429" lon="6.533877"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.244422" lon="6.530619"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.242406" lon="6.521273"><name>Groningen, Hoogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.240125" lon="6.518939"><name>Groningen, Prof. Uilkensweg</name><type>Halte</type></wpt>
+  <wpt lat="53.236472" lon="6.520220"><name>Groningen, P+R Reitdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.236720" lon="6.520651"><name>Groningen, P+R Reitdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.240325" lon="6.519309"><name>Groningen, Prof. Uilkensweg</name><type>Halte</type></wpt>
+  <wpt lat="53.242241" lon="6.521809"><name>Groningen, Hoogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.244434" lon="6.530893"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.241126" lon="6.534019"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.239937" lon="6.535960"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.238491" lon="6.537014"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.233359" lon="6.539787"><name>Groningen, Kometenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.230870" lon="6.542891"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.232248" lon="6.550373"><name>Groningen, Elzenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.232125" lon="6.553277"><name>Groningen, Abeelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229976" lon="6.555664"><name>Groningen, Station Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.227402" lon="6.560277"><name>Groningen, Noorderplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.224181" lon="6.564240"><name>Groningen, Pijpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223805" lon="6.569317"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.220470" lon="6.570991"><name>Groningen, St. Jansbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (P+R Reitdiep - Zernike - Hoofdstation) - Groningen, Hoofdstation - Groningen, P+R Reitdiep (heen en terug)</name><trkseg>
     <trkpt lat="53.2098946" lon="6.5661132"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

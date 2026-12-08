@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 355 - Dokkum, Busstation naar Lauwersoog, Dorp</name></metadata>
+  <wpt lat="53.329767" lon="6.001906"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.358683" lon="6.076134"><name>Mitselwier, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.370357" lon="6.092853"><name>Moarre, Keechsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.376942" lon="6.124411"><name>Eanjum, Nieuweweg</name><type>Halte</type></wpt>
+  <wpt lat="53.410513" lon="6.196201"><name>Lauwersoog, Veerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.406778" lon="6.201852"><name>Lauwersoog, Visafslag</name><type>Halte</type></wpt>
+  <wpt lat="53.404972" lon="6.212145"><name>Lauwersoog, Dorp</name><type>Halte</type></wpt>
   <trk><name>Lijn 355 - Dokkum, Busstation naar Lauwersoog, Dorp</name><trkseg>
     <trkpt lat="53.3297655" lon="6.0019498"/>
     <trkpt lat="53.3296935" lon="6.0019788"/>

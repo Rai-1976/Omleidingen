@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 310 - Assen, Station naar Gieten, P+R Gieten</name></metadata>
+  <wpt lat="52.992015" lon="6.570736"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.985896" lon="6.567863"><name>Assen, Port Natalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.982459" lon="6.566915"><name>Assen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.979316" lon="6.563320"><name>Assen, Mandemaat</name><type>Halte</type></wpt>
+  <wpt lat="52.976693" lon="6.556183"><name>Assen, Beilerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.971609" lon="6.554738"><name>Assen, Korenmaat</name><type>Halte</type></wpt>
+  <wpt lat="52.974084" lon="6.651544"><name>Rolde, P+R Rolde</name><type>Halte</type></wpt>
+  <wpt lat="53.008997" lon="6.750759"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
   <trk><name>Lijn 310 - Assen, Station naar Gieten, P+R Gieten</name><trkseg>
     <trkpt lat="52.9920201" lon="6.5706924"/>
     <trkpt lat="52.9920739" lon="6.5707087"/>

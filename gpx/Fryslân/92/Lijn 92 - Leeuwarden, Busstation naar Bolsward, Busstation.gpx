@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 92 - Leeuwarden, Busstation naar Bolsward, Busstation</name></metadata>
+  <wpt lat="53.196322" lon="5.790282"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197126" lon="5.782899"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.194446" lon="5.774240"><name>Leeuwarden, Ampèrestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.193200" lon="5.765836"><name>Leeuwarden, Zwettestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.192529" lon="5.752416"><name>Leeuwarden, Newtonlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.178459" lon="5.725818"><name>Boksum, Boksum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.167193" lon="5.698340"><name>Hilaard, Hilaard Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.157091" lon="5.666016"><name>Húns, Húns Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.151319" lon="5.639637"><name>Winsum Fr, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.135564" lon="5.616478"><name>Spannum, Laekwerterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.108495" lon="5.580605"><name>Wommels, Wommels Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.093687" lon="5.533301"><name>Burgwerd, Burgwerderhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.072836" lon="5.527415"><name>Bolsward, Koopman Heeresweg</name><type>Halte</type></wpt>
+  <wpt lat="53.071080" lon="5.533244"><name>Bolsward, Ugolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.068082" lon="5.530638"><name>Bolsward, Eekwerdlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.063582" lon="5.520778"><name>Bolsward, Laag Bolwerk</name><type>Halte</type></wpt>
+  <wpt lat="53.062239" lon="5.516403"><name>Bolsward, Bargefenne</name><type>Halte</type></wpt>
+  <wpt lat="53.062225" lon="5.512376"><name>Bolsward, 1e Hollandiastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.062813" lon="5.509528"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 92 - Leeuwarden, Busstation naar Bolsward, Busstation</name><trkseg>
     <trkpt lat="53.1963284" lon="5.7902982"/>
     <trkpt lat="53.1963194" lon="5.7903131"/>

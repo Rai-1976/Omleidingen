@@ -1,6 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 99 - Heerenveen, Busstation naar Bolsward, Busstation</name></metadata>
+  <wpt lat="52.959980" lon="5.916847"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962001" lon="5.921332"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.963879" lon="5.928484"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.958982" lon="5.813116"><name>Joure, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962448" lon="5.806615"><name>Joure, Koningin Wilhelminalaan</name><type>Halte</type></wpt>
+  <wpt lat="52.964231" lon="5.800363"><name>Joure, Scheen</name><type>Halte</type></wpt>
+  <wpt lat="52.966892" lon="5.794469"><name>Joure, Brugstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.967743" lon="5.789877"><name>Joure, Butsingel</name><type>Halte</type></wpt>
+  <wpt lat="52.962048" lon="5.782971"><name>Joure, Kooilaan</name><type>Halte</type></wpt>
+  <wpt lat="52.974997" lon="5.756158"><name>Broek, Oudeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.980518" lon="5.745835"><name>Broek, Bloksleat</name><type>Halte</type></wpt>
+  <wpt lat="52.992889" lon="5.715615"><name>Uitwellingerga, Horseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.006931" lon="5.696860"><name>Uitwellingerga, Uitwellingerga</name><type>Halte</type></wpt>
+  <wpt lat="53.012609" lon="5.690225"><name>Oppenhuizen, Oppenhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.019894" lon="5.688041"><name>Sneek, Edisonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.023770" lon="5.679933"><name>Sneek, Pieter Zeemanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.028264" lon="5.671696"><name>Sneek, Oppenhuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.032462" lon="5.667125"><name>Sneek, Jousterkade</name><type>Halte</type></wpt>
+  <wpt lat="53.033968" lon="5.658739"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.032118" lon="5.651481"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.035196" lon="5.654262"><name>Sneek, Bolswarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.035865" lon="5.644531"><name>Sneek, Antonius Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.033137" lon="5.634006"><name>Sneek, Smidsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.034486" lon="5.629213"><name>Sneek, Zeilmakersstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.041335" lon="5.610351"><name>Folsgare, Folsgare Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.047678" lon="5.573890"><name>Nijland, Nijland Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.059231" lon="5.537784"><name>Bolsward, Kloosterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.062065" lon="5.527695"><name>Bolsward, Gasthuissingel</name><type>Halte</type></wpt>
+  <wpt lat="53.062239" lon="5.516403"><name>Bolsward, Bargefenne</name><type>Halte</type></wpt>
+  <wpt lat="53.062225" lon="5.512376"><name>Bolsward, 1e Hollandiastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.063110" lon="5.509723"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 99 - Heerenveen, Busstation naar Bolsward, Busstation</name><trkseg>
     <trkpt lat="52.9599690" lon="5.9168228"/>
     <trkpt lat="52.9600593" lon="5.9167197"/>

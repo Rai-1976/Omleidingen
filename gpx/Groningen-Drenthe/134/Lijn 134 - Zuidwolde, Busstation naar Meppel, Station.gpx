@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 134 - Zuidwolde, Busstation naar Meppel, Station</name></metadata>
+  <wpt lat="52.676897" lon="6.429020"><name>Zuidwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.676775" lon="6.423037"><name>Zuidwolde, Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.676326" lon="6.410706"><name>Zuidwolde, Linieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.676051" lon="6.399715"><name>Zuidwolde, Willem Moesweg</name><type>Halte</type></wpt>
+  <wpt lat="52.674566" lon="6.393238"><name>Zuidwolde, Veeningen 3</name><type>Halte</type></wpt>
+  <wpt lat="52.672024" lon="6.385401"><name>Zuidwolde, Burg. Tonckensstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.670695" lon="6.369265"><name>Veeningen, Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="52.672834" lon="6.346918"><name>Veeningen, Commissieweg 33</name><type>Halte</type></wpt>
+  <wpt lat="52.670781" lon="6.334019"><name>De Stapel, Leijenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.670918" lon="6.330240"><name>De Stapel, Stapelerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.671809" lon="6.313721"><name>Haalweide, Respersweg</name><type>Halte</type></wpt>
+  <wpt lat="52.672797" lon="6.297030"><name>de Wijk, Broeksteeg</name><type>Halte</type></wpt>
+  <wpt lat="52.672094" lon="6.288930"><name>de Wijk, Willem Koopsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.672996" lon="6.283541"><name>de Wijk, Vijverweg</name><type>Halte</type></wpt>
+  <wpt lat="52.685499" lon="6.267667"><name>Rogat, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.690118" lon="6.214463"><name>Meppel, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.691537" lon="6.197243"><name>Meppel, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 134 - Zuidwolde, Busstation naar Meppel, Station</name><trkseg>
     <trkpt lat="52.6769348" lon="6.4289793"/>
     <trkpt lat="52.6769699" lon="6.4290688"/>

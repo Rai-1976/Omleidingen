@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 44 - Koudum, Galamadammen naar Bolsward, Busstation</name></metadata>
+  <wpt lat="52.903061" lon="5.458310"><name>Koudum, Galamadammen</name><type>Halte</type></wpt>
+  <wpt lat="52.912187" lon="5.449718"><name>Koudum, Claerbergen</name><type>Halte</type></wpt>
+  <wpt lat="52.914272" lon="5.450271"><name>Koudum, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.916930" lon="5.454393"><name>Koudum, Chr. Scholengemeenschap</name><type>Halte</type></wpt>
+  <wpt lat="52.924817" lon="5.458361"><name>Koudum, Koudumerzijl</name><type>Halte</type></wpt>
+  <wpt lat="52.946585" lon="5.436006"><name>Hindeloopen, Hindeloopen Hoek</name><type>Halte</type></wpt>
+  <wpt lat="52.972105" lon="5.436362"><name>Workum, Thomashof</name><type>Halte</type></wpt>
+  <wpt lat="52.974439" lon="5.441948"><name>Workum, Lynbaen</name><type>Halte</type></wpt>
+  <wpt lat="52.977447" lon="5.446879"><name>Workum, Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="52.975900" lon="5.449616"><name>Workum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.017518" lon="5.475441"><name>Parrega, Parrega Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.043781" lon="5.499106"><name>Tjerkwerd, Tjerkwerd</name><type>Halte</type></wpt>
+  <wpt lat="53.063281" lon="5.509603"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 44 - Koudum, Galamadammen naar Bolsward, Busstation</name><trkseg>
     <trkpt lat="52.9030255" lon="5.4582508"/>
     <trkpt lat="52.9036819" lon="5.4574344"/>

@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 108 - Oldetrijne, Oldetrijne naar Scherpenzeel, Centrum</name></metadata>
+  <wpt lat="52.862015" lon="5.945916"><name>Oldetrijne, Oldetrijne</name><type>Halte</type></wpt>
+  <wpt lat="52.857456" lon="5.897045"><name>Oldelamer, Oldelamerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.849254" lon="5.886324"><name>Munnekeburen, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.841243" lon="5.875997"><name>Munnekeburen, Kerkeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.832516" lon="5.875006"><name>Scherpenzeel, Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 108 - Oldetrijne, Oldetrijne naar Scherpenzeel, Centrum</name><trkseg>
     <trkpt lat="52.8619816" lon="5.9459406"/>
     <trkpt lat="52.8619282" lon="5.9458211"/>

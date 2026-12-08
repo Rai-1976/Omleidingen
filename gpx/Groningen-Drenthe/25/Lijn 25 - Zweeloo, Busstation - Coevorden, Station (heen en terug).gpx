@@ -1,6 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 25 - Zweeloo, Busstation - Coevorden, Station (heen en terug)</name></metadata>
+  <wpt lat="52.796086" lon="6.728236"><name>Zweeloo, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.791927" lon="6.724405"><name>Aalden, Marsstukken</name><type>Halte</type></wpt>
+  <wpt lat="52.790056" lon="6.720650"><name>Aalden, Aelderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.787858" lon="6.716349"><name>Aalden, Oud Aalden</name><type>Halte</type></wpt>
+  <wpt lat="52.781729" lon="6.701416"><name>Meppen, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="52.771882" lon="6.702210"><name>Meppen, De Kockstraat 12</name><type>Halte</type></wpt>
+  <wpt lat="52.767107" lon="6.704496"><name>Oosterhesselen, De Kockstraat 2A</name><type>Halte</type></wpt>
+  <wpt lat="52.759043" lon="6.715859"><name>Oosterhesselen, Irenelaan</name><type>Halte</type></wpt>
+  <wpt lat="52.756773" lon="6.711826"><name>Oosterhesselen, Geserweg</name><type>Halte</type></wpt>
+  <wpt lat="52.747588" lon="6.716193"><name>Oosterhesselen, Burg. De Kockstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.735559" lon="6.719973"><name>Oosterhesselen, Oosterhesselerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.725627" lon="6.729075"><name>Oosterhesselen, Trambaan</name><type>Halte</type></wpt>
+  <wpt lat="52.720285" lon="6.737437"><name>Wachtum, Rieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.703373" lon="6.755499"><name>Dalen, Thyakkerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.697472" lon="6.755844"><name>Dalen, Kruisstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.693860" lon="6.754316"><name>Dalen, De Spil</name><type>Halte</type></wpt>
+  <wpt lat="52.691284" lon="6.753325"><name>Dalen, Kymmelskampen</name><type>Halte</type></wpt>
+  <wpt lat="52.659168" lon="6.753621"><name>Coevorden, Nieuwe Veste</name><type>Halte</type></wpt>
+  <wpt lat="52.661718" lon="6.748240"><name>Coevorden, Binnenvree</name><type>Halte</type></wpt>
+  <wpt lat="52.664020" lon="6.743384"><name>Coevorden, Kasteel</name><type>Halte</type></wpt>
+  <wpt lat="52.663496" lon="6.736021"><name>Coevorden, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.663496" lon="6.736021"><name>Coevorden, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.663350" lon="6.744816"><name>Coevorden, Kasteel</name><type>Halte</type></wpt>
+  <wpt lat="52.661395" lon="6.748529"><name>Coevorden, Binnenvree</name><type>Halte</type></wpt>
+  <wpt lat="52.659082" lon="6.753947"><name>Coevorden, Nieuwe Veste</name><type>Halte</type></wpt>
+  <wpt lat="52.691308" lon="6.753509"><name>Dalen, Kymmelskampen</name><type>Halte</type></wpt>
+  <wpt lat="52.693969" lon="6.754473"><name>Dalen, De Spil</name><type>Halte</type></wpt>
+  <wpt lat="52.697619" lon="6.756028"><name>Dalen, Kruisstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.703243" lon="6.755626"><name>Dalen, Thyakkerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.720437" lon="6.737442"><name>Wachtum, Rieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.726008" lon="6.728688"><name>Oosterhesselen, Trambaan</name><type>Halte</type></wpt>
+  <wpt lat="52.735741" lon="6.720079"><name>Oosterhesselen, Oosterhesselerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.747712" lon="6.716326"><name>Oosterhesselen, Burg. De Kockstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.756742" lon="6.712225"><name>Oosterhesselen, Geserweg</name><type>Halte</type></wpt>
+  <wpt lat="52.759702" lon="6.715608"><name>Oosterhesselen, Irenelaan</name><type>Halte</type></wpt>
+  <wpt lat="52.767227" lon="6.704613"><name>Oosterhesselen, De Kockstraat 2A</name><type>Halte</type></wpt>
+  <wpt lat="52.771887" lon="6.702342"><name>Meppen, De Kockstraat 12</name><type>Halte</type></wpt>
+  <wpt lat="52.782013" lon="6.701657"><name>Meppen, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="52.788474" lon="6.717795"><name>Aalden, Oud Aalden</name><type>Halte</type></wpt>
+  <wpt lat="52.790078" lon="6.721001"><name>Aalden, Aelderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.791863" lon="6.724492"><name>Aalden, Marsstukken</name><type>Halte</type></wpt>
+  <wpt lat="52.796227" lon="6.728006"><name>Zweeloo, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 25 - Zweeloo, Busstation - Coevorden, Station (heen en terug)</name><trkseg>
     <trkpt lat="52.7960815" lon="6.7283023"/>
     <trkpt lat="52.7960006" lon="6.7282998"/>

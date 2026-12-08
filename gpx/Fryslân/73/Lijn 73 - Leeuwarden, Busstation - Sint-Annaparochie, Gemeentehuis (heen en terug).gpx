@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 73 - Leeuwarden, Busstation - Sint-Annaparochie, Gemeentehuis (heen en terug)</name></metadata>
+  <wpt lat="53.196364" lon="5.790652"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204664" lon="5.795964"><name>Leeuwarden, Wissesdwinger</name><type>Halte</type></wpt>
+  <wpt lat="53.211719" lon="5.797152"><name>Leeuwarden, NHL Stenden</name><type>Halte</type></wpt>
+  <wpt lat="53.215581" lon="5.780688"><name>Leeuwarden, De Bontekoe</name><type>Halte</type></wpt>
+  <wpt lat="53.221188" lon="5.780514"><name>Leeuwarden, Vliegveld</name><type>Halte</type></wpt>
+  <wpt lat="53.229849" lon="5.778212"><name>Jelsum, Vijverzathe</name><type>Halte</type></wpt>
+  <wpt lat="53.235381" lon="5.776540"><name>Jelsum, Jelsum</name><type>Halte</type></wpt>
+  <wpt lat="53.241921" lon="5.774112"><name>Koarnjum, Weg naar Koarnjum</name><type>Halte</type></wpt>
+  <wpt lat="53.244441" lon="5.780980"><name>Koarnjum, Koarnjum</name><type>Halte</type></wpt>
+  <wpt lat="53.252387" lon="5.782896"><name>Britsum, Britsum</name><type>Halte</type></wpt>
+  <wpt lat="53.252796" lon="5.778779"><name>Britsum, Britsenburgh</name><type>Halte</type></wpt>
+  <wpt lat="53.256611" lon="5.777301"><name>Stiens, Griene Leane</name><type>Halte</type></wpt>
+  <wpt lat="53.261224" lon="5.773296"><name>Stiens, Maartenswouden</name><type>Halte</type></wpt>
+  <wpt lat="53.264553" lon="5.766312"><name>Stiens, De Boskrane</name><type>Halte</type></wpt>
+  <wpt lat="53.265483" lon="5.759306"><name>Stiens, Lege Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="53.263813" lon="5.756055"><name>Stiens, Nije Poarte</name><type>Halte</type></wpt>
+  <wpt lat="53.266346" lon="5.732549"><name>Stiens, Hegedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.277795" lon="5.721949"><name>Vrouwbuurtstermolen, Vrouwbuurtstermolen</name><type>Halte</type></wpt>
+  <wpt lat="53.280580" lon="5.722286"><name>Vrouwbuurtstermolen, De Molen</name><type>Halte</type></wpt>
+  <wpt lat="53.285145" lon="5.725080"><name>Alde Leie, Leijester Hegedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.287584" lon="5.727003"><name>Alde Leie, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.293237" lon="5.729867"><name>Alde Leie, De Krim</name><type>Halte</type></wpt>
+  <wpt lat="53.300354" lon="5.723129"><name>Oudebildtzijl, Van Egmondstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.300379" lon="5.719348"><name>Oudebildtzijl, De Kolk</name><type>Halte</type></wpt>
+  <wpt lat="53.300622" lon="5.713817"><name>Oudebildtzijl, Zeldenrust</name><type>Halte</type></wpt>
+  <wpt lat="53.299506" lon="5.708109"><name>Oudebildtzijl, Zittema</name><type>Halte</type></wpt>
+  <wpt lat="53.298282" lon="5.693005"><name>Oudebildtzijl, Burdineweg</name><type>Halte</type></wpt>
+  <wpt lat="53.297649" lon="5.682927"><name>Oudebildtzijl, Stap</name><type>Halte</type></wpt>
+  <wpt lat="53.297061" lon="5.672561"><name>Oudebildtdijk, Langhuisterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.296017" lon="5.661785"><name>Oudebildtdijk, Oosterbaan</name><type>Halte</type></wpt>
+  <wpt lat="53.294896" lon="5.654236"><name>Nij Altoenae, Stadhoudersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.276815" lon="5.661798"><name>Sint-Annaparochie, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.276815" lon="5.661798"><name>Sint-Annaparochie, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.277182" lon="5.666702"><name>Sint-Annaparochie, Gereformeerde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.277920" lon="5.677231"><name>Sint-Annaparochie, Pruilhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.278728" lon="5.688405"><name>Vrouwenparochie, Middelweg-Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.279483" lon="5.699025"><name>Vrouwenparochie, Attesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.279804" lon="5.703420"><name>Vrouwenparochie, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.280357" lon="5.711684"><name>Vrouwenparochie, Vrouwenparochie</name><type>Halte</type></wpt>
+  <wpt lat="53.277068" lon="5.721704"><name>Vrouwbuurtstermolen, Vrouwbuurtstermolen</name><type>Halte</type></wpt>
+  <wpt lat="53.265236" lon="5.734592"><name>Stiens, Hegedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.263382" lon="5.755961"><name>Stiens, Nije Poarte</name><type>Halte</type></wpt>
+  <wpt lat="53.265419" lon="5.759456"><name>Stiens, Lege Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="53.264400" lon="5.766341"><name>Stiens, De Boskrane</name><type>Halte</type></wpt>
+  <wpt lat="53.260693" lon="5.773621"><name>Stiens, Maartenswouden</name><type>Halte</type></wpt>
+  <wpt lat="53.256063" lon="5.777281"><name>Stiens, Griene Leane</name><type>Halte</type></wpt>
+  <wpt lat="53.252741" lon="5.779078"><name>Britsum, Britsenburgh</name><type>Halte</type></wpt>
+  <wpt lat="53.251921" lon="5.782652"><name>Britsum, Britsum</name><type>Halte</type></wpt>
+  <wpt lat="53.244118" lon="5.781022"><name>Koarnjum, Koarnjum</name><type>Halte</type></wpt>
+  <wpt lat="53.236486" lon="5.776415"><name>Jelsum, Jelsum</name><type>Halte</type></wpt>
+  <wpt lat="53.229472" lon="5.778134"><name>Jelsum, Vijverzathe</name><type>Halte</type></wpt>
+  <wpt lat="53.219949" lon="5.780428"><name>Leeuwarden, Vliegveld</name><type>Halte</type></wpt>
+  <wpt lat="53.214197" lon="5.780645"><name>Leeuwarden, De Bontekoe</name><type>Halte</type></wpt>
+  <wpt lat="53.211833" lon="5.796887"><name>Leeuwarden, NHL Stenden</name><type>Halte</type></wpt>
+  <wpt lat="53.204863" lon="5.796396"><name>Leeuwarden, Wissesdwinger</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 73 - Leeuwarden, Busstation - Sint-Annaparochie, Gemeentehuis (heen en terug)</name><trkseg>
     <trkpt lat="53.1963721" lon="5.7906727"/>
     <trkpt lat="53.1963540" lon="5.7907025"/>

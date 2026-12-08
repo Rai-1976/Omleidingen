@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 20 - Leeuwarden, Busstation naar Leeuwarden, Drachtsterweg</name></metadata>
+  <wpt lat="53.196460" lon="5.791482"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197296" lon="5.800746"><name>Leeuwarden, Klanderij</name><type>Halte</type></wpt>
+  <wpt lat="53.194895" lon="5.801472"><name>Leeuwarden, Huizumerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.190497" lon="5.799826"><name>Leeuwarden, Borniastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.186381" lon="5.800586"><name>Leeuwarden, Aldlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.188219" lon="5.810272"><name>Leeuwarden, Henri Dunantweg</name><type>Halte</type></wpt>
+  <wpt lat="53.180395" lon="5.820599"><name>Leeuwarden, Drachtsterweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 20 - Leeuwarden, Busstation naar Leeuwarden, Drachtsterweg</name><trkseg>
     <trkpt lat="53.1964681" lon="5.7914966"/>
     <trkpt lat="53.1964591" lon="5.7915115"/>

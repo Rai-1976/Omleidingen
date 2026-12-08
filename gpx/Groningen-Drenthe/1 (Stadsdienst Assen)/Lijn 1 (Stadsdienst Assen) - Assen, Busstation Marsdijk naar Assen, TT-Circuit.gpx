@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (Stadsdienst Assen) - Assen, Busstation Marsdijk naar Assen, TT-Circuit</name></metadata>
+  <wpt lat="53.017628" lon="6.572750"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.015657" lon="6.578962"><name>Assen, Deelheugte</name><type>Halte</type></wpt>
+  <wpt lat="53.017619" lon="6.584153"><name>Assen, Winkelcentrum Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.019614" lon="6.582442"><name>Assen, Kiepheugte</name><type>Halte</type></wpt>
+  <wpt lat="53.021750" lon="6.583876"><name>Assen, Buitenbree</name><type>Halte</type></wpt>
+  <wpt lat="53.023270" lon="6.587470"><name>Assen, Vlintdreef</name><type>Halte</type></wpt>
+  <wpt lat="53.024299" lon="6.592280"><name>Assen, Sternmesschen</name><type>Halte</type></wpt>
+  <wpt lat="53.022891" lon="6.596072"><name>Assen, Fuutmesschen</name><type>Halte</type></wpt>
+  <wpt lat="53.020194" lon="6.595465"><name>Assen, Enkeerdhamel</name><type>Halte</type></wpt>
+  <wpt lat="53.018209" lon="6.595129"><name>Assen, Beekeerdhamel</name><type>Halte</type></wpt>
+  <wpt lat="53.016187" lon="6.592347"><name>Assen, Gersthullen</name><type>Halte</type></wpt>
+  <wpt lat="53.014548" lon="6.590003"><name>Assen, Kinderboerderij Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.012106" lon="6.589311"><name>Assen, Stoepveldsingel</name><type>Halte</type></wpt>
+  <wpt lat="53.009256" lon="6.586909"><name>Assen, Stelmakerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.007619" lon="6.583129"><name>Assen, Winkler Prinsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.003107" lon="6.574066"><name>Assen, W.A. Scholtenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.001807" lon="6.569825"><name>Assen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.997679" lon="6.567204"><name>Assen, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.993629" lon="6.565484"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.991987" lon="6.570819"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.985896" lon="6.567863"><name>Assen, Port Natalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.982459" lon="6.566915"><name>Assen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.979316" lon="6.563320"><name>Assen, Mandemaat</name><type>Halte</type></wpt>
+  <wpt lat="52.977508" lon="6.554919"><name>Assen, Beilerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.973920" lon="6.544188"><name>Assen, Crematorium</name><type>Halte</type></wpt>
+  <wpt lat="52.966789" lon="6.534158"><name>Assen, TT-Circuit</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (Stadsdienst Assen) - Assen, Busstation Marsdijk naar Assen, TT-Circuit</name><trkseg>
     <trkpt lat="53.0175946" lon="6.5727593"/>
     <trkpt lat="53.0175859" lon="6.5727293"/>

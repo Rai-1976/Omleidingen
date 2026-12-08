@@ -1,6 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 44 - Sneek, Busstation - Bolsward, Busstation (heen en terug)</name></metadata>
+  <wpt lat="53.032094" lon="5.651581"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.033840" lon="5.658040"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.032312" lon="5.662339"><name>Sneek, Oosterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.030384" lon="5.661752"><name>Sneek, Grootzand</name><type>Halte</type></wpt>
+  <wpt lat="53.026329" lon="5.655907"><name>Sneek, Frieswijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.018313" lon="5.654507"><name>Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="52.995000" lon="5.650902"><name>Jutrijp, Jutrijp</name><type>Halte</type></wpt>
+  <wpt lat="52.989074" lon="5.649839"><name>Hommerts, Smidspolle</name><type>Halte</type></wpt>
+  <wpt lat="52.980292" lon="5.649890"><name>Hommerts, Weg naar Heeg</name><type>Halte</type></wpt>
+  <wpt lat="52.974334" lon="5.649735"><name>Hommerts, Zuid</name><type>Halte</type></wpt>
+  <wpt lat="52.957083" lon="5.652399"><name>Koufurderrige, Koufurderrige</name><type>Halte</type></wpt>
+  <wpt lat="52.942546" lon="5.647372"><name>Woudsend, Wellebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.943302" lon="5.631744"><name>Woudsend, Brug</name><type>Halte</type></wpt>
+  <wpt lat="52.943982" lon="5.627817"><name>Woudsend, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.934411" lon="5.608176"><name>Ypecolsgea, Ypecolsgea</name><type>Halte</type></wpt>
+  <wpt lat="52.927289" lon="5.595695"><name>Ypecolsgea, Waterloo</name><type>Halte</type></wpt>
+  <wpt lat="52.902071" lon="5.569907"><name>Harich, Harich Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.897234" lon="5.577839"><name>Balk, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.894648" lon="5.581259"><name>Balk, Talmahiem</name><type>Halte</type></wpt>
+  <wpt lat="52.896740" lon="5.588133"><name>Balk, Meineszleane</name><type>Halte</type></wpt>
+  <wpt lat="52.893363" lon="5.597419"><name>Wijckel, Meerzicht</name><type>Halte</type></wpt>
+  <wpt lat="52.890457" lon="5.604210"><name>Wijckel, Bargebek</name><type>Halte</type></wpt>
+  <wpt lat="52.890851" lon="5.609710"><name>Wijckel, Unrest</name><type>Halte</type></wpt>
+  <wpt lat="52.890113" lon="5.619899"><name>Wijckel, Du Toursstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.879508" lon="5.610814"><name>Sondel, De Vinkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="52.871944" lon="5.599470"><name>Sondel, Sondel</name><type>Halte</type></wpt>
+  <wpt lat="52.867873" lon="5.594653"><name>Sondel, Vakantiecentrum</name><type>Halte</type></wpt>
+  <wpt lat="52.865924" lon="5.588957"><name>Sondel, Krûspaed</name><type>Halte</type></wpt>
+  <wpt lat="52.862748" lon="5.579899"><name>Nijemirdum, Nij Amerika</name><type>Halte</type></wpt>
+  <wpt lat="52.857451" lon="5.571057"><name>Nijemirdum, Nijemirdum</name><type>Halte</type></wpt>
+  <wpt lat="52.853318" lon="5.564686"><name>Nijemirdum, Wytlânsdykje</name><type>Halte</type></wpt>
+  <wpt lat="52.848307" lon="5.534329"><name>Oudemirdum, Oudemirdum</name><type>Halte</type></wpt>
+  <wpt lat="52.851467" lon="5.523974"><name>Oudemirdum, Jolderenbos</name><type>Halte</type></wpt>
+  <wpt lat="52.853189" lon="5.519438"><name>Oudemirdum, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.860249" lon="5.504818"><name>Rijs, Jan Schotanuswei</name><type>Halte</type></wpt>
+  <wpt lat="52.862780" lon="5.499078"><name>Rijs, Rijsterbosch</name><type>Halte</type></wpt>
+  <wpt lat="52.866497" lon="5.492851"><name>Rijs, Hotel Jans</name><type>Halte</type></wpt>
+  <wpt lat="52.870422" lon="5.484707"><name>Rijs, Smitsleane</name><type>Halte</type></wpt>
+  <wpt lat="52.863149" lon="5.463205"><name>Mirns, Mirns</name><type>Halte</type></wpt>
+  <wpt lat="52.866766" lon="5.457345"><name>Bakhuizen, Skuniadyk</name><type>Halte</type></wpt>
+  <wpt lat="52.870521" lon="5.459772"><name>Bakhuizen, Bakhuizen</name><type>Halte</type></wpt>
+  <wpt lat="52.880413" lon="5.461779"><name>Hemelum, Nijbuorren</name><type>Halte</type></wpt>
+  <wpt lat="52.887409" lon="5.481462"><name>Hemelum, Flinkeboskje</name><type>Halte</type></wpt>
+  <wpt lat="52.903061" lon="5.458310"><name>Koudum, Galamadammen</name><type>Halte</type></wpt>
+  <wpt lat="52.912187" lon="5.449718"><name>Koudum, Claerbergen</name><type>Halte</type></wpt>
+  <wpt lat="52.914272" lon="5.450271"><name>Koudum, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.916930" lon="5.454393"><name>Koudum, Chr. Scholengemeenschap</name><type>Halte</type></wpt>
+  <wpt lat="52.924817" lon="5.458361"><name>Koudum, Koudumerzijl</name><type>Halte</type></wpt>
+  <wpt lat="52.946585" lon="5.436006"><name>Hindeloopen, Hindeloopen Hoek</name><type>Halte</type></wpt>
+  <wpt lat="52.972105" lon="5.436362"><name>Workum, Thomashof</name><type>Halte</type></wpt>
+  <wpt lat="52.974439" lon="5.441948"><name>Workum, Lynbaen</name><type>Halte</type></wpt>
+  <wpt lat="52.977447" lon="5.446879"><name>Workum, Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="52.975900" lon="5.449616"><name>Workum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.017518" lon="5.475441"><name>Parrega, Parrega Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.043781" lon="5.499106"><name>Tjerkwerd, Tjerkwerd</name><type>Halte</type></wpt>
+  <wpt lat="53.063281" lon="5.509603"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.062968" lon="5.509615"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.043892" lon="5.498904"><name>Tjerkwerd, Tjerkwerd</name><type>Halte</type></wpt>
+  <wpt lat="53.018234" lon="5.475777"><name>Parrega, Parrega Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.976306" lon="5.449038"><name>Workum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="52.977470" lon="5.446994"><name>Workum, Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="52.974439" lon="5.441799"><name>Workum, Lynbaen</name><type>Halte</type></wpt>
+  <wpt lat="52.971971" lon="5.435618"><name>Workum, Thomashof</name><type>Halte</type></wpt>
+  <wpt lat="52.945776" lon="5.436273"><name>Hindeloopen, Hindeloopen Hoek</name><type>Halte</type></wpt>
+  <wpt lat="52.925312" lon="5.457544"><name>Koudum, Koudumerzijl</name><type>Halte</type></wpt>
+  <wpt lat="52.916993" lon="5.454364"><name>Koudum, Chr. Scholengemeenschap</name><type>Halte</type></wpt>
+  <wpt lat="52.914362" lon="5.450301"><name>Koudum, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.912089" lon="5.449644"><name>Koudum, Claerbergen</name><type>Halte</type></wpt>
+  <wpt lat="52.903133" lon="5.458058"><name>Koudum, Galamadammen</name><type>Halte</type></wpt>
+  <wpt lat="52.887310" lon="5.481253"><name>Hemelum, Flinkeboskje</name><type>Halte</type></wpt>
+  <wpt lat="52.880342" lon="5.461378"><name>Hemelum, Nijbuorren</name><type>Halte</type></wpt>
+  <wpt lat="52.870907" lon="5.459342"><name>Bakhuizen, Bakhuizen</name><type>Halte</type></wpt>
+  <wpt lat="52.866595" lon="5.457345"><name>Bakhuizen, Skuniadyk</name><type>Halte</type></wpt>
+  <wpt lat="52.862970" lon="5.462952"><name>Mirns, Mirns</name><type>Halte</type></wpt>
+  <wpt lat="52.870421" lon="5.485554"><name>Rijs, Smitsleane</name><type>Halte</type></wpt>
+  <wpt lat="52.866686" lon="5.492421"><name>Rijs, Hotel Jans</name><type>Halte</type></wpt>
+  <wpt lat="52.862501" lon="5.499538"><name>Rijs, Rijsterbosch</name><type>Halte</type></wpt>
+  <wpt lat="52.859961" lon="5.505292"><name>Rijs, Jan Schotanuswei</name><type>Halte</type></wpt>
+  <wpt lat="52.853357" lon="5.518819"><name>Oudemirdum, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.851061" lon="5.524804"><name>Oudemirdum, Jolderenbos</name><type>Halte</type></wpt>
+  <wpt lat="52.848280" lon="5.533251"><name>Oudemirdum, Oudemirdum</name><type>Halte</type></wpt>
+  <wpt lat="52.853865" lon="5.565415"><name>Nijemirdum, Wytlânsdykje</name><type>Halte</type></wpt>
+  <wpt lat="52.857478" lon="5.571398"><name>Nijemirdum, Nijemirdum</name><type>Halte</type></wpt>
+  <wpt lat="52.862935" lon="5.580895"><name>Nijemirdum, Nij Amerika</name><type>Halte</type></wpt>
+  <wpt lat="52.865816" lon="5.589060"><name>Sondel, Krûspaed</name><type>Halte</type></wpt>
+  <wpt lat="52.868913" lon="5.595728"><name>Sondel, Vakantiecentrum</name><type>Halte</type></wpt>
+  <wpt lat="52.872069" lon="5.599916"><name>Sondel, Sondel</name><type>Halte</type></wpt>
+  <wpt lat="52.879565" lon="5.610903"><name>Sondel, De Vinkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="52.890094" lon="5.620389"><name>Wijckel, Du Toursstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.891041" lon="5.608819"><name>Wijckel, Unrest</name><type>Halte</type></wpt>
+  <wpt lat="52.890691" lon="5.603900"><name>Wijckel, Bargebek</name><type>Halte</type></wpt>
+  <wpt lat="52.894355" lon="5.595389"><name>Wijckel, Meerzicht</name><type>Halte</type></wpt>
+  <wpt lat="52.896668" lon="5.587925"><name>Balk, Meineszleane</name><type>Halte</type></wpt>
+  <wpt lat="52.894945" lon="5.581037"><name>Balk, Talmahiem</name><type>Halte</type></wpt>
+  <wpt lat="52.897437" lon="5.577691"><name>Balk, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.902206" lon="5.569730"><name>Harich, Harich Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.927262" lon="5.596022"><name>Ypecolsgea, Waterloo</name><type>Halte</type></wpt>
+  <wpt lat="52.933991" lon="5.607708"><name>Ypecolsgea, Ypecolsgea</name><type>Halte</type></wpt>
+  <wpt lat="52.943772" lon="5.626670"><name>Woudsend, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.943078" lon="5.633772"><name>Woudsend, Brug</name><type>Halte</type></wpt>
+  <wpt lat="52.942706" lon="5.647983"><name>Woudsend, Wellebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.955699" lon="5.652867"><name>Koufurderrige, Koufurderrige</name><type>Halte</type></wpt>
+  <wpt lat="52.975250" lon="5.649949"><name>Hommerts, Zuid</name><type>Halte</type></wpt>
+  <wpt lat="52.980839" lon="5.650102"><name>Hommerts, Weg naar Heeg</name><type>Halte</type></wpt>
+  <wpt lat="52.990320" lon="5.650010"><name>Hommerts, Smidspolle</name><type>Halte</type></wpt>
+  <wpt lat="52.996329" lon="5.651360"><name>Jutrijp, Jutrijp</name><type>Halte</type></wpt>
+  <wpt lat="53.018455" lon="5.654760"><name>Sneek, Tinga</name><type>Halte</type></wpt>
+  <wpt lat="53.026463" lon="5.656162"><name>Sneek, Frieswijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.030357" lon="5.661858"><name>Sneek, Grootzand</name><type>Halte</type></wpt>
+  <wpt lat="53.032791" lon="5.662288"><name>Sneek, Oosterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.033968" lon="5.658739"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.031807" lon="5.651639"><name>Sneek, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 44 - Sneek, Busstation - Bolsward, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="53.0321112" lon="5.6515450"/>
     <trkpt lat="53.0321470" lon="5.6516198"/>

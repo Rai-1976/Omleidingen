@@ -1,6 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 71 - Veendam, Station - Stadskanaal, Busstation (heen en terug)</name></metadata>
+  <wpt lat="53.103399" lon="6.884995"><name>Veendam, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.101335" lon="6.878427"><name>Veendam, van Stolbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102921" lon="6.869689"><name>Veendam, Boven Westerdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.103833" lon="6.861372"><name>Veendam, Zeilstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.099914" lon="6.859479"><name>Veendam, Finse Golf</name><type>Halte</type></wpt>
+  <wpt lat="53.096746" lon="6.858979"><name>Veendam, Skagerrak</name><type>Halte</type></wpt>
+  <wpt lat="53.094077" lon="6.856035"><name>Veendam, Eems</name><type>Halte</type></wpt>
+  <wpt lat="53.090892" lon="6.854122"><name>Veendam, Gelrelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.088357" lon="6.854111"><name>Wildervank, Langebosschedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.086764" lon="6.861148"><name>Veendam, Nolensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.085259" lon="6.865795"><name>Veendam, Apollolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.081407" lon="6.864134"><name>Wildervank, 18e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.076940" lon="6.861415"><name>Wildervank, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.073484" lon="6.859309"><name>Bareveld, 30e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.069736" lon="6.857075"><name>Bareveld, 36e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.064341" lon="6.853756"><name>Bareveld, 42e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.060773" lon="6.851626"><name>Bareveld, 48e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.057862" lon="6.849853"><name>Bareveld, 54e Laan</name><type>Halte</type></wpt>
+  <wpt lat="53.053267" lon="6.848963"><name>Bareveld, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.047667" lon="6.857709"><name>Bareveld, K.J. de Vriezestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.037215" lon="6.874084"><name>Stadskanaal, Unikenstraat 8</name><type>Halte</type></wpt>
+  <wpt lat="53.034287" lon="6.878681"><name>Stadskanaal, Gietermond</name><type>Halte</type></wpt>
+  <wpt lat="53.029047" lon="6.886909"><name>Stadskanaal, Unikenweg 59</name><type>Halte</type></wpt>
+  <wpt lat="53.024577" lon="6.893989"><name>Stadskanaal, 1e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.019980" lon="6.901175"><name>Stadskanaal, Bonnerbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.017741" lon="6.904672"><name>Stadskanaal, Pekelderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.013899" lon="6.910666"><name>Stadskanaal, Boerveenschemond</name><type>Halte</type></wpt>
+  <wpt lat="53.010264" lon="6.916342"><name>Stadskanaal, Badstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.008049" lon="6.919857"><name>Stadskanaal, 2e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.003260" lon="6.927311"><name>Stadskanaal, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.000182" lon="6.932156"><name>Stadskanaal, Gasselterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.997568" lon="6.936239"><name>Stadskanaal, Stationsbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.993243" lon="6.942974"><name>Stadskanaal, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.991274" lon="6.945994"><name>Stadskanaal, Esperantolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.990467" lon="6.952085"><name>Stadskanaal, Navolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.989666" lon="6.955682"><name>Stadskanaal, Raadhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="52.988104" lon="6.956899"><name>Stadskanaal, Spont</name><type>Halte</type></wpt>
+  <wpt lat="52.986748" lon="6.956764"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.986917" lon="6.956350"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.988428" lon="6.956741"><name>Stadskanaal, Spont</name><type>Halte</type></wpt>
+  <wpt lat="52.989878" lon="6.955625"><name>Stadskanaal, Raadhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="52.990714" lon="6.950901"><name>Stadskanaal, Navolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.991618" lon="6.947400"><name>Stadskanaal, Esperantolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.993372" lon="6.942929"><name>Stadskanaal, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.997446" lon="6.936584"><name>Stadskanaal, Stationsbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.000161" lon="6.932322"><name>Stadskanaal, Gasselterbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.003535" lon="6.927050"><name>Stadskanaal, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.008450" lon="6.919400"><name>Stadskanaal, 2e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.010618" lon="6.916010"><name>Stadskanaal, Badstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.013952" lon="6.910774"><name>Stadskanaal, Boerveenschemond</name><type>Halte</type></wpt>
+  <wpt lat="53.017966" lon="6.904501"><name>Stadskanaal, Pekelderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.020294" lon="6.900874"><name>Stadskanaal, Bonnerbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.025621" lon="6.892511"><name>Stadskanaal, 1e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.029110" lon="6.886994"><name>Stadskanaal, Unikenweg 59</name><type>Halte</type></wpt>
+  <wpt lat="53.034608" lon="6.878396"><name>Stadskanaal, Gietermond</name><type>Halte</type></wpt>
+  <wpt lat="53.037707" lon="6.873502"><name>Stadskanaal, Unikenstraat 8</name><type>Halte</type></wpt>
+  <wpt lat="53.047291" lon="6.858490"><name>Bareveld, K.J. de Vriezestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.053498" lon="6.848815"><name>Bareveld, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.057993" lon="6.850112"><name>Bareveld, 54e Laan</name><type>Halte</type></wpt>
+  <wpt lat="53.060194" lon="6.851414"><name>Bareveld, 48e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.064999" lon="6.854330"><name>Bareveld, 42e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.069134" lon="6.856838"><name>Bareveld, 36e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.073269" lon="6.859345"><name>Bareveld, 30e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.076477" lon="6.861295"><name>Wildervank, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.081086" lon="6.864123"><name>Wildervank, 18e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.085975" lon="6.865150"><name>Veendam, Apollolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.086785" lon="6.861660"><name>Veendam, Nolensstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.089379" lon="6.853529"><name>Wildervank, Langebosschedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.091722" lon="6.854959"><name>Veendam, Gelrelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.094770" lon="6.856815"><name>Veendam, Eems</name><type>Halte</type></wpt>
+  <wpt lat="53.096980" lon="6.859319"><name>Veendam, Skagerrak</name><type>Halte</type></wpt>
+  <wpt lat="53.099259" lon="6.859686"><name>Veendam, Finse Golf</name><type>Halte</type></wpt>
+  <wpt lat="53.103803" lon="6.862366"><name>Veendam, Zeilstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.102754" lon="6.870879"><name>Veendam, Boven Westerdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.101194" lon="6.878541"><name>Veendam, van Stolbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102599" lon="6.884091"><name>Veendam, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 71 - Veendam, Station - Stadskanaal, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="53.1034175" lon="6.8849435"/>
     <trkpt lat="53.1035682" lon="6.8851129"/>

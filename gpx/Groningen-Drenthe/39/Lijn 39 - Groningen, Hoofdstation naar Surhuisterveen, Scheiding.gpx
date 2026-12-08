@@ -1,6 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 39 - Groningen, Hoofdstation naar Surhuisterveen, Scheiding</name></metadata>
+  <wpt lat="53.209875" lon="6.566123"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.216216" lon="6.557354"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.218332" lon="6.555537"><name>Groningen, Verl. Visserstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.217008" lon="6.549602"><name>Groningen, H. Colleniusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.218008" lon="6.544550"><name>Groningen, J. van Goyenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.222280" lon="6.534967"><name>Groningen, Goudlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.221676" lon="6.528611"><name>Groningen, Metaallaan</name><type>Halte</type></wpt>
+  <wpt lat="53.223858" lon="6.527505"><name>Groningen, Pyrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.224809" lon="6.522316"><name>Groningen, Opaalstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.222571" lon="6.517047"><name>Groningen, Het Roege Bos</name><type>Halte</type></wpt>
+  <wpt lat="53.223634" lon="6.513684"><name>Groningen, Hans Lodeizenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.227042" lon="6.513917"><name>Groningen, De Held</name><type>Halte</type></wpt>
+  <wpt lat="53.226469" lon="6.504196"><name>Groningen, Arminiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.227383" lon="6.500188"><name>Groningen, Leegeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.230948" lon="6.500072"><name>Groningen, Lutherstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.235041" lon="6.499755"><name>Groningen, Augustinusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.243056" lon="6.492998"><name>Slaperstil, Zijlvesterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.246021" lon="6.475753"><name>Slaperstil, Nieuwklap</name><type>Halte</type></wpt>
+  <wpt lat="53.249324" lon="6.456672"><name>Aduard, Aduarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.247587" lon="6.435587"><name>Zuidhorn, Spanjaardsdijk Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.248969" lon="6.405490"><name>Zuidhorn, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.247835" lon="6.404093"><name>Zuidhorn, Hanckemalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.246626" lon="6.400932"><name>Zuidhorn, De Koperwiek</name><type>Halte</type></wpt>
+  <wpt lat="53.246389" lon="6.395754"><name>Zuidhorn, Pieter Bindervoetlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.244774" lon="6.393217"><name>Zuidhorn, Tjalk</name><type>Halte</type></wpt>
+  <wpt lat="53.241698" lon="6.397836"><name>Zuidhorn, Hooglanden</name><type>Halte</type></wpt>
+  <wpt lat="53.232537" lon="6.374460"><name>Faan, Millinghaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.229501" lon="6.362342"><name>Niekerk, Spes Valuta</name><type>Halte</type></wpt>
+  <wpt lat="53.228322" lon="6.355740"><name>Niekerk, Het Moor</name><type>Halte</type></wpt>
+  <wpt lat="53.226543" lon="6.354261"><name>Niekerk, Bloemersmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.224155" lon="6.353644"><name>Niekerk, Aldringastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.221870" lon="6.349419"><name>Niekerk, Zuiderkluft</name><type>Halte</type></wpt>
+  <wpt lat="53.220859" lon="6.345324"><name>Oldekerk, Middenpad</name><type>Halte</type></wpt>
+  <wpt lat="53.220344" lon="6.342024"><name>Oldekerk, Kerkdreef</name><type>Halte</type></wpt>
+  <wpt lat="53.220938" lon="6.333767"><name>Oldekerk, Kroonsfelderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.221271" lon="6.321113"><name>Sebaldeburen, Munnikeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.221172" lon="6.316224"><name>Sebaldeburen, Woldweg</name><type>Halte</type></wpt>
+  <wpt lat="53.220670" lon="6.309621"><name>Sebaldeburen, Kerkweg</name><type>Halte</type></wpt>
+  <wpt lat="53.219674" lon="6.301675"><name>Sebaldeburen, Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.218840" lon="6.295347"><name>Sebaldeburen, Hoofdstraat 1</name><type>Halte</type></wpt>
+  <wpt lat="53.215916" lon="6.285336"><name>Grootegast, De Klap</name><type>Halte</type></wpt>
+  <wpt lat="53.214821" lon="6.281703"><name>Grootegast, Het Steen</name><type>Halte</type></wpt>
+  <wpt lat="53.213442" lon="6.276342"><name>Grootegast, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.213094" lon="6.272687"><name>Grootegast, G.P. Beukemalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.212131" lon="6.267148"><name>Grootegast, Legolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.210616" lon="6.264822"><name>Grootegast, Weegbree</name><type>Halte</type></wpt>
+  <wpt lat="53.206988" lon="6.265992"><name>Grootegast, Langeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.204618" lon="6.263493"><name>Grootegast, Duisterburen</name><type>Halte</type></wpt>
+  <wpt lat="53.203049" lon="6.258681"><name>Doezum, Provincialeweg 130</name><type>Halte</type></wpt>
+  <wpt lat="53.201833" lon="6.254481"><name>Doezum, Harkereed</name><type>Halte</type></wpt>
+  <wpt lat="53.200448" lon="6.249828"><name>Doezum, Kerkplein</name><type>Halte</type></wpt>
+  <wpt lat="53.197672" lon="6.245027"><name>Doezum, Provincialeweg 36</name><type>Halte</type></wpt>
+  <wpt lat="53.194416" lon="6.240834"><name>Doezum, Peebosscherweg</name><type>Halte</type></wpt>
+  <wpt lat="53.191243" lon="6.239424"><name>Kornhorn, Kaleweg</name><type>Halte</type></wpt>
+  <wpt lat="53.183275" lon="6.245591"><name>Korhorn, Hornhuusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.181716" lon="6.244328"><name>Kornhorn, Curringestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.180866" lon="6.239373"><name>Kornhorn, Kerkweide</name><type>Halte</type></wpt>
+  <wpt lat="53.179072" lon="6.231111"><name>Kornhorn, Oude Dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.174807" lon="6.216911"><name>Opende, Openderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.174059" lon="6.208768"><name>Opende, Bosweg</name><type>Halte</type></wpt>
+  <wpt lat="53.174136" lon="6.200820"><name>Opende, Sjallemastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.174199" lon="6.197272"><name>Opende, Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.175084" lon="6.190376"><name>Opende, Topweer</name><type>Halte</type></wpt>
+  <wpt lat="53.177952" lon="6.179771"><name>Surhuisterveen, Scheiding</name><type>Halte</type></wpt>
+  <wpt lat="53.179512" lon="6.176370"><name>Surhuisterveen, Mr. Klokmanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.181994" lon="6.179194"><name>Surhuisterveen, Van Duinenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.185250" lon="6.179703"><name>Surhuisterveen, Zwitserlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.185251" lon="6.174854"><name>Surhuisterveen, De Wielewaal</name><type>Halte</type></wpt>
+  <wpt lat="53.183875" lon="6.165833"><name>Surhuisterveen, Nije Jirden</name><type>Halte</type></wpt>
+  <wpt lat="53.180908" lon="6.162490"><name>Surhuisterveen, Torenplein</name><type>Halte</type></wpt>
+  <wpt lat="53.180028" lon="6.168867"><name>Surhuisterveen, Schuilengalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.177043" lon="6.182611"><name>Surhuisterveen, Scheiding</name><type>Halte</type></wpt>
   <trk><name>Lijn 39 - Groningen, Hoofdstation naar Surhuisterveen, Scheiding</name><trkseg>
     <trkpt lat="53.2098946" lon="6.5661132"/>
     <trkpt lat="53.2099093" lon="6.5664429"/>

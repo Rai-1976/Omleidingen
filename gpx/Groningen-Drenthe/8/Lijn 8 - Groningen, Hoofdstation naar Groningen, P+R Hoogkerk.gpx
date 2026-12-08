@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 8 - Groningen, Hoofdstation naar Groningen, P+R Hoogkerk</name></metadata>
+  <wpt lat="53.209827" lon="6.564628"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.214640" lon="6.566635"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213086" lon="6.562214"><name>Groningen, Emmaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.215894" lon="6.555858"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.215118" lon="6.552626"><name>Groningen, W. Barentzstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.214135" lon="6.546076"><name>Groningen, Rembrandt v Rijnstr.</name><type>Halte</type></wpt>
+  <wpt lat="53.213174" lon="6.539222"><name>Groningen, Atoomweg</name><type>Halte</type></wpt>
+  <wpt lat="53.214079" lon="6.534472"><name>Groningen, Meubelblvrd Hoendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.214859" lon="6.526796"><name>Groningen, Halfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.215694" lon="6.516430"><name>Hoogkerk, UT Delfiaweg-Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.216550" lon="6.507174"><name>Hoogkerk, UT Delfiaweg-West</name><type>Halte</type></wpt>
+  <wpt lat="53.216297" lon="6.502081"><name>Hoogkerk, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.214359" lon="6.501763"><name>Hoogkerk, Fabriekslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.212815" lon="6.503022"><name>Hoogkerk, Zuidersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.210640" lon="6.501874"><name>Hoogkerk, Smidstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.207884" lon="6.501372"><name>Hoogkerk, Bernhardlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.205863" lon="6.503328"><name>Hoogkerk, C. Jetsesstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.206559" lon="6.507546"><name>Hoogkerk, Jan Ensinglaan</name><type>Halte</type></wpt>
+  <wpt lat="53.204653" lon="6.508757"><name>Hoogkerk, De Sanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202804" lon="6.510494"><name>Hoogkerk, Minervalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197682" lon="6.513112"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
   <trk><name>Lijn 8 - Groningen, Hoofdstation naar Groningen, P+R Hoogkerk</name><trkseg>
     <trkpt lat="53.2098464" lon="6.5646149"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

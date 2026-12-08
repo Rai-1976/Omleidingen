@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 400 - Emmen, Centrum naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.785458" lon="6.892233"><name>Emmen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.788797" lon="6.892619"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 400 - Emmen, Centrum naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.7854598" lon="6.8921721"/>
     <trkpt lat="52.7855317" lon="6.8921746"/>

@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 8 - Hoogkerk, Fabriekslaan naar Groningen, Hoofdstation uitstaphalte ZZ</name></metadata>
+  <wpt lat="53.215635" lon="6.500806"><name>Hoogkerk, Fabriekslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.216535" lon="6.507709"><name>Hoogkerk, UT Delfiaweg-West</name><type>Halte</type></wpt>
+  <wpt lat="53.215321" lon="6.517910"><name>Hoogkerk, UT Delfiaweg-Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.214740" lon="6.527101"><name>Groningen, Halfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.213661" lon="6.535314"><name>Groningen, Meubelblvrd Hoendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.212950" lon="6.539270"><name>Groningen, Atoomweg</name><type>Halte</type></wpt>
+  <wpt lat="53.214223" lon="6.546954"><name>Groningen, Rembrandt v Rijnstr.</name><type>Halte</type></wpt>
+  <wpt lat="53.214891" lon="6.553108"><name>Groningen, W. Barentzstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.215971" lon="6.556402"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.213341" lon="6.562465"><name>Groningen, Emmaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.214722" lon="6.567621"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 8 - Hoogkerk, Fabriekslaan naar Groningen, Hoofdstation uitstaphalte ZZ</name><trkseg>
     <trkpt lat="53.2156145" lon="6.5007263"/>
     <trkpt lat="53.2156687" lon="6.5006978"/>

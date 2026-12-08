@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 178 - Groningen, Hoofdstation naar Groningen, Roodehaan</name></metadata>
+  <wpt lat="53.209764" lon="6.562622"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.215892" lon="6.570979"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.216993" lon="6.575185"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.220907" lon="6.577693"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.215338" lon="6.582228"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.211971" lon="6.587668"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.208307" lon="6.593272"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.205267" lon="6.611891"><name>Groningen, Gotenburgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.205415" lon="6.609984"><name>Groningen, Narvikweg</name><type>Halte</type></wpt>
+  <wpt lat="53.207983" lon="6.607456"><name>Groningen, Emdenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.210223" lon="6.605570"><name>Groningen, Flensburgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.213172" lon="6.603305"><name>Groningen, Euvelgunnerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.214315" lon="6.603678"><name>Groningen, Skagerrak</name><type>Halte</type></wpt>
+  <wpt lat="53.212469" lon="6.608155"><name>Groningen, Wasaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.213704" lon="6.613519"><name>Groningen, Makro</name><type>Halte</type></wpt>
+  <wpt lat="53.208924" lon="6.621512"><name>Groningen, Olgerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.206022" lon="6.624276"><name>Groningen, Roodehaan</name><type>Halte</type></wpt>
   <trk><name>Lijn 178 - Groningen, Hoofdstation naar Groningen, Roodehaan</name><trkseg>
     <trkpt lat="53.2097850" lon="6.5626224"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

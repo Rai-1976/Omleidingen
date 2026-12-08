@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 695 - Lemmer, Busstation naar Leeuwarden, NHL Stenden</name></metadata>
+  <wpt lat="52.847530" lon="5.721305"><name>Lemmer, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.959127" lon="5.812864"><name>Joure, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.186100" lon="5.797117"><name>Leeuwarden, Oostergoplein</name><type>Halte</type></wpt>
+  <wpt lat="53.187221" lon="5.799773"><name>Leeuwarden, Aldlânsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.190077" lon="5.800144"><name>Leeuwarden, Borniastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.195066" lon="5.801945"><name>Leeuwarden, Huizumerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197473" lon="5.800303"><name>Leeuwarden, Klanderij</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196364" lon="5.790652"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204664" lon="5.795964"><name>Leeuwarden, Wissesdwinger</name><type>Halte</type></wpt>
+  <wpt lat="53.211719" lon="5.797152"><name>Leeuwarden, NHL Stenden</name><type>Halte</type></wpt>
   <trk><name>Lijn 695 - Lemmer, Busstation naar Leeuwarden, NHL Stenden</name><trkseg>
     <trkpt lat="52.8474912" lon="5.7213199"/>
     <trkpt lat="52.8474733" lon="5.7213049"/>

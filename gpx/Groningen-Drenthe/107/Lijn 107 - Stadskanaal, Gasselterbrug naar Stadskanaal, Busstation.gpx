@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 107 - Stadskanaal, Gasselterbrug naar Stadskanaal, Busstation</name></metadata>
+  <wpt lat="53.000182" lon="6.932156"><name>Stadskanaal, Gasselterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.997568" lon="6.936239"><name>Stadskanaal, Stationsbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.993243" lon="6.942974"><name>Stadskanaal, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.991274" lon="6.945994"><name>Stadskanaal, Esperantolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.990467" lon="6.952085"><name>Stadskanaal, Navolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.989666" lon="6.955682"><name>Stadskanaal, Raadhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="52.988104" lon="6.956899"><name>Stadskanaal, Spont</name><type>Halte</type></wpt>
+  <wpt lat="52.986917" lon="6.956350"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 107 - Stadskanaal, Gasselterbrug naar Stadskanaal, Busstation</name><trkseg>
     <trkpt lat="53.0001983" lon="6.9321906"/>
     <trkpt lat="52.9991068" lon="6.9338948"/>

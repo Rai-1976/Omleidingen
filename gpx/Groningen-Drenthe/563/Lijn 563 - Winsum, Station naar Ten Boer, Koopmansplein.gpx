@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 563 - Winsum, Station naar Ten Boer, Koopmansplein</name></metadata>
+  <wpt lat="53.329590" lon="6.520005"><name>Winsum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.324837" lon="6.518534"><name>Winsum, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.329385" lon="6.512601"><name>Winsum, Priorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.334812" lon="6.516898"><name>Winsum, Winkelcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.336357" lon="6.522501"><name>Winsum, Praktijkschool</name><type>Halte</type></wpt>
+  <wpt lat="53.335439" lon="6.588225"><name>Onderdendam, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.332854" lon="6.591374"><name>Onderdendam, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.314072" lon="6.598243"><name>Bedum, Wroetende Mol</name><type>Halte</type></wpt>
+  <wpt lat="53.309716" lon="6.599930"><name>Bedum, Boterdiep W.Z. 45</name><type>Halte</type></wpt>
+  <wpt lat="53.306280" lon="6.598864"><name>Bedum, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.306720" lon="6.593101"><name>Bedum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.303335" lon="6.595697"><name>Bedum, Van Heemskerckstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.300758" lon="6.598788"><name>Bedum, Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.300247" lon="6.601202"><name>Bedum, De Vlijt</name><type>Halte</type></wpt>
+  <wpt lat="53.297652" lon="6.668295"><name>Sint Annen, Bedumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.278365" lon="6.693113"><name>Ten Boer, Stadsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.276962" lon="6.696417"><name>Ten Boer, Koopmansplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 563 - Winsum, Station naar Ten Boer, Koopmansplein</name><trkseg>
     <trkpt lat="53.3295946" lon="6.5199725"/>
     <trkpt lat="53.3296478" lon="6.5200490"/>

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 61 - Damwâld, De Kruisweg naar Buitenpost, Station</name></metadata>
+  <wpt lat="53.290891" lon="5.997846"><name>Damwâld, De Kruisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.290315" lon="5.999213"><name>Damwâld, Doniawei</name><type>Halte</type></wpt>
+  <wpt lat="53.290529" lon="6.004825"><name>Damwâld, Fermanjepaad</name><type>Halte</type></wpt>
+  <wpt lat="53.290585" lon="6.011439"><name>Damwâld, Dantumawâld</name><type>Halte</type></wpt>
+  <wpt lat="53.291454" lon="6.020449"><name>Wâlterswâld, Reinous Reed</name><type>Halte</type></wpt>
+  <wpt lat="53.291608" lon="6.028789"><name>Wâlterswâld, Broekloane</name><type>Halte</type></wpt>
+  <wpt lat="53.293231" lon="6.039832"><name>Driezum, De Sânharst</name><type>Halte</type></wpt>
+  <wpt lat="53.295352" lon="6.044278"><name>Driezum, Dorp</name><type>Halte</type></wpt>
+  <wpt lat="53.297792" lon="6.044975"><name>Driezum, Nijewei</name><type>Halte</type></wpt>
+  <wpt lat="53.290211" lon="6.085783"><name>Westergeast, Dorp</name><type>Halte</type></wpt>
+  <wpt lat="53.277085" lon="6.085451"><name>De Trieme, De Trieme</name><type>Halte</type></wpt>
+  <wpt lat="53.265031" lon="6.084731"><name>Kollumersweach, Triemsterloane</name><type>Halte</type></wpt>
+  <wpt lat="53.264002" lon="6.105306"><name>Feankleaster, Dorp</name><type>Halte</type></wpt>
+  <wpt lat="53.260870" lon="6.136471"><name>Buitenpost, Jeltingalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.256184" lon="6.144652"><name>Buitenpost, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 61 - Damwâld, De Kruisweg naar Buitenpost, Station</name><trkseg>
     <trkpt lat="53.2908969" lon="5.9979167"/>
     <trkpt lat="53.2902581" lon="5.9980726"/>

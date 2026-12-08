@@ -1,6 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 26 - Oldeberkoop, Wolvegasterweg - Akkrum, Station (heen en terug)</name></metadata>
+  <wpt lat="52.937535" lon="6.128135"><name>Oldeberkoop, Wolvegasterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.967482" lon="6.094759"><name>Oudehorne, Oldeberkoperweg</name><type>Halte</type></wpt>
+  <wpt lat="52.972782" lon="6.107846"><name>Jubbega-Schurega, Gorredijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.976508" lon="6.117385"><name>Jubbega-Schurega, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.982339" lon="6.132167"><name>Jubbega-Schurega, Zwanenburgreed</name><type>Halte</type></wpt>
+  <wpt lat="52.993280" lon="6.131544"><name>Jubbega, Leidijk</name><type>Halte</type></wpt>
+  <wpt lat="53.000272" lon="6.125330"><name>Jubbega 3e Sluis, Bramenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.017670" lon="6.110744"><name>Lippenhuizen, Compagnonsfeart</name><type>Halte</type></wpt>
+  <wpt lat="53.018500" lon="6.093527"><name>Lippenhuizen, De Buorren</name><type>Halte</type></wpt>
+  <wpt lat="53.015669" lon="6.080849"><name>Lippenhuizen, De Driehoek</name><type>Halte</type></wpt>
+  <wpt lat="53.011922" lon="6.074257"><name>Gorredijk, Nijlân</name><type>Halte</type></wpt>
+  <wpt lat="53.010768" lon="6.068955"><name>Gorredijk, Brouwerij</name><type>Halte</type></wpt>
+  <wpt lat="53.009330" lon="6.063472"><name>Gorredijk, Trimbeets</name><type>Halte</type></wpt>
+  <wpt lat="53.006008" lon="6.064186"><name>Gorredijk, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.010472" lon="6.057691"><name>Gorredijk, Wetterwille</name><type>Halte</type></wpt>
+  <wpt lat="53.007034" lon="6.052908"><name>Gorredijk, Kalkovens</name><type>Halte</type></wpt>
+  <wpt lat="53.025080" lon="5.992532"><name>Tijnje, Brêgeleane</name><type>Halte</type></wpt>
+  <wpt lat="53.037710" lon="5.963692"><name>Uilesprong, Uilesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.046736" lon="5.894039"><name>Aldeboarn, Súdkant</name><type>Halte</type></wpt>
+  <wpt lat="53.048193" lon="5.867717"><name>Aldeboarn, Van Sminiawei</name><type>Halte</type></wpt>
+  <wpt lat="53.049906" lon="5.860811"><name>Akkrum, Nesserhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.051457" lon="5.844864"><name>Akkrum, Viaduct</name><type>Halte</type></wpt>
+  <wpt lat="53.047716" lon="5.842497"><name>Akkrum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.047716" lon="5.842497"><name>Akkrum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.048976" lon="5.838399"><name>Akkrum, Tsjerkebreed</name><type>Halte</type></wpt>
+  <wpt lat="53.051397" lon="5.845016"><name>Akkrum, Viaduct</name><type>Halte</type></wpt>
+  <wpt lat="53.049441" lon="5.861186"><name>Akkrum, Nesserhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.047726" lon="5.869506"><name>Aldeboarn, Van Sminiawei</name><type>Halte</type></wpt>
+  <wpt lat="53.046505" lon="5.893027"><name>Aldeboarn, Súdkant</name><type>Halte</type></wpt>
+  <wpt lat="53.037309" lon="5.964939"><name>Uilesprong, Uilesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.025015" lon="5.992445"><name>Tijnje, Brêgeleane</name><type>Halte</type></wpt>
+  <wpt lat="53.006961" lon="6.052965"><name>Gorredijk, Kalkovens</name><type>Halte</type></wpt>
+  <wpt lat="53.010453" lon="6.057877"><name>Gorredijk, Wetterwille</name><type>Halte</type></wpt>
+  <wpt lat="53.006008" lon="6.064189"><name>Gorredijk, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.009389" lon="6.064543"><name>Gorredijk, Trimbeets</name><type>Halte</type></wpt>
+  <wpt lat="53.010944" lon="6.069164"><name>Gorredijk, Brouwerij</name><type>Halte</type></wpt>
+  <wpt lat="53.011985" lon="6.074392"><name>Gorredijk, Nijlân</name><type>Halte</type></wpt>
+  <wpt lat="53.015633" lon="6.081063"><name>Lippenhuizen, De Driehoek</name><type>Halte</type></wpt>
+  <wpt lat="53.018526" lon="6.093730"><name>Lippenhuizen, De Buorren</name><type>Halte</type></wpt>
+  <wpt lat="53.017541" lon="6.110711"><name>Lippenhuizen, Compagnonsfeart</name><type>Halte</type></wpt>
+  <wpt lat="53.000246" lon="6.125224"><name>Jubbega 3e Sluis, Bramenstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.993035" lon="6.131454"><name>Jubbega, Leidijk</name><type>Halte</type></wpt>
+  <wpt lat="52.982076" lon="6.130968"><name>Jubbega-Schurega, Zwanenburgreed</name><type>Halte</type></wpt>
+  <wpt lat="52.977056" lon="6.118624"><name>Jubbega-Schurega, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.972594" lon="6.107153"><name>Jubbega-Schurega, Gorredijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.967433" lon="6.094382"><name>Oudehorne, Oldeberkoperweg</name><type>Halte</type></wpt>
+  <wpt lat="52.937393" lon="6.128123"><name>Oldeberkoop, Wolvegasterweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 26 - Oldeberkoop, Wolvegasterweg - Akkrum, Station (heen en terug)</name><trkseg>
     <trkpt lat="52.9375115" lon="6.1280647"/>
     <trkpt lat="52.9376383" lon="6.1279181"/>

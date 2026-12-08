@@ -1,6 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 20 - Steenwijk, Station - Assen, Station uitstaphalte (heen en terug)</name></metadata>
+  <wpt lat="52.790599" lon="6.118026"><name>Steenwijk, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.794828" lon="6.123411"><name>Steenwijk, Oostermeenthe</name><type>Halte</type></wpt>
+  <wpt lat="52.802540" lon="6.127259"><name>Eesveen, Hooilanden</name><type>Halte</type></wpt>
+  <wpt lat="52.812864" lon="6.135990"><name>Eesveen, Bultweg</name><type>Halte</type></wpt>
+  <wpt lat="52.823281" lon="6.142051"><name>Eesveen, De Eese</name><type>Halte</type></wpt>
+  <wpt lat="52.827585" lon="6.147030"><name>Eesveen, Gierwal</name><type>Halte</type></wpt>
+  <wpt lat="52.830331" lon="6.155264"><name>Nijensleek, Bosschasteeg</name><type>Halte</type></wpt>
+  <wpt lat="52.836592" lon="6.166408"><name>Nijensleek, Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="52.841353" lon="6.177958"><name>Frederiksoord, De Delle</name><type>Halte</type></wpt>
+  <wpt lat="52.844158" lon="6.185914"><name>Frederiksoord, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.850368" lon="6.195877"><name>Vledder, Vledderweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.857079" lon="6.205727"><name>Vledder, Hertenkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.857387" lon="6.210898"><name>Vledder, Dorpsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.857609" lon="6.214179"><name>Vledder, Brink</name><type>Halte</type></wpt>
+  <wpt lat="52.859164" lon="6.232076"><name>Wapse, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.855880" lon="6.246217"><name>Wapse, Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.855146" lon="6.254146"><name>Wapse, Nieuwland</name><type>Halte</type></wpt>
+  <wpt lat="52.858438" lon="6.266933"><name>Wapse, Rollestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.859364" lon="6.274334"><name>Wapse, Soerte</name><type>Halte</type></wpt>
+  <wpt lat="52.861997" lon="6.288695"><name>Wapse, De Kamp</name><type>Halte</type></wpt>
+  <wpt lat="52.863768" lon="6.303429"><name>Diever, Doldersummerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.859837" lon="6.311818"><name>Diever, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.853839" lon="6.321066"><name>Diever, Dingspilhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.849608" lon="6.331497"><name>Diever, Dieverbrug 11</name><type>Halte</type></wpt>
+  <wpt lat="52.846428" lon="6.340980"><name>Dieverbrug, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.863420" lon="6.356309"><name>Geeuwenbrug, Wildryck</name><type>Halte</type></wpt>
+  <wpt lat="52.873318" lon="6.371121"><name>Geeuwenbrug, Geeuwenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.886633" lon="6.377133"><name>Hoogersmilde, Rijksweg 254</name><type>Halte</type></wpt>
+  <wpt lat="52.899559" lon="6.391231"><name>Hoogersmilde, Hendrik Oostdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.905527" lon="6.397642"><name>Hoogersmilde, Schultestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.916649" lon="6.409644"><name>Hoogersmilde, Spiersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.927366" lon="6.421235"><name>Hoogersmilde, Leembrug</name><type>Halte</type></wpt>
+  <wpt lat="52.934980" lon="6.429471"><name>Hijkersmilde, Wittewijk</name><type>Halte</type></wpt>
+  <wpt lat="52.939454" lon="6.434383"><name>Hijkersmilde, Vroomsdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.943915" lon="6.439699"><name>Smilde, Veenhoopsbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.948025" lon="6.444232"><name>Smilde, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.952553" lon="6.449083"><name>Smilde, Polakkenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.959989" lon="6.457101"><name>Smilde, Jonkersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.969691" lon="6.467592"><name>Bovensmilde, Grietmansbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.980261" lon="6.478972"><name>Bovensmilde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.986219" lon="6.485452"><name>Bovensmilde, Van Liersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.994677" lon="6.505786"><name>Assen, Polweg</name><type>Halte</type></wpt>
+  <wpt lat="52.995501" lon="6.512090"><name>Assen, Kloosterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.996530" lon="6.520146"><name>Assen, Balkendwarsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.993463" lon="6.531164"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.988749" lon="6.533980"><name>Assen, Witterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.984639" lon="6.537711"><name>Assen, Rotonde Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.984729" lon="6.540288"><name>Assen, Stadsbroek</name><type>Halte</type></wpt>
+  <wpt lat="52.992201" lon="6.559971"><name>Assen, Kerkplein</name><type>Halte</type></wpt>
+  <wpt lat="52.992964" lon="6.565623"><name>Assen, Zuidhaege</name><type>Halte</type></wpt>
+  <wpt lat="52.991756" lon="6.570112"><name>Assen, Station uitstaphalte</name><type>Halte</type></wpt>
+  <wpt lat="52.992089" lon="6.570505"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.992906" lon="6.565496"><name>Assen, Zuidhaege</name><type>Halte</type></wpt>
+  <wpt lat="52.992292" lon="6.559876"><name>Assen, Kerkplein</name><type>Halte</type></wpt>
+  <wpt lat="52.985506" lon="6.541284"><name>Assen, Stadsbroek</name><type>Halte</type></wpt>
+  <wpt lat="52.984790" lon="6.537868"><name>Assen, Rotonde Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.987753" lon="6.535213"><name>Assen, Witterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.994094" lon="6.529505"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.996531" lon="6.519537"><name>Assen, Balkendwarsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.995598" lon="6.512286"><name>Assen, Kloosterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.994747" lon="6.505632"><name>Assen, Polweg</name><type>Halte</type></wpt>
+  <wpt lat="52.985787" lon="6.484812"><name>Bovensmilde, Van Liersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.979403" lon="6.477821"><name>Bovensmilde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.968874" lon="6.466467"><name>Bovensmilde, Grietmansbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.959863" lon="6.456798"><name>Smilde, Jonkersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.951415" lon="6.447682"><name>Smilde, Polakkenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.948135" lon="6.444131"><name>Smilde, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.944199" lon="6.439869"><name>Smilde, Veenhoopsbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.939456" lon="6.434163"><name>Hijkersmilde, Vroomsdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.935309" lon="6.429631"><name>Hijkersmilde, Wittewijk</name><type>Halte</type></wpt>
+  <wpt lat="52.925577" lon="6.419103"><name>Hoogersmilde, Leembrug</name><type>Halte</type></wpt>
+  <wpt lat="52.916640" lon="6.409476"><name>Hoogersmilde, Spiersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.906088" lon="6.398122"><name>Hoogersmilde, Schultestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.898657" lon="6.390062"><name>Hoogersmilde, Hendrik Oostdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.885950" lon="6.376267"><name>Hoogersmilde, Rijksweg 254</name><type>Halte</type></wpt>
+  <wpt lat="52.872438" lon="6.369321"><name>Geeuwenbrug, Geeuwenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.862175" lon="6.354531"><name>Geeuwenbrug, Wildryck</name><type>Halte</type></wpt>
+  <wpt lat="52.846381" lon="6.340734"><name>Dieverbrug, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.849634" lon="6.331714"><name>Diever, Dieverbrug 11</name><type>Halte</type></wpt>
+  <wpt lat="52.853554" lon="6.322110"><name>Diever, Dingspilhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.859745" lon="6.311633"><name>Diever, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.863860" lon="6.303320"><name>Diever, Doldersummerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.862063" lon="6.288594"><name>Wapse, De Kamp</name><type>Halte</type></wpt>
+  <wpt lat="52.859350" lon="6.274068"><name>Wapse, Soerte</name><type>Halte</type></wpt>
+  <wpt lat="52.858396" lon="6.266488"><name>Wapse, Rollestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.855243" lon="6.254072"><name>Wapse, Nieuwland</name><type>Halte</type></wpt>
+  <wpt lat="52.855972" lon="6.246156"><name>Wapse, Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.859257" lon="6.232068"><name>Wapse, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.857730" lon="6.213881"><name>Vledder, Brink</name><type>Halte</type></wpt>
+  <wpt lat="52.857624" lon="6.209455"><name>Vledder, Dorpsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.856921" lon="6.205324"><name>Vledder, Hertenkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.851172" lon="6.196832"><name>Vledder, Vledderweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.843995" lon="6.185419"><name>Frederiksoord, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.841335" lon="6.177266"><name>Frederiksoord, De Delle</name><type>Halte</type></wpt>
+  <wpt lat="52.836700" lon="6.166307"><name>Nijensleek, Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="52.830043" lon="6.154551"><name>Nijensleek, Bosschasteeg</name><type>Halte</type></wpt>
+  <wpt lat="52.826937" lon="6.145592"><name>Eesveen, Gierwal</name><type>Halte</type></wpt>
+  <wpt lat="52.822926" lon="6.141558"><name>Eesveen, De Eese</name><type>Halte</type></wpt>
+  <wpt lat="52.811694" lon="6.134739"><name>Eesveen, Bultweg</name><type>Halte</type></wpt>
+  <wpt lat="52.802908" lon="6.127310"><name>Eesveen, Hooilanden</name><type>Halte</type></wpt>
+  <wpt lat="52.793566" lon="6.122608"><name>Steenwijk, Oostermeenthe</name><type>Halte</type></wpt>
+  <wpt lat="52.790543" lon="6.117976"><name>Steenwijk, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 20 - Steenwijk, Station - Assen, Station uitstaphalte (heen en terug)</name><trkseg>
     <trkpt lat="52.7906118" lon="6.1180320"/>
     <trkpt lat="52.7906120" lon="6.1179875"/>

@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 524 - Steenwijk, Oostermeenthe naar Havelte, Centrum</name></metadata>
+  <wpt lat="52.793566" lon="6.122608"><name>Steenwijk, Oostermeenthe</name><type>Halte</type></wpt>
+  <wpt lat="52.790512" lon="6.117949"><name>Steenwijk, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.787960" lon="6.113295"><name>Steenwijk, Woldpoort</name><type>Halte</type></wpt>
+  <wpt lat="52.784505" lon="6.114146"><name>Steenwijk, Vendelweg</name><type>Halte</type></wpt>
+  <wpt lat="52.781760" lon="6.115990"><name>Steenwijk, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.779924" lon="6.148252"><name>Steenwijk, Bedelaarspad</name><type>Halte</type></wpt>
+  <wpt lat="52.775995" lon="6.162504"><name>Steenwijk, Onnaseveld</name><type>Halte</type></wpt>
+  <wpt lat="52.774689" lon="6.168229"><name>Havelterberg, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.773878" lon="6.186602"><name>Havelterberg, Bisschopsbergweg</name><type>Halte</type></wpt>
+  <wpt lat="52.774732" lon="6.203764"><name>Darp, De Stobbe</name><type>Halte</type></wpt>
+  <wpt lat="52.776372" lon="6.204432"><name>Darp, Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="52.779227" lon="6.219202"><name>Darp, Schierbosweg</name><type>Halte</type></wpt>
+  <wpt lat="52.781014" lon="6.225772"><name>Havelte, Ruiterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.784227" lon="6.222514"><name>Havelte, Van Helomaweg 7</name><type>Halte</type></wpt>
+  <wpt lat="52.792564" lon="6.215304"><name>Havelte, Hunebeddenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.793703" lon="6.202014"><name>Havelte, Johannes Postkazerne</name><type>Halte</type></wpt>
+  <wpt lat="52.792232" lon="6.215165"><name>Havelte, Hunebeddenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.784120" lon="6.222393"><name>Havelte, Van Helomaweg 7</name><type>Halte</type></wpt>
+  <wpt lat="52.780835" lon="6.225621"><name>Havelte, Ruiterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.770808" lon="6.236662"><name>Havelte, Centrum</name><type>Halte</type></wpt>
   <trk><name>Lijn 524 - Steenwijk, Oostermeenthe naar Havelte, Centrum</name><trkseg>
     <trkpt lat="52.7935488" lon="6.1226918"/>
     <trkpt lat="52.7932352" lon="6.1225383"/>

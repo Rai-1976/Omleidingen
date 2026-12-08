@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 15 - Oosterwolde, Busstation naar Heerenveen, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="52.989090" lon="6.293735"><name>Oosterwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.989626" lon="6.285171"><name>Oosterwolde, Jan Frankensingel</name><type>Halte</type></wpt>
+  <wpt lat="52.992509" lon="6.278922"><name>Oosterwolde, Nanningasluis</name><type>Halte</type></wpt>
+  <wpt lat="52.991939" lon="6.264900"><name>Oosterwolde, Drie Tolhekken</name><type>Halte</type></wpt>
+  <wpt lat="53.016576" lon="6.229537"><name>Donkerbroek, Donkerbroek Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.016433" lon="6.217698"><name>Donkerbroek, ´t West</name><type>Halte</type></wpt>
+  <wpt lat="53.016259" lon="6.210767"><name>Donkerbroek, Kapelweg</name><type>Halte</type></wpt>
+  <wpt lat="53.009448" lon="6.202002"><name>Hoornsterzwaag, Wietze Mulderreed</name><type>Halte</type></wpt>
+  <wpt lat="53.003258" lon="6.191213"><name>Hoornsterzwaag, Jelle Heidawei</name><type>Halte</type></wpt>
+  <wpt lat="53.001023" lon="6.181648"><name>Hoornsterzwaag, Prikkedam</name><type>Halte</type></wpt>
+  <wpt lat="52.997780" lon="6.170221"><name>Hoornsterzwaag, Tsjerkepaed</name><type>Halte</type></wpt>
+  <wpt lat="52.993020" lon="6.157059"><name>Hoornsterzwaag, Freulewei</name><type>Halte</type></wpt>
+  <wpt lat="52.990455" lon="6.150180"><name>Hoornsterzwaag, Sake Kromhoutwei</name><type>Halte</type></wpt>
+  <wpt lat="52.984451" lon="6.138712"><name>Jubbega, P.W. Janssenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.993280" lon="6.131544"><name>Jubbega, Leidijk</name><type>Halte</type></wpt>
+  <wpt lat="53.000272" lon="6.125330"><name>Jubbega 3e Sluis, Bramenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.003457" lon="6.120271"><name>Jubbega, Leenheerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.000749" lon="6.113785"><name>Jubbega, Hommedraai</name><type>Halte</type></wpt>
+  <wpt lat="52.997893" lon="6.110149"><name>Jubbega, Buurthuis</name><type>Halte</type></wpt>
+  <wpt lat="52.990152" lon="6.103353"><name>Jubbega, Hartstraweg</name><type>Halte</type></wpt>
+  <wpt lat="52.982928" lon="6.099701"><name>Jubbega, Hendrik de Vosweg</name><type>Halte</type></wpt>
+  <wpt lat="52.972594" lon="6.107153"><name>Jubbega-Schurega, Gorredijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.967433" lon="6.094382"><name>Oudehorne, Oldeberkoperweg</name><type>Halte</type></wpt>
+  <wpt lat="52.962827" lon="6.081583"><name>Oudehorne, Zuster de Jongweg</name><type>Halte</type></wpt>
+  <wpt lat="52.957539" lon="6.069850"><name>Oudehorne, Nafthali</name><type>Halte</type></wpt>
+  <wpt lat="52.953276" lon="6.062702"><name>Nieuwehorne, Sportpark</name><type>Halte</type></wpt>
+  <wpt lat="52.950152" lon="6.055220"><name>Nieuwehorne, Pastorielaan</name><type>Halte</type></wpt>
+  <wpt lat="52.946168" lon="6.043801"><name>Nieuwehorne, Houtlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.940107" lon="6.024359"><name>Katlijk, Katlijkerheide</name><type>Halte</type></wpt>
+  <wpt lat="52.938023" lon="6.009228"><name>Katlijk, Bisschopslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.935281" lon="6.000913"><name>Mildam, Mildam</name><type>Halte</type></wpt>
+  <wpt lat="52.933571" lon="5.983841"><name>Mildam, Oranje Hoeve</name><type>Halte</type></wpt>
+  <wpt lat="52.933031" lon="5.972499"><name>Oudeschoot, Anneburen</name><type>Halte</type></wpt>
+  <wpt lat="52.931684" lon="5.957717"><name>Heerenveen, De Kuinder</name><type>Halte</type></wpt>
+  <wpt lat="52.933888" lon="5.955485"><name>Oudeschoot, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.938098" lon="5.950410"><name>Oudeschoot, Marktweg</name><type>Halte</type></wpt>
+  <wpt lat="52.937291" lon="5.946599"><name>Heerenveen, Thialf</name><type>Halte</type></wpt>
+  <wpt lat="52.935251" lon="5.942685"><name>Heerenveen, Rotstergaastweg</name><type>Halte</type></wpt>
+  <wpt lat="52.944171" lon="5.931867"><name>Heerenveen, Heidetunnel</name><type>Halte</type></wpt>
+  <wpt lat="52.947458" lon="5.926556"><name>Heerenveen, Dominee Kingweg</name><type>Halte</type></wpt>
+  <wpt lat="52.952530" lon="5.921198"><name>Heerenveen, Gruttostraat</name><type>Halte</type></wpt>
+  <wpt lat="52.957502" lon="5.928582"><name>Heerenveen, Burg. Kuperusplein</name><type>Halte</type></wpt>
+  <wpt lat="52.960006" lon="5.934571"><name>Heerenveen, Abe Lenstraboulevard</name><type>Halte</type></wpt>
+  <wpt lat="52.963998" lon="5.928442"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.962204" lon="5.921651"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 15 - Oosterwolde, Busstation naar Heerenveen, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="52.9890314" lon="6.2937251"/>
     <trkpt lat="52.9890315" lon="6.2937102"/>

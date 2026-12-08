@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 6 - Appingedam, Busstation naar Delfzijl, Station</name></metadata>
+  <wpt lat="53.320661" lon="6.867027"><name>Appingedam, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.319744" lon="6.876336"><name>Appingedam, Farmsumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.322025" lon="6.888265"><name>Delfzijl, Sikkel</name><type>Halte</type></wpt>
+  <wpt lat="53.320870" lon="6.897825"><name>Delfzijl, Eilandzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.318601" lon="6.902242"><name>Delfzijl, Valkenhorst</name><type>Halte</type></wpt>
+  <wpt lat="53.319554" lon="6.910515"><name>Delfzijl, Vliethoven</name><type>Halte</type></wpt>
+  <wpt lat="53.322064" lon="6.913347"><name>Delfzijl, Brandweer</name><type>Halte</type></wpt>
+  <wpt lat="53.326307" lon="6.908888"><name>Delfzijl, Delfzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.329413" lon="6.908157"><name>Delfzijl, Botterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.335699" lon="6.905552"><name>Delfzijl, De Platen</name><type>Halte</type></wpt>
+  <wpt lat="53.339829" lon="6.903992"><name>Delfzijl, Eemsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.343643" lon="6.904539"><name>Delfzijl, Kustweg</name><type>Halte</type></wpt>
+  <wpt lat="53.344516" lon="6.908300"><name>Delfzijl, Naterijflat</name><type>Halte</type></wpt>
+  <wpt lat="53.343130" lon="6.910460"><name>Delfzijl, Limfjord</name><type>Halte</type></wpt>
+  <wpt lat="53.341145" lon="6.915669"><name>Delfzijl, Hoogwatum</name><type>Halte</type></wpt>
+  <wpt lat="53.335162" lon="6.926388"><name>Delfzijl, MuzeeAquarium</name><type>Halte</type></wpt>
+  <wpt lat="53.333745" lon="6.924904"><name>Delfzijl, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 6 - Appingedam, Busstation naar Delfzijl, Station</name><trkseg>
     <trkpt lat="53.3206554" lon="6.8670641"/>
     <trkpt lat="53.3205656" lon="6.8670610"/>

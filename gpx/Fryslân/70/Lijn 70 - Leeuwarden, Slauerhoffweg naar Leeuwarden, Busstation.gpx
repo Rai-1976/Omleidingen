@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 70 - Leeuwarden, Slauerhoffweg naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.201058" lon="5.765989"><name>Leeuwarden, Slauerhoffweg</name><type>Halte</type></wpt>
+  <wpt lat="53.195821" lon="5.765608"><name>Leeuwarden, Schenkenschans</name><type>Halte</type></wpt>
+  <wpt lat="53.193588" lon="5.768624"><name>Leeuwarden, Zwettestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.194362" lon="5.774604"><name>Leeuwarden, Ampèrestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.197070" lon="5.783407"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 70 - Leeuwarden, Slauerhoffweg naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.2010440" lon="5.7660694"/>
     <trkpt lat="53.2010261" lon="5.7660543"/>

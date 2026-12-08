@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 16 - Veendam, Station - Winschoten, Station uitstaphalte (heen en terug)</name></metadata>
+  <wpt lat="53.103956" lon="6.885622"><name>Veendam, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.082993" lon="6.965105"><name>Nieuwe Pekela, Rubenslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.081061" lon="6.972042"><name>Nieuwe Pekela, Pekelwerk</name><type>Halte</type></wpt>
+  <wpt lat="53.085522" lon="6.978218"><name>Nieuwe Pekela, Zuidwendingerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.089889" lon="6.984221"><name>Oude Pekela, Wilhelminawijk</name><type>Halte</type></wpt>
+  <wpt lat="53.094164" lon="6.989651"><name>Oude Pekela, Van Haterenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.096920" lon="6.992719"><name>Oude Pekela, W.H. Bosgrastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.099127" lon="6.996138"><name>Oude Pekela, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.101687" lon="7.001107"><name>Oude Pekela, IJsbaanlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.105350" lon="7.005362"><name>Oude Pekela, Raadhuislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.106937" lon="7.009562"><name>Oude Pekela, Meidoornstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.109328" lon="7.011010"><name>Oude Pekela, Titanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.110520" lon="7.014255"><name>Oude Pekela, Burg. v Weringstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.111608" lon="7.019767"><name>Oude Pekela, De Savornin Lohmanlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.113523" lon="7.021881"><name>Oude Pekela, Winschoterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.120462" lon="7.023714"><name>Winschoten, Zuiderveen 50</name><type>Halte</type></wpt>
+  <wpt lat="53.129141" lon="7.023670"><name>Winschoten, Zuiderveen 31</name><type>Halte</type></wpt>
+  <wpt lat="53.133011" lon="7.024595"><name>Winschoten, Udesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134355" lon="7.033431"><name>Winschoten, Merwedestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.136273" lon="7.032377"><name>Winschoten, Zaanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.137980" lon="7.030692"><name>Winschoten, Albert Verweijstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.139309" lon="7.036727"><name>Winschoten, Station uitstaphalte</name><type>Halte</type></wpt>
+  <wpt lat="53.139101" lon="7.037587"><name>Winschoten, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.137881" lon="7.030634"><name>Winschoten, Albert Verweijstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.136129" lon="7.032342"><name>Winschoten, Zaanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.134378" lon="7.033217"><name>Winschoten, Merwedestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.133132" lon="7.024530"><name>Winschoten, Udesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.128831" lon="7.023354"><name>Winschoten, Zuiderveen 31</name><type>Halte</type></wpt>
+  <wpt lat="53.121490" lon="7.024012"><name>Winschoten, Zuiderveen 50</name><type>Halte</type></wpt>
+  <wpt lat="53.114004" lon="7.021648"><name>Oude Pekela, Winschoterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.111698" lon="7.019594"><name>Oude Pekela, De Savornin Lohmanlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.110412" lon="7.013563"><name>Oude Pekela, Burg. v Weringstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.109292" lon="7.010287"><name>Oude Pekela, Titanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.106939" lon="7.009047"><name>Oude Pekela, Meidoornstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.105211" lon="7.004949"><name>Oude Pekela, Raadhuislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.101436" lon="7.000679"><name>Oude Pekela, IJsbaanlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.099099" lon="6.995828"><name>Oude Pekela, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.096580" lon="6.992169"><name>Oude Pekela, W.H. Bosgrastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.093791" lon="6.989051"><name>Oude Pekela, Van Haterenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.089678" lon="6.983717"><name>Oude Pekela, Wilhelminawijk</name><type>Halte</type></wpt>
+  <wpt lat="53.085471" lon="6.977961"><name>Nieuwe Pekela, Zuidwendingerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.081089" lon="6.971925"><name>Nieuwe Pekela, Pekelwerk</name><type>Halte</type></wpt>
+  <wpt lat="53.083261" lon="6.964813"><name>Nieuwe Pekela, Rubenslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.102599" lon="6.884091"><name>Veendam, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 16 - Veendam, Station - Winschoten, Station uitstaphalte (heen en terug)</name><trkseg>
     <trkpt lat="53.1039670" lon="6.8855598"/>
     <trkpt lat="53.1039760" lon="6.8855601"/>

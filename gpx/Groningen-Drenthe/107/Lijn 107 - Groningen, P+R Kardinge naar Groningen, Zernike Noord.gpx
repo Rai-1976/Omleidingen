@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 107 - Groningen, P+R Kardinge naar Groningen, Zernike Noord</name></metadata>
+  <wpt lat="53.238001" lon="6.594431"><name>Groningen, P+R Kardinge</name><type>Halte</type></wpt>
+  <wpt lat="53.237977" lon="6.537562"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.240299" lon="6.535899"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.241429" lon="6.533877"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.244671" lon="6.530275"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
   <trk><name>Lijn 107 - Groningen, P+R Kardinge naar Groningen, Zernike Noord</name><trkseg>
     <trkpt lat="53.2379912" lon="6.5945157"/>
     <trkpt lat="53.2379286" lon="6.5944840"/>

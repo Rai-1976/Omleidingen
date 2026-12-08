@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 640 - Appingedam, Busstation naar Woldendorp, Dollard College</name></metadata>
+  <wpt lat="53.320661" lon="6.867027"><name>Appingedam, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.319744" lon="6.876336"><name>Appingedam, Farmsumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.322025" lon="6.888265"><name>Delfzijl, Sikkel</name><type>Halte</type></wpt>
+  <wpt lat="53.325939" lon="6.892951"><name>Delfzijl, Geerstuk</name><type>Halte</type></wpt>
+  <wpt lat="53.326509" lon="6.904372"><name>Delfzijl, Ringoven</name><type>Halte</type></wpt>
+  <wpt lat="53.325796" lon="6.908715"><name>Delfzijl, Delfzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.319714" lon="6.933130"><name>Farmsum, Rengersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.273016" lon="7.029894"><name>Woldendorp, Dollard College</name><type>Halte</type></wpt>
   <trk><name>Lijn 640 - Appingedam, Busstation naar Woldendorp, Dollard College</name><trkseg>
     <trkpt lat="53.3206554" lon="6.8670641"/>
     <trkpt lat="53.3205656" lon="6.8670610"/>

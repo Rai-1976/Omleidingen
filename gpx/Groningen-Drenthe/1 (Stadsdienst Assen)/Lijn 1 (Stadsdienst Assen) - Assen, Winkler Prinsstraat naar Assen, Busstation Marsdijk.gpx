@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (Stadsdienst Assen) - Assen, Winkler Prinsstraat naar Assen, Busstation Marsdijk</name></metadata>
+  <wpt lat="53.007613" lon="6.583424"><name>Assen, Winkler Prinsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.009249" lon="6.587158"><name>Assen, Stelmakerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.012753" lon="6.589496"><name>Assen, Stoepveldsingel</name><type>Halte</type></wpt>
+  <wpt lat="53.015495" lon="6.590673"><name>Assen, Kinderboerderij Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.016637" lon="6.594030"><name>Assen, Gersthullen</name><type>Halte</type></wpt>
+  <wpt lat="53.018545" lon="6.595273"><name>Assen, Beekeerdhamel</name><type>Halte</type></wpt>
+  <wpt lat="53.020182" lon="6.595880"><name>Assen, Enkeerdhamel</name><type>Halte</type></wpt>
+  <wpt lat="53.023568" lon="6.595633"><name>Assen, Fuutmesschen</name><type>Halte</type></wpt>
+  <wpt lat="53.024376" lon="6.591753"><name>Assen, Sternmesschen</name><type>Halte</type></wpt>
+  <wpt lat="53.023381" lon="6.587554"><name>Assen, Vlintdreef</name><type>Halte</type></wpt>
+  <wpt lat="53.021723" lon="6.583660"><name>Assen, Buitenbree</name><type>Halte</type></wpt>
+  <wpt lat="53.019165" lon="6.582613"><name>Assen, Kiepheugte</name><type>Halte</type></wpt>
+  <wpt lat="53.017360" lon="6.584049"><name>Assen, Winkelcentrum Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.015782" lon="6.578944"><name>Assen, Deelheugte</name><type>Halte</type></wpt>
+  <wpt lat="53.017628" lon="6.572750"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (Stadsdienst Assen) - Assen, Winkler Prinsstraat naar Assen, Busstation Marsdijk</name><trkseg>
     <trkpt lat="53.0076391" lon="6.5833795"/>
     <trkpt lat="53.0077356" lon="6.5836206"/>

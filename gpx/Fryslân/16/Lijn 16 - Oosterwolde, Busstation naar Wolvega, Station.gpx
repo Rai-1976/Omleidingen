@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 16 - Oosterwolde, Busstation naar Wolvega, Station</name></metadata>
+  <wpt lat="52.988972" lon="6.293842"><name>Oosterwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.989626" lon="6.285171"><name>Oosterwolde, Jan Frankensingel</name><type>Halte</type></wpt>
+  <wpt lat="52.992509" lon="6.278922"><name>Oosterwolde, Nanningasluis</name><type>Halte</type></wpt>
+  <wpt lat="52.991939" lon="6.264900"><name>Oosterwolde, Drie Tolhekken</name><type>Halte</type></wpt>
+  <wpt lat="52.987833" lon="6.235078"><name>Makkinga, Hoek Makkinga</name><type>Halte</type></wpt>
+  <wpt lat="52.979659" lon="6.217735"><name>Makkinga, Makkinga</name><type>Halte</type></wpt>
+  <wpt lat="52.972484" lon="6.217675"><name>Makkinga, Makkinga Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.957787" lon="6.188080"><name>Nijeberkoop, Nijeberkoop Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.933666" lon="6.133721"><name>Oldeberkoop, Oldeberkoop Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.910213" lon="6.081425"><name>Nijeholtpade, Nijeholtpade Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.890422" lon="6.051365"><name>Oldeholtpade, Oldeholtpade Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.884335" lon="6.004215"><name>Wolvega, Om den Noort</name><type>Halte</type></wpt>
+  <wpt lat="52.879909" lon="6.004300"><name>Wolvega, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 16 - Oosterwolde, Busstation naar Wolvega, Station</name><trkseg>
     <trkpt lat="52.9890216" lon="6.2938291"/>
     <trkpt lat="52.9890215" lon="6.2938440"/>

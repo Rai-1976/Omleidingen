@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 110 - Assen, Station naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
+  <wpt lat="52.992015" lon="6.570736"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.985896" lon="6.567863"><name>Assen, Port Natalweg</name><type>Halte</type></wpt>
+  <wpt lat="52.982459" lon="6.566915"><name>Assen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.979316" lon="6.563320"><name>Assen, Mandemaat</name><type>Halte</type></wpt>
+  <wpt lat="52.977508" lon="6.554919"><name>Assen, Beilerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.984790" lon="6.537868"><name>Assen, Rotonde Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.987753" lon="6.535213"><name>Assen, Witterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.994828" lon="6.531385"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.001979" lon="6.539456"><name>Assen, Maria in Campislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.008483" lon="6.549279"><name>Assen, Maasstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.011874" lon="6.555485"><name>Assen, Ter Aardseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.012283" lon="6.569685"><name>Assen, Noorderstaete</name><type>Halte</type></wpt>
+  <wpt lat="53.017704" lon="6.572445"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.026239" lon="6.571832"><name>Assen, Peelerpark</name><type>Halte</type></wpt>
+  <wpt lat="53.192810" lon="6.565552"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.192980" lon="6.570036"><name>Groningen, Van Lenneplaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197744" lon="6.569882"><name>Groningen, Jan Luykenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.199698" lon="6.567631"><name>Groningen, H. R. Holststraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204632" lon="6.563934"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 110 - Assen, Station naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
     <trkpt lat="52.9920201" lon="6.5706924"/>
     <trkpt lat="52.9920739" lon="6.5707087"/>

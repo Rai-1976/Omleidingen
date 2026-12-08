@@ -1,6 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 428 - Meppel, Station naar Assen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.691548" lon="6.197167"><name>Meppel, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.696795" lon="6.193799"><name>Meppel, Prinsenplein</name><type>Halte</type></wpt>
+  <wpt lat="52.701919" lon="6.186685"><name>Meppel, Hugo de Grootstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.703394" lon="6.182791"><name>Meppel, Steenwijkerstraatweg</name><type>Halte</type></wpt>
+  <wpt lat="52.713778" lon="6.190121"><name>Meppel, Israelitische Begraafplaats</name><type>Halte</type></wpt>
+  <wpt lat="52.717664" lon="6.191917"><name>Meppel, Paradijssluis</name><type>Halte</type></wpt>
+  <wpt lat="52.749534" lon="6.220136"><name>Pijlebrug, Lokbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.761075" lon="6.232200"><name>Havelte, Van Helomaweg</name><type>Halte</type></wpt>
+  <wpt lat="52.770808" lon="6.236662"><name>Havelte, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.766594" lon="6.246572"><name>Havelte, Havelterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.785368" lon="6.281491"><name>Uffelte, Anserweg</name><type>Halte</type></wpt>
+  <wpt lat="52.793361" lon="6.288759"><name>Uffelte, Dorpsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.798613" lon="6.292058"><name>Uffelte, Weg achter de Es</name><type>Halte</type></wpt>
+  <wpt lat="52.824658" lon="6.313581"><name>Wittelte, Wittelterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.846428" lon="6.340980"><name>Dieverbrug, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.842431" lon="6.355838"><name>Dwingeloo, Stevensweg</name><type>Halte</type></wpt>
+  <wpt lat="52.836885" lon="6.365188"><name>Dwingeloo, Brinkweg</name><type>Halte</type></wpt>
+  <wpt lat="52.833887" lon="6.365747"><name>Dwingeloo, Brink</name><type>Halte</type></wpt>
+  <wpt lat="52.834145" lon="6.369887"><name>Dwingeloo, Broeklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.836616" lon="6.372638"><name>Dwingeloo, Weverslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.838498" lon="6.375353"><name>Dwingeloo, Valderseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.863420" lon="6.356309"><name>Geeuwenbrug, Wildryck</name><type>Halte</type></wpt>
+  <wpt lat="52.873318" lon="6.371121"><name>Geeuwenbrug, Geeuwenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.886633" lon="6.377133"><name>Hoogersmilde, Rijksweg 254</name><type>Halte</type></wpt>
+  <wpt lat="52.899559" lon="6.391231"><name>Hoogersmilde, Hendrik Oostdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.905527" lon="6.397642"><name>Hoogersmilde, Schultestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.916649" lon="6.409644"><name>Hoogersmilde, Spiersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.927366" lon="6.421235"><name>Hoogersmilde, Leembrug</name><type>Halte</type></wpt>
+  <wpt lat="52.934980" lon="6.429471"><name>Hijkersmilde, Wittewijk</name><type>Halte</type></wpt>
+  <wpt lat="52.939454" lon="6.434383"><name>Hijkersmilde, Vroomsdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.943915" lon="6.439699"><name>Smilde, Veenhoopsbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.948025" lon="6.444232"><name>Smilde, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.952553" lon="6.449083"><name>Smilde, Polakkenbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.959989" lon="6.457101"><name>Smilde, Jonkersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.969691" lon="6.467592"><name>Bovensmilde, Grietmansbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.980261" lon="6.478972"><name>Bovensmilde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.986219" lon="6.485452"><name>Bovensmilde, Van Liersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.994677" lon="6.505786"><name>Assen, Polweg</name><type>Halte</type></wpt>
+  <wpt lat="52.995501" lon="6.512090"><name>Assen, Kloosterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.996530" lon="6.520146"><name>Assen, Balkendwarsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.993463" lon="6.531164"><name>Assen, Balkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.988749" lon="6.533980"><name>Assen, Witterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.984639" lon="6.537711"><name>Assen, Rotonde Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.984729" lon="6.540288"><name>Assen, Stadsbroek</name><type>Halte</type></wpt>
+  <wpt lat="52.992201" lon="6.559971"><name>Assen, Kerkplein</name><type>Halte</type></wpt>
+  <wpt lat="52.992964" lon="6.565623"><name>Assen, Zuidhaege</name><type>Halte</type></wpt>
+  <wpt lat="52.991756" lon="6.570112"><name>Assen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 428 - Meppel, Station naar Assen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.6915467" lon="6.1971283"/>
     <trkpt lat="52.6915557" lon="6.1971285"/>

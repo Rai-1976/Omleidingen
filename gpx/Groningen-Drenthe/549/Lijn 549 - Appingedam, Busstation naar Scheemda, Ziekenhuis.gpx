@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 549 - Appingedam, Busstation naar Scheemda, Ziekenhuis</name></metadata>
+  <wpt lat="53.320663" lon="6.867386"><name>Appingedam, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.319137" lon="6.860851"><name>Appingedam, Oosterdraai</name><type>Halte</type></wpt>
+  <wpt lat="53.315796" lon="6.858558"><name>Appingedam, Burg. Klauckelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.310963" lon="6.855668"><name>Appingedam, Pelikaanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.302905" lon="6.855770"><name>Appingedam, Fivelpoort Fivelingo</name><type>Halte</type></wpt>
+  <wpt lat="53.290724" lon="6.846196"><name>Laskwerd, Viersprong</name><type>Halte</type></wpt>
+  <wpt lat="53.278617" lon="6.842247"><name>Steendam, Weg naar Tjuchem</name><type>Halte</type></wpt>
+  <wpt lat="53.273451" lon="6.842837"><name>Steendam, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.252989" lon="6.860321"><name>Siddeburen, Noorderholt</name><type>Halte</type></wpt>
+  <wpt lat="53.249440" lon="6.862741"><name>Siddeburen, De potterij</name><type>Halte</type></wpt>
+  <wpt lat="53.249469" lon="6.867553"><name>Siddeburen, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.247275" lon="6.868466"><name>Siddeburen, Lougpaadje</name><type>Halte</type></wpt>
+  <wpt lat="53.193917" lon="6.874074"><name>Noordbroek, Markt</name><type>Halte</type></wpt>
+  <wpt lat="53.192545" lon="6.875863"><name>Noordbroek, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.190395" lon="6.923204"><name>Scheemda, Scheemderhamrik</name><type>Halte</type></wpt>
+  <wpt lat="53.183334" lon="6.958310"><name>Scheemda, Ziekenhuis Ingang</name><type>Halte</type></wpt>
+  <wpt lat="53.182418" lon="6.961051"><name>Scheemda, Ziekenhuis</name><type>Halte</type></wpt>
   <trk><name>Lijn 549 - Appingedam, Busstation naar Scheemda, Ziekenhuis</name><trkseg>
     <trkpt lat="53.3206601" lon="6.8674094"/>
     <trkpt lat="53.3205435" lon="6.8673904"/>

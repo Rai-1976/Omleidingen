@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 3 (Stadsdienst Emmen Rietlanden) - Emmen, Valkenveld naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.749618" lon="6.894439"><name>Emmen, Valkenveld</name><type>Halte</type></wpt>
+  <wpt lat="52.746519" lon="6.895128"><name>Emmen, Kuifleeuwerik</name><type>Halte</type></wpt>
+  <wpt lat="52.745801" lon="6.891427"><name>Emmen, Kraaienveld</name><type>Halte</type></wpt>
+  <wpt lat="52.744061" lon="6.880481"><name>Emmen, Ganzenveld</name><type>Halte</type></wpt>
+  <wpt lat="52.748084" lon="6.881097"><name>Emmen, Eendenveld</name><type>Halte</type></wpt>
+  <wpt lat="52.751290" lon="6.882903"><name>Emmen, Duivenveld</name><type>Halte</type></wpt>
+  <wpt lat="52.752044" lon="6.889551"><name>Emmen, Winkelcentrum Rietlanden</name><type>Halte</type></wpt>
+  <wpt lat="52.754843" lon="6.894799"><name>Emmen, Oranjekanaal</name><type>Halte</type></wpt>
+  <wpt lat="52.761963" lon="6.898373"><name>Emmen, Nijbracht</name><type>Halte</type></wpt>
+  <wpt lat="52.771639" lon="6.896074"><name>Emmen, Hoenderkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.774985" lon="6.893417"><name>Emmen, Noordbargerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.780899" lon="6.892259"><name>Emmen, Holdert</name><type>Halte</type></wpt>
+  <wpt lat="52.785458" lon="6.892233"><name>Emmen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.788797" lon="6.892619"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.790859" lon="6.898915"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 3 (Stadsdienst Emmen Rietlanden) - Emmen, Valkenveld naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.7496488" lon="6.8944976"/>
     <trkpt lat="52.7496123" lon="6.8945407"/>

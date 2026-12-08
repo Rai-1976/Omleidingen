@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 28 - Spier, Brinkkampen naar Beilen, Station</name></metadata>
+  <wpt lat="52.817516" lon="6.467541"><name>Spier, Brinkkampen</name><type>Halte</type></wpt>
+  <wpt lat="52.816876" lon="6.479600"><name>Spier, Oosterseveldweg</name><type>Halte</type></wpt>
+  <wpt lat="52.817623" lon="6.486114"><name>Spier, Wijsterseweg 17</name><type>Halte</type></wpt>
+  <wpt lat="52.815190" lon="6.515700"><name>Wijster, Mr. Haddersstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.818055" lon="6.516309"><name>Wijster, Sportweg</name><type>Halte</type></wpt>
+  <wpt lat="52.846574" lon="6.532358"><name>Makkum, Molen</name><type>Halte</type></wpt>
+  <wpt lat="52.851218" lon="6.528367"><name>Beilen, Makkumerweide</name><type>Halte</type></wpt>
+  <wpt lat="52.855429" lon="6.524088"><name>Beilen, Oosterstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.855122" lon="6.520913"><name>Beilen, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 28 - Spier, Brinkkampen naar Beilen, Station</name><trkseg>
     <trkpt lat="52.8175064" lon="6.4674527"/>
     <trkpt lat="52.8176775" lon="6.4674124"/>

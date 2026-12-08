@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 55 - Dokkum, Busstation naar Burgum, Gemeentehûs</name></metadata>
+  <wpt lat="53.330037" lon="6.001669"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.328488" lon="5.993466"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.320444" lon="5.988418"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.317290" lon="5.990278"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.311335" lon="5.993390"><name>Dokkum, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.290891" lon="5.997846"><name>Damwâld, De Kruisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.285425" lon="5.999668"><name>Damwâld, Badhúswei</name><type>Halte</type></wpt>
+  <wpt lat="53.274870" lon="6.002547"><name>Broeksterwâld, Haadwei</name><type>Halte</type></wpt>
+  <wpt lat="53.241363" lon="5.995419"><name>Feanwâlden, Oastein</name><type>Halte</type></wpt>
+  <wpt lat="53.239099" lon="5.989980"><name>Feanwâlden, De Stins</name><type>Halte</type></wpt>
+  <wpt lat="53.236248" lon="5.986855"><name>Feanwâlden, Stinswei</name><type>Halte</type></wpt>
+  <wpt lat="53.235442" lon="5.990198"><name>Feanwâlden, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.231223" lon="5.985422"><name>Feanwâlden, De Swette</name><type>Halte</type></wpt>
+  <wpt lat="53.219040" lon="5.982099"><name>Quatrebras, Quatrebras Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.202779" lon="5.986241"><name>Burgum, Tussendijken</name><type>Halte</type></wpt>
+  <wpt lat="53.198243" lon="5.988604"><name>Burgum, Noordersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.196317" lon="5.995767"><name>Burgum, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.190167" lon="5.998111"><name>Burgum, Kwekerstrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.189449" lon="5.990063"><name>Burgum, Gemeentehûs</name><type>Halte</type></wpt>
   <trk><name>Lijn 55 - Dokkum, Busstation naar Burgum, Gemeentehûs</name><trkseg>
     <trkpt lat="53.3300636" lon="6.0016389"/>
     <trkpt lat="53.3300815" lon="6.0016692"/>

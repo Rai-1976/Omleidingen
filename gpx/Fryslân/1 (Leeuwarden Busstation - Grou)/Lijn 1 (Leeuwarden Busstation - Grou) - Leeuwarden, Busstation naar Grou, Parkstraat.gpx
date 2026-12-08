@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (Leeuwarden Busstation - Grou) - Leeuwarden, Busstation naar Grou, Parkstraat</name></metadata>
+  <wpt lat="53.196409" lon="5.791025"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197126" lon="5.782899"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.189359" lon="5.785794"><name>Leeuwarden, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.185856" lon="5.796723"><name>Leeuwarden, Oostergoplein</name><type>Halte</type></wpt>
+  <wpt lat="53.181934" lon="5.796494"><name>Goutum, Goutum</name><type>Halte</type></wpt>
+  <wpt lat="53.181709" lon="5.787432"><name>Leeuwarden, Havenstêd</name><type>Halte</type></wpt>
+  <wpt lat="53.172270" lon="5.791435"><name>Leeuwarden, Goutum Súd</name><type>Halte</type></wpt>
+  <wpt lat="53.166895" lon="5.791748"><name>Leeuwarden, Techum</name><type>Halte</type></wpt>
+  <wpt lat="53.146319" lon="5.796723"><name>Wirdum Fr, Wirdum Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.111120" lon="5.812593"><name>Idaerd, Idaerd Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.091278" lon="5.825175"><name>Grou, Sporthal ZZ</name><type>Halte</type></wpt>
+  <wpt lat="53.092100" lon="5.831230"><name>Grou, Ghalinga</name><type>Halte</type></wpt>
+  <wpt lat="53.091764" lon="5.834720"><name>Grou, Oostergoostraat</name><type>Halte</type></wpt>
+  <wpt lat="53.089000" lon="5.838602"><name>Grou, De Boeijer</name><type>Halte</type></wpt>
+  <wpt lat="53.092705" lon="5.840208"><name>Grou, Meester P.J. Troelstrawei</name><type>Halte</type></wpt>
+  <wpt lat="53.094459" lon="5.839584"><name>Grou, Parkstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (Leeuwarden Busstation - Grou) - Leeuwarden, Busstation naar Grou, Parkstraat</name><trkseg>
     <trkpt lat="53.1964157" lon="5.7910472"/>
     <trkpt lat="53.1963977" lon="5.7910620"/>

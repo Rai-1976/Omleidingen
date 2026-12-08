@@ -1,6 +1,122 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 13 - Drachten, Transferium Oost - Leeuwarden, Busstation (heen en terug)</name></metadata>
+  <wpt lat="53.105450" lon="6.125734"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103364" lon="6.100483"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.109625" lon="6.097670"><name>Drachten, Noorderbuurt</name><type>Halte</type></wpt>
+  <wpt lat="53.116981" lon="6.096331"><name>Drachten, Stationsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.121241" lon="6.093739"><name>Drachten, Het Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.124606" lon="6.089993"><name>Drachten, De Folgeren</name><type>Halte</type></wpt>
+  <wpt lat="53.126994" lon="6.093636"><name>Drachten, Waterlelie</name><type>Halte</type></wpt>
+  <wpt lat="53.139994" lon="6.132729"><name>Drachtstercompagnie, Smidswei</name><type>Halte</type></wpt>
+  <wpt lat="53.153785" lon="6.144737"><name>Houtigehage, Buorren</name><type>Halte</type></wpt>
+  <wpt lat="53.157195" lon="6.148630"><name>Houtigehage, De Grins</name><type>Halte</type></wpt>
+  <wpt lat="53.161323" lon="6.146339"><name>Boelenslaan, Spekloane</name><type>Halte</type></wpt>
+  <wpt lat="53.168169" lon="6.142707"><name>Boelenslaan, Parksterreed</name><type>Halte</type></wpt>
+  <wpt lat="53.174226" lon="6.141057"><name>Surhuisterveen, Blauwhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.177071" lon="6.152735"><name>Surhuisterveen, Nieuw Ophuis</name><type>Halte</type></wpt>
+  <wpt lat="53.178426" lon="6.156667"><name>Surhuisterveen, Havenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.180908" lon="6.162490"><name>Surhuisterveen, Torenplein</name><type>Halte</type></wpt>
+  <wpt lat="53.180028" lon="6.168867"><name>Surhuisterveen, Schuilengalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.179512" lon="6.176370"><name>Surhuisterveen, Mr. Klokmanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.181994" lon="6.179194"><name>Surhuisterveen, Van Duinenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.185250" lon="6.179703"><name>Surhuisterveen, Zwitserlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.185251" lon="6.174854"><name>Surhuisterveen, De Wielewaal</name><type>Halte</type></wpt>
+  <wpt lat="53.183875" lon="6.165833"><name>Surhuisterveen, Nije Jirden</name><type>Halte</type></wpt>
+  <wpt lat="53.188536" lon="6.148969"><name>Harkema, Feartswâl</name><type>Halte</type></wpt>
+  <wpt lat="53.186371" lon="6.142863"><name>Harkema, Pauloane</name><type>Halte</type></wpt>
+  <wpt lat="53.184077" lon="6.135741"><name>Harkema, Bouwe Harkemastrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.183800" lon="6.131789"><name>Harkema, Nijebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.187531" lon="6.123146"><name>Harkema, Betonwei</name><type>Halte</type></wpt>
+  <wpt lat="53.195793" lon="6.124883"><name>Drogeham, Krúswei</name><type>Halte</type></wpt>
+  <wpt lat="53.203262" lon="6.123888"><name>Drogeham, Buweklooster</name><type>Halte</type></wpt>
+  <wpt lat="53.202677" lon="6.116940"><name>Drogeham, Boskloane</name><type>Halte</type></wpt>
+  <wpt lat="53.202976" lon="6.110945"><name>Drogeham, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.204345" lon="6.106875"><name>Drogeham, Tillewei</name><type>Halte</type></wpt>
+  <wpt lat="53.211846" lon="6.090956"><name>Kootstertille, Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.216495" lon="6.088187"><name>Kootstertille, De Koaten</name><type>Halte</type></wpt>
+  <wpt lat="53.225764" lon="6.084531"><name>Kootstermolen, Kootstermolen</name><type>Halte</type></wpt>
+  <wpt lat="53.225740" lon="6.066772"><name>Kootstertille, Harstewei</name><type>Halte</type></wpt>
+  <wpt lat="53.225089" lon="6.054768"><name>Kootstertille, Opper Kooten</name><type>Halte</type></wpt>
+  <wpt lat="53.224469" lon="6.043304"><name>Jistrum, Wyldpaed</name><type>Halte</type></wpt>
+  <wpt lat="53.222680" lon="6.023747"><name>Noardburgum, Zomerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.221641" lon="6.011687"><name>Noardburgum, Nieuw Toutenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.221151" lon="6.004785"><name>Noardburgum, Swarte Mar</name><type>Halte</type></wpt>
+  <wpt lat="53.219548" lon="5.981437"><name>Quatrebras, Quatrebras West</name><type>Halte</type></wpt>
+  <wpt lat="53.218089" lon="5.907717"><name>Tytsjerk, Swarteweisein</name><type>Halte</type></wpt>
+  <wpt lat="53.218107" lon="5.885830"><name>Leeuwarden, AquaZoo</name><type>Halte</type></wpt>
+  <wpt lat="53.217731" lon="5.865888"><name>Leeuwarden, Ouddeel</name><type>Halte</type></wpt>
+  <wpt lat="53.204114" lon="5.830102"><name>Leeuwarden, Firda/Wilaarderburen</name><type>Halte</type></wpt>
+  <wpt lat="53.204723" lon="5.827426"><name>Leeuwarden, Scholengemeenschap Comenius</name><type>Halte</type></wpt>
+  <wpt lat="53.204584" lon="5.823748"><name>Leeuwarden, Dennenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204485" lon="5.820365"><name>Leeuwarden, Esdoornstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202666" lon="5.816439"><name>Leeuwarden, Franklinstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202947" lon="5.812928"><name>Leeuwarden, Vliet</name><type>Halte</type></wpt>
+  <wpt lat="53.200869" lon="5.808635"><name>Leeuwarden, Koepelkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.199586" lon="5.799517"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.198781" lon="5.796985"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196353" lon="5.790554"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197708" lon="5.796701"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.199729" lon="5.799638"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.202782" lon="5.803131"><name>Leeuwarden, Oosterkade</name><type>Halte</type></wpt>
+  <wpt lat="53.202643" lon="5.809154"><name>Leeuwarden, Bote van Bolswertstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202871" lon="5.812988"><name>Leeuwarden, Vliet</name><type>Halte</type></wpt>
+  <wpt lat="53.202586" lon="5.816927"><name>Leeuwarden, Franklinstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204416" lon="5.820603"><name>Leeuwarden, Esdoornstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204527" lon="5.823925"><name>Leeuwarden, Dennenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204660" lon="5.827498"><name>Leeuwarden, Scholengemeenschap Comenius</name><type>Halte</type></wpt>
+  <wpt lat="53.204247" lon="5.831507"><name>Leeuwarden, Firda/Wilaarderburen</name><type>Halte</type></wpt>
+  <wpt lat="53.217127" lon="5.830412"><name>Leeuwarden, Blitsaerd</name><type>Halte</type></wpt>
+  <wpt lat="53.217590" lon="5.868301"><name>Leeuwarden, Ouddeel</name><type>Halte</type></wpt>
+  <wpt lat="53.217852" lon="5.888115"><name>Leeuwarden, AquaZoo</name><type>Halte</type></wpt>
+  <wpt lat="53.217872" lon="5.910186"><name>Tytsjerk, Swarteweisein</name><type>Halte</type></wpt>
+  <wpt lat="53.219413" lon="5.981785"><name>Quatrebras, Quatrebras West</name><type>Halte</type></wpt>
+  <wpt lat="53.221175" lon="6.006838"><name>Noardburgum, Swarte Mar</name><type>Halte</type></wpt>
+  <wpt lat="53.221568" lon="6.012424"><name>Noardburgum, Nieuw Toutenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.223098" lon="6.026343"><name>Noardburgum, Zomerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.224165" lon="6.041383"><name>Jistrum, Wyldpaed</name><type>Halte</type></wpt>
+  <wpt lat="53.225077" lon="6.056835"><name>Kootstertille, Opper Kooten</name><type>Halte</type></wpt>
+  <wpt lat="53.225794" lon="6.069903"><name>Kootstertille, Harstewei</name><type>Halte</type></wpt>
+  <wpt lat="53.225154" lon="6.084342"><name>Kootstermolen, Kootstermolen</name><type>Halte</type></wpt>
+  <wpt lat="53.215291" lon="6.088626"><name>Kootstertille, De Koaten</name><type>Halte</type></wpt>
+  <wpt lat="53.211640" lon="6.090830"><name>Kootstertille, Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.204262" lon="6.106930"><name>Drogeham, Tillewei</name><type>Halte</type></wpt>
+  <wpt lat="53.202890" lon="6.110981"><name>Drogeham, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.202706" lon="6.117776"><name>Drogeham, Boskloane</name><type>Halte</type></wpt>
+  <wpt lat="53.203230" lon="6.124636"><name>Drogeham, Buweklooster</name><type>Halte</type></wpt>
+  <wpt lat="53.195212" lon="6.124604"><name>Drogeham, Krúswei</name><type>Halte</type></wpt>
+  <wpt lat="53.187451" lon="6.123371"><name>Harkema, Betonwei</name><type>Halte</type></wpt>
+  <wpt lat="53.183597" lon="6.131869"><name>Harkema, Nijebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.183915" lon="6.135432"><name>Harkema, Bouwe Harkemastrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.186899" lon="6.144525"><name>Harkema, Pauloane</name><type>Halte</type></wpt>
+  <wpt lat="53.188741" lon="6.149644"><name>Harkema, Feartswâl</name><type>Halte</type></wpt>
+  <wpt lat="53.183647" lon="6.166382"><name>Surhuisterveen, Nije Jirden</name><type>Halte</type></wpt>
+  <wpt lat="53.184862" lon="6.173881"><name>Surhuisterveen, De Wielewaal</name><type>Halte</type></wpt>
+  <wpt lat="53.185085" lon="6.179852"><name>Surhuisterveen, Zwitserlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.181727" lon="6.178729"><name>Surhuisterveen, Van Duinenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.179887" lon="6.176605"><name>Surhuisterveen, Mr. Klokmanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.180217" lon="6.169168"><name>Surhuisterveen, Schuilengalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.181057" lon="6.162461"><name>Surhuisterveen, Torenplein</name><type>Halte</type></wpt>
+  <wpt lat="53.178147" lon="6.155636"><name>Surhuisterveen, Havenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.176749" lon="6.151575"><name>Surhuisterveen, Nieuw Ophuis</name><type>Halte</type></wpt>
+  <wpt lat="53.174450" lon="6.141995"><name>Surhuisterveen, Blauwhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.167451" lon="6.143002"><name>Boelenslaan, Parksterreed</name><type>Halte</type></wpt>
+  <wpt lat="53.161267" lon="6.146260"><name>Boelenslaan, Spekloane</name><type>Halte</type></wpt>
+  <wpt lat="53.157029" lon="6.148609"><name>Houtigehage, De Grins</name><type>Halte</type></wpt>
+  <wpt lat="53.153722" lon="6.144609"><name>Houtigehage, Buorren</name><type>Halte</type></wpt>
+  <wpt lat="53.140053" lon="6.132700"><name>Drachtstercompagnie, Smidswei</name><type>Halte</type></wpt>
+  <wpt lat="53.127052" lon="6.093566"><name>Drachten, Waterlelie</name><type>Halte</type></wpt>
+  <wpt lat="53.124248" lon="6.090368"><name>Drachten, De Folgeren</name><type>Halte</type></wpt>
+  <wpt lat="53.120847" lon="6.093825"><name>Drachten, Het Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.117126" lon="6.096130"><name>Drachten, Stationsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.109592" lon="6.098276"><name>Drachten, Noorderbuurt</name><type>Halte</type></wpt>
+  <wpt lat="53.103301" lon="6.100010"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.105975" lon="6.125646"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
   <trk><name>Lijn 13 - Drachten, Transferium Oost - Leeuwarden, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="53.1053748" lon="6.1256741"/>
     <trkpt lat="53.1053839" lon="6.1256594"/>

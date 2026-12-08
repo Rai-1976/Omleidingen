@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 45 - Spijk, Melkweg naar Loppersum, Station - variant 2</name></metadata>
+  <wpt lat="53.391650" lon="6.838981"><name>Spijk, Melkweg</name><type>Halte</type></wpt>
+  <wpt lat="53.397807" lon="6.837688"><name>Spijk, Lage Trijnweg</name><type>Halte</type></wpt>
+  <wpt lat="53.372804" lon="6.837412"><name>Losdorp, Westendorpweg</name><type>Halte</type></wpt>
+  <wpt lat="53.374076" lon="6.813049"><name>Godlinze, Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.378632" lon="6.813217"><name>Godlinze, Maastricht</name><type>Halte</type></wpt>
+  <wpt lat="53.378651" lon="6.803610"><name>Godlinze, Hooiweg</name><type>Halte</type></wpt>
+  <wpt lat="53.373732" lon="6.789984"><name>t Zandt, Korendijk</name><type>Halte</type></wpt>
+  <wpt lat="53.368908" lon="6.776869"><name>t Zandt, Vinkenpad</name><type>Halte</type></wpt>
+  <wpt lat="53.366070" lon="6.774213"><name>t Zandt, Lissebonsepad</name><type>Halte</type></wpt>
+  <wpt lat="53.363667" lon="6.775564"><name>t Zandt, Gerard v Damstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.361190" lon="6.779862"><name>t Zandt, Boslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.355191" lon="6.785838"><name>t Zandt, Tolweg</name><type>Halte</type></wpt>
+  <wpt lat="53.347839" lon="6.767873"><name>Zeerijp, Eenumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.347813" lon="6.761133"><name>Zeerijp, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.346390" lon="6.756281"><name>Zeerijp, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.344151" lon="6.746658"><name>Zeerijp, Lopsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.341444" lon="6.741559"><name>Loppersum, Stork</name><type>Halte</type></wpt>
+  <wpt lat="53.334520" lon="6.748680"><name>Loppersum, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 45 - Spijk, Melkweg naar Loppersum, Station - variant 2</name><trkseg>
     <trkpt lat="53.3915958" lon="6.8389277"/>
     <trkpt lat="53.3916609" lon="6.8387495"/>

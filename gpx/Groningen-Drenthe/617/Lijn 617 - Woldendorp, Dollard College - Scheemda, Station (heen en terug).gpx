@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 617 - Woldendorp, Dollard College - Scheemda, Station (heen en terug)</name></metadata>
+  <wpt lat="53.274176" lon="7.030749"><name>Woldendorp, Dollard College</name><type>Halte</type></wpt>
+  <wpt lat="53.196685" lon="7.081318"><name>Finsterwolde, J. Hakenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.194425" lon="7.081177"><name>Finsterwolde, Klinkerweg 82</name><type>Halte</type></wpt>
+  <wpt lat="53.191084" lon="7.080975"><name>Finsterwolde, F.P. Posmaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.185932" lon="7.080618"><name>Finsterwolde, Dwarsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.185101" lon="7.078454"><name>Finsterwolde, Langeland</name><type>Halte</type></wpt>
+  <wpt lat="53.192560" lon="7.071041"><name>Finsterwolde, Kromme Elleboog / 3e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.195297" lon="7.054964"><name>Finsterwolde, Parallelweg</name><type>Halte</type></wpt>
+  <wpt lat="53.201039" lon="7.046504"><name>Oostwold, Beatrixstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202218" lon="7.043290"><name>Oostwold, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.200334" lon="7.036960"><name>Oostwold, Huningaweg 18</name><type>Halte</type></wpt>
+  <wpt lat="53.197512" lon="7.027265"><name>Midwolda, Dollardweg</name><type>Halte</type></wpt>
+  <wpt lat="53.196546" lon="7.021712"><name>Midwolda, Hoofdweg 225</name><type>Halte</type></wpt>
+  <wpt lat="53.195861" lon="7.017725"><name>Midwolda, Dr. Oortwijn Botjeslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.194862" lon="7.011495"><name>Midwolda, Hoethslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193925" lon="7.004426"><name>Midwolda, Homerilaan</name><type>Halte</type></wpt>
+  <wpt lat="53.192743" lon="6.995090"><name>Midwolda, Kerkelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.189346" lon="6.986375"><name>Midwolda, Koedieplaantje</name><type>Halte</type></wpt>
+  <wpt lat="53.188631" lon="6.982029"><name>Midwolda, Kruispunt Gereweg</name><type>Halte</type></wpt>
+  <wpt lat="53.179403" lon="6.964291"><name>Scheemda, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.173827" lon="6.965002"><name>Scheemda, Oude Rijksweg 94</name><type>Halte</type></wpt>
+  <wpt lat="53.174075" lon="6.970636"><name>Scheemda, Eexterbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.171444" lon="6.973262"><name>Scheemda, Badhuislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.165561" lon="6.978830"><name>Scheemda, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.166078" lon="6.978141"><name>Scheemda, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.171597" lon="6.973254"><name>Scheemda, Badhuislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.174182" lon="6.970406"><name>Scheemda, Eexterbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.173976" lon="6.964699"><name>Scheemda, Oude Rijksweg 94</name><type>Halte</type></wpt>
+  <wpt lat="53.179251" lon="6.964439"><name>Scheemda, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.188919" lon="6.983121"><name>Midwolda, Kruispunt Gereweg</name><type>Halte</type></wpt>
+  <wpt lat="53.189336" lon="6.986855"><name>Midwolda, Koedieplaantje</name><type>Halte</type></wpt>
+  <wpt lat="53.192665" lon="6.995146"><name>Midwolda, Kerkelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193878" lon="7.004794"><name>Midwolda, Homerilaan</name><type>Halte</type></wpt>
+  <wpt lat="53.194733" lon="7.011328"><name>Midwolda, Hoethslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.195719" lon="7.017439"><name>Midwolda, Dr. Oortwijn Botjeslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.196423" lon="7.021624"><name>Midwolda, Hoofdweg 225</name><type>Halte</type></wpt>
+  <wpt lat="53.197486" lon="7.027563"><name>Midwolda, Dollardweg</name><type>Halte</type></wpt>
+  <wpt lat="53.200127" lon="7.036639"><name>Oostwold, Huningaweg 18</name><type>Halte</type></wpt>
+  <wpt lat="53.202167" lon="7.043490"><name>Oostwold, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.201007" lon="7.046340"><name>Oostwold, Beatrixstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.195152" lon="7.055271"><name>Finsterwolde, Parallelweg</name><type>Halte</type></wpt>
+  <wpt lat="53.192481" lon="7.070985"><name>Finsterwolde, Kromme Elleboog / 3e laan</name><type>Halte</type></wpt>
+  <wpt lat="53.184873" lon="7.078288"><name>Finsterwolde, Langeland</name><type>Halte</type></wpt>
+  <wpt lat="53.186002" lon="7.080752"><name>Finsterwolde, Dwarsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.191504" lon="7.081104"><name>Finsterwolde, F.P. Posmaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.194568" lon="7.081305"><name>Finsterwolde, Klinkerweg 82</name><type>Halte</type></wpt>
+  <wpt lat="53.196580" lon="7.081441"><name>Finsterwolde, J. Hakenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.273016" lon="7.029894"><name>Woldendorp, Dollard College</name><type>Halte</type></wpt>
   <trk><name>Lijn 617 - Woldendorp, Dollard College - Scheemda, Station (heen en terug)</name><trkseg>
     <trkpt lat="53.2741589" lon="7.0308206"/>
     <trkpt lat="53.2741411" lon="7.0308049"/>

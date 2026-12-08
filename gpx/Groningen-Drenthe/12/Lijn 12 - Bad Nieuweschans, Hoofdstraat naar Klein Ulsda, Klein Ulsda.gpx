@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 12 - Bad Nieuweschans, Hoofdstraat naar Klein Ulsda, Klein Ulsda</name></metadata>
+  <wpt lat="53.183198" lon="7.206665"><name>Bad Nieuweschans, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.183103" lon="7.209971"><name>Bad Nieuweschans, H.F. Dresselhuisstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.179328" lon="7.208748"><name>Bad Nieuweschans, Achterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.177385" lon="7.204158"><name>Bad Nieuweschans, Viaduct A7</name><type>Halte</type></wpt>
+  <wpt lat="53.153883" lon="7.146957"><name>Klein Ulsda, Klein Ulsda</name><type>Halte</type></wpt>
   <trk><name>Lijn 12 - Bad Nieuweschans, Hoofdstraat naar Klein Ulsda, Klein Ulsda</name><trkseg>
     <trkpt lat="53.1832496" lon="7.2066197"/>
     <trkpt lat="53.1832581" lon="7.2066500"/>

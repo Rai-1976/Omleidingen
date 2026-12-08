@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 52 - Peazens, Peazens naar Dokkum, Busstation</name></metadata>
+  <wpt lat="53.401558" lon="6.085998"><name>Peazens, Peazens</name><type>Halte</type></wpt>
+  <wpt lat="53.402229" lon="6.083333"><name>Peazens, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.404687" lon="6.077734"><name>Moddergat, Moddergat</name><type>Halte</type></wpt>
+  <wpt lat="53.396977" lon="6.049183"><name>Nes, Buorren</name><type>Halte</type></wpt>
+  <wpt lat="53.401944" lon="6.014168"><name>Wierum, Wierum</name><type>Halte</type></wpt>
+  <wpt lat="53.380723" lon="6.039150"><name>Easternijtsjerk, Bollingwier</name><type>Halte</type></wpt>
+  <wpt lat="53.380706" lon="6.052133"><name>Easternijtsjerk, Griene Wei</name><type>Halte</type></wpt>
+  <wpt lat="53.377088" lon="6.054827"><name>Easternijtsjerk, Nijkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.363927" lon="6.046492"><name>Nijewier, Nijewier</name><type>Halte</type></wpt>
+  <wpt lat="53.355070" lon="6.035862"><name>Wetsens, Nieuwhuisterpijp</name><type>Halte</type></wpt>
+  <wpt lat="53.347772" lon="6.031527"><name>Wetsens, Wetsens</name><type>Halte</type></wpt>
+  <wpt lat="53.330069" lon="6.001220"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 52 - Peazens, Peazens naar Dokkum, Busstation</name><trkseg>
     <trkpt lat="53.4014859" lon="6.0859970"/>
     <trkpt lat="53.4014871" lon="6.0858016"/>

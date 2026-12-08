@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 500 - Schiermonnikoog, Badstrand naar Schiermonnikoog, Veerdam</name></metadata>
+  <wpt lat="53.496671" lon="6.187157"><name>Schiermonnikoog, Badstrand</name><type>Halte</type></wpt>
+  <wpt lat="53.480914" lon="6.171140"><name>Schiermonnikoog, Reddingsweg/Aisterbûn</name><type>Halte</type></wpt>
+  <wpt lat="53.479720" lon="6.162554"><name>Schiermonnikoog, Langestreek/Molendijk</name><type>Halte</type></wpt>
+  <wpt lat="53.477890" lon="6.160985"><name>Schiermonnikoog, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.468710" lon="6.201453"><name>Schiermonnikoog, Veerdam</name><type>Halte</type></wpt>
   <trk><name>Lijn 500 - Schiermonnikoog, Badstrand naar Schiermonnikoog, Veerdam</name><trkseg>
     <trkpt lat="53.4966296" lon="6.1871335"/>
     <trkpt lat="53.4967187" lon="6.1858995"/>

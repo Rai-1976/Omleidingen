@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 41 - Heerenveen, Busstation naar Spannenburg, Spannenburg</name></metadata>
+  <wpt lat="52.959980" lon="5.916847"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962001" lon="5.921332"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.963879" lon="5.928484"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.958982" lon="5.813116"><name>Joure, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962448" lon="5.806615"><name>Joure, Koningin Wilhelminalaan</name><type>Halte</type></wpt>
+  <wpt lat="52.964231" lon="5.800363"><name>Joure, Scheen</name><type>Halte</type></wpt>
+  <wpt lat="52.960213" lon="5.796110"><name>Joure, Prins Bernhardlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.958051" lon="5.794118"><name>Joure, Zuiderveldstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.955791" lon="5.792387"><name>Scharsterbrug, Roazebosk</name><type>Halte</type></wpt>
+  <wpt lat="52.949440" lon="5.789900"><name>Scharsterbrug, Sintelweg</name><type>Halte</type></wpt>
+  <wpt lat="52.946950" lon="5.784225"><name>Scharsterbrug, Pompstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.945132" lon="5.779463"><name>Scharsterbrug, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.938918" lon="5.767002"><name>Scharsterbrug, Scharren</name><type>Halte</type></wpt>
+  <wpt lat="52.936012" lon="5.759510"><name>Sint Nicolaasga, Heidedijk</name><type>Halte</type></wpt>
+  <wpt lat="52.933488" lon="5.756890"><name>Sint Nicolaasga, Huisterheide</name><type>Halte</type></wpt>
+  <wpt lat="52.926491" lon="5.749361"><name>Sint Nicolaasga, De Rijlst</name><type>Halte</type></wpt>
+  <wpt lat="52.924263" lon="5.746101"><name>Sint Nicolaasga, Wilhelminaoord</name><type>Halte</type></wpt>
+  <wpt lat="52.922616" lon="5.740749"><name>Sint Nicolaasga, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.921355" lon="5.735877"><name>Sint Nicolaasga, Groenendal</name><type>Halte</type></wpt>
+  <wpt lat="52.918946" lon="5.720187"><name>Sint Nicolaasga, Noed</name><type>Halte</type></wpt>
+  <wpt lat="52.911311" lon="5.699110"><name>Spannenburg, Spannenburg</name><type>Halte</type></wpt>
   <trk><name>Lijn 41 - Heerenveen, Busstation naar Spannenburg, Spannenburg</name><trkseg>
     <trkpt lat="52.9599690" lon="5.9168228"/>
     <trkpt lat="52.9600593" lon="5.9167197"/>

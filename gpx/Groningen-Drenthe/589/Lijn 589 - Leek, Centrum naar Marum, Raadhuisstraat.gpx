@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 589 - Leek, Centrum naar Marum, Raadhuisstraat</name></metadata>
+  <wpt lat="53.164120" lon="6.389215"><name>Leek, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.163696" lon="6.380298"><name>Leek, Euroweg</name><type>Halte</type></wpt>
+  <wpt lat="53.163327" lon="6.375295"><name>Leek, Nijenoertweg</name><type>Halte</type></wpt>
+  <wpt lat="53.162342" lon="6.368435"><name>Leek, Weth. I. Hutstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.166579" lon="6.365774"><name>Tolbert, Beelen</name><type>Halte</type></wpt>
+  <wpt lat="53.170784" lon="6.364452"><name>Tolbert, Rotonde Tolbert</name><type>Halte</type></wpt>
+  <wpt lat="53.171205" lon="6.353282"><name>Tolbert, Tolbertervaart</name><type>Halte</type></wpt>
+  <wpt lat="53.169409" lon="6.344675"><name>Tolbert, De Holm</name><type>Halte</type></wpt>
+  <wpt lat="53.168248" lon="6.339683"><name>Tolbert, 't Leege Land</name><type>Halte</type></wpt>
+  <wpt lat="53.166126" lon="6.334659"><name>Niebert, Boerakkerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.161147" lon="6.326407"><name>Niebert, J.H. de Boerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.158450" lon="6.321832"><name>Niebert, Molenweg 40</name><type>Halte</type></wpt>
+  <wpt lat="53.155953" lon="6.317682"><name>Niebert, Hagedoornsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.153930" lon="6.313550"><name>Nuis, Lietsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.152072" lon="6.304924"><name>Nuis, Coenderslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.150350" lon="6.291826"><name>Nuis, Zuiderhoekseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.148654" lon="6.281092"><name>Marum, De Petten</name><type>Halte</type></wpt>
+  <wpt lat="53.147193" lon="6.274586"><name>Marum, Alberdaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.144453" lon="6.268611"><name>Marum, Raadhuisstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 589 - Leek, Centrum naar Marum, Raadhuisstraat</name><trkseg>
     <trkpt lat="53.1641351" lon="6.3893185"/>
     <trkpt lat="53.1641261" lon="6.3893182"/>

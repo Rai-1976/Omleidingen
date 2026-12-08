@@ -1,6 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 119 - Winschoten, Station - Delfzijl, Station (heen en terug)</name></metadata>
+  <wpt lat="53.139101" lon="7.037705"><name>Winschoten, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.142104" lon="7.044081"><name>Winschoten, Posttil</name><type>Halte</type></wpt>
+  <wpt lat="53.146933" lon="7.043977"><name>Winschoten, Mr. D.U. Stikkerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.147057" lon="7.038761"><name>Winschoten, Gassingel</name><type>Halte</type></wpt>
+  <wpt lat="53.146943" lon="7.032357"><name>Winschoten, Oldambtplein</name><type>Halte</type></wpt>
+  <wpt lat="53.147695" lon="7.027749"><name>Winschoten, Nassaustraat</name><type>Halte</type></wpt>
+  <wpt lat="53.150154" lon="7.021794"><name>Winschoten, Dennenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.154364" lon="7.015449"><name>Winschoten, Kloostertuin</name><type>Halte</type></wpt>
+  <wpt lat="53.155013" lon="7.011799"><name>Heiligerlee, Piekeniersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.155516" lon="7.007610"><name>Heiligerlee, Geuzenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.156594" lon="7.003546"><name>Heiligerlee, Standbeeld</name><type>Halte</type></wpt>
+  <wpt lat="53.163606" lon="6.994004"><name>Scheemda, Haven Zuidzijde</name><type>Halte</type></wpt>
+  <wpt lat="53.166078" lon="6.978141"><name>Scheemda, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.171597" lon="6.973254"><name>Scheemda, Badhuislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.174182" lon="6.970406"><name>Scheemda, Eexterbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.173976" lon="6.964699"><name>Scheemda, Oude Rijksweg 94</name><type>Halte</type></wpt>
+  <wpt lat="53.179251" lon="6.964439"><name>Scheemda, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.182418" lon="6.961051"><name>Scheemda, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.189538" lon="6.983015"><name>Midwolda, Kruispunt Gereweg</name><type>Halte</type></wpt>
+  <wpt lat="53.238151" lon="6.964124"><name>Nieuwolda, Hoofdweg West</name><type>Halte</type></wpt>
+  <wpt lat="53.242817" lon="6.967977"><name>Nieuwolda, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.246018" lon="6.965383"><name>Nieuwolda, Wagenborgerweg 19</name><type>Halte</type></wpt>
+  <wpt lat="53.259137" lon="6.942658"><name>Dummy Wagenborgen, Groot Bronswijk</name><type>Halte</type></wpt>
+  <wpt lat="53.258019" lon="6.937331"><name>Wagenborgen, Fam Bronsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.258722" lon="6.942075"><name>Wagenborgen, Groot Bronswijk</name><type>Halte</type></wpt>
+  <wpt lat="53.326581" lon="6.927929"><name>Farmsum, Duurswoldlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.333658" lon="6.924696"><name>Delfzijl, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.333658" lon="6.924696"><name>Delfzijl, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.327188" lon="6.927631"><name>Farmsum, Duurswoldlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.259118" lon="6.942625"><name>Wagenborgen, Groot Bronswijk</name><type>Halte</type></wpt>
+  <wpt lat="53.258020" lon="6.937323"><name>Wagenborgen, Fam Bronsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.245923" lon="6.965236"><name>Nieuwolda, Wagenborgerweg 19</name><type>Halte</type></wpt>
+  <wpt lat="53.242754" lon="6.967577"><name>Nieuwolda, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.238163" lon="6.963991"><name>Nieuwolda, Hoofdweg West</name><type>Halte</type></wpt>
+  <wpt lat="53.188631" lon="6.982029"><name>Midwolda, Kruispunt Gereweg</name><type>Halte</type></wpt>
+  <wpt lat="53.182418" lon="6.961051"><name>Scheemda, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.179403" lon="6.964291"><name>Scheemda, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.173827" lon="6.965002"><name>Scheemda, Oude Rijksweg 94</name><type>Halte</type></wpt>
+  <wpt lat="53.174075" lon="6.970636"><name>Scheemda, Eexterbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.171444" lon="6.973262"><name>Scheemda, Badhuislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.165561" lon="6.978830"><name>Scheemda, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.163591" lon="6.994579"><name>Scheemda, Haven Zuidzijde</name><type>Halte</type></wpt>
+  <wpt lat="53.156475" lon="7.003951"><name>Heiligerlee, Standbeeld</name><type>Halte</type></wpt>
+  <wpt lat="53.155447" lon="7.008055"><name>Heiligerlee, Geuzenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.154927" lon="7.011686"><name>Heiligerlee, Piekeniersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.154284" lon="7.015265"><name>Winschoten, Kloostertuin</name><type>Halte</type></wpt>
+  <wpt lat="53.150037" lon="7.021758"><name>Winschoten, Dennenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.147438" lon="7.027602"><name>Winschoten, Nassaustraat</name><type>Halte</type></wpt>
+  <wpt lat="53.146717" lon="7.032227"><name>Winschoten, Oldambtplein</name><type>Halte</type></wpt>
+  <wpt lat="53.146834" lon="7.036943"><name>Winschoten, Gassingel</name><type>Halte</type></wpt>
+  <wpt lat="53.146783" lon="7.043994"><name>Winschoten, Mr. D.U. Stikkerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.142693" lon="7.043839"><name>Winschoten, Posttil</name><type>Halte</type></wpt>
+  <wpt lat="53.139077" lon="7.038565"><name>Winschoten, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 119 - Winschoten, Station - Delfzijl, Station (heen en terug)</name><trkseg>
     <trkpt lat="53.1391209" lon="7.0377121"/>
     <trkpt lat="53.1391207" lon="7.0377270"/>

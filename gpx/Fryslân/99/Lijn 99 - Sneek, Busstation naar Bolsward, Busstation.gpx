@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 99 - Sneek, Busstation naar Bolsward, Busstation</name></metadata>
+  <wpt lat="53.032118" lon="5.651481"><name>Sneek, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.035196" lon="5.654262"><name>Sneek, Bolswarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.035865" lon="5.644531"><name>Sneek, Antonius Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.033137" lon="5.634006"><name>Sneek, Smidsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.034486" lon="5.629213"><name>Sneek, Zeilmakersstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.041335" lon="5.610351"><name>Folsgare, Folsgare Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.047678" lon="5.573890"><name>Nijland, Nijland Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.059231" lon="5.537784"><name>Bolsward, Kloosterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.062065" lon="5.527695"><name>Bolsward, Gasthuissingel</name><type>Halte</type></wpt>
+  <wpt lat="53.062239" lon="5.516403"><name>Bolsward, Bargefenne</name><type>Halte</type></wpt>
+  <wpt lat="53.062225" lon="5.512376"><name>Bolsward, 1e Hollandiastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.063110" lon="5.509723"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 99 - Sneek, Busstation naar Bolsward, Busstation</name><trkseg>
     <trkpt lat="53.0321294" lon="5.6514557"/>
     <trkpt lat="53.0321652" lon="5.6515304"/>

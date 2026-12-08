@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 2 (Veerhaven - Nes - Buren v.v.) - Nes, Veerhaven naar Nes, Ballumerweg</name></metadata>
+  <wpt lat="53.434471" lon="5.774770"><name>Nes, Veerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.443310" lon="5.774239"><name>Nes, Centrum/Reeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.447208" lon="5.797184"><name>Buren, Pastoor Scholtenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.447579" lon="5.799552"><name>Buren, Centrum Buren</name><type>Halte</type></wpt>
+  <wpt lat="53.449640" lon="5.800370"><name>Buren, Waddenresidentie Ameland</name><type>Halte</type></wpt>
+  <wpt lat="53.453958" lon="5.803045"><name>Buren, Kiekduun/Klein Vaarwater</name><type>Halte</type></wpt>
+  <wpt lat="53.456479" lon="5.804045"><name>Buren, Grauwe Duun</name><type>Halte</type></wpt>
+  <wpt lat="53.456883" lon="5.801144"><name>Buren, Brouwerspad</name><type>Halte</type></wpt>
+  <wpt lat="53.455715" lon="5.796001"><name>Buren, Willemspad</name><type>Halte</type></wpt>
+  <wpt lat="53.455520" lon="5.792913"><name>Buren, Binnenduinweg</name><type>Halte</type></wpt>
+  <wpt lat="53.454914" lon="5.786070"><name>Nes, Zwarteweg</name><type>Halte</type></wpt>
+  <wpt lat="53.451892" lon="5.776452"><name>Nes, Hotels Nes/Ameland/Noordsee</name><type>Halte</type></wpt>
+  <wpt lat="53.455400" lon="5.777419"><name>Nes, Ostrea</name><type>Halte</type></wpt>
+  <wpt lat="53.457677" lon="5.777354"><name>Nes, Strand Nes</name><type>Halte</type></wpt>
+  <wpt lat="53.457385" lon="5.774944"><name>Nes, Duinoord</name><type>Halte</type></wpt>
+  <wpt lat="53.450044" lon="5.773877"><name>Nes, Natuurcentrum/Bos en Duinzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.448412" lon="5.771319"><name>Nes, Noorderlicht</name><type>Halte</type></wpt>
+  <wpt lat="53.446435" lon="5.769189"><name>Nes, Centrum Nes</name><type>Halte</type></wpt>
+  <wpt lat="53.446216" lon="5.766803"><name>Nes, Ballumerweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 2 (Veerhaven - Nes - Buren v.v.) - Nes, Veerhaven naar Nes, Ballumerweg</name><trkseg>
     <trkpt lat="53.4344818" lon="5.7747929"/>
     <trkpt lat="53.4344457" lon="5.7748377"/>

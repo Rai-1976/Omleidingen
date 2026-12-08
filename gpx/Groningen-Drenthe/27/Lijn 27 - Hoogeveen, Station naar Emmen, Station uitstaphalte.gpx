@@ -1,6 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 27 - Hoogeveen, Station naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.732970" lon="6.473809"><name>Hoogeveen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.731208" lon="6.477174"><name>Hoogeveen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.729350" lon="6.477248"><name>Hoogeveen, Willemskade</name><type>Halte</type></wpt>
+  <wpt lat="52.726448" lon="6.480848"><name>Hoogeveen, Tamboerpassage</name><type>Halte</type></wpt>
+  <wpt lat="52.720918" lon="6.483139"><name>Hoogeveen, Het Haagje</name><type>Halte</type></wpt>
+  <wpt lat="52.720658" lon="6.493872"><name>Hoogeveen, Wolfsbosstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.720583" lon="6.499983"><name>Hoogeveen, Valkenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.720500" lon="6.506228"><name>Hoogeveen, Buizerdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.718957" lon="6.516446"><name>Hoogeveen, Mr. Cramerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.719288" lon="6.519175"><name>Noordscheschut, Krakeel</name><type>Halte</type></wpt>
+  <wpt lat="52.721327" lon="6.522767"><name>Noordscheschut, Schooldijkje</name><type>Halte</type></wpt>
+  <wpt lat="52.720839" lon="6.533752"><name>Noordscheschut, Zwartedijkje</name><type>Halte</type></wpt>
+  <wpt lat="52.718827" lon="6.539059"><name>Noordscheschut, Riegshoogtendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.718500" lon="6.547845"><name>Noordscheschut, Veenlust</name><type>Halte</type></wpt>
+  <wpt lat="52.718112" lon="6.558104"><name>Noordscheschut, Coevorderstraatweg 1</name><type>Halte</type></wpt>
+  <wpt lat="52.717649" lon="6.571978"><name>Noordscheschut, Jan Knegtweg</name><type>Halte</type></wpt>
+  <wpt lat="52.717049" lon="6.588303"><name>Noordscheschut, Coevorderstraatweg 115</name><type>Halte</type></wpt>
+  <wpt lat="52.716583" lon="6.598284"><name>Noordscheschut, Coevorderstraatweg 60</name><type>Halte</type></wpt>
+  <wpt lat="52.720445" lon="6.612292"><name>Geesbrug, Johannes Poststraat</name><type>Halte</type></wpt>
+  <wpt lat="52.722173" lon="6.616800"><name>Geesbrug, Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="52.725668" lon="6.626225"><name>Geesbrug, Coevorderstraat 24</name><type>Halte</type></wpt>
+  <wpt lat="52.728158" lon="6.633431"><name>Geesbrug, Lindenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.728473" lon="6.638863"><name>Geesbrug, Zwinderense Kanaaltje</name><type>Halte</type></wpt>
+  <wpt lat="52.728091" lon="6.654506"><name>Zwinderen, Johannes Postbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.727621" lon="6.672197"><name>Zwinderen, Verl. Hoogeveense Vaart 55</name><type>Halte</type></wpt>
+  <wpt lat="52.727412" lon="6.676369"><name>Zwinderen, Brug</name><type>Halte</type></wpt>
+  <wpt lat="52.731153" lon="6.680801"><name>Gees, Verl. Hoogeveens Vaart 84</name><type>Halte</type></wpt>
+  <wpt lat="52.743413" lon="6.687646"><name>Gees, Goringdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.746922" lon="6.688756"><name>Gees, Weth. H. Euvingstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.751071" lon="6.692773"><name>Gees, Oude Steeg</name><type>Halte</type></wpt>
+  <wpt lat="52.757003" lon="6.710720"><name>Oosterhesselen, Geserweg</name><type>Halte</type></wpt>
+  <wpt lat="52.761826" lon="6.707541"><name>Oosterhesselen, De Kockstraat 1</name><type>Halte</type></wpt>
+  <wpt lat="52.771887" lon="6.702342"><name>Meppen, De Kockstraat 12</name><type>Halte</type></wpt>
+  <wpt lat="52.782013" lon="6.701657"><name>Meppen, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="52.788474" lon="6.717795"><name>Aalden, Oud Aalden</name><type>Halte</type></wpt>
+  <wpt lat="52.790078" lon="6.721001"><name>Aalden, Aelderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.791863" lon="6.724492"><name>Aalden, Marsstukken</name><type>Halte</type></wpt>
+  <wpt lat="52.796227" lon="6.728006"><name>Zweeloo, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.797860" lon="6.795828"><name>Noord Sleen, 't Haantje</name><type>Halte</type></wpt>
+  <wpt lat="52.788420" lon="6.889562"><name>Emmen, Frieslandweg</name><type>Halte</type></wpt>
+  <wpt lat="52.788797" lon="6.892619"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 27 - Hoogeveen, Station naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.7329670" lon="6.4737796"/>
     <trkpt lat="52.7329850" lon="6.4737801"/>

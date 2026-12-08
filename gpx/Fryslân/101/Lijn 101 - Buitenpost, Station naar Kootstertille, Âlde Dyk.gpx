@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 101 - Buitenpost, Station naar Kootstertille, Âlde Dyk</name></metadata>
+  <wpt lat="53.256155" lon="6.144631"><name>Buitenpost, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.254366" lon="6.143610"><name>Buitenpost, De Roskam</name><type>Halte</type></wpt>
+  <wpt lat="53.252633" lon="6.135796"><name>Buitenpost, Egypte</name><type>Halte</type></wpt>
+  <wpt lat="53.248346" lon="6.122315"><name>Buitenpost, West nr. 27</name><type>Halte</type></wpt>
+  <wpt lat="53.243151" lon="6.108414"><name>Twijzel, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.238775" lon="6.101638"><name>Twijzel, Drie Witte Kannen</name><type>Halte</type></wpt>
+  <wpt lat="53.234905" lon="6.093418"><name>Twijzel, Bank</name><type>Halte</type></wpt>
+  <wpt lat="53.230081" lon="6.088601"><name>Twijzel, Mounewei</name><type>Halte</type></wpt>
+  <wpt lat="53.225740" lon="6.066772"><name>Kootstertille, Harstewei</name><type>Halte</type></wpt>
+  <wpt lat="53.211541" lon="6.067326"><name>Jistrum, Jistrum</name><type>Halte</type></wpt>
+  <wpt lat="53.213597" lon="6.094799"><name>Kootstertille, Âlde Dyk</name><type>Halte</type></wpt>
   <trk><name>Lijn 101 - Buitenpost, Station naar Kootstertille, Âlde Dyk</name><trkseg>
     <trkpt lat="53.2561314" lon="6.1446290"/>
     <trkpt lat="53.2561237" lon="6.1444191"/>

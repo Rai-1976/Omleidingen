@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 3 (Lewenborg - Leek) - Leek, Oostindie naar Groningen, Hoofdstation</name></metadata>
+  <wpt lat="53.147356" lon="6.373266"><name>Leek, Oostindie</name><type>Halte</type></wpt>
+  <wpt lat="53.153887" lon="6.370354"><name>Leek, Kalkoven</name><type>Halte</type></wpt>
+  <wpt lat="53.157906" lon="6.368895"><name>Leek, B. v Rasquertstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.162328" lon="6.368747"><name>Leek, Weth. I. Hutstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163269" lon="6.375487"><name>Leek, Nijenoertweg</name><type>Halte</type></wpt>
+  <wpt lat="53.163597" lon="6.380065"><name>Leek, Euroweg</name><type>Halte</type></wpt>
+  <wpt lat="53.163765" lon="6.389395"><name>Leek, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.167656" lon="6.381437"><name>Leek, Tolberterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.177736" lon="6.381120"><name>Midwolde, Nienoordsrand</name><type>Halte</type></wpt>
+  <wpt lat="53.185085" lon="6.380289"><name>Leek, P+R Leek</name><type>Halte</type></wpt>
+  <wpt lat="53.197687" lon="6.513823"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.200332" lon="6.517374"><name>Groningen, Eemsgolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.203614" lon="6.527886"><name>Groningen, Kranenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.207660" lon="6.543952"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209469" lon="6.550227"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.210220" lon="6.557503"><name>Groningen, Paterswoldseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209827" lon="6.564628"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 3 (Lewenborg - Leek) - Leek, Oostindie naar Groningen, Hoofdstation</name><trkseg>
     <trkpt lat="53.1473476" lon="6.3731909"/>
     <trkpt lat="53.1473836" lon="6.3731767"/>

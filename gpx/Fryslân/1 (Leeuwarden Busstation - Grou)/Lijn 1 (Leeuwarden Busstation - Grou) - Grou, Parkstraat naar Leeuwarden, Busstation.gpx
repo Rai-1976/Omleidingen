@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (Leeuwarden Busstation - Grou) - Grou, Parkstraat naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.094459" lon="5.839584"><name>Grou, Parkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.094685" lon="5.836869"><name>Grou, Bregepaad</name><type>Halte</type></wpt>
+  <wpt lat="53.092604" lon="5.828817"><name>Grou, Ghalinga</name><type>Halte</type></wpt>
+  <wpt lat="53.091288" lon="5.824821"><name>Grou, Sporthal NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.112710" lon="5.815118"><name>Idaerd, Idaerd Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.146319" lon="5.796724"><name>Wirdum Fr, Wirdum Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.167109" lon="5.792172"><name>Leeuwarden, Techum</name><type>Halte</type></wpt>
+  <wpt lat="53.172349" lon="5.792049"><name>Leeuwarden, Goutum Súd</name><type>Halte</type></wpt>
+  <wpt lat="53.181584" lon="5.787687"><name>Leeuwarden, Havenstêd</name><type>Halte</type></wpt>
+  <wpt lat="53.181225" lon="5.796753"><name>Goutum, Goutum</name><type>Halte</type></wpt>
+  <wpt lat="53.186100" lon="5.797117"><name>Leeuwarden, Oostergoplein</name><type>Halte</type></wpt>
+  <wpt lat="53.189915" lon="5.784821"><name>Leeuwarden, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197070" lon="5.783407"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (Leeuwarden Busstation - Grou) - Grou, Parkstraat naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.0944597" lon="5.8395094"/>
     <trkpt lat="53.0949359" lon="5.8395293"/>

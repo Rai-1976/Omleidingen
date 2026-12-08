@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 14 - Oosterwolde, Busstation naar Drachten, Transferium Oost</name></metadata>
+  <wpt lat="52.989071" lon="6.294436"><name>Oosterwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.989626" lon="6.285171"><name>Oosterwolde, Jan Frankensingel</name><type>Halte</type></wpt>
+  <wpt lat="52.992509" lon="6.278922"><name>Oosterwolde, Nanningasluis</name><type>Halte</type></wpt>
+  <wpt lat="52.991939" lon="6.264900"><name>Oosterwolde, Drie Tolhekken</name><type>Halte</type></wpt>
+  <wpt lat="53.016576" lon="6.229537"><name>Donkerbroek, Donkerbroek Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.038499" lon="6.217496"><name>Donkerbroek, Leidijk</name><type>Halte</type></wpt>
+  <wpt lat="53.047849" lon="6.202539"><name>Wijnjewoude, Klein Groningen</name><type>Halte</type></wpt>
+  <wpt lat="53.052573" lon="6.196319"><name>Wijnjewoude, Opperhaudmare</name><type>Halte</type></wpt>
+  <wpt lat="53.057274" lon="6.202835"><name>Wijnjewoude, Duurswoude</name><type>Halte</type></wpt>
+  <wpt lat="53.058994" lon="6.206253"><name>Wijnjewoude, Merkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.069377" lon="6.230291"><name>Wijnjewoude, De Stripe</name><type>Halte</type></wpt>
+  <wpt lat="53.080807" lon="6.256054"><name>Bakkeveen, Brink</name><type>Halte</type></wpt>
+  <wpt lat="53.085583" lon="6.250357"><name>Bakkeveen, De Wâldsang</name><type>Halte</type></wpt>
+  <wpt lat="53.095372" lon="6.238682"><name>Siegerswoude, Voorwerkersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.108319" lon="6.221999"><name>Frieschepalen, Kromhoeksterbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.111347" lon="6.207720"><name>Frieschepalen, Frieschepalen</name><type>Halte</type></wpt>
+  <wpt lat="53.110120" lon="6.205740"><name>Frieschepalen, School</name><type>Halte</type></wpt>
+  <wpt lat="53.101949" lon="6.200808"><name>Frieschepalen, Tolheksleane</name><type>Halte</type></wpt>
+  <wpt lat="53.094577" lon="6.194997"><name>Frieschepalen, 't Tolhek</name><type>Halte</type></wpt>
+  <wpt lat="53.095122" lon="6.187432"><name>Ureterp, Boerestreek</name><type>Halte</type></wpt>
+  <wpt lat="53.095337" lon="6.178223"><name>Ureterp, Mounleane</name><type>Halte</type></wpt>
+  <wpt lat="53.095519" lon="6.171950"><name>Ureterp, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.095669" lon="6.166832"><name>Ureterp, Skoalleane</name><type>Halte</type></wpt>
+  <wpt lat="53.095890" lon="6.156386"><name>Ureterp, Tsjerkeleane</name><type>Halte</type></wpt>
+  <wpt lat="53.109891" lon="6.133924"><name>Drachten, Noorderend</name><type>Halte</type></wpt>
+  <wpt lat="53.105975" lon="6.125646"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
   <trk><name>Lijn 14 - Oosterwolde, Busstation naar Drachten, Transferium Oost</name><trkseg>
     <trkpt lat="52.9890081" lon="6.2944245"/>
     <trkpt lat="52.9890082" lon="6.2944096"/>

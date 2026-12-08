@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 315 - Heerenveen, Busstation naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
+  <wpt lat="52.960064" lon="5.916968"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.963846" lon="5.928323"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="53.197736" lon="6.513890"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.209469" lon="6.550227"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 315 - Heerenveen, Busstation naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
     <trkpt lat="52.9600494" lon="5.9169429"/>
     <trkpt lat="52.9601397" lon="5.9168398"/>

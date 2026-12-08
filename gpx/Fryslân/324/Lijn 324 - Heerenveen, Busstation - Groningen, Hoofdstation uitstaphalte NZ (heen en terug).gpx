@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 324 - Heerenveen, Busstation - Groningen, Hoofdstation uitstaphalte NZ (heen en terug)</name></metadata>
+  <wpt lat="52.960064" lon="5.916968"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.963846" lon="5.928323"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="53.095646" lon="6.088000"><name>Drachten, Eikesingel</name><type>Halte</type></wpt>
+  <wpt lat="53.097635" lon="6.099165"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.103354" lon="6.100350"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.106370" lon="6.126124"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.197736" lon="6.513890"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.209469" lon="6.550227"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209736" lon="6.565233"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.209434" lon="6.549707"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.197396" lon="6.513404"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.105606" lon="6.125520"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103211" lon="6.099830"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.097560" lon="6.099005"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.095809" lon="6.087562"><name>Drachten, Eikesingel</name><type>Halte</type></wpt>
+  <wpt lat="52.964019" lon="5.928549"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 324 - Heerenveen, Busstation - Groningen, Hoofdstation uitstaphalte NZ (heen en terug)</name><trkseg>
     <trkpt lat="52.9600494" lon="5.9169429"/>
     <trkpt lat="52.9601397" lon="5.9168398"/>

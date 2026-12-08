@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 41 - Appingedam, Busstation naar Uithuizen, Station</name></metadata>
+  <wpt lat="53.320659" lon="6.867298"><name>Appingedam, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.325683" lon="6.863094"><name>Appingedam, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.357345" lon="6.871412"><name>Holwierde, Bansumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.360456" lon="6.866265"><name>Holwierde, Bierumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.382487" lon="6.863537"><name>Bierum, Smidslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.382361" lon="6.856679"><name>Bierum, Luingaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.389365" lon="6.842257"><name>Spijk, Ubbenasingel</name><type>Halte</type></wpt>
+  <wpt lat="53.391650" lon="6.838981"><name>Spijk, Melkweg</name><type>Halte</type></wpt>
+  <wpt lat="53.397807" lon="6.837688"><name>Spijk, Lage Trijnweg</name><type>Halte</type></wpt>
+  <wpt lat="53.423869" lon="6.860036"><name>Eemshaven, Datacenter</name><type>Halte</type></wpt>
+  <wpt lat="53.434952" lon="6.860105"><name>Eemshaven, Energiecentrale</name><type>Halte</type></wpt>
+  <wpt lat="53.442987" lon="6.817980"><name>Eemshaven, Emmahaven</name><type>Halte</type></wpt>
+  <wpt lat="53.416279" lon="6.784087"><name>Oosteinde, Greededwarsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.417527" lon="6.776277"><name>Roodeschool, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.419344" lon="6.768506"><name>Roodeschool, Zuster Kortestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.421338" lon="6.759857"><name>Roodeschool, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.419366" lon="6.740156"><name>Uithuizermeeden, Tuinbouwweg</name><type>Halte</type></wpt>
+  <wpt lat="53.418622" lon="6.733432"><name>Uithuizermeeden, Langelandsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.416508" lon="6.729545"><name>Uithuizermeeden, Lange Drift</name><type>Halte</type></wpt>
+  <wpt lat="53.414092" lon="6.724313"><name>Uithuizermeeden, Johan van Veenplein</name><type>Halte</type></wpt>
+  <wpt lat="53.411991" lon="6.719365"><name>Uithuizermeeden, Kleine Hadderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.411818" lon="6.715076"><name>Uithuizermeeden, Rensumapark</name><type>Halte</type></wpt>
+  <wpt lat="53.410202" lon="6.708615"><name>Uithuizermeeden, Torenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.411532" lon="6.691944"><name>Uithuizermeeden, Dingeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.409541" lon="6.673786"><name>Uithuizen, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 41 - Appingedam, Busstation naar Uithuizen, Station</name><trkseg>
     <trkpt lat="53.3206611" lon="6.8673344"/>
     <trkpt lat="53.3205533" lon="6.8673307"/>

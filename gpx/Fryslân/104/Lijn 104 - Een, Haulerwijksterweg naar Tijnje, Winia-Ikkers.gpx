@@ -1,6 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 104 - Een, Haulerwijksterweg naar Tijnje, Winia-Ikkers</name></metadata>
+  <wpt lat="53.071961" lon="6.392577"><name>Een, Haulerwijksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.064962" lon="6.358572"><name>Haulerwijk, De Elleboog</name><type>Halte</type></wpt>
+  <wpt lat="53.065069" lon="6.353196"><name>Haulerwijk, Norgerweg 86</name><type>Halte</type></wpt>
+  <wpt lat="53.065227" lon="6.346113"><name>Haulerwijk, Norgerweg 61</name><type>Halte</type></wpt>
+  <wpt lat="53.065408" lon="6.339213"><name>Haulerwijk, Norgerweg 36</name><type>Halte</type></wpt>
+  <wpt lat="53.065415" lon="6.333299"><name>Haulerwijk, Laweijstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.068073" lon="6.331943"><name>Haulerwijk, Mr. v. Ekstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.071385" lon="6.332260"><name>Haulerwijk, Leeksterweg 59</name><type>Halte</type></wpt>
+  <wpt lat="53.075724" lon="6.333190"><name>Een West, Verl. Scheidingsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.081293" lon="6.336506"><name>Een West,  Vennootsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.090589" lon="6.312430"><name>Allardsoog, Natuurvriendenhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.094568" lon="6.308418"><name>Allardsoog, Hunneschans</name><type>Halte</type></wpt>
+  <wpt lat="53.080576" lon="6.257879"><name>Bakkeveen, Dwarskamp</name><type>Halte</type></wpt>
+  <wpt lat="53.080405" lon="6.255871"><name>Bakkeveen, Brink</name><type>Halte</type></wpt>
+  <wpt lat="53.069328" lon="6.230007"><name>Wijnjewoude, De Stripe</name><type>Halte</type></wpt>
+  <wpt lat="53.058844" lon="6.205803"><name>Wijnjewoude, Merkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.057310" lon="6.202746"><name>Wijnjewoude, Duurswoude</name><type>Halte</type></wpt>
+  <wpt lat="53.052521" lon="6.196064"><name>Wijnjewoude, Opperhaudmare</name><type>Halte</type></wpt>
+  <wpt lat="53.047733" lon="6.186402"><name>Wijnjewoude, Weinterp</name><type>Halte</type></wpt>
+  <wpt lat="53.036404" lon="6.150192"><name>Hemrik, Binnenwei</name><type>Halte</type></wpt>
+  <wpt lat="53.031745" lon="6.135466"><name>Hemrik, De Manege</name><type>Halte</type></wpt>
+  <wpt lat="53.018500" lon="6.093527"><name>Lippenhuizen, De Buorren</name><type>Halte</type></wpt>
+  <wpt lat="53.015669" lon="6.080849"><name>Lippenhuizen, De Driehoek</name><type>Halte</type></wpt>
+  <wpt lat="53.011922" lon="6.074257"><name>Gorredijk, Nijlân</name><type>Halte</type></wpt>
+  <wpt lat="53.010768" lon="6.068955"><name>Gorredijk, Brouwerij</name><type>Halte</type></wpt>
+  <wpt lat="53.009330" lon="6.063472"><name>Gorredijk, Trimbeets</name><type>Halte</type></wpt>
+  <wpt lat="53.006003" lon="6.064194"><name>Gorredijk, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.003895" lon="6.065674"><name>Gorredijk, Winkelcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.006008" lon="6.064186"><name>Gorredijk, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.018946" lon="6.048727"><name>Terwispel, De Streek</name><type>Halte</type></wpt>
+  <wpt lat="53.029910" lon="5.989571"><name>Tijnje, Winia-Ikkers</name><type>Halte</type></wpt>
   <trk><name>Lijn 104 - Een, Haulerwijksterweg naar Tijnje, Winia-Ikkers</name><trkseg>
     <trkpt lat="53.0718703" lon="6.3926493"/>
     <trkpt lat="53.0709921" lon="6.3902118"/>

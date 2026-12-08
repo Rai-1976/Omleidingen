@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 20 - Dieverbrug, Busstation naar Steenwijk, Station</name></metadata>
+  <wpt lat="52.846381" lon="6.340734"><name>Dieverbrug, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.849634" lon="6.331714"><name>Diever, Dieverbrug 11</name><type>Halte</type></wpt>
+  <wpt lat="52.853554" lon="6.322110"><name>Diever, Dingspilhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.859745" lon="6.311633"><name>Diever, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.863860" lon="6.303320"><name>Diever, Doldersummerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.862063" lon="6.288594"><name>Wapse, De Kamp</name><type>Halte</type></wpt>
+  <wpt lat="52.859350" lon="6.274068"><name>Wapse, Soerte</name><type>Halte</type></wpt>
+  <wpt lat="52.858396" lon="6.266488"><name>Wapse, Rollestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.855243" lon="6.254072"><name>Wapse, Nieuwland</name><type>Halte</type></wpt>
+  <wpt lat="52.855972" lon="6.246156"><name>Wapse, Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.859257" lon="6.232068"><name>Wapse, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.857730" lon="6.213881"><name>Vledder, Brink</name><type>Halte</type></wpt>
+  <wpt lat="52.857624" lon="6.209455"><name>Vledder, Dorpsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.856921" lon="6.205324"><name>Vledder, Hertenkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.851172" lon="6.196832"><name>Vledder, Vledderweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.843995" lon="6.185419"><name>Frederiksoord, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.841335" lon="6.177266"><name>Frederiksoord, De Delle</name><type>Halte</type></wpt>
+  <wpt lat="52.836700" lon="6.166307"><name>Nijensleek, Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="52.830043" lon="6.154551"><name>Nijensleek, Bosschasteeg</name><type>Halte</type></wpt>
+  <wpt lat="52.826937" lon="6.145592"><name>Eesveen, Gierwal</name><type>Halte</type></wpt>
+  <wpt lat="52.822926" lon="6.141558"><name>Eesveen, De Eese</name><type>Halte</type></wpt>
+  <wpt lat="52.811694" lon="6.134739"><name>Eesveen, Bultweg</name><type>Halte</type></wpt>
+  <wpt lat="52.802908" lon="6.127310"><name>Eesveen, Hooilanden</name><type>Halte</type></wpt>
+  <wpt lat="52.793566" lon="6.122608"><name>Steenwijk, Oostermeenthe</name><type>Halte</type></wpt>
+  <wpt lat="52.790543" lon="6.117976"><name>Steenwijk, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 20 - Dieverbrug, Busstation naar Steenwijk, Station</name><trkseg>
     <trkpt lat="52.8463577" lon="6.3407293"/>
     <trkpt lat="52.8463492" lon="6.3406697"/>

@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 2 (Veerdam - Dorp) - Schiermonnikoog, Oosterreeweg naar Schiermonnikoog, Veerdam</name></metadata>
+  <wpt lat="53.479995" lon="6.165600"><name>Schiermonnikoog, Oosterreeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.479083" lon="6.158882"><name>Schiermonnikoog, Langestreek/Torenstreek</name><type>Halte</type></wpt>
+  <wpt lat="53.478795" lon="6.155732"><name>Schiermonnikoog, Langestreek West</name><type>Halte</type></wpt>
+  <wpt lat="53.478118" lon="6.157342"><name>Schiermonnikoog, Middenstreek</name><type>Halte</type></wpt>
+  <wpt lat="53.477890" lon="6.160985"><name>Schiermonnikoog, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.476537" lon="6.177834"><name>Schiermonnikoog, Heereweg</name><type>Halte</type></wpt>
+  <wpt lat="53.468710" lon="6.201453"><name>Schiermonnikoog, Veerdam</name><type>Halte</type></wpt>
   <trk><name>Lijn 2 (Veerdam - Dorp) - Schiermonnikoog, Oosterreeweg naar Schiermonnikoog, Veerdam</name><trkseg>
     <trkpt lat="53.4799780" lon="6.1655246"/>
     <trkpt lat="53.4801943" lon="6.1654231"/>

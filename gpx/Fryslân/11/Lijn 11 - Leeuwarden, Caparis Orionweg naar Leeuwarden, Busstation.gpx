@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 11 - Leeuwarden, Caparis Orionweg naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.199605" lon="5.841477"><name>Leeuwarden, Caparis Orionweg</name><type>Halte</type></wpt>
+  <wpt lat="53.204114" lon="5.830102"><name>Leeuwarden, Firda/Wilaarderburen</name><type>Halte</type></wpt>
+  <wpt lat="53.204723" lon="5.827426"><name>Leeuwarden, Scholengemeenschap Comenius</name><type>Halte</type></wpt>
+  <wpt lat="53.204584" lon="5.823748"><name>Leeuwarden, Dennenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204485" lon="5.820365"><name>Leeuwarden, Esdoornstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202666" lon="5.816439"><name>Leeuwarden, Franklinstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202947" lon="5.812928"><name>Leeuwarden, Vliet</name><type>Halte</type></wpt>
+  <wpt lat="53.200869" lon="5.808635"><name>Leeuwarden, Koepelkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.199586" lon="5.799517"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.198705" lon="5.796890"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 11 - Leeuwarden, Caparis Orionweg naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.1995873" lon="5.8413866"/>
     <trkpt lat="53.1998842" lon="5.8412850"/>

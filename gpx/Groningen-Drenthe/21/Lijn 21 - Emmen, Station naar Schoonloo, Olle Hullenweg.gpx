@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 21 - Emmen, Station naar Schoonloo, Olle Hullenweg</name></metadata>
+  <wpt lat="52.790487" lon="6.898840"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.789239" lon="6.893203"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.788804" lon="6.890133"><name>Emmen, Frieslandweg</name><type>Halte</type></wpt>
+  <wpt lat="52.799916" lon="6.794887"><name>Noord Sleen, 't Haantje</name><type>Halte</type></wpt>
+  <wpt lat="52.805426" lon="6.792046"><name>Noord Sleen, De Kibbelkoele</name><type>Halte</type></wpt>
+  <wpt lat="52.812870" lon="6.786076"><name>Noord Sleen, Kibbelveen</name><type>Halte</type></wpt>
+  <wpt lat="52.822505" lon="6.776181"><name>Schoonoord, Papeloze Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.829429" lon="6.770392"><name>Schoonoord, Slenerweg 79</name><type>Halte</type></wpt>
+  <wpt lat="52.832883" lon="6.767447"><name>Schoonoord, Slenerweg 86</name><type>Halte</type></wpt>
+  <wpt lat="52.836371" lon="6.764540"><name>Schoonoord, Slenerweg 80</name><type>Halte</type></wpt>
+  <wpt lat="52.841884" lon="6.759881"><name>Schoonoord, Sportparklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.845716" lon="6.757348"><name>Schoonoord, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.849190" lon="6.755070"><name>Schoonoord, Tramstraat 43</name><type>Halte</type></wpt>
+  <wpt lat="52.852921" lon="6.752637"><name>Schoonoord, Ellert en Brammert</name><type>Halte</type></wpt>
+  <wpt lat="52.858042" lon="6.749306"><name>De Kiel, De Tip</name><type>Halte</type></wpt>
+  <wpt lat="52.863047" lon="6.746080"><name>De Kiel, Eeserstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.867741" lon="6.739434"><name>De Kiel, Noorderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.872250" lon="6.728225"><name>De Kiel, Rolderstraat 57</name><type>Halte</type></wpt>
+  <wpt lat="52.879352" lon="6.720555"><name>Schoonloo, Hoofdstraat 38</name><type>Halte</type></wpt>
+  <wpt lat="52.891234" lon="6.711083"><name>Ellertshaar, Ellertshaar</name><type>Halte</type></wpt>
+  <wpt lat="52.900595" lon="6.703597"><name>Schoonloo, Olle Hullenweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 21 - Emmen, Station naar Schoonloo, Olle Hullenweg</name><trkseg>
     <trkpt lat="52.7904986" lon="6.8988393"/>
     <trkpt lat="52.7904799" lon="6.8988979"/>

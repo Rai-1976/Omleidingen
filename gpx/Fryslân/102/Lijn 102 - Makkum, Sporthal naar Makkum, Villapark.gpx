@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 102 - Makkum, Sporthal naar Makkum, Villapark</name></metadata>
+  <wpt lat="53.058372" lon="5.402468"><name>Makkum, Sporthal</name><type>Halte</type></wpt>
+  <wpt lat="53.057186" lon="5.405182"><name>Makkum, Dominee L. Touwenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.057311" lon="5.408628"><name>Makkum, Botterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.049809" lon="5.402793"><name>Makkum, De Waard</name><type>Halte</type></wpt>
+  <wpt lat="53.048973" lon="5.390009"><name>Makkum, Villapark</name><type>Halte</type></wpt>
   <trk><name>Lijn 102 - Makkum, Sporthal naar Makkum, Villapark</name><trkseg>
     <trkpt lat="53.0583812" lon="5.4025725"/>
     <trkpt lat="53.0583093" lon="5.4025874"/>

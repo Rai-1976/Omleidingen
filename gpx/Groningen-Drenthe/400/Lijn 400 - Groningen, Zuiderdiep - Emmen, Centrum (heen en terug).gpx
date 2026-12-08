@@ -1,6 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 400 - Groningen, Zuiderdiep - Emmen, Centrum (heen en terug)</name></metadata>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.209736" lon="6.565233"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204159" lon="6.563547"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.192290" lon="6.563833"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.169825" lon="6.590411"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
+  <wpt lat="53.085489" lon="6.652908"><name>Westlaren, P+R Westlaren</name><type>Halte</type></wpt>
+  <wpt lat="53.048067" lon="6.713416"><name>Annen, P+R Annen</name><type>Halte</type></wpt>
+  <wpt lat="53.008743" lon="6.750595"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="52.973725" lon="6.775871"><name>Gasselte, N34</name><type>Halte</type></wpt>
+  <wpt lat="52.923162" lon="6.783820"><name>Borger, P+R Borger</name><type>Halte</type></wpt>
+  <wpt lat="52.788797" lon="6.892619"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.790542" lon="6.898826"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.785530" lon="6.910951"><name>Emmen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.781192" lon="6.910344"><name>Emmen, Boermarkeweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.778831" lon="6.911268"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.778811" lon="6.918062"><name>Emmen, Oude Meerdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.779098" lon="6.921738"><name>Emmen, Winkelcentrum Angelslo</name><type>Halte</type></wpt>
+  <wpt lat="52.780285" lon="6.928001"><name>Emmen, Dingspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780482" lon="6.934379"><name>Emmen, Kerspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.778756" lon="6.937647"><name>Emmen, Boerschaplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.776752" lon="6.939586"><name>Emmen, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="52.761963" lon="6.898373"><name>Emmen, Nijbracht</name><type>Halte</type></wpt>
+  <wpt lat="52.771639" lon="6.896074"><name>Emmen, Hoenderkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.774985" lon="6.893417"><name>Emmen, Noordbargerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.780899" lon="6.892259"><name>Emmen, Holdert</name><type>Halte</type></wpt>
+  <wpt lat="52.785458" lon="6.892233"><name>Emmen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.785458" lon="6.892233"><name>Emmen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.923759" lon="6.785525"><name>Borger, P+R Borger</name><type>Halte</type></wpt>
+  <wpt lat="52.975535" lon="6.776471"><name>Gasselte, N34</name><type>Halte</type></wpt>
+  <wpt lat="53.008918" lon="6.750531"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="53.048452" lon="6.714456"><name>Annen, P+R Annen</name><type>Halte</type></wpt>
+  <wpt lat="53.086074" lon="6.654173"><name>Westlaren, P+R Westlaren</name><type>Halte</type></wpt>
+  <wpt lat="53.169450" lon="6.591407"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
+  <wpt lat="53.193297" lon="6.564516"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.204632" lon="6.563934"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.215733" lon="6.570638"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
   <trk><name>Lijn 400 - Groningen, Zuiderdiep - Emmen, Centrum (heen en terug)</name><trkseg>
     <trkpt lat="53.2152910" lon="6.5692994"/>
     <trkpt lat="53.2152214" lon="6.5690730"/>

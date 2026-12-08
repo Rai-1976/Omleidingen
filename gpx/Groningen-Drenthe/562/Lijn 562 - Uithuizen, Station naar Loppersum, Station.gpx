@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 562 - Uithuizen, Station naar Loppersum, Station</name></metadata>
+  <wpt lat="53.409528" lon="6.674239"><name>Uithuizen, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.409279" lon="6.667529"><name>Uithuizen, de Laan</name><type>Halte</type></wpt>
+  <wpt lat="53.408211" lon="6.662682"><name>Uithuizen, Geraldadrift</name><type>Halte</type></wpt>
+  <wpt lat="53.406439" lon="6.662930"><name>Uithuizen, John F Kennedylaan</name><type>Halte</type></wpt>
+  <wpt lat="53.405585" lon="6.667541"><name>Uithuizen, Wilgenbos</name><type>Halte</type></wpt>
+  <wpt lat="53.404534" lon="6.672658"><name>Uithuizen, J Cohenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.403620" lon="6.676026"><name>Uithuizen, Havendwarsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.391482" lon="6.674016"><name>Doodstil, Veilingweg</name><type>Halte</type></wpt>
+  <wpt lat="53.388152" lon="6.682301"><name>Zandeweer, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.386808" lon="6.685894"><name>Zandeweer, Molen</name><type>Halte</type></wpt>
+  <wpt lat="53.381204" lon="6.694530"><name>Eppenhuizen, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.368829" lon="6.709313"><name>Garsthuizen, Kraaibek</name><type>Halte</type></wpt>
+  <wpt lat="53.368676" lon="6.713421"><name>Garsthuizen, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.370655" lon="6.715150"><name>Garsthuizen, Smydingheweg 29</name><type>Halte</type></wpt>
+  <wpt lat="53.365881" lon="6.724665"><name>Garsthuizen, Coolmanspad</name><type>Halte</type></wpt>
+  <wpt lat="53.355512" lon="6.718474"><name>Westeremden, Moeke's Hoes</name><type>Halte</type></wpt>
+  <wpt lat="53.344154" lon="6.719913"><name>Westeremden, Fiveldijk</name><type>Halte</type></wpt>
+  <wpt lat="53.341444" lon="6.741559"><name>Loppersum, Stork</name><type>Halte</type></wpt>
+  <wpt lat="53.334522" lon="6.748576"><name>Loppersum, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 562 - Uithuizen, Station naar Loppersum, Station</name><trkseg>
     <trkpt lat="53.4094739" lon="6.6742378"/>
     <trkpt lat="53.4094856" lon="6.6739825"/>

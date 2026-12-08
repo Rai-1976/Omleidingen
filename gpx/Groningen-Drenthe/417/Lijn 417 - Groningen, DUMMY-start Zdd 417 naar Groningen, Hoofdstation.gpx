@@ -1,6 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 417 - Groningen, DUMMY-start Zdd 417 naar Groningen, Hoofdstation</name></metadata>
+  <wpt lat="53.216308" lon="6.571312"><name>Groningen, DUMMY-start Zdd 417</name><type>Halte</type></wpt>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.209736" lon="6.565233"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.210270" lon="6.556982"><name>Groningen, Paterswoldseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209434" lon="6.549707"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.207692" lon="6.543714"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.204019" lon="6.528540"><name>Groningen, Kranenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.200212" lon="6.517165"><name>Groningen, Eemsgolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197396" lon="6.513404"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.193921" lon="6.511271"><name>Peizermade, Peizermade</name><type>Halte</type></wpt>
+  <wpt lat="53.189195" lon="6.511295"><name>Peizermade, Bruilweering</name><type>Halte</type></wpt>
+  <wpt lat="53.163101" lon="6.496242"><name>Peizerwold, Peizerwold</name><type>Halte</type></wpt>
+  <wpt lat="53.148872" lon="6.484569"><name>Peize, P+R Peize</name><type>Halte</type></wpt>
+  <wpt lat="53.147281" lon="6.471764"><name>Peize, Moleneind</name><type>Halte</type></wpt>
+  <wpt lat="53.144527" lon="6.449220"><name>Roden, Handelsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.142065" lon="6.441442"><name>Roden, 2e Energieweg</name><type>Halte</type></wpt>
+  <wpt lat="53.139734" lon="6.436802"><name>Roden, Kastanjelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.140011" lon="6.429918"><name>Roden, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.142234" lon="6.421246"><name>Roden, Leeksterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.152360" lon="6.411850"><name>Roden, Turfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.158098" lon="6.403650"><name>Nietap, Meerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.164120" lon="6.389215"><name>Leek, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.163696" lon="6.380298"><name>Leek, Euroweg</name><type>Halte</type></wpt>
+  <wpt lat="53.163327" lon="6.375295"><name>Leek, Nijenoertweg</name><type>Halte</type></wpt>
+  <wpt lat="53.162342" lon="6.368435"><name>Leek, Weth. I. Hutstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.166579" lon="6.365774"><name>Tolbert, Beelen</name><type>Halte</type></wpt>
+  <wpt lat="53.170784" lon="6.364452"><name>Tolbert, Rotonde Tolbert</name><type>Halte</type></wpt>
+  <wpt lat="53.167656" lon="6.381437"><name>Leek, Tolberterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.177736" lon="6.381120"><name>Midwolde, Nienoordsrand</name><type>Halte</type></wpt>
+  <wpt lat="53.185085" lon="6.380289"><name>Leek, P+R Leek</name><type>Halte</type></wpt>
+  <wpt lat="53.197736" lon="6.513890"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.200332" lon="6.517374"><name>Groningen, Eemsgolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.203614" lon="6.527886"><name>Groningen, Kranenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.207660" lon="6.543952"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209469" lon="6.550227"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.210220" lon="6.557503"><name>Groningen, Paterswoldseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 417 - Groningen, DUMMY-start Zdd 417 naar Groningen, Hoofdstation</name><trkseg>
     <trkpt lat="53.2162496" lon="6.5714216"/>
     <trkpt lat="53.2161523" lon="6.5712692"/>

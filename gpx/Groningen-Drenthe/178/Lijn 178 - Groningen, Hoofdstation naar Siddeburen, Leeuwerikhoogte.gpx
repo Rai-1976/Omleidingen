@@ -1,6 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 178 - Groningen, Hoofdstation naar Siddeburen, Leeuwerikhoogte</name></metadata>
+  <wpt lat="53.209764" lon="6.562622"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.215892" lon="6.570979"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.216993" lon="6.575185"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.220907" lon="6.577693"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.215338" lon="6.582228"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.211971" lon="6.587668"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.208307" lon="6.593272"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.205047" lon="6.625207"><name>Groningen, Roodehaan</name><type>Halte</type></wpt>
+  <wpt lat="53.180888" lon="6.733270"><name>Kolham, Rengerslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.182369" lon="6.736082"><name>Kolham, Molenhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.182002" lon="6.746426"><name>Kolham, Eikenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.183685" lon="6.754220"><name>Kolham, Knijpslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.186609" lon="6.764504"><name>Kolham, Buitenhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.188880" lon="6.771171"><name>Froombosch, 2e Muggenbeeklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193209" lon="6.781041"><name>Froombosch, Ruitenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.197220" lon="6.785925"><name>Froombosch, Boerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.200852" lon="6.789619"><name>Slochteren, Edsersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.203972" lon="6.792952"><name>Slochteren, Stichtinglaan</name><type>Halte</type></wpt>
+  <wpt lat="53.208688" lon="6.797950"><name>Slochteren, Toren</name><type>Halte</type></wpt>
+  <wpt lat="53.213058" lon="6.803210"><name>Slochteren, Hoofdweg 60</name><type>Halte</type></wpt>
+  <wpt lat="53.215318" lon="6.805934"><name>Slochteren, Fraeylemaborg</name><type>Halte</type></wpt>
+  <wpt lat="53.217812" lon="6.807305"><name>Slochteren, Noorderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.219533" lon="6.805792"><name>Slochteren, Het Olderhof</name><type>Halte</type></wpt>
+  <wpt lat="53.222681" lon="6.807170"><name>Slochteren, Kampenslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.228310" lon="6.812697"><name>Schildwolde, Schattersum</name><type>Halte</type></wpt>
+  <wpt lat="53.231853" lon="6.815212"><name>Schildwolde, H.G. Borgesiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.233906" lon="6.816716"><name>Schildwolde, Toren</name><type>Halte</type></wpt>
+  <wpt lat="53.235577" lon="6.820233"><name>Schildwolde, Brinkslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.237534" lon="6.826128"><name>Schildwolde, Populierenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.238534" lon="6.836578"><name>Hellum, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.239772" lon="6.841635"><name>Hellum, Deldenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.240971" lon="6.844802"><name>Hellum, Veenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.245876" lon="6.855943"><name>Siddeburen, Zandelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.249440" lon="6.862744"><name>Siddeburen, De potterij</name><type>Halte</type></wpt>
+  <wpt lat="53.249469" lon="6.867555"><name>Siddeburen, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.250448" lon="6.874445"><name>Siddeburen, Leeuwerikhoogte</name><type>Halte</type></wpt>
   <trk><name>Lijn 178 - Groningen, Hoofdstation naar Siddeburen, Leeuwerikhoogte</name><trkseg>
     <trkpt lat="53.2097850" lon="6.5626224"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 520 - Hijken, Westeinde naar Hoogersmilde, Drostenstraat</name></metadata>
+  <wpt lat="52.894899" lon="6.498493"><name>Hijken, Westeinde</name><type>Halte</type></wpt>
+  <wpt lat="52.908178" lon="6.445792"><name>Oranje, Oranje 8</name><type>Halte</type></wpt>
+  <wpt lat="52.915825" lon="6.409830"><name>Hoogersmilde, Spiersbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.905640" lon="6.396335"><name>Hoogersmilde, Drostenstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 520 - Hijken, Westeinde naar Hoogersmilde, Drostenstraat</name><trkseg>
     <trkpt lat="52.8948709" lon="6.4985087"/>
     <trkpt lat="52.8948356" lon="6.4984483"/>

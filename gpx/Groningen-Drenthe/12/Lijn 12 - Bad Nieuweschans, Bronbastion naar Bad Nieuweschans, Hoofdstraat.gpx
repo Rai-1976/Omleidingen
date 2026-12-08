@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 12 - Bad Nieuweschans, Bronbastion naar Bad Nieuweschans, Hoofdstraat</name></metadata>
+  <wpt lat="53.179630" lon="7.204590"><name>Bad Nieuweschans, Bronbastion</name><type>Halte</type></wpt>
+  <wpt lat="53.183198" lon="7.206665"><name>Bad Nieuweschans, Hoofdstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 12 - Bad Nieuweschans, Bronbastion naar Bad Nieuweschans, Hoofdstraat</name><trkseg>
     <trkpt lat="53.1796248" lon="7.2044327"/>
     <trkpt lat="53.1796517" lon="7.2044338"/>

@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 96 - Zurich, Kop Afsluitdijk naar Bolsward, Busstation</name></metadata>
+  <wpt lat="53.098262" lon="5.384635"><name>Zurich, Kop Afsluitdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.082617" lon="5.385240"><name>Cornwerd, Cornwerd</name><type>Halte</type></wpt>
+  <wpt lat="53.075375" lon="5.390254"><name>Cornwerd, Sotterum</name><type>Halte</type></wpt>
+  <wpt lat="53.058426" lon="5.402349"><name>Makkum, Sporthal</name><type>Halte</type></wpt>
+  <wpt lat="53.057186" lon="5.405182"><name>Makkum, Dominee L. Touwenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.057311" lon="5.408628"><name>Makkum, Botterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.044570" lon="5.434521"><name>Idsegahuizum, Idsegahuizum</name><type>Halte</type></wpt>
+  <wpt lat="53.044965" lon="5.439611"><name>Allingawier, Allinga State</name><type>Halte</type></wpt>
+  <wpt lat="53.047648" lon="5.445425"><name>Allingawier, Allingawier</name><type>Halte</type></wpt>
+  <wpt lat="53.054575" lon="5.464311"><name>Exmorra, Exmorra</name><type>Halte</type></wpt>
+  <wpt lat="53.062813" lon="5.509528"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 96 - Zurich, Kop Afsluitdijk naar Bolsward, Busstation</name><trkseg>
     <trkpt lat="53.0982797" lon="5.3846420"/>
     <trkpt lat="53.0982797" lon="5.3846868"/>

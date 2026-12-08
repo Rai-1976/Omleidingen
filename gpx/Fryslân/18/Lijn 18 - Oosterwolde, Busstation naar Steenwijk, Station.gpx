@@ -1,6 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 18 - Oosterwolde, Busstation naar Steenwijk, Station</name></metadata>
+  <wpt lat="52.988949" lon="6.294560"><name>Oosterwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.987159" lon="6.301671"><name>Oosterwolde, Houtwal</name><type>Halte</type></wpt>
+  <wpt lat="52.983060" lon="6.296835"><name>Oosterwolde, Venekoterweg</name><type>Halte</type></wpt>
+  <wpt lat="52.971843" lon="6.218653"><name>Makkinga, Makkinga Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.956869" lon="6.221527"><name>Tronde, Tronde</name><type>Halte</type></wpt>
+  <wpt lat="52.946242" lon="6.238244"><name>Elsloo, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="52.940330" lon="6.239528"><name>Elsloo, School</name><type>Halte</type></wpt>
+  <wpt lat="52.932153" lon="6.238137"><name>Elsloo, Hoofdstraat 54</name><type>Halte</type></wpt>
+  <wpt lat="52.924492" lon="6.233730"><name>Elsloo, Zuivelfabriek</name><type>Halte</type></wpt>
+  <wpt lat="52.916417" lon="6.214494"><name>Boijl, Rijsberkamperweg</name><type>Halte</type></wpt>
+  <wpt lat="52.909813" lon="6.200739"><name>Boijl, Kerkweg</name><type>Halte</type></wpt>
+  <wpt lat="52.906966" lon="6.191835"><name>Boijl, Wijnmark Hoeve</name><type>Halte</type></wpt>
+  <wpt lat="52.903565" lon="6.181269"><name>Boijl, Schoollaan</name><type>Halte</type></wpt>
+  <wpt lat="52.899896" lon="6.168250"><name>Oosterstreek, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.897830" lon="6.160062"><name>Oosterstreek, De Rietschans</name><type>Halte</type></wpt>
+  <wpt lat="52.895061" lon="6.149312"><name>Oosterstreek, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.892287" lon="6.144158"><name>Noordwolde, Vlechtmuseum</name><type>Halte</type></wpt>
+  <wpt lat="52.889233" lon="6.141230"><name>Noordwolde, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.887527" lon="6.142505"><name>Noordwolde, Dwarsvaartweg</name><type>Halte</type></wpt>
+  <wpt lat="52.879586" lon="6.148678"><name>Noordwolde-Zuid, Mauritsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.875463" lon="6.151909"><name>Noordwolde-Zuid, Zuiderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.870292" lon="6.154639"><name>Noordwolde-Zuid, Vierdeparten</name><type>Halte</type></wpt>
+  <wpt lat="52.858400" lon="6.165685"><name>Wilhelminaoord, De Menning</name><type>Halte</type></wpt>
+  <wpt lat="52.848281" lon="6.184606"><name>Frederiksoord, Prins Hendriklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.843995" lon="6.185419"><name>Frederiksoord, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.841335" lon="6.177266"><name>Frederiksoord, De Delle</name><type>Halte</type></wpt>
+  <wpt lat="52.836700" lon="6.166307"><name>Nijensleek, Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="52.830043" lon="6.154551"><name>Nijensleek, Bosschasteeg</name><type>Halte</type></wpt>
+  <wpt lat="52.826937" lon="6.145592"><name>Eesveen, Gierwal</name><type>Halte</type></wpt>
+  <wpt lat="52.822926" lon="6.141558"><name>Eesveen, De Eese</name><type>Halte</type></wpt>
+  <wpt lat="52.811694" lon="6.134739"><name>Eesveen, Bultweg</name><type>Halte</type></wpt>
+  <wpt lat="52.802907" lon="6.127310"><name>Steenwijk, Hooilanden</name><type>Halte</type></wpt>
+  <wpt lat="52.793566" lon="6.122608"><name>Steenwijk, Oostermeenthe</name><type>Halte</type></wpt>
+  <wpt lat="52.790599" lon="6.118026"><name>Steenwijk, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 18 - Oosterwolde, Busstation naar Steenwijk, Station</name><trkseg>
     <trkpt lat="52.9889981" lon="6.2945584"/>
     <trkpt lat="52.9889969" lon="6.2947073"/>

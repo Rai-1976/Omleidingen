@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 312 - Stadskanaal, Busstation naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
+  <wpt lat="52.986917" lon="6.956350"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.985456" lon="6.961140"><name>Stadskanaal, Luxemburglaan</name><type>Halte</type></wpt>
+  <wpt lat="52.987098" lon="6.965948"><name>Stadskanaal, Eikenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.991047" lon="6.964024"><name>Stadskanaal, Europalaan</name><type>Halte</type></wpt>
+  <wpt lat="52.994860" lon="6.960408"><name>Stadskanaal, Henegouwenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.994110" lon="6.955517"><name>Stadskanaal, Delflandlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.992209" lon="6.949988"><name>Stadskanaal, Maarsdreef</name><type>Halte</type></wpt>
+  <wpt lat="52.991618" lon="6.947400"><name>Stadskanaal, Esperantolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.993372" lon="6.942929"><name>Stadskanaal, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.997446" lon="6.936584"><name>Stadskanaal, Stationsbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.000161" lon="6.932322"><name>Stadskanaal, Gasselterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.999363" lon="6.925314"><name>Gasselternijveenschemond, Paterslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.997080" lon="6.895888"><name>Gasselternijveenschemond, Tweede Dwarsdiep</name><type>Halte</type></wpt>
+  <wpt lat="52.991909" lon="6.865934"><name>Gasselternijveen, Dideldomweg</name><type>Halte</type></wpt>
+  <wpt lat="52.988167" lon="6.844400"><name>Gasselternijveen, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.976277" lon="6.790818"><name>Gasselte, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.975535" lon="6.776471"><name>Gasselte, N34</name><type>Halte</type></wpt>
+  <wpt lat="53.009353" lon="6.750827"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="53.048452" lon="6.714456"><name>Annen, P+R Annen</name><type>Halte</type></wpt>
+  <wpt lat="53.169434" lon="6.591406"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
+  <wpt lat="53.193297" lon="6.564516"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 312 - Stadskanaal, Busstation naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
     <trkpt lat="52.9868793" lon="6.9562918"/>
     <trkpt lat="52.9868795" lon="6.9562769"/>

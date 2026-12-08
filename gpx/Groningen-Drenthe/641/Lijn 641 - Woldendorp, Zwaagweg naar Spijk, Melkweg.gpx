@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 641 - Woldendorp, Zwaagweg naar Spijk, Melkweg</name></metadata>
+  <wpt lat="53.273288" lon="7.028401"><name>Woldendorp, Zwaagweg</name><type>Halte</type></wpt>
+  <wpt lat="53.319873" lon="6.933247"><name>Farmsum, Rengersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.322064" lon="6.913347"><name>Delfzijl, Brandweer</name><type>Halte</type></wpt>
+  <wpt lat="53.326307" lon="6.908888"><name>Delfzijl, Delfzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.329413" lon="6.908157"><name>Delfzijl, Botterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.333704" lon="6.924811"><name>Delfzijl, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.335806" lon="6.925359"><name>Delfzijl, MuzeeAquarium</name><type>Halte</type></wpt>
+  <wpt lat="53.341593" lon="6.915089"><name>Delfzijl, Hoogwatum</name><type>Halte</type></wpt>
+  <wpt lat="53.343535" lon="6.910300"><name>Delfzijl, Limfjord</name><type>Halte</type></wpt>
+  <wpt lat="53.344616" lon="6.908590"><name>Delfzijl, Naterijflat</name><type>Halte</type></wpt>
+  <wpt lat="53.343646" lon="6.903856"><name>Delfzijl, Kustweg</name><type>Halte</type></wpt>
+  <wpt lat="53.361664" lon="6.873150"><name>Holwierde, Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.382487" lon="6.863537"><name>Bierum, Smidslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.382361" lon="6.856679"><name>Bierum, Luingaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.389365" lon="6.842257"><name>Spijk, Ubbenasingel</name><type>Halte</type></wpt>
+  <wpt lat="53.391650" lon="6.838981"><name>Spijk, Melkweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 641 - Woldendorp, Zwaagweg naar Spijk, Melkweg</name><trkseg>
     <trkpt lat="53.2732583" lon="7.0283275"/>
     <trkpt lat="53.2734868" lon="7.0280514"/>

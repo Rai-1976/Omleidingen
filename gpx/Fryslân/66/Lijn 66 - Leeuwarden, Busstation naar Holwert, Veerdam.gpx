@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 66 - Leeuwarden, Busstation naar Holwert, Veerdam</name></metadata>
+  <wpt lat="53.196429" lon="5.791206"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.203697" lon="5.787643"><name>Leeuwarden, Harlingersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.206187" lon="5.787322"><name>Leeuwarden, Hoek Spanjaardslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.209828" lon="5.784018"><name>Leeuwarden, Sint Bonifatiuspark</name><type>Halte</type></wpt>
+  <wpt lat="53.215581" lon="5.780688"><name>Leeuwarden, De Bontekoe</name><type>Halte</type></wpt>
+  <wpt lat="53.221188" lon="5.780514"><name>Leeuwarden, Vliegveld</name><type>Halte</type></wpt>
+  <wpt lat="53.308368" lon="5.780646"><name>Hallum, Hallum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.340181" lon="5.822960"><name>Ferwert, Ferwert Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.368081" lon="5.895821"><name>Holwert, Holwert Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.394247" lon="5.880240"><name>Holwert, Veerdam</name><type>Halte</type></wpt>
   <trk><name>Lijn 66 - Leeuwarden, Busstation naar Holwert, Veerdam</name><trkseg>
     <trkpt lat="53.1964421" lon="5.7912270"/>
     <trkpt lat="53.1964151" lon="5.7912417"/>

@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 37 - Zoutkamp, Marnestraat naar Zuidhorn, Station</name></metadata>
+  <wpt lat="53.337842" lon="6.302825"><name>Zoutkamp, Marnestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.339370" lon="6.300910"><name>Zoutkamp, S H Woldringhstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.307201" lon="6.264141"><name>Munnekezijl, Oude dijk</name><type>Halte</type></wpt>
+  <wpt lat="53.304198" lon="6.268230"><name>Munnekezijl, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.302707" lon="6.272793"><name>Munnekezijl, Driesprong</name><type>Halte</type></wpt>
+  <wpt lat="53.300536" lon="6.277086"><name>Pieterzijl, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.298050" lon="6.282649"><name>Pieterzijl, Wester Waarddijk 16</name><type>Halte</type></wpt>
+  <wpt lat="53.295074" lon="6.290068"><name>Kommerzijl, Wester Waarddijk</name><type>Halte</type></wpt>
+  <wpt lat="53.294816" lon="6.296524"><name>t Hoekje, 't Hoekje</name><type>Halte</type></wpt>
+  <wpt lat="53.292221" lon="6.311197"><name>Kommerzijl, Ooster Waarddijk</name><type>Halte</type></wpt>
+  <wpt lat="53.290440" lon="6.319061"><name>Kommerzijl, De Ruige Waard</name><type>Halte</type></wpt>
+  <wpt lat="53.286154" lon="6.323611"><name>Kommerzijl, De Hoogte</name><type>Halte</type></wpt>
+  <wpt lat="53.273156" lon="6.333254"><name>Kommerzijl, Lageweg</name><type>Halte</type></wpt>
+  <wpt lat="53.266528" lon="6.337496"><name>Niezijl, Willem Lodewijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.263727" lon="6.315930"><name>Grijpskerk, De Vereniging</name><type>Halte</type></wpt>
+  <wpt lat="53.263721" lon="6.312452"><name>Grijpskerk, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.259679" lon="6.311691"><name>Grijpskerk, De Roder</name><type>Halte</type></wpt>
+  <wpt lat="53.266051" lon="6.343834"><name>Niezijl, Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.264171" lon="6.373009"><name>Niezijl, Balmahuisterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.262807" lon="6.388500"><name>Noordhorn, Langestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.248757" lon="6.405808"><name>Zuidhorn, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 37 - Zoutkamp, Marnestraat naar Zuidhorn, Station</name><trkseg>
     <trkpt lat="53.3378604" lon="6.3028294"/>
     <trkpt lat="53.3378505" lon="6.3029493"/>

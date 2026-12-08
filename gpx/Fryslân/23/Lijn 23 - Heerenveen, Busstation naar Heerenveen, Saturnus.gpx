@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 23 - Heerenveen, Busstation naar Heerenveen, Saturnus</name></metadata>
+  <wpt lat="52.960016" lon="5.916905"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962001" lon="5.921332"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.963879" lon="5.928484"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.966915" lon="5.933692"><name>Heerenveen, Mercurius</name><type>Halte</type></wpt>
+  <wpt lat="52.972326" lon="5.932889"><name>Heerenveen, Saturnus</name><type>Halte</type></wpt>
   <trk><name>Lijn 23 - Heerenveen, Busstation naar Heerenveen, Saturnus</name><trkseg>
     <trkpt lat="52.9600048" lon="5.9168679"/>
     <trkpt lat="52.9600860" lon="5.9167796"/>

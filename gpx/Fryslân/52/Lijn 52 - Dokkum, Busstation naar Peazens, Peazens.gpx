@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 52 - Dokkum, Busstation naar Peazens, Peazens</name></metadata>
+  <wpt lat="53.329760" lon="6.001468"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.347859" lon="6.031775"><name>Wetsens, Wetsens</name><type>Halte</type></wpt>
+  <wpt lat="53.355455" lon="6.036079"><name>Wetsens, Nieuwhuisterpijp</name><type>Halte</type></wpt>
+  <wpt lat="53.364014" lon="6.046694"><name>Nijewier, Nijewier</name><type>Halte</type></wpt>
+  <wpt lat="53.378411" lon="6.056080"><name>Easternijtsjerk, Nijkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.380951" lon="6.087001"><name>Ljussens, Ljussens</name><type>Halte</type></wpt>
+  <wpt lat="53.401558" lon="6.085998"><name>Peazens, Peazens</name><type>Halte</type></wpt>
   <trk><name>Lijn 52 - Dokkum, Busstation naar Peazens, Peazens</name><trkseg>
     <trkpt lat="53.3297504" lon="6.0013943"/>
     <trkpt lat="53.3298855" lon="6.0013212"/>

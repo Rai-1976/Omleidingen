@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 173 - Emmen, Station naar Ter Apel, Industrieweg</name></metadata>
+  <wpt lat="52.790390" lon="6.898821"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.789239" lon="6.893203"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.785363" lon="6.891568"><name>Emmen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.779726" lon="6.891900"><name>Emmen, Holdert</name><type>Halte</type></wpt>
+  <wpt lat="52.779213" lon="6.897535"><name>Emmen, Wilhelminastraat</name><type>Halte</type></wpt>
+  <wpt lat="52.779040" lon="6.904125"><name>Emmen, Van Schaikweg</name><type>Halte</type></wpt>
+  <wpt lat="52.778923" lon="6.907911"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.778811" lon="6.918062"><name>Emmen, Oude Meerdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.779098" lon="6.921738"><name>Emmen, Winkelcentrum Angelslo</name><type>Halte</type></wpt>
+  <wpt lat="52.780285" lon="6.928001"><name>Emmen, Dingspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780482" lon="6.934379"><name>Emmen, Kerspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.779497" lon="6.936895"><name>Emmen, Boerschaplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.873892" lon="7.047557"><name>Ter Apel, A.G. Wildervanckweg</name><type>Halte</type></wpt>
+  <wpt lat="52.876130" lon="7.049392"><name>Ter Apel, Viaductstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.885960" lon="7.050476"><name>Ter Apel, Industrieweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 173 - Emmen, Station naar Ter Apel, Industrieweg</name><trkseg>
     <trkpt lat="52.7904000" lon="6.8988210"/>
     <trkpt lat="52.7903811" lon="6.8988945"/>

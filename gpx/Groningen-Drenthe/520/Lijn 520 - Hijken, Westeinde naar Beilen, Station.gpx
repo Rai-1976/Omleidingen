@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 520 - Hijken, Westeinde naar Beilen, Station</name></metadata>
+  <wpt lat="52.894837" lon="6.498564"><name>Hijken, Westeinde</name><type>Halte</type></wpt>
+  <wpt lat="52.863960" lon="6.510298"><name>Beilen, Berkenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.864144" lon="6.513376"><name>Beilen, Sportlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.860875" lon="6.515297"><name>Beilen, Karspelstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.857171" lon="6.510512"><name>Beilen, Het Spiek</name><type>Halte</type></wpt>
+  <wpt lat="52.855075" lon="6.520737"><name>Beilen, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 520 - Hijken, Westeinde naar Beilen, Station</name><trkseg>
     <trkpt lat="52.8948709" lon="6.4985087"/>
     <trkpt lat="52.8952139" lon="6.4993199"/>

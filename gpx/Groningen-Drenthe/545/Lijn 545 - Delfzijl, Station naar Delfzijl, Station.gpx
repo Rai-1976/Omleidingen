@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 545 - Delfzijl, Station naar Delfzijl, Station</name></metadata>
+  <wpt lat="53.333615" lon="6.924731"><name>Delfzijl, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.335806" lon="6.925359"><name>Delfzijl, MuzeeAquarium</name><type>Halte</type></wpt>
+  <wpt lat="53.334840" lon="6.920465"><name>Delfzijl, Polarispark</name><type>Halte</type></wpt>
+  <wpt lat="53.336997" lon="6.914133"><name>Delfzijl, Kwelderland</name><type>Halte</type></wpt>
+  <wpt lat="53.335992" lon="6.910072"><name>Delfzijl, De Wending</name><type>Halte</type></wpt>
+  <wpt lat="53.334400" lon="6.905975"><name>Delfzijl, De Platen</name><type>Halte</type></wpt>
+  <wpt lat="53.328992" lon="6.907997"><name>Delfzijl, Botterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.326679" lon="6.904887"><name>Delfzijl, Ringoven</name><type>Halte</type></wpt>
+  <wpt lat="53.325993" lon="6.892402"><name>Delfzijl, Geerstuk</name><type>Halte</type></wpt>
+  <wpt lat="53.318999" lon="6.888021"><name>Delfzijl, Speenkruid</name><type>Halte</type></wpt>
+  <wpt lat="53.316123" lon="6.895548"><name>Delfzijl, Ploeg</name><type>Halte</type></wpt>
+  <wpt lat="53.317849" lon="6.900431"><name>Delfzijl, Kraaienbos</name><type>Halte</type></wpt>
+  <wpt lat="53.318601" lon="6.902242"><name>Delfzijl, Valkenhorst</name><type>Halte</type></wpt>
+  <wpt lat="53.319554" lon="6.910515"><name>Delfzijl, Vliethoven</name><type>Halte</type></wpt>
+  <wpt lat="53.320145" lon="6.920711"><name>Delfzijl, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.320573" lon="6.927215"><name>Farmsum, H. Jagerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.323549" lon="6.928924"><name>Farmsum, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.325869" lon="6.926681"><name>Farmsum, Nieuwstad</name><type>Halte</type></wpt>
+  <wpt lat="53.327651" lon="6.925695"><name>Delfzijl, Nieuweweg</name><type>Halte</type></wpt>
+  <wpt lat="53.330138" lon="6.922723"><name>Delfzijl, Buitensingel</name><type>Halte</type></wpt>
+  <wpt lat="53.331329" lon="6.924759"><name>Delfzijl, Commandementsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.333616" lon="6.924623"><name>Delfzijl, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 545 - Delfzijl, Station naar Delfzijl, Station</name><trkseg>
     <trkpt lat="53.3335914" lon="6.9247227"/>
     <trkpt lat="53.3335839" lon="6.9246024"/>

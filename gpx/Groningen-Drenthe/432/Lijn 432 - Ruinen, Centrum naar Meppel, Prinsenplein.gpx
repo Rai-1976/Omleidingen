@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 432 - Ruinen, Centrum naar Meppel, Prinsenplein</name></metadata>
+  <wpt lat="52.764163" lon="6.360282"><name>Ruinen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.697105" lon="6.194283"><name>Meppel, Prinsenplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 432 - Ruinen, Centrum naar Meppel, Prinsenplein</name><trkseg>
     <trkpt lat="52.7642097" lon="6.3602468"/>
     <trkpt lat="52.7642355" lon="6.3603807"/>

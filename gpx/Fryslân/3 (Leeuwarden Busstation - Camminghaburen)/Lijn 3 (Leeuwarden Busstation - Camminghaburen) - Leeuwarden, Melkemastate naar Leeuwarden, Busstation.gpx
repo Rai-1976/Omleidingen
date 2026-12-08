@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 3 (Leeuwarden Busstation - Camminghaburen) - Leeuwarden, Melkemastate naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.205962" lon="5.840256"><name>Leeuwarden, Melkemastate</name><type>Halte</type></wpt>
+  <wpt lat="53.207196" lon="5.839566"><name>Leeuwarden, Gratingastins</name><type>Halte</type></wpt>
+  <wpt lat="53.208703" lon="5.839403"><name>Leeuwarden, Parkflat</name><type>Halte</type></wpt>
+  <wpt lat="53.209719" lon="5.837333"><name>Leeuwarden, Wijlaarderhof</name><type>Halte</type></wpt>
+  <wpt lat="53.211587" lon="5.835495"><name>Leeuwarden, Oenemastate</name><type>Halte</type></wpt>
+  <wpt lat="53.211227" lon="5.828576"><name>Leeuwarden, Kalverdijkje</name><type>Halte</type></wpt>
+  <wpt lat="53.209935" lon="5.824501"><name>Leeuwarden, Egelantierstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.208593" lon="5.821305"><name>Leeuwarden, Wijkcentrum Schieringen</name><type>Halte</type></wpt>
+  <wpt lat="53.205175" lon="5.819864"><name>Leeuwarden, Archipelweg</name><type>Halte</type></wpt>
+  <wpt lat="53.202666" lon="5.816439"><name>Leeuwarden, Franklinstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202947" lon="5.812928"><name>Leeuwarden, Vliet</name><type>Halte</type></wpt>
+  <wpt lat="53.200869" lon="5.808635"><name>Leeuwarden, Koepelkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.199586" lon="5.799517"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.198705" lon="5.796890"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 3 (Leeuwarden Busstation - Camminghaburen) - Leeuwarden, Melkemastate naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.2058908" lon="5.8402106"/>
     <trkpt lat="53.2059458" lon="5.8399119"/>

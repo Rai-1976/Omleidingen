@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 77 - Gieten, P+R Gieten naar Bareveld, N33 - variant 2</name></metadata>
+  <wpt lat="53.009415" lon="6.751045"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="53.051869" lon="6.853216"><name>Bareveld, N33</name><type>Halte</type></wpt>
   <trk><name>Lijn 77 - Gieten, P+R Gieten naar Bareveld, N33 - variant 2</name><trkseg>
     <trkpt lat="53.0094388" lon="6.7510721"/>
     <trkpt lat="53.0094205" lon="6.7511013"/>

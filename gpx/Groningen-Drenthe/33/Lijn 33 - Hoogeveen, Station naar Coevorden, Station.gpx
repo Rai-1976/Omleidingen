@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 33 - Hoogeveen, Station naar Coevorden, Station</name></metadata>
+  <wpt lat="52.732998" lon="6.473717"><name>Hoogeveen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.734581" lon="6.481285"><name>Hoogeveen, Scholen Voltastraat</name><type>Halte</type></wpt>
+  <wpt lat="52.729770" lon="6.490255"><name>Hoogeveen, Newtonstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.720658" lon="6.493872"><name>Hoogeveen, Wolfsbosstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.720583" lon="6.499983"><name>Hoogeveen, Valkenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.720500" lon="6.506228"><name>Hoogeveen, Buizerdlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.718957" lon="6.516446"><name>Hoogeveen, Mr. Cramerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.709646" lon="6.516882"><name>Hoogeveen, Buitenvaart</name><type>Halte</type></wpt>
+  <wpt lat="52.706829" lon="6.518765"><name>Hollandscheveld, Hollandschedijk</name><type>Halte</type></wpt>
+  <wpt lat="52.706523" lon="6.528177"><name>Hollandscheveld, Opgaande 71</name><type>Halte</type></wpt>
+  <wpt lat="52.706371" lon="6.532819"><name>Hollandscheveld, 't Hoekje</name><type>Halte</type></wpt>
+  <wpt lat="52.704098" lon="6.533634"><name>Hollandscheveld, Riegshoogtendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.695763" lon="6.532963"><name>Zuideropgaande, Jan Wintersdijkje</name><type>Halte</type></wpt>
+  <wpt lat="52.684286" lon="6.537457"><name>Hollandscheveld, Carstensdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.683124" lon="6.562382"><name>Hollandscheveld, Carstensdijk 27</name><type>Halte</type></wpt>
+  <wpt lat="52.682663" lon="6.574920"><name>Elim, Carstenswijk</name><type>Halte</type></wpt>
+  <wpt lat="52.682506" lon="6.578569"><name>Elim, Carstensdijk 150</name><type>Halte</type></wpt>
+  <wpt lat="52.682314" lon="6.583294"><name>Elim, v Leeuwenstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.682034" lon="6.590504"><name>Elim, Barsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.681584" lon="6.601365"><name>Nieuwlande, Rauweveldweg</name><type>Halte</type></wpt>
+  <wpt lat="52.681268" lon="6.609560"><name>Nieuwlande, Viersprong</name><type>Halte</type></wpt>
+  <wpt lat="52.680009" lon="6.618328"><name>Dalerpeel, Steigerwijk 93</name><type>Halte</type></wpt>
+  <wpt lat="52.679568" lon="6.640949"><name>Dalerpeel, Steigerwijk 54</name><type>Halte</type></wpt>
+  <wpt lat="52.678925" lon="6.658939"><name>Dalerpeel, Viersprong</name><type>Halte</type></wpt>
+  <wpt lat="52.666118" lon="6.651301"><name>Dalerpeel, Nieuwe Krim</name><type>Halte</type></wpt>
+  <wpt lat="52.662405" lon="6.667456"><name>Steenwijksmoer, Veenschapsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.663501" lon="6.682817"><name>Steenwijksmoer, Hoofdweg</name><type>Halte</type></wpt>
+  <wpt lat="52.665384" lon="6.690745"><name>Steenwijksmoer, Hoofdweg 68</name><type>Halte</type></wpt>
+  <wpt lat="52.669806" lon="6.698512"><name>Steenwijksmoer, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.674645" lon="6.719459"><name>Coevorden, Dwarspad</name><type>Halte</type></wpt>
+  <wpt lat="52.668348" lon="6.732179"><name>Coevorden, J. Smitstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.663711" lon="6.735976"><name>Coevorden, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 33 - Hoogeveen, Station naar Coevorden, Station</name><trkseg>
     <trkpt lat="52.7329949" lon="6.4736767"/>
     <trkpt lat="52.7330578" lon="6.4736782"/>

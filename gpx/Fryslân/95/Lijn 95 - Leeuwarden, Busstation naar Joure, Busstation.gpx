@@ -1,6 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 95 - Leeuwarden, Busstation naar Joure, Busstation</name></metadata>
+  <wpt lat="53.196460" lon="5.791482"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197126" lon="5.782899"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.189359" lon="5.785794"><name>Leeuwarden, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.185856" lon="5.796723"><name>Leeuwarden, Oostergoplein</name><type>Halte</type></wpt>
+  <wpt lat="53.181934" lon="5.796494"><name>Goutum, Goutum</name><type>Halte</type></wpt>
+  <wpt lat="53.172270" lon="5.791435"><name>Leeuwarden, Goutum Súd</name><type>Halte</type></wpt>
+  <wpt lat="53.166895" lon="5.791748"><name>Leeuwarden, Techum</name><type>Halte</type></wpt>
+  <wpt lat="53.146319" lon="5.796724"><name>Wirdum Fr, Wirdum Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.148455" lon="5.781348"><name>Wytgaard, Weidumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.141779" lon="5.783813"><name>Wytgaard, Wytgaard</name><type>Halte</type></wpt>
+  <wpt lat="53.132368" lon="5.782038"><name>Wytgaard, 't Bruine Paardje</name><type>Halte</type></wpt>
+  <wpt lat="53.115238" lon="5.780329"><name>Reduzum, Reduzum</name><type>Halte</type></wpt>
+  <wpt lat="53.107652" lon="5.783593"><name>Reduzum, Blauwe Tent</name><type>Halte</type></wpt>
+  <wpt lat="53.100218" lon="5.787001"><name>Friens, Friens</name><type>Halte</type></wpt>
+  <wpt lat="53.085096" lon="5.791876"><name>Jirnsum, Learewei</name><type>Halte</type></wpt>
+  <wpt lat="53.082067" lon="5.792251"><name>Jirnsum, Douwemastrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.074752" lon="5.794378"><name>Jirnsum, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.069694" lon="5.802311"><name>Jirnsum, Wjitteringswei</name><type>Halte</type></wpt>
+  <wpt lat="53.063593" lon="5.812396"><name>Akkrum, Oudeschouw</name><type>Halte</type></wpt>
+  <wpt lat="53.056514" lon="5.819829"><name>Akkrum, Meskenwier</name><type>Halte</type></wpt>
+  <wpt lat="53.053095" lon="5.808118"><name>Akkrum, Slachtegat</name><type>Halte</type></wpt>
+  <wpt lat="53.045495" lon="5.783694"><name>Terherne, Jachthaven</name><type>Halte</type></wpt>
+  <wpt lat="53.042360" lon="5.780609"><name>Terherne, Koailân</name><type>Halte</type></wpt>
+  <wpt lat="53.039860" lon="5.781789"><name>Terherne, Gravinnewei</name><type>Halte</type></wpt>
+  <wpt lat="53.032215" lon="5.780562"><name>Terherne, Sâltpoel</name><type>Halte</type></wpt>
+  <wpt lat="53.027496" lon="5.780951"><name>Terkaple, Hearresyl</name><type>Halte</type></wpt>
+  <wpt lat="53.023505" lon="5.778322"><name>Terkaple, Hoek Terkaple</name><type>Halte</type></wpt>
+  <wpt lat="53.014775" lon="5.776992"><name>Goingarijp, Goingarijp</name><type>Halte</type></wpt>
+  <wpt lat="53.009435" lon="5.785883"><name>Terkaple, Terkaple</name><type>Halte</type></wpt>
+  <wpt lat="53.004960" lon="5.788643"><name>Akmarijp, Akmarijp</name><type>Halte</type></wpt>
+  <wpt lat="52.994154" lon="5.787307"><name>Akmarijp, Langedyk</name><type>Halte</type></wpt>
+  <wpt lat="52.990258" lon="5.783280"><name>Broek, Broek Noord</name><type>Halte</type></wpt>
+  <wpt lat="52.980261" lon="5.790532"><name>Snikzwaag, Snikzwaag</name><type>Halte</type></wpt>
+  <wpt lat="52.976371" lon="5.794915"><name>Joure, Douwe Egberts</name><type>Halte</type></wpt>
+  <wpt lat="52.974859" lon="5.798280"><name>Joure, Tolhûswei</name><type>Halte</type></wpt>
+  <wpt lat="52.972419" lon="5.802172"><name>Joure, Sloep</name><type>Halte</type></wpt>
+  <wpt lat="52.969459" lon="5.805761"><name>Joure, Eeltsjebaes</name><type>Halte</type></wpt>
+  <wpt lat="52.967614" lon="5.803883"><name>Joure, Elias Annes Borgerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.964405" lon="5.801710"><name>Joure, De Merk</name><type>Halte</type></wpt>
+  <wpt lat="52.962131" lon="5.806970"><name>Joure, Koningin Wilhelminalaan</name><type>Halte</type></wpt>
+  <wpt lat="52.959071" lon="5.813221"><name>Joure, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 95 - Leeuwarden, Busstation naar Joure, Busstation</name><trkseg>
     <trkpt lat="53.1964681" lon="5.7914966"/>
     <trkpt lat="53.1964591" lon="5.7915115"/>

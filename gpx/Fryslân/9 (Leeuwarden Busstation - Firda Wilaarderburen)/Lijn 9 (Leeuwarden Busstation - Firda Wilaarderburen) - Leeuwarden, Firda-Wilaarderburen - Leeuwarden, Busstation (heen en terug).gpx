@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 9 (Leeuwarden Busstation - Firda Wilaarderburen) - Leeuwarden, Firda/Wilaarderburen - Leeuwarden, Busstation (heen en terug)</name></metadata>
+  <wpt lat="53.204247" lon="5.831507"><name>Leeuwarden, Firda/Wilaarderburen</name><type>Halte</type></wpt>
+  <wpt lat="53.205654" lon="5.837989"><name>Leeuwarden, Melkemastate</name><type>Halte</type></wpt>
+  <wpt lat="53.204723" lon="5.827426"><name>Leeuwarden, Scholengemeenschap Comenius</name><type>Halte</type></wpt>
+  <wpt lat="53.204584" lon="5.823748"><name>Leeuwarden, Dennenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204485" lon="5.820365"><name>Leeuwarden, Esdoornstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202666" lon="5.816439"><name>Leeuwarden, Franklinstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202947" lon="5.812928"><name>Leeuwarden, Vliet</name><type>Halte</type></wpt>
+  <wpt lat="53.200869" lon="5.808635"><name>Leeuwarden, Koepelkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.199586" lon="5.799517"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.198705" lon="5.796890"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196353" lon="5.790554"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197905" lon="5.796764"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.199729" lon="5.799638"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.202782" lon="5.803131"><name>Leeuwarden, Oosterkade</name><type>Halte</type></wpt>
+  <wpt lat="53.202643" lon="5.809154"><name>Leeuwarden, Bote van Bolswertstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.202871" lon="5.812988"><name>Leeuwarden, Vliet</name><type>Halte</type></wpt>
+  <wpt lat="53.202586" lon="5.816927"><name>Leeuwarden, Franklinstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204416" lon="5.820603"><name>Leeuwarden, Esdoornstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204527" lon="5.823925"><name>Leeuwarden, Dennenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204660" lon="5.827498"><name>Leeuwarden, Scholengemeenschap Comenius</name><type>Halte</type></wpt>
+  <wpt lat="53.204247" lon="5.831507"><name>Leeuwarden, Firda/Wilaarderburen</name><type>Halte</type></wpt>
   <trk><name>Lijn 9 (Leeuwarden Busstation - Firda Wilaarderburen) - Leeuwarden, Firda/Wilaarderburen - Leeuwarden, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="53.2042881" lon="5.8314687"/>
     <trkpt lat="53.2043764" lon="5.8318887"/>

@@ -1,6 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 60 - Leeuwarden, Busstation - Dokkum, Busstation (heen en terug)</name></metadata>
+  <wpt lat="53.196364" lon="5.790652"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.203697" lon="5.787643"><name>Leeuwarden, Harlingersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.206187" lon="5.787322"><name>Leeuwarden, Hoek Spanjaardslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.209828" lon="5.784018"><name>Leeuwarden, Sint Bonifatiuspark</name><type>Halte</type></wpt>
+  <wpt lat="53.215581" lon="5.780688"><name>Leeuwarden, De Bontekoe</name><type>Halte</type></wpt>
+  <wpt lat="53.221188" lon="5.780514"><name>Leeuwarden, Vliegveld</name><type>Halte</type></wpt>
+  <wpt lat="53.229849" lon="5.778212"><name>Jelsum, Vijverzathe</name><type>Halte</type></wpt>
+  <wpt lat="53.235381" lon="5.776540"><name>Jelsum, Jelsum</name><type>Halte</type></wpt>
+  <wpt lat="53.241921" lon="5.774112"><name>Koarnjum, Weg naar Koarnjum</name><type>Halte</type></wpt>
+  <wpt lat="53.252311" lon="5.770415"><name>Stiens, Menno van Coehoornwei</name><type>Halte</type></wpt>
+  <wpt lat="53.256855" lon="5.765480"><name>Stiens, Wythusterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.258583" lon="5.760251"><name>Stiens, Uniawei</name><type>Halte</type></wpt>
+  <wpt lat="53.261316" lon="5.758551"><name>Stiens, Langebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.265419" lon="5.759456"><name>Stiens, Lege Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="53.278082" lon="5.762046"><name>Feinsum, Feinsum</name><type>Halte</type></wpt>
+  <wpt lat="53.290075" lon="5.768066"><name>Hijum, Hijum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.308368" lon="5.780646"><name>Hallum, Hallum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.322728" lon="5.797422"><name>Marrum, Marrum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.340181" lon="5.822960"><name>Ferwert, Ferwert Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.348531" lon="5.846020"><name>Blije, Ferwerterrijp</name><type>Halte</type></wpt>
+  <wpt lat="53.354808" lon="5.860835"><name>Blije, Blije Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.368081" lon="5.895821"><name>Holwert, Holwert Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.370081" lon="5.901025"><name>Holwert, De Polle</name><type>Halte</type></wpt>
+  <wpt lat="53.384780" lon="5.949279"><name>Ternaard, Visbuurt</name><type>Halte</type></wpt>
+  <wpt lat="53.381400" lon="5.962804"><name>Ternaard, Stationsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.377989" lon="5.963961"><name>Ternaard, Hantumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.363467" lon="5.971773"><name>Hantum, Hantum</name><type>Halte</type></wpt>
+  <wpt lat="53.362215" lon="5.979867"><name>Hantum, Dokkumerwei</name><type>Halte</type></wpt>
+  <wpt lat="53.346033" lon="5.995891"><name>Aalsum, Tiltsjebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.332354" lon="5.998309"><name>Dokkum, Weeshuislanden</name><type>Halte</type></wpt>
+  <wpt lat="53.330069" lon="6.001220"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.330037" lon="6.001669"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.333245" lon="5.998037"><name>Dokkum, Weeshuislanden</name><type>Halte</type></wpt>
+  <wpt lat="53.345780" lon="5.996262"><name>Aalsum, Tiltsjebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.362367" lon="5.979914"><name>Hantum, Dokkumerwei</name><type>Halte</type></wpt>
+  <wpt lat="53.363542" lon="5.971638"><name>Hantum, Hantum</name><type>Halte</type></wpt>
+  <wpt lat="53.378213" lon="5.964129"><name>Ternaard, Hantumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.381462" lon="5.962986"><name>Ternaard, Stationsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.384887" lon="5.949505"><name>Ternaard, Visbuurt</name><type>Halte</type></wpt>
+  <wpt lat="53.370169" lon="5.900946"><name>Holwert, De Polle</name><type>Halte</type></wpt>
+  <wpt lat="53.368081" lon="5.895819"><name>Holwert, Holwert Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.354808" lon="5.860835"><name>Blije, Blije Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.348079" lon="5.844409"><name>Blije, Ferwerterrijp</name><type>Halte</type></wpt>
+  <wpt lat="53.340180" lon="5.822961"><name>Ferwert, Ferwert Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.322730" lon="5.797423"><name>Marrum, Marrum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.308212" lon="5.780783"><name>Hallum, Hallum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.289181" lon="5.766888"><name>Hijum, Hijum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.277054" lon="5.761384"><name>Feinsum, Feinsum</name><type>Halte</type></wpt>
+  <wpt lat="53.265483" lon="5.759306"><name>Stiens, Lege Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="53.261362" lon="5.758267"><name>Stiens, Langebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.258552" lon="5.760191"><name>Stiens, Uniawei</name><type>Halte</type></wpt>
+  <wpt lat="53.256612" lon="5.765583"><name>Stiens, Wythusterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.252185" lon="5.770339"><name>Stiens, Menno van Coehoornwei</name><type>Halte</type></wpt>
+  <wpt lat="53.242993" lon="5.773148"><name>Koarnjum, Weg naar Koarnjum</name><type>Halte</type></wpt>
+  <wpt lat="53.236486" lon="5.776415"><name>Jelsum, Jelsum</name><type>Halte</type></wpt>
+  <wpt lat="53.229472" lon="5.778134"><name>Jelsum, Vijverzathe</name><type>Halte</type></wpt>
+  <wpt lat="53.219949" lon="5.780428"><name>Leeuwarden, Vliegveld</name><type>Halte</type></wpt>
+  <wpt lat="53.214197" lon="5.780645"><name>Leeuwarden, De Bontekoe</name><type>Halte</type></wpt>
+  <wpt lat="53.209360" lon="5.784238"><name>Leeuwarden, Sint Bonifatiuspark</name><type>Halte</type></wpt>
+  <wpt lat="53.206331" lon="5.787054"><name>Leeuwarden, Hoek Spanjaardslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.203490" lon="5.787566"><name>Leeuwarden, Harlingersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 60 - Leeuwarden, Busstation - Dokkum, Busstation (heen en terug)</name><trkseg>
     <trkpt lat="53.1963721" lon="5.7906727"/>
     <trkpt lat="53.1963540" lon="5.7907025"/>

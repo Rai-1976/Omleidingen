@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 173 - Ter Apel, Industrieweg naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.885960" lon="7.050476"><name>Ter Apel, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.885115" lon="7.062287"><name>Ter Apel, Steenbraam</name><type>Halte</type></wpt>
+  <wpt lat="52.883475" lon="7.065175"><name>Ter Apel, Vogelheem</name><type>Halte</type></wpt>
+  <wpt lat="52.881267" lon="7.065269"><name>Ter Apel, Heemborg</name><type>Halte</type></wpt>
+  <wpt lat="52.877365" lon="7.065368"><name>Ter Apel, Stationsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.875353" lon="7.062354"><name>Ter Apel, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.876186" lon="7.059397"><name>Ter Apel, Korenakker</name><type>Halte</type></wpt>
+  <wpt lat="52.878400" lon="7.059223"><name>Ter Apel, Kloosterheerd</name><type>Halte</type></wpt>
+  <wpt lat="52.879802" lon="7.052069"><name>Ter Apel, Ds. Fleischerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.876174" lon="7.049251"><name>Ter Apel, Viaductstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.873984" lon="7.047275"><name>Ter Apel, A.G. Wildervanckweg</name><type>Halte</type></wpt>
+  <wpt lat="52.785855" lon="6.948787"><name>Emmen, De Horst</name><type>Halte</type></wpt>
+  <wpt lat="52.777687" lon="6.939748"><name>Emmen, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="52.780096" lon="6.937464"><name>Emmen, Boerschaplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780802" lon="6.932793"><name>Emmen, Kerspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780300" lon="6.925968"><name>Emmen, Dingspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.779832" lon="6.923917"><name>Emmen, Winkelcentrum Angelslo</name><type>Halte</type></wpt>
+  <wpt lat="52.778908" lon="6.916367"><name>Emmen, Oude Meerdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.779074" lon="6.909362"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.779240" lon="6.903981"><name>Emmen, Van Schaikweg</name><type>Halte</type></wpt>
+  <wpt lat="52.779350" lon="6.895660"><name>Emmen, Wilhelminastraat</name><type>Halte</type></wpt>
+  <wpt lat="52.780899" lon="6.892259"><name>Emmen, Holdert</name><type>Halte</type></wpt>
+  <wpt lat="52.785462" lon="6.892131"><name>Emmen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.788797" lon="6.892619"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 173 - Ter Apel, Industrieweg naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.8860007" lon="7.0504677"/>
     <trkpt lat="52.8860110" lon="7.0510179"/>

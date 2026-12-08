@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 117 - Wolvega, Station naar Noordwolde, Vlechtmuseum</name></metadata>
+  <wpt lat="52.879909" lon="6.004300"><name>Wolvega, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.884449" lon="6.004707"><name>Wolvega, Om den Noort</name><type>Halte</type></wpt>
+  <wpt lat="52.891191" lon="6.053832"><name>Oldeholtpade, Oldeholtpade Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.910058" lon="6.081482"><name>Nijeholtpade, Nijeholtpade Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.932728" lon="6.133858"><name>Oldeberkoop, Oldeberkoop Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="52.911150" lon="6.151634"><name>Zandhuizen, Zandhuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.894749" lon="6.147961"><name>Noordwolde, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.892287" lon="6.144158"><name>Noordwolde, Vlechtmuseum</name><type>Halte</type></wpt>
   <trk><name>Lijn 117 - Wolvega, Station naar Noordwolde, Vlechtmuseum</name><trkseg>
     <trkpt lat="52.8799455" lon="6.0043863"/>
     <trkpt lat="52.8798098" lon="6.0045478"/>

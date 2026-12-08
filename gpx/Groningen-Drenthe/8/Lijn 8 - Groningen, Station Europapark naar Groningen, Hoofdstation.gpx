@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 8 - Groningen, Station Europapark naar Groningen, Hoofdstation</name></metadata>
+  <wpt lat="53.204768" lon="6.587068"><name>Groningen, Station Europapark</name><type>Halte</type></wpt>
+  <wpt lat="53.202212" lon="6.593258"><name>Groningen, Sportcentrum Europapark</name><type>Halte</type></wpt>
+  <wpt lat="53.199246" lon="6.591671"><name>Groningen, Händellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.195702" lon="6.593895"><name>Groningen, Nolenslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193061" lon="6.595223"><name>Groningen, Saaksumborg</name><type>Halte</type></wpt>
+  <wpt lat="53.192404" lon="6.592595"><name>Groningen, Esserhaag</name><type>Halte</type></wpt>
+  <wpt lat="53.193273" lon="6.586667"><name>Groningen, Troelstralaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193642" lon="6.576395"><name>Groningen, H. Siccamasingel</name><type>Halte</type></wpt>
+  <wpt lat="53.192576" lon="6.574792"><name>Groningen, Geert Teispad</name><type>Halte</type></wpt>
+  <wpt lat="53.191141" lon="6.574961"><name>Groningen, Bordewijklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.190835" lon="6.570406"><name>Groningen, Vestdijklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193667" lon="6.569397"><name>Groningen, Van Lenneplaan</name><type>Halte</type></wpt>
+  <wpt lat="53.195004" lon="6.569885"><name>Groningen, P.C. Hooftlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197744" lon="6.569882"><name>Groningen, Jan Luykenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.199698" lon="6.567631"><name>Groningen, H. R. Holststraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204632" lon="6.563934"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209827" lon="6.564628"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 8 - Groningen, Station Europapark naar Groningen, Hoofdstation</name><trkseg>
     <trkpt lat="53.2047887" lon="6.5871228"/>
     <trkpt lat="53.2045347" lon="6.5873552"/>

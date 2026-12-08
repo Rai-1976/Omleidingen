@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 8 - Leeuwarden, Busstation naar Leeuwarden, Dragoonsplein</name></metadata>
+  <wpt lat="53.196396" lon="5.790929"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197905" lon="5.796764"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.199729" lon="5.799638"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.202782" lon="5.803131"><name>Leeuwarden, Oosterkade</name><type>Halte</type></wpt>
+  <wpt lat="53.205244" lon="5.803013"><name>Leeuwarden, Nieuwe Hoek</name><type>Halte</type></wpt>
+  <wpt lat="53.207980" lon="5.804237"><name>Leeuwarden, De Bleek</name><type>Halte</type></wpt>
+  <wpt lat="53.209375" lon="5.805785"><name>Leeuwarden, Azaleastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.211006" lon="5.803954"><name>Leeuwarden, Pioenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.212189" lon="5.803259"><name>Leeuwarden, Eebrug</name><type>Halte</type></wpt>
+  <wpt lat="53.213593" lon="5.805204"><name>Leeuwarden, Jan Evenhuisstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.215091" lon="5.808422"><name>Leeuwarden, Gebroeders Wierdastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.215352" lon="5.812550"><name>Leeuwarden, MFC Het Mozaïek</name><type>Halte</type></wpt>
+  <wpt lat="53.214542" lon="5.814472"><name>Leeuwarden, Canadezenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.215135" lon="5.816224"><name>Leeuwarden, Robinsonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.215373" lon="5.821694"><name>Leeuwarden, Dragoonsplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 8 - Leeuwarden, Busstation naar Leeuwarden, Dragoonsplein</name><trkseg>
     <trkpt lat="53.1964071" lon="5.7909424"/>
     <trkpt lat="53.1963890" lon="5.7909721"/>

@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 2 - Groningen, Zernike Noord naar Groningen, Station Europapark</name></metadata>
+  <wpt lat="53.244434" lon="6.530893"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.241126" lon="6.534019"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.239937" lon="6.535960"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.238491" lon="6.537014"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.233359" lon="6.539787"><name>Groningen, Kometenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.230870" lon="6.542891"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.232248" lon="6.550373"><name>Groningen, Elzenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.232125" lon="6.553277"><name>Groningen, Abeelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229976" lon="6.555664"><name>Groningen, Station Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.227402" lon="6.560277"><name>Groningen, Noorderplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.224181" lon="6.564240"><name>Groningen, Pijpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223805" lon="6.569317"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.221096" lon="6.574492"><name>Groningen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.220907" lon="6.577693"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.215338" lon="6.582228"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.211971" lon="6.587668"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.208969" lon="6.592213"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.207172" lon="6.589795"><name>Groningen, Boumaboulevard</name><type>Halte</type></wpt>
+  <wpt lat="53.204502" lon="6.587305"><name>Groningen, Station Europapark</name><type>Halte</type></wpt>
   <trk><name>Lijn 2 - Groningen, Zernike Noord naar Groningen, Station Europapark</name><trkseg>
     <trkpt lat="53.2444644" lon="6.5308925"/>
     <trkpt lat="53.2444545" lon="6.5309821"/>

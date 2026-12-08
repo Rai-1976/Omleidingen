@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 565 - Leens, Centrum naar Houwerzijl, Mr. S. de Jongestraat</name></metadata>
+  <wpt lat="53.360484" lon="6.374728"><name>Leens, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.388115" lon="6.375882"><name>Kruisweg, Hogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.388030" lon="6.383093"><name>Kloosterburen, Westerklooster</name><type>Halte</type></wpt>
+  <wpt lat="53.387723" lon="6.390442"><name>Kloosterburen, Kloostersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.387724" lon="6.396662"><name>Kloosterburen, Hoofdstraat 44</name><type>Halte</type></wpt>
+  <wpt lat="53.386860" lon="6.406446"><name>Kloosterburen, Molenrij</name><type>Halte</type></wpt>
+  <wpt lat="53.378939" lon="6.421108"><name>Kloosterburen, Nijenklooster</name><type>Halte</type></wpt>
+  <wpt lat="53.360927" lon="6.417338"><name>Wehe den Hoorn, Mernaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.359946" lon="6.421262"><name>Wehe den Hoorn, W.H. Timersmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.357072" lon="6.426218"><name>Wehe den Hoorn, 't Hoogje</name><type>Halte</type></wpt>
+  <wpt lat="53.341056" lon="6.425673"><name>Warfhuizen, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.335055" lon="6.387276"><name>Zuurdijk, Hoofdweg 19</name><type>Halte</type></wpt>
+  <wpt lat="53.337533" lon="6.377279"><name>Zuurdijk, Hoofdweg 50</name><type>Halte</type></wpt>
+  <wpt lat="53.335285" lon="6.361996"><name>Ewer, Hayemaheerd</name><type>Halte</type></wpt>
+  <wpt lat="53.335756" lon="6.340431"><name>Houwerzijl, Mr. S. de Jongestraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 565 - Leens, Centrum naar Houwerzijl, Mr. S. de Jongestraat</name><trkseg>
     <trkpt lat="53.3605195" lon="6.3747208"/>
     <trkpt lat="53.3604952" lon="6.3754863"/>

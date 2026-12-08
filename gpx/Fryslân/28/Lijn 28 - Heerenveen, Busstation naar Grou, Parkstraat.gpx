@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 28 - Heerenveen, Busstation naar Grou, Parkstraat</name></metadata>
+  <wpt lat="52.959860" lon="5.916679"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.965734" lon="5.913367"><name>Heerenveen, Thialfweg/Frisius MC</name><type>Halte</type></wpt>
+  <wpt lat="52.967862" lon="5.911731"><name>Heerenveen, Schans</name><type>Halte</type></wpt>
+  <wpt lat="52.971305" lon="5.911825"><name>Heerenveen, Motel</name><type>Halte</type></wpt>
+  <wpt lat="52.971225" lon="5.909636"><name>Heerenveen, Uhlweg</name><type>Halte</type></wpt>
+  <wpt lat="52.974137" lon="5.903255"><name>Heerenveen, Leeuwarderstraatweg</name><type>Halte</type></wpt>
+  <wpt lat="52.977776" lon="5.899278"><name>Heerenveen, Haven</name><type>Halte</type></wpt>
+  <wpt lat="52.983748" lon="5.894469"><name>Heerenveen, Windas</name><type>Halte</type></wpt>
+  <wpt lat="52.987872" lon="5.889598"><name>Heerenveen, Kostverloren</name><type>Halte</type></wpt>
+  <wpt lat="52.992729" lon="5.882252"><name>Haskerdijken, Nieuwebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.996633" lon="5.876875"><name>Haskerdijken, Stobbegasterpad</name><type>Halte</type></wpt>
+  <wpt lat="53.006661" lon="5.872668"><name>Haskerdijken, Hooibrug</name><type>Halte</type></wpt>
+  <wpt lat="53.014498" lon="5.870088"><name>Haskerdijken, Nauta Zathe</name><type>Halte</type></wpt>
+  <wpt lat="53.018799" lon="5.868750"><name>Haskerdijken, Van Sminiaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.027296" lon="5.860795"><name>Haskerdijken, Oude Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.031311" lon="5.852119"><name>Haskerdijken, Sythuzen</name><type>Halte</type></wpt>
+  <wpt lat="53.047828" lon="5.842588"><name>Akkrum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.048929" lon="5.838115"><name>Akkrum, Tsjerkebreed</name><type>Halte</type></wpt>
+  <wpt lat="53.047401" lon="5.835608"><name>Akkrum, Rakswâl</name><type>Halte</type></wpt>
+  <wpt lat="53.051841" lon="5.824271"><name>Akkrum, Jachthaven</name><type>Halte</type></wpt>
+  <wpt lat="53.056535" lon="5.820963"><name>Akkrum, Jinshuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.063954" lon="5.811922"><name>Akkrum, Oudeschouw</name><type>Halte</type></wpt>
+  <wpt lat="53.069783" lon="5.802476"><name>Jirnsum, Wjitteringswei</name><type>Halte</type></wpt>
+  <wpt lat="53.074773" lon="5.793988"><name>Jirnsum, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.081835" lon="5.791756"><name>Jirnsum, Douwemastrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.089777" lon="5.820355"><name>Grou, Station Grou-Jirnsum</name><type>Halte</type></wpt>
+  <wpt lat="53.091278" lon="5.825175"><name>Grou, Sporthal ZZ</name><type>Halte</type></wpt>
+  <wpt lat="53.092100" lon="5.831230"><name>Grou, Ghalinga</name><type>Halte</type></wpt>
+  <wpt lat="53.091764" lon="5.834720"><name>Grou, Oostergoostraat</name><type>Halte</type></wpt>
+  <wpt lat="53.089000" lon="5.838602"><name>Grou, De Boeijer</name><type>Halte</type></wpt>
+  <wpt lat="53.092705" lon="5.840208"><name>Grou, Meester P.J. Troelstrawei</name><type>Halte</type></wpt>
+  <wpt lat="53.094459" lon="5.839584"><name>Grou, Parkstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 28 - Heerenveen, Busstation naar Grou, Parkstraat</name><trkseg>
     <trkpt lat="52.9598439" lon="5.9166576"/>
     <trkpt lat="52.9599343" lon="5.9165396"/>

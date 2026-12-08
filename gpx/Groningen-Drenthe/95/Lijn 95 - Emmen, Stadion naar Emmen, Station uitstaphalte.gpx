@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 95 - Emmen, Stadion naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.774297" lon="6.943441"><name>Emmen, Stadion</name><type>Halte</type></wpt>
+  <wpt lat="52.777687" lon="6.939748"><name>Emmen, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="52.780096" lon="6.937464"><name>Emmen, Boerschaplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780802" lon="6.932793"><name>Emmen, Kerspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780300" lon="6.925968"><name>Emmen, Dingspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.779832" lon="6.923917"><name>Emmen, Winkelcentrum Angelslo</name><type>Halte</type></wpt>
+  <wpt lat="52.778908" lon="6.916367"><name>Emmen, Oude Meerdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.779008" lon="6.911362"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.782236" lon="6.910798"><name>Emmen, Boermarkeweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.785055" lon="6.911279"><name>Emmen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 95 - Emmen, Stadion naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.7742861" lon="6.9433503"/>
     <trkpt lat="52.7744574" lon="6.9433119"/>

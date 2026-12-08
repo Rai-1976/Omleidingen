@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 92 - Zurich, Kop Afsluitdijk naar Bolsward, Busstation</name></metadata>
+  <wpt lat="53.098262" lon="5.384635"><name>Zurich, Kop Afsluitdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.090796" lon="5.449812"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.076931" lon="5.477830"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.063097" lon="5.503965"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.063281" lon="5.509603"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 92 - Zurich, Kop Afsluitdijk naar Bolsward, Busstation</name><trkseg>
     <trkpt lat="53.0982797" lon="5.3846420"/>
     <trkpt lat="53.0982797" lon="5.3846868"/>

@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 14 - Stadskanaal, Busstation naar Winschoten, Station uitstaphalte</name></metadata>
+  <wpt lat="52.986748" lon="6.956764"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.985456" lon="6.961140"><name>Stadskanaal, Luxemburglaan</name><type>Halte</type></wpt>
+  <wpt lat="52.987098" lon="6.965948"><name>Stadskanaal, Eikenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.991047" lon="6.964024"><name>Stadskanaal, Europalaan</name><type>Halte</type></wpt>
+  <wpt lat="52.994860" lon="6.960408"><name>Stadskanaal, Henegouwenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.999980" lon="6.955613"><name>Stadskanaal, Waterland</name><type>Halte</type></wpt>
+  <wpt lat="53.052718" lon="6.996249"><name>Alteveer, Iepenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.051196" lon="7.001234"><name>Alteveer, Groene kruis</name><type>Halte</type></wpt>
+  <wpt lat="53.049622" lon="7.006441"><name>Alteveer, Keiweg</name><type>Halte</type></wpt>
+  <wpt lat="53.047750" lon="7.012703"><name>Alteveer, Beumeesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.046556" lon="7.016645"><name>Alteveer, Hochterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.044319" lon="7.023954"><name>Tange, Nieuwlandsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.038860" lon="7.034872"><name>Onstwedde, Verlengde Luringstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.038884" lon="7.040199"><name>Onstwedde, Boslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.036268" lon="7.042821"><name>Onstwedde, Jabbingelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.033471" lon="7.041549"><name>Onstwedde, Dorpsstraat 12</name><type>Halte</type></wpt>
+  <wpt lat="53.032706" lon="7.042378"><name>Onstwedde, Brink</name><type>Halte</type></wpt>
+  <wpt lat="53.031840" lon="7.049202"><name>Barlage, Barkhoornweg</name><type>Halte</type></wpt>
+  <wpt lat="53.027112" lon="7.054832"><name>Barlage, Oosterholtsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.024531" lon="7.058695"><name>Barlage, 2e Barlagerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.023900" lon="7.068289"><name>Smeerling, Onstwedderbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.025210" lon="7.079271"><name>Smeerling, Smeerling</name><type>Halte</type></wpt>
+  <wpt lat="53.024543" lon="7.095083"><name>Smeerling, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.025558" lon="7.104027"><name>Vlagtwedde, Prof. Scheershof</name><type>Halte</type></wpt>
+  <wpt lat="53.027723" lon="7.108257"><name>Vlagtwedde, Marke</name><type>Halte</type></wpt>
+  <wpt lat="53.031945" lon="7.103795"><name>Vlagtwedde, Wensenkampsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.034737" lon="7.102310"><name>Vlagtwedde, Molenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.066983" lon="7.080001"><name>Wedde, Lageweg</name><type>Halte</type></wpt>
+  <wpt lat="53.068715" lon="7.074026"><name>Wedde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.068332" lon="7.070621"><name>Wedde, De Burcht</name><type>Halte</type></wpt>
+  <wpt lat="53.070122" lon="7.061390"><name>Wedde, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.076814" lon="7.063433"><name>Wedderveer, Hoornderweg 9</name><type>Halte</type></wpt>
+  <wpt lat="53.080496" lon="7.064764"><name>Wedderveen, Oerdeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.086327" lon="7.069306"><name>Wedderveer, Eltjo Mulderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.088548" lon="7.070617"><name>Wedderveer, Albert Wubsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.094011" lon="7.071977"><name>Blijham, Louwdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.097737" lon="7.073252"><name>Blijham, Briolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.101308" lon="7.074585"><name>Blijham, Lutjeloosterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.106614" lon="7.073981"><name>Blijham, Raadhuisstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.110095" lon="7.071257"><name>Blijham, Kochspad</name><type>Halte</type></wpt>
+  <wpt lat="53.117182" lon="7.055698"><name>Blijham, Turfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.132983" lon="7.044686"><name>Winschoten, Blijhamsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.137184" lon="7.042132"><name>Winschoten, Vondellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.139077" lon="7.038565"><name>Winschoten, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 14 - Stadskanaal, Busstation naar Winschoten, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.9867736" lon="6.9568093"/>
     <trkpt lat="52.9867644" lon="6.9568239"/>

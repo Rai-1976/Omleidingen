@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (Vlieland-Dorp - Posthuys) - Vlieland, Dorp - Veerdam naar Vlieland, Posthuys - variant 3</name></metadata>
+  <wpt lat="53.296316" lon="5.075754"><name>Vlieland, Dorp - Veerdam</name><type>Halte</type></wpt>
+  <wpt lat="53.302662" lon="5.077417"><name>Vlieland, Kampeerterrein Stortemelk</name><type>Halte</type></wpt>
+  <wpt lat="53.305038" lon="5.068358"><name>Vlieland, Stortemelk - Het Sluisje</name><type>Halte</type></wpt>
+  <wpt lat="53.303975" lon="5.063969"><name>Vlieland, Duinkersoord - Bosrand</name><type>Halte</type></wpt>
+  <wpt lat="53.303170" lon="5.061950"><name>Vlieland, Duinkersoord - Koekoek</name><type>Halte</type></wpt>
+  <wpt lat="53.302528" lon="5.060155"><name>Vlieland, Duinkersoord - Zilvermeeuw</name><type>Halte</type></wpt>
+  <wpt lat="53.301927" lon="5.057654"><name>Vlieland, Duinkersoord - Toppunt</name><type>Halte</type></wpt>
+  <wpt lat="53.301548" lon="5.047773"><name>Vlieland, Ankerplaats</name><type>Halte</type></wpt>
+  <wpt lat="53.303368" lon="5.051885"><name>Vlieland, Strandhotel Seeduyn</name><type>Halte</type></wpt>
+  <wpt lat="53.301751" lon="5.055443"><name>Vlieland, Duinkersoord - Badweg</name><type>Halte</type></wpt>
+  <wpt lat="53.298893" lon="5.061939"><name>Vlieland, Eureka</name><type>Halte</type></wpt>
+  <wpt lat="53.296313" lon="5.063879"><name>Vlieland, Dorp - Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.294773" lon="5.060693"><name>Vlieland, Vuurtoren</name><type>Halte</type></wpt>
+  <wpt lat="53.281363" lon="5.030494"><name>Vlieland, Kampeerterrein Lange Paal</name><type>Halte</type></wpt>
+  <wpt lat="53.276730" lon="5.009432"><name>Vlieland, Nieuwe Kooi</name><type>Halte</type></wpt>
+  <wpt lat="53.268288" lon="4.970111"><name>Vlieland, Posthuys</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (Vlieland-Dorp - Posthuys) - Vlieland, Dorp - Veerdam naar Vlieland, Posthuys - variant 3</name><trkseg>
     <trkpt lat="53.2962875" lon="5.0757547"/>
     <trkpt lat="53.2962783" lon="5.0756648"/>

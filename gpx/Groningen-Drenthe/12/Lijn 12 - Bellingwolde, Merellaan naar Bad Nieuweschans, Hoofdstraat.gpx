@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 12 - Bellingwolde, Merellaan naar Bad Nieuweschans, Hoofdstraat</name></metadata>
+  <wpt lat="53.100465" lon="7.144906"><name>Bellingwolde, Merellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.102169" lon="7.147400"><name>Bellingwolde, Heemhof</name><type>Halte</type></wpt>
+  <wpt lat="53.106149" lon="7.153513"><name>Bellingwolde, Sportweg</name><type>Halte</type></wpt>
+  <wpt lat="53.107871" lon="7.156288"><name>Bellingwolde, Meerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.112347" lon="7.162211"><name>Bellingwolde, Tweekarspelenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.115187" lon="7.164780"><name>Bellingwolde, Koloniesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.118900" lon="7.166435"><name>Bellingwolde, Hoofdweg 246</name><type>Halte</type></wpt>
+  <wpt lat="53.121862" lon="7.167908"><name>Bellingwolde, Kastanjelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.124577" lon="7.170024"><name>Bellingwolde, Reiderlandstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.127358" lon="7.171948"><name>Bellingwolde, Boslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.137125" lon="7.146417"><name>Oudeschans, Voorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.153863" lon="7.147122"><name>Klein Ulsda, Klein Ulsda</name><type>Halte</type></wpt>
+  <wpt lat="53.177682" lon="7.204623"><name>Bad Nieuweschans, Viaduct A7</name><type>Halte</type></wpt>
+  <wpt lat="53.179630" lon="7.204590"><name>Bad Nieuweschans, Bronbastion</name><type>Halte</type></wpt>
+  <wpt lat="53.183198" lon="7.206665"><name>Bad Nieuweschans, Hoofdstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 12 - Bellingwolde, Merellaan naar Bad Nieuweschans, Hoofdstraat</name><trkseg>
     <trkpt lat="53.1005237" lon="7.1447901"/>
     <trkpt lat="53.1007781" lon="7.1452185"/>

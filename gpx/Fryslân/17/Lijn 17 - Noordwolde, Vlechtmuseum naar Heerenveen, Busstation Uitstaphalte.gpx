@@ -1,6 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 17 - Noordwolde, Vlechtmuseum naar Heerenveen, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="52.891775" lon="6.143101"><name>Noordwolde, Vlechtmuseum</name><type>Halte</type></wpt>
+  <wpt lat="52.895046" lon="6.147857"><name>Noordwolde, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.890702" lon="6.134769"><name>Noordwolde, De Gelde</name><type>Halte</type></wpt>
+  <wpt lat="52.886980" lon="6.135258"><name>Noordwolde, Haenepolle</name><type>Halte</type></wpt>
+  <wpt lat="52.879334" lon="6.126618"><name>Vinkega, Molenburen</name><type>Halte</type></wpt>
+  <wpt lat="52.873218" lon="6.115157"><name>Vinkega, Schoollaan</name><type>Halte</type></wpt>
+  <wpt lat="52.869273" lon="6.106139"><name>Steggerda, Oost</name><type>Halte</type></wpt>
+  <wpt lat="52.866553" lon="6.098253"><name>Steggerda, Hoeveweg</name><type>Halte</type></wpt>
+  <wpt lat="52.861645" lon="6.086472"><name>Steggerda, Zevenroeden</name><type>Halte</type></wpt>
+  <wpt lat="52.857447" lon="6.075540"><name>Steggerda, Mulderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.855108" lon="6.069112"><name>Steggerda, Vaartweg</name><type>Halte</type></wpt>
+  <wpt lat="52.850212" lon="6.055893"><name>Peperga, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.845597" lon="6.041250"><name>De Blesse, Nieuwstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.845575" lon="6.037417"><name>De Blesse, Noord</name><type>Halte</type></wpt>
+  <wpt lat="52.856709" lon="6.027072"><name>De Blesse, De Linde</name><type>Halte</type></wpt>
+  <wpt lat="52.873111" lon="6.005534"><name>Wolvega, Lindenoord</name><type>Halte</type></wpt>
+  <wpt lat="52.874658" lon="6.008308"><name>Wolvega, Tulpstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.877079" lon="6.007525"><name>Wolvega, Hoofdstraat Oost</name><type>Halte</type></wpt>
+  <wpt lat="52.879508" lon="6.005078"><name>Wolvega, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.884822" lon="6.002243"><name>Wolvega, Om den Noort</name><type>Halte</type></wpt>
+  <wpt lat="52.888278" lon="6.000178"><name>Wolvega, Scheeneweg</name><type>Halte</type></wpt>
+  <wpt lat="52.903999" lon="5.997989"><name>Oldeholtwolde, Oldeholtwolde</name><type>Halte</type></wpt>
+  <wpt lat="52.931570" lon="5.948923"><name>Oudeschoot, Siebengaweg</name><type>Halte</type></wpt>
+  <wpt lat="52.937581" lon="5.947839"><name>Heerenveen, Thialf</name><type>Halte</type></wpt>
+  <wpt lat="52.941017" lon="5.946727"><name>Heerenveen, Blau Hûs</name><type>Halte</type></wpt>
+  <wpt lat="52.944660" lon="5.942034"><name>Heerenveen, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.946596" lon="5.939621"><name>Heerenveen, Sallandlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.949846" lon="5.935594"><name>Heerenveen, Rottumerweg</name><type>Halte</type></wpt>
+  <wpt lat="52.947458" lon="5.926556"><name>Heerenveen, Dominee Kingweg</name><type>Halte</type></wpt>
+  <wpt lat="52.952530" lon="5.921198"><name>Heerenveen, Gruttostraat</name><type>Halte</type></wpt>
+  <wpt lat="52.957502" lon="5.928582"><name>Heerenveen, Burg. Kuperusplein</name><type>Halte</type></wpt>
+  <wpt lat="52.960006" lon="5.934571"><name>Heerenveen, Abe Lenstraboulevard</name><type>Halte</type></wpt>
+  <wpt lat="52.963998" lon="5.928442"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.962204" lon="5.921651"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 17 - Noordwolde, Vlechtmuseum naar Heerenveen, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="52.8918101" lon="6.1430395"/>
     <trkpt lat="52.8918987" lon="6.1432342"/>

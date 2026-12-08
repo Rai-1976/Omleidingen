@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 355 - Dokkum, Busstation naar Bolsward, Busstation</name></metadata>
+  <wpt lat="53.329652" lon="6.001656"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.328488" lon="5.993466"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.320444" lon="5.988418"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.317290" lon="5.990278"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.311335" lon="5.993390"><name>Dokkum, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.209612" lon="5.807949"><name>Leeuwarden, Anemoonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.199586" lon="5.799517"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.198781" lon="5.796985"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196322" lon="5.790282"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197126" lon="5.782899"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.192529" lon="5.752416"><name>Leeuwarden, Newtonlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.108495" lon="5.580605"><name>Wommels, Wommels Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.072836" lon="5.527415"><name>Bolsward, Koopman Heeresweg</name><type>Halte</type></wpt>
+  <wpt lat="53.071080" lon="5.533244"><name>Bolsward, Ugolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.068082" lon="5.530638"><name>Bolsward, Eekwerdlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.063582" lon="5.520778"><name>Bolsward, Laag Bolwerk</name><type>Halte</type></wpt>
+  <wpt lat="53.062239" lon="5.516403"><name>Bolsward, Bargefenne</name><type>Halte</type></wpt>
+  <wpt lat="53.062225" lon="5.512376"><name>Bolsward, 1e Hollandiastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.063281" lon="5.509603"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 355 - Dokkum, Busstation naar Bolsward, Busstation</name><trkseg>
     <trkpt lat="53.3296053" lon="6.0016624"/>
     <trkpt lat="53.3295877" lon="6.0015721"/>

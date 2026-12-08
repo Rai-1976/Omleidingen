@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 516 - Hoogezand, Medisch Centrum naar Harkstede, Schout Poelmanweg</name></metadata>
+  <wpt lat="53.159267" lon="6.753055"><name>Hoogezand, Medisch Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.155974" lon="6.754735"><name>Hoogezand, De Hooge Meeren</name><type>Halte</type></wpt>
+  <wpt lat="53.155578" lon="6.752643"><name>Hoogezand, Tak van Poortvlietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.155520" lon="6.749736"><name>Hoogezand, Donker Curtiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.155454" lon="6.744618"><name>Hoogezand, Troelstralaan</name><type>Halte</type></wpt>
+  <wpt lat="53.153563" lon="6.741383"><name>Hoogezand, Talmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.149376" lon="6.741683"><name>Hoogezand, Van Limburg Stirumlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.153656" lon="6.741485"><name>Hoogezand, Talmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.156263" lon="6.740357"><name>Hoogezand, Gorechtlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.162874" lon="6.740172"><name>Hoogezand, Spoorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163363" lon="6.742755"><name>Hoogezand, Sluiskade</name><type>Halte</type></wpt>
+  <wpt lat="53.163342" lon="6.739388"><name>Hoogezand, Spoorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.167767" lon="6.728399"><name>Foxhol, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="53.169852" lon="6.727920"><name>Foxhol, Korte Groningerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.180888" lon="6.733270"><name>Kolham, Rengerslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.182086" lon="6.745179"><name>Kolham, Eikenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.182491" lon="6.735685"><name>Kolham, Molenhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.183719" lon="6.728398"><name>Kolham, Vrouwenlaan-voor</name><type>Halte</type></wpt>
+  <wpt lat="53.191391" lon="6.713427"><name>Scharmer, Hoofdweg 15</name><type>Halte</type></wpt>
+  <wpt lat="53.193532" lon="6.711776"><name>Scharmer, Goldbergweg</name><type>Halte</type></wpt>
+  <wpt lat="53.198764" lon="6.708743"><name>Scharmer, Borgmeren</name><type>Halte</type></wpt>
+  <wpt lat="53.204719" lon="6.707019"><name>Scharmer, Herenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.207156" lon="6.707088"><name>Scharmer, Woudbloemlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.211340" lon="6.705319"><name>Harkstede, Hoofdweg 3</name><type>Halte</type></wpt>
+  <wpt lat="53.213802" lon="6.700099"><name>Harkstede, Hertenkamp</name><type>Halte</type></wpt>
+  <wpt lat="53.212523" lon="6.693305"><name>Harkstede, Dorpshuisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.211528" lon="6.700468"><name>Harkstede, De Borgstee</name><type>Halte</type></wpt>
+  <wpt lat="53.213798" lon="6.700098"><name>Harkstede, Hertenkamp</name><type>Halte</type></wpt>
+  <wpt lat="53.216236" lon="6.700072"><name>Harkstede, Schout Poelmanweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 516 - Hoogezand, Medisch Centrum naar Harkstede, Schout Poelmanweg</name><trkseg>
     <trkpt lat="53.1592673" lon="6.7529776"/>
     <trkpt lat="53.1593122" lon="6.7529790"/>

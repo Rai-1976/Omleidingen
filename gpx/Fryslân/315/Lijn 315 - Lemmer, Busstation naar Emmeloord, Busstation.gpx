@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 315 - Lemmer, Busstation naar Emmeloord, Busstation</name></metadata>
+  <wpt lat="52.847715" lon="5.721130"><name>Lemmer, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.766724" lon="5.749422"><name>Bant, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.727183" lon="5.753535"><name>Emmeloord, Het Waterland</name><type>Halte</type></wpt>
+  <wpt lat="52.715985" lon="5.747239"><name>Emmeloord, Begraafplaats</name><type>Halte</type></wpt>
+  <wpt lat="52.710246" lon="5.751674"><name>Emmeloord, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 315 - Lemmer, Busstation naar Emmeloord, Busstation</name><trkseg>
     <trkpt lat="52.8476986" lon="5.7210692"/>
     <trkpt lat="52.8477166" lon="5.7210545"/>

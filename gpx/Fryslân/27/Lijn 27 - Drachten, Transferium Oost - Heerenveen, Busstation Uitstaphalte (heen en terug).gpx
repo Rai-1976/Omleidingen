@@ -1,6 +1,90 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 27 - Drachten, Transferium Oost - Heerenveen, Busstation Uitstaphalte (heen en terug)</name></metadata>
+  <wpt lat="53.105804" lon="6.125492"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103282" lon="6.100148"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.097560" lon="6.099005"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.088369" lon="6.099697"><name>Drachten, Suderheide</name><type>Halte</type></wpt>
+  <wpt lat="53.077162" lon="6.098334"><name>Drachten, Welgelegen</name><type>Halte</type></wpt>
+  <wpt lat="53.066427" lon="6.103459"><name>Olterterp, Olterterp</name><type>Halte</type></wpt>
+  <wpt lat="53.060838" lon="6.095052"><name>Beetsterzwaag, De Horst</name><type>Halte</type></wpt>
+  <wpt lat="53.059254" lon="6.088525"><name>Beetsterzwaag, Lauswolt</name><type>Halte</type></wpt>
+  <wpt lat="53.059310" lon="6.077460"><name>Beetsterzwaag, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.059216" lon="6.073169"><name>Beetsterzwaag, Overtuin</name><type>Halte</type></wpt>
+  <wpt lat="53.067071" lon="6.017561"><name>Nij Beets, Domela Nieuwenhuisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.068187" lon="6.014098"><name>Nij Beets, Leppedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.069172" lon="6.008134"><name>Nij Beets, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.070663" lon="6.002200"><name>Nij Beets, Buurthuis</name><type>Halte</type></wpt>
+  <wpt lat="53.068984" lon="5.997211"><name>Nij Beets, Damshûs</name><type>Halte</type></wpt>
+  <wpt lat="53.069742" lon="5.988045"><name>Nij Beets, Healwei</name><type>Halte</type></wpt>
+  <wpt lat="53.070663" lon="5.954694"><name>Nij Beets, Piershiem</name><type>Halte</type></wpt>
+  <wpt lat="53.065860" lon="5.943730"><name>Nij Beets, De Ripen</name><type>Halte</type></wpt>
+  <wpt lat="53.056264" lon="5.923298"><name>Aldeboarn, Weg naar Poppenhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.046736" lon="5.894039"><name>Aldeboarn, Súdkant</name><type>Halte</type></wpt>
+  <wpt lat="53.048193" lon="5.867717"><name>Aldeboarn, Van Sminiawei</name><type>Halte</type></wpt>
+  <wpt lat="53.049906" lon="5.860811"><name>Akkrum, Nesserhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.051457" lon="5.844864"><name>Akkrum, Viaduct</name><type>Halte</type></wpt>
+  <wpt lat="53.047716" lon="5.842497"><name>Akkrum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.030877" lon="5.852666"><name>Haskerdijken, Sythuzen</name><type>Halte</type></wpt>
+  <wpt lat="53.026087" lon="5.862109"><name>Haskerdijken, Oude Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.018269" lon="5.868714"><name>Haskerdijken, Van Sminiaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.013600" lon="5.870138"><name>Haskerdijken, Nauta Zathe</name><type>Halte</type></wpt>
+  <wpt lat="53.005995" lon="5.872854"><name>Haskerdijken, Hooibrug</name><type>Halte</type></wpt>
+  <wpt lat="52.996508" lon="5.876725"><name>Haskerdijken, Stobbegasterpad</name><type>Halte</type></wpt>
+  <wpt lat="52.992712" lon="5.882073"><name>Haskerdijken, Nieuwebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.987584" lon="5.889863"><name>Heerenveen, Kostverloren</name><type>Halte</type></wpt>
+  <wpt lat="52.983695" lon="5.894376"><name>Heerenveen, Windas</name><type>Halte</type></wpt>
+  <wpt lat="52.977055" lon="5.899746"><name>Heerenveen, Haven</name><type>Halte</type></wpt>
+  <wpt lat="52.973731" lon="5.903592"><name>Heerenveen, Leeuwarderstraatweg</name><type>Halte</type></wpt>
+  <wpt lat="52.971251" lon="5.909889"><name>Heerenveen, Uhlweg</name><type>Halte</type></wpt>
+  <wpt lat="52.971155" lon="5.912173"><name>Heerenveen, Motel</name><type>Halte</type></wpt>
+  <wpt lat="52.967448" lon="5.911530"><name>Heerenveen, Schans</name><type>Halte</type></wpt>
+  <wpt lat="52.965645" lon="5.913351"><name>Heerenveen, Thialfweg/Frisius MC</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
+  <wpt lat="52.959860" lon="5.916679"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.965734" lon="5.913367"><name>Heerenveen, Thialfweg/Frisius MC</name><type>Halte</type></wpt>
+  <wpt lat="52.967862" lon="5.911731"><name>Heerenveen, Schans</name><type>Halte</type></wpt>
+  <wpt lat="52.971305" lon="5.911825"><name>Heerenveen, Motel</name><type>Halte</type></wpt>
+  <wpt lat="52.971225" lon="5.909636"><name>Heerenveen, Uhlweg</name><type>Halte</type></wpt>
+  <wpt lat="52.974137" lon="5.903255"><name>Heerenveen, Leeuwarderstraatweg</name><type>Halte</type></wpt>
+  <wpt lat="52.977776" lon="5.899278"><name>Heerenveen, Haven</name><type>Halte</type></wpt>
+  <wpt lat="52.983748" lon="5.894469"><name>Heerenveen, Windas</name><type>Halte</type></wpt>
+  <wpt lat="52.987872" lon="5.889598"><name>Heerenveen, Kostverloren</name><type>Halte</type></wpt>
+  <wpt lat="52.992729" lon="5.882252"><name>Haskerdijken, Nieuwebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.996633" lon="5.876875"><name>Haskerdijken, Stobbegasterpad</name><type>Halte</type></wpt>
+  <wpt lat="53.006661" lon="5.872668"><name>Haskerdijken, Hooibrug</name><type>Halte</type></wpt>
+  <wpt lat="53.014498" lon="5.870088"><name>Haskerdijken, Nauta Zathe</name><type>Halte</type></wpt>
+  <wpt lat="53.018799" lon="5.868750"><name>Haskerdijken, Van Sminiaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.027296" lon="5.860795"><name>Haskerdijken, Oude Rijksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.031311" lon="5.852119"><name>Haskerdijken, Sythuzen</name><type>Halte</type></wpt>
+  <wpt lat="53.047828" lon="5.842588"><name>Akkrum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.051397" lon="5.845016"><name>Akkrum, Viaduct</name><type>Halte</type></wpt>
+  <wpt lat="53.049441" lon="5.861186"><name>Akkrum, Nesserhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.047726" lon="5.869506"><name>Aldeboarn, Van Sminiawei</name><type>Halte</type></wpt>
+  <wpt lat="53.046505" lon="5.893027"><name>Aldeboarn, Súdkant</name><type>Halte</type></wpt>
+  <wpt lat="53.056262" lon="5.923441"><name>Aldeboarn, Weg naar Poppenhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.065730" lon="5.943663"><name>Nij Beets, De Ripen</name><type>Halte</type></wpt>
+  <wpt lat="53.070477" lon="5.954613"><name>Nij Beets, Piershiem</name><type>Halte</type></wpt>
+  <wpt lat="53.069557" lon="5.988833"><name>Nij Beets, Healwei</name><type>Halte</type></wpt>
+  <wpt lat="53.069023" lon="5.997457"><name>Nij Beets, Damshûs</name><type>Halte</type></wpt>
+  <wpt lat="53.070465" lon="6.002571"><name>Nij Beets, Buurthuis</name><type>Halte</type></wpt>
+  <wpt lat="53.069054" lon="6.008281"><name>Nij Beets, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.067918" lon="6.015192"><name>Nij Beets, Leppedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.066969" lon="6.017464"><name>Nij Beets, Domela Nieuwenhuisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.059165" lon="6.073328"><name>Beetsterzwaag, Overtuin</name><type>Halte</type></wpt>
+  <wpt lat="53.059227" lon="6.078357"><name>Beetsterzwaag, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.059200" lon="6.088945"><name>Beetsterzwaag, Lauswolt</name><type>Halte</type></wpt>
+  <wpt lat="53.060976" lon="6.095625"><name>Beetsterzwaag, De Horst</name><type>Halte</type></wpt>
+  <wpt lat="53.066797" lon="6.104056"><name>Olterterp, Olterterp</name><type>Halte</type></wpt>
+  <wpt lat="53.077986" lon="6.098765"><name>Drachten, Welgelegen</name><type>Halte</type></wpt>
+  <wpt lat="53.087649" lon="6.099870"><name>Drachten, Suderheide</name><type>Halte</type></wpt>
+  <wpt lat="53.097635" lon="6.099165"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.103301" lon="6.100010"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.105804" lon="6.125492"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
   <trk><name>Lijn 27 - Drachten, Transferium Oost - Heerenveen, Busstation Uitstaphalte (heen en terug)</name><trkseg>
     <trkpt lat="53.1058079" lon="6.1253978"/>
     <trkpt lat="53.1058257" lon="6.1254130"/>

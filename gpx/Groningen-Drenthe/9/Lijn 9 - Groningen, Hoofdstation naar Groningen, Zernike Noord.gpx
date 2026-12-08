@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 9 - Groningen, Hoofdstation naar Groningen, Zernike Noord</name></metadata>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.214640" lon="6.566635"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213086" lon="6.562214"><name>Groningen, Emmaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.216216" lon="6.557354"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.218759" lon="6.556144"><name>Groningen, Verl. Visserstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.219776" lon="6.553054"><name>Groningen, Oranjesingel</name><type>Halte</type></wpt>
+  <wpt lat="53.219856" lon="6.548297"><name>Groningen, Regentessestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.221459" lon="6.547675"><name>Groningen, Nassauplein</name><type>Halte</type></wpt>
+  <wpt lat="53.223317" lon="6.548048"><name>Groningen, Stadhouderslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.226990" lon="6.544581"><name>Groningen, Grote Beerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229293" lon="6.542752"><name>Groningen, Winkelc P'poel</name><type>Halte</type></wpt>
+  <wpt lat="53.231291" lon="6.541493"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.234397" lon="6.539617"><name>Groningen, Kometenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.237977" lon="6.537562"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.240299" lon="6.535899"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.241429" lon="6.533877"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.244543" lon="6.530445"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
   <trk><name>Lijn 9 - Groningen, Hoofdstation naar Groningen, Zernike Noord</name><trkseg>
     <trkpt lat="53.2098748" lon="6.5653791"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

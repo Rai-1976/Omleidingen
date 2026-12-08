@@ -1,6 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 50 - Groningen, Hoofdstation naar Assen, Station uitstaphalte</name></metadata>
+  <wpt lat="53.209660" lon="6.562821"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.208333" lon="6.572549"><name>Groningen, Vechtstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.205087" lon="6.574274"><name>Groningen, Zuiderplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.201863" lon="6.576634"><name>Groningen, Thomsonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.199883" lon="6.578706"><name>Groningen, Van Iddekingeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.195103" lon="6.581792"><name>Groningen, v. K. Verschuurlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.192176" lon="6.583353"><name>Groningen, Hilghepad</name><type>Halte</type></wpt>
+  <wpt lat="53.190247" lon="6.584367"><name>Groningen, Quintuslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.186711" lon="6.586820"><name>Groningen, Esserweg</name><type>Halte</type></wpt>
+  <wpt lat="53.184226" lon="6.589449"><name>Haren, Sportpark Esserberg</name><type>Halte</type></wpt>
+  <wpt lat="53.180584" lon="6.593922"><name>Haren, Dilgtweg</name><type>Halte</type></wpt>
+  <wpt lat="53.176775" lon="6.599558"><name>Haren, Botanicuslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.173620" lon="6.602353"><name>Haren, Raadhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.170699" lon="6.606233"><name>Haren, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.166986" lon="6.608976"><name>Haren, Hertenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.163403" lon="6.611376"><name>Haren, Rijksstraatweg 279</name><type>Halte</type></wpt>
+  <wpt lat="53.159200" lon="6.614480"><name>Haren, Holsteinlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.154396" lon="6.619554"><name>Harendermolen, Rijksstraatweg 356</name><type>Halte</type></wpt>
+  <wpt lat="53.148687" lon="6.624438"><name>Harendermolen, Hoge Hereweg</name><type>Halte</type></wpt>
+  <wpt lat="53.139661" lon="6.627646"><name>Glimmen, Nieuwe Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134753" lon="6.629031"><name>Glimmen, Oude Schoolweg</name><type>Halte</type></wpt>
+  <wpt lat="53.130572" lon="6.622308"><name>Glimmen, Rijksstraatweg 136</name><type>Halte</type></wpt>
+  <wpt lat="53.123010" lon="6.603607"><name>De Punt, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.116523" lon="6.603831"><name>De Punt, Norgerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.109587" lon="6.604260"><name>De Punt, Kampstukkenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.101841" lon="6.601953"><name>De Punt, Halfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.094470" lon="6.593649"><name>Vries, Burg. Aalfsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.084178" lon="6.583503"><name>Vries, Groningerstraat 28</name><type>Halte</type></wpt>
+  <wpt lat="53.079800" lon="6.580165"><name>Vries, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.074163" lon="6.578267"><name>Vries, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.067502" lon="6.577226"><name>Vries, Diepsloot</name><type>Halte</type></wpt>
+  <wpt lat="53.062816" lon="6.576518"><name>Vries, De Fledders</name><type>Halte</type></wpt>
+  <wpt lat="53.051800" lon="6.574588"><name>Ubbena, Vriezerhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.044503" lon="6.572357"><name>Ubbena, Oudemolenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.030380" lon="6.571404"><name>Ubbena, Dr. Joh. Piccardtweg</name><type>Halte</type></wpt>
+  <wpt lat="53.025173" lon="6.571472"><name>Assen, Peelerpark</name><type>Halte</type></wpt>
+  <wpt lat="53.017672" lon="6.572519"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.008937" lon="6.568022"><name>Assen, Smetanalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.003522" lon="6.565932"><name>Assen, A.H.G. Fokkerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.001807" lon="6.569825"><name>Assen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.997679" lon="6.567204"><name>Assen, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.993629" lon="6.565484"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.991756" lon="6.570112"><name>Assen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 50 - Groningen, Hoofdstation naar Assen, Station uitstaphalte</name><trkseg>
     <trkpt lat="53.2096304" lon="6.5628128"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

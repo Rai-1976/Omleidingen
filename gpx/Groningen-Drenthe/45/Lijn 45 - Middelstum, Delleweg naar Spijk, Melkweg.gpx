@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 45 - Middelstum, Delleweg naar Spijk, Melkweg</name></metadata>
+  <wpt lat="53.344020" lon="6.645559"><name>Middelstum, Delleweg</name><type>Halte</type></wpt>
+  <wpt lat="53.331922" lon="6.692809"><name>Stedum, Weersterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.331625" lon="6.739267"><name>Loppersum, Molen</name><type>Halte</type></wpt>
+  <wpt lat="53.333804" lon="6.748942"><name>Loppersum, Wiemersheerd</name><type>Halte</type></wpt>
+  <wpt lat="53.334520" lon="6.748680"><name>Loppersum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.341625" lon="6.741472"><name>Loppersum, Stork</name><type>Halte</type></wpt>
+  <wpt lat="53.344062" lon="6.746796"><name>Zeerijp, Lopsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.346458" lon="6.757387"><name>Zeerijp, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.347785" lon="6.761365"><name>Zeerijp, Borgweg</name><type>Halte</type></wpt>
+  <wpt lat="53.347529" lon="6.766630"><name>Zeerijp, Eenumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.355065" lon="6.786225"><name>t Zandt, Tolweg</name><type>Halte</type></wpt>
+  <wpt lat="53.361291" lon="6.779930"><name>t Zandt, Boslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.364237" lon="6.775369"><name>t Zandt, Gerard v Damstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.365718" lon="6.774520"><name>t Zandt, Lissebonsepad</name><type>Halte</type></wpt>
+  <wpt lat="53.369074" lon="6.777355"><name>t Zandt, Vinkenpad</name><type>Halte</type></wpt>
+  <wpt lat="53.373851" lon="6.790938"><name>t Zandt, Korendijk</name><type>Halte</type></wpt>
+  <wpt lat="53.378594" lon="6.803688"><name>Godlinze, Hooiweg</name><type>Halte</type></wpt>
+  <wpt lat="53.378566" lon="6.813165"><name>Godlinze, Maastricht</name><type>Halte</type></wpt>
+  <wpt lat="53.374078" lon="6.813045"><name>Godlinze, Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.372731" lon="6.837529"><name>Losdorp, Westendorpweg</name><type>Halte</type></wpt>
+  <wpt lat="53.387434" lon="6.836090"><name>Spijk, Hoofdweg Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.388926" lon="6.839239"><name>Spijk, Nesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.389365" lon="6.842257"><name>Spijk, Ubbenasingel</name><type>Halte</type></wpt>
+  <wpt lat="53.391650" lon="6.838981"><name>Spijk, Melkweg</name><type>Halte</type></wpt>
   <trk><name>Lijn 45 - Middelstum, Delleweg naar Spijk, Melkweg</name><trkseg>
     <trkpt lat="53.3440616" lon="6.6456291"/>
     <trkpt lat="53.3440436" lon="6.6456286"/>

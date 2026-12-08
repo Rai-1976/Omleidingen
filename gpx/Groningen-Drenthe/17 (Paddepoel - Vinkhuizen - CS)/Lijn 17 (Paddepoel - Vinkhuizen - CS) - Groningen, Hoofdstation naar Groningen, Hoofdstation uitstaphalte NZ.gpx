@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 17 (Paddepoel - Vinkhuizen - CS) - Groningen, Hoofdstation naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
+  <wpt lat="53.209827" lon="6.564628"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.215894" lon="6.555858"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.215118" lon="6.552626"><name>Groningen, W. Barentzstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.214135" lon="6.546076"><name>Groningen, Rembrandt v Rijnstr.</name><type>Halte</type></wpt>
+  <wpt lat="53.213174" lon="6.539222"><name>Groningen, Atoomweg</name><type>Halte</type></wpt>
+  <wpt lat="53.214079" lon="6.534472"><name>Groningen, Meubelblvrd Hoendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.217503" lon="6.529901"><name>Groningen, Protonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.219546" lon="6.528946"><name>Groningen, Travertijnstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.221193" lon="6.529542"><name>Groningen, Metaallaan</name><type>Halte</type></wpt>
+  <wpt lat="53.222226" lon="6.535167"><name>Groningen, Goudlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.209469" lon="6.550227"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 17 (Paddepoel - Vinkhuizen - CS) - Groningen, Hoofdstation naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
     <trkpt lat="53.2098464" lon="6.5646149"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

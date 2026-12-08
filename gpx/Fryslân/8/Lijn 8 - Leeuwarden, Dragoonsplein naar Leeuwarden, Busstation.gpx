@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 8 - Leeuwarden, Dragoonsplein naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.215544" lon="5.820133"><name>Leeuwarden, Dragoonsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.215120" lon="5.816027"><name>Leeuwarden, Robinsonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.214645" lon="5.814303"><name>Leeuwarden, Canadezenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.215428" lon="5.811352"><name>Leeuwarden, MFC Het Mozaïek</name><type>Halte</type></wpt>
+  <wpt lat="53.214644" lon="5.807759"><name>Leeuwarden, Gebroeders Wierdastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.213566" lon="5.805084"><name>Leeuwarden, Jan Evenhuisstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.212243" lon="5.803155"><name>Leeuwarden, Eebrug</name><type>Halte</type></wpt>
+  <wpt lat="53.210880" lon="5.803898"><name>Leeuwarden, Pioenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.209413" lon="5.805553"><name>Leeuwarden, Azaleastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.207043" lon="5.802357"><name>Leeuwarden, De Bleek</name><type>Halte</type></wpt>
+  <wpt lat="53.205064" lon="5.802921"><name>Leeuwarden, Nieuwe Hoek</name><type>Halte</type></wpt>
+  <wpt lat="53.202548" lon="5.802903"><name>Leeuwarden, Oosterkade</name><type>Halte</type></wpt>
+  <wpt lat="53.199586" lon="5.799517"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.198705" lon="5.796890"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.196818" lon="5.791211"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 8 - Leeuwarden, Dragoonsplein naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.2154897" lon="5.8201320"/>
     <trkpt lat="53.2154904" lon="5.8199524"/>

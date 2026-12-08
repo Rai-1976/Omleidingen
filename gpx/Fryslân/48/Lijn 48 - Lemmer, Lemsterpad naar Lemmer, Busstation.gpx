@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 48 - Lemmer, Lemsterpad naar Lemmer, Busstation</name></metadata>
+  <wpt lat="52.838398" lon="5.717822"><name>Lemmer, Lemsterpad</name><type>Halte</type></wpt>
+  <wpt lat="52.840277" lon="5.720627"><name>Lemmer, Schouw</name><type>Halte</type></wpt>
+  <wpt lat="52.843753" lon="5.718071"><name>Lemmer, Houtmolen</name><type>Halte</type></wpt>
+  <wpt lat="52.847762" lon="5.721369"><name>Lemmer, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 48 - Lemmer, Lemsterpad naar Lemmer, Busstation</name><trkseg>
     <trkpt lat="52.8384245" lon="5.7178225"/>
     <trkpt lat="52.8384243" lon="5.7178670"/>

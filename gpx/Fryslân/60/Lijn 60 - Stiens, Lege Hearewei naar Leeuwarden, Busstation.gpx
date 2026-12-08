@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 60 - Stiens, Lege Hearewei naar Leeuwarden, Busstation</name></metadata>
+  <wpt lat="53.265483" lon="5.759306"><name>Stiens, Lege Hearewei</name><type>Halte</type></wpt>
+  <wpt lat="53.261362" lon="5.758267"><name>Stiens, Langebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.258552" lon="5.760191"><name>Stiens, Uniawei</name><type>Halte</type></wpt>
+  <wpt lat="53.256612" lon="5.765583"><name>Stiens, Wythusterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.252185" lon="5.770339"><name>Stiens, Menno van Coehoornwei</name><type>Halte</type></wpt>
+  <wpt lat="53.242993" lon="5.773148"><name>Koarnjum, Weg naar Koarnjum</name><type>Halte</type></wpt>
+  <wpt lat="53.236486" lon="5.776415"><name>Jelsum, Jelsum</name><type>Halte</type></wpt>
+  <wpt lat="53.229472" lon="5.778134"><name>Jelsum, Vijverzathe</name><type>Halte</type></wpt>
+  <wpt lat="53.219949" lon="5.780428"><name>Leeuwarden, Vliegveld</name><type>Halte</type></wpt>
+  <wpt lat="53.214197" lon="5.780645"><name>Leeuwarden, De Bontekoe</name><type>Halte</type></wpt>
+  <wpt lat="53.209360" lon="5.784238"><name>Leeuwarden, Sint Bonifatiuspark</name><type>Halte</type></wpt>
+  <wpt lat="53.206331" lon="5.787054"><name>Leeuwarden, Hoek Spanjaardslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.203490" lon="5.787566"><name>Leeuwarden, Harlingersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 60 - Stiens, Lege Hearewei naar Leeuwarden, Busstation</name><trkseg>
     <trkpt lat="53.2654645" lon="5.7594111"/>
     <trkpt lat="53.2653747" lon="5.7593803"/>

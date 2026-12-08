@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 84 - Haulerwijk, Laweijstraat naar Drachten, Transferium Oost</name></metadata>
+  <wpt lat="53.065415" lon="6.333299"><name>Haulerwijk, Laweijstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.065686" lon="6.327293"><name>Haulerwijk, Hoofdweg-Boven 21</name><type>Halte</type></wpt>
+  <wpt lat="53.065784" lon="6.323235"><name>Haulerwijk, Hoofdweg-Boven 41</name><type>Halte</type></wpt>
+  <wpt lat="53.065927" lon="6.316919"><name>Haulerwijk, Hoofdweg-Boven 62</name><type>Halte</type></wpt>
+  <wpt lat="53.064640" lon="6.312865"><name>Haulerwijk, Smidslaantje</name><type>Halte</type></wpt>
+  <wpt lat="53.062839" lon="6.304489"><name>Waskemeer, Compagnonsweg 43</name><type>Halte</type></wpt>
+  <wpt lat="53.062129" lon="6.296011"><name>Waskemeer, Compagnonsweg 25</name><type>Halte</type></wpt>
+  <wpt lat="53.057403" lon="6.281593"><name>Waskemeer, Waskemeer</name><type>Halte</type></wpt>
+  <wpt lat="53.063638" lon="6.280588"><name>Bakkeveen, Sint Baronstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.067485" lon="6.272419"><name>Bakkeveen, Mandefjild</name><type>Halte</type></wpt>
+  <wpt lat="53.074284" lon="6.264280"><name>Bakkeveen, Nije Drintse Wei</name><type>Halte</type></wpt>
+  <wpt lat="53.078285" lon="6.259600"><name>Bakkeveen, Tsjerkewâl</name><type>Halte</type></wpt>
+  <wpt lat="53.080405" lon="6.255871"><name>Bakkeveen, Brink</name><type>Halte</type></wpt>
+  <wpt lat="53.069328" lon="6.230007"><name>Wijnjewoude, De Stripe</name><type>Halte</type></wpt>
+  <wpt lat="53.058844" lon="6.205803"><name>Wijnjewoude, Merkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.064179" lon="6.195580"><name>Wijnjewoude, Merskenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.072135" lon="6.185806"><name>Ureterp, De Mersken</name><type>Halte</type></wpt>
+  <wpt lat="53.087954" lon="6.176043"><name>Ureterp, Beakendyk</name><type>Halte</type></wpt>
+  <wpt lat="53.095337" lon="6.178223"><name>Ureterp, Mounleane</name><type>Halte</type></wpt>
+  <wpt lat="53.095519" lon="6.171950"><name>Ureterp, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.095669" lon="6.166832"><name>Ureterp, Skoalleane</name><type>Halte</type></wpt>
+  <wpt lat="53.095890" lon="6.156386"><name>Ureterp, Tsjerkeleane</name><type>Halte</type></wpt>
+  <wpt lat="53.109891" lon="6.133924"><name>Drachten, Noorderend</name><type>Halte</type></wpt>
+  <wpt lat="53.105975" lon="6.125646"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
   <trk><name>Lijn 84 - Haulerwijk, Laweijstraat naar Drachten, Transferium Oost</name><trkseg>
     <trkpt lat="53.0653808" lon="6.3332716"/>
     <trkpt lat="53.0654182" lon="6.3330933"/>

@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 97 - Franeker, Froonacker naar Franeker, Hertog van Saxenlaan</name></metadata>
+  <wpt lat="53.193923" lon="5.539761"><name>Franeker, Froonacker</name><type>Halte</type></wpt>
+  <wpt lat="53.188662" lon="5.531293"><name>Franeker, Thomas de Grootstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.184675" lon="5.536126"><name>Franeker, Harlingerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.186397" lon="5.538810"><name>Franeker, Voorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.193115" lon="5.541033"><name>Franeker, Hertog van Saxenlaan</name><type>Halte</type></wpt>
   <trk><name>Lijn 97 - Franeker, Froonacker naar Franeker, Hertog van Saxenlaan</name><trkseg>
     <trkpt lat="53.1938898" lon="5.5397488"/>
     <trkpt lat="53.1938898" lon="5.5397338"/>

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 15 (Zernike - Hoofdstation) - Groningen, Aletta Jacobshal naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
+  <wpt lat="53.238491" lon="6.537014"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.230244" lon="6.542082"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.209469" lon="6.550227"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 15 (Zernike - Hoofdstation) - Groningen, Aletta Jacobshal naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
     <trkpt lat="53.2385014" lon="6.5370707"/>
     <trkpt lat="53.2384562" lon="6.5370994"/>

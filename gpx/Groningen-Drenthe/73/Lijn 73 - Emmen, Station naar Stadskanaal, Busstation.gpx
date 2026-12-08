@@ -1,6 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 73 - Emmen, Station naar Stadskanaal, Busstation</name></metadata>
+  <wpt lat="52.790390" lon="6.898821"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.795394" lon="6.899645"><name>Emmen, Bendienplein</name><type>Halte</type></wpt>
+  <wpt lat="52.799996" lon="6.902043"><name>Emmen, Wolfsbergenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.803185" lon="6.903709"><name>Emmen, Heidehiem</name><type>Halte</type></wpt>
+  <wpt lat="52.811351" lon="6.907954"><name>Weerdinge, Weerdingerstraat 156</name><type>Halte</type></wpt>
+  <wpt lat="52.817299" lon="6.914267"><name>Weerdinge, Nolsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.819153" lon="6.917876"><name>Weerdinge, Nieuwstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.825529" lon="6.922543"><name>Weerdinge, Bergweg</name><type>Halte</type></wpt>
+  <wpt lat="52.845508" lon="6.956506"><name>Nieuw Weerdinge, Vledderdiep</name><type>Halte</type></wpt>
+  <wpt lat="52.848526" lon="6.964031"><name>Nieuw Weerdinge, Weerdingerkanaal NZ 60</name><type>Halte</type></wpt>
+  <wpt lat="52.851226" lon="6.970818"><name>Nieuw Weerdinge, Weerdingerkanaal NZ 97</name><type>Halte</type></wpt>
+  <wpt lat="52.854012" lon="6.978008"><name>Nieuw Weerdinge, Weerdingerkanaal NZ 117</name><type>Halte</type></wpt>
+  <wpt lat="52.855854" lon="6.982733"><name>Nieuw Weerdinge, Weerdingerkanaal NZ 140</name><type>Halte</type></wpt>
+  <wpt lat="52.857788" lon="6.987700"><name>Nieuw Weerdinge, Raiffeisenstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.859696" lon="6.992593"><name>Nieuw Weerdinge, Weerdingerkanaal NZ 187</name><type>Halte</type></wpt>
+  <wpt lat="52.861193" lon="6.996411"><name>Nieuw Weerdinge, Weerdingerkanaal NZ 203</name><type>Halte</type></wpt>
+  <wpt lat="52.864779" lon="7.002727"><name>Nieuw Weerdinge, Weerdingerkanaal NZ 217</name><type>Halte</type></wpt>
+  <wpt lat="52.868161" lon="7.008121"><name>Nieuw Weerdinge, Roswinkelerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.872226" lon="7.014635"><name>Nieuw Weerdinge, Weerdingerkanaal NZ 273</name><type>Halte</type></wpt>
+  <wpt lat="52.873989" lon="7.019431"><name>Ter Apel, Westerstraat 186</name><type>Halte</type></wpt>
+  <wpt lat="52.873974" lon="7.026599"><name>Ter Apel, Westerstraat 143</name><type>Halte</type></wpt>
+  <wpt lat="52.873948" lon="7.032771"><name>Ter Apel, Westerstraat 100</name><type>Halte</type></wpt>
+  <wpt lat="52.873892" lon="7.047557"><name>Ter Apel, A.G. Wildervanckweg</name><type>Halte</type></wpt>
+  <wpt lat="52.876130" lon="7.049392"><name>Ter Apel, Viaductstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.879818" lon="7.053112"><name>Ter Apel, Ds. Fleischerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.878392" lon="7.059113"><name>Ter Apel, Kloosterheerd</name><type>Halte</type></wpt>
+  <wpt lat="52.876208" lon="7.059270"><name>Ter Apel, Korenakker</name><type>Halte</type></wpt>
+  <wpt lat="52.875362" lon="7.062794"><name>Ter Apel, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.877512" lon="7.065506"><name>Ter Apel, Stationsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.881189" lon="7.065461"><name>Ter Apel, Heemborg</name><type>Halte</type></wpt>
+  <wpt lat="52.883634" lon="7.065295"><name>Ter Apel, Vogelheem</name><type>Halte</type></wpt>
+  <wpt lat="52.885183" lon="7.062138"><name>Ter Apel, Steenbraam</name><type>Halte</type></wpt>
+  <wpt lat="52.886049" lon="7.050425"><name>Ter Apel, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.888504" lon="7.049055"><name>Ter Apel, Nulweg</name><type>Halte</type></wpt>
+  <wpt lat="52.899843" lon="7.048720"><name>Ter Apel, Vetstukkermond</name><type>Halte</type></wpt>
+  <wpt lat="52.906432" lon="7.048533"><name>Ter Apelkanaal, Oost 64</name><type>Halte</type></wpt>
+  <wpt lat="52.912816" lon="7.048378"><name>Ter Apelkanaal, Ter Apelkanaal 114</name><type>Halte</type></wpt>
+  <wpt lat="52.916261" lon="7.047063"><name>Ter Apelkanaal, Sluis Zandberg</name><type>Halte</type></wpt>
+  <wpt lat="52.919151" lon="7.035602"><name>Ter Apelkanaal, N366</name><type>Halte</type></wpt>
+  <wpt lat="52.921044" lon="7.026221"><name>Musselkanaal, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.925098" lon="7.019080"><name>Musselkanaal, Aweg 14</name><type>Halte</type></wpt>
+  <wpt lat="52.926943" lon="7.017436"><name>Musselkanaal, IJzeren klap</name><type>Halte</type></wpt>
+  <wpt lat="52.929327" lon="7.014666"><name>Musselkanaal, Willem Diemerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.932701" lon="7.010746"><name>Musselkanaal, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.937188" lon="7.005528"><name>Musselkanaal, Brug 2e Exloërmond</name><type>Halte</type></wpt>
+  <wpt lat="52.941092" lon="7.000976"><name>Musselkanaal, Sluisstraat 101</name><type>Halte</type></wpt>
+  <wpt lat="52.944231" lon="6.997326"><name>Musselkanaal, Klein brugje</name><type>Halte</type></wpt>
+  <wpt lat="52.947823" lon="6.993157"><name>Musselkanaal, Sluisstraat 28</name><type>Halte</type></wpt>
+  <wpt lat="52.951332" lon="6.989074"><name>Musselkanaal, Brug 1e Exloërmond</name><type>Halte</type></wpt>
+  <wpt lat="52.954261" lon="6.985669"><name>Musselkanaal, Schoolstraat 122</name><type>Halte</type></wpt>
+  <wpt lat="52.957199" lon="6.982226"><name>Musselkanaal, Schoolstraat 119</name><type>Halte</type></wpt>
+  <wpt lat="52.959995" lon="6.978964"><name>Musselkanaal, 4e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="52.963946" lon="6.974357"><name>Stadskanaal, Eikenbos</name><type>Halte</type></wpt>
+  <wpt lat="52.967718" lon="6.971635"><name>Stadskanaal, 2e Afdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.973755" lon="6.973537"><name>Stadskanaal, 1e Afdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.976808" lon="6.968807"><name>Stadskanaal, Oosterstraat 38</name><type>Halte</type></wpt>
+  <wpt lat="52.978978" lon="6.965457"><name>Stadskanaal, Buinerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.982175" lon="6.964286"><name>Stadskanaal, Cypressenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.984244" lon="6.961032"><name>Stadskanaal, Olmenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.986917" lon="6.956350"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 73 - Emmen, Station naar Stadskanaal, Busstation</name><trkseg>
     <trkpt lat="52.7904000" lon="6.8988210"/>
     <trkpt lat="52.7903811" lon="6.8988945"/>

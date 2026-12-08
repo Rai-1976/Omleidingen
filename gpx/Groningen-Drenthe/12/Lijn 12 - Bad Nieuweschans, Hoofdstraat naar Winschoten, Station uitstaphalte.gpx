@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 12 - Bad Nieuweschans, Hoofdstraat naar Winschoten, Station uitstaphalte</name></metadata>
+  <wpt lat="53.183198" lon="7.206665"><name>Bad Nieuweschans, Hoofdstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.183103" lon="7.209971"><name>Bad Nieuweschans, H.F. Dresselhuisstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.179328" lon="7.208748"><name>Bad Nieuweschans, Achterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.177385" lon="7.204158"><name>Bad Nieuweschans, Viaduct A7</name><type>Halte</type></wpt>
+  <wpt lat="53.153883" lon="7.146957"><name>Klein Ulsda, Klein Ulsda</name><type>Halte</type></wpt>
+  <wpt lat="53.137114" lon="7.146089"><name>Oudeschans, Voorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.127777" lon="7.172107"><name>Bellingwolde, Boslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.124093" lon="7.169487"><name>Bellingwolde, Reiderlandstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.121967" lon="7.167801"><name>Bellingwolde, Kastanjelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.119028" lon="7.166263"><name>Bellingwolde, Hoofdweg 246</name><type>Halte</type></wpt>
+  <wpt lat="53.115264" lon="7.164653"><name>Bellingwolde, Koloniesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.112607" lon="7.162316"><name>Bellingwolde, Tweekarspelenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.108136" lon="7.156372"><name>Bellingwolde, Meerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.106379" lon="7.153615"><name>Bellingwolde, Sportweg</name><type>Halte</type></wpt>
+  <wpt lat="53.102226" lon="7.147286"><name>Bellingwolde, Heemhof</name><type>Halte</type></wpt>
+  <wpt lat="53.100611" lon="7.144862"><name>Bellingwolde, Merellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.100158" lon="7.140720"><name>Bellingwolde, Groene Kruislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.109303" lon="7.092093"><name>Blijham, Voorwoldweg</name><type>Halte</type></wpt>
+  <wpt lat="53.112795" lon="7.082665"><name>Blijham, Oosterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.112505" lon="7.072780"><name>Blijham, Oosteinde</name><type>Halte</type></wpt>
+  <wpt lat="53.117182" lon="7.055698"><name>Blijham, Turfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.132983" lon="7.044686"><name>Winschoten, Blijhamsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.137184" lon="7.042132"><name>Winschoten, Vondellaan</name><type>Halte</type></wpt>
+  <wpt lat="53.139077" lon="7.038565"><name>Winschoten, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 12 - Bad Nieuweschans, Hoofdstraat naar Winschoten, Station uitstaphalte</name><trkseg>
     <trkpt lat="53.1832496" lon="7.2066197"/>
     <trkpt lat="53.1832581" lon="7.2066500"/>

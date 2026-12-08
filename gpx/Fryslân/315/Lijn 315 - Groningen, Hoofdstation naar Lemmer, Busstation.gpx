@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 315 - Groningen, Hoofdstation naar Lemmer, Busstation</name></metadata>
+  <wpt lat="53.209736" lon="6.565233"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.209434" lon="6.549707"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.197396" lon="6.513404"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="52.964019" lon="5.928549"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.960598" lon="5.916875"><name>Heerenveen, Busstation Uitstaphalte</name><type>Halte</type></wpt>
+  <wpt lat="52.959898" lon="5.916733"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.963848" lon="5.928331"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.958837" lon="5.813293"><name>Joure, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.847715" lon="5.721130"><name>Lemmer, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 315 - Groningen, Hoofdstation naar Lemmer, Busstation</name><trkseg>
     <trkpt lat="53.2096966" lon="6.5652246"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

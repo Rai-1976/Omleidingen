@@ -1,6 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 15 (Winschoten - Stadskanaal) - Stadskanaal, Busstation naar Winschoten, Station uitstaphalte</name></metadata>
+  <wpt lat="52.986917" lon="6.956350"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.988428" lon="6.956741"><name>Stadskanaal, Spont</name><type>Halte</type></wpt>
+  <wpt lat="52.989878" lon="6.955625"><name>Stadskanaal, Raadhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="52.990714" lon="6.950901"><name>Stadskanaal, Navolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.991618" lon="6.947400"><name>Stadskanaal, Esperantolaan</name><type>Halte</type></wpt>
+  <wpt lat="52.993372" lon="6.942929"><name>Stadskanaal, Onstwedderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.997446" lon="6.936584"><name>Stadskanaal, Stationsbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.000161" lon="6.932322"><name>Stadskanaal, Gasselterbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.003535" lon="6.927050"><name>Stadskanaal, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.008450" lon="6.919400"><name>Stadskanaal, 2e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="53.010618" lon="6.916010"><name>Stadskanaal, Badstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.013952" lon="6.910774"><name>Stadskanaal, Boerveenschemond</name><type>Halte</type></wpt>
+  <wpt lat="53.017966" lon="6.904501"><name>Stadskanaal, Pekelderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.029882" lon="6.926462"><name>Boven Pekela, Prinslaantje</name><type>Halte</type></wpt>
+  <wpt lat="53.032508" lon="6.931083"><name>Boven Pekela, Scheperslaantje</name><type>Halte</type></wpt>
+  <wpt lat="53.034320" lon="6.934240"><name>Boven Pekela, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.037191" lon="6.937072"><name>Boven Pekela, Tilbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.044576" lon="6.939540"><name>Boven Pekela, Molenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.051543" lon="6.941884"><name>Nieuwe Pekela, Eendrachtsbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.059293" lon="6.944505"><name>Nieuwe Pekela, J de Weerdstraat F 54</name><type>Halte</type></wpt>
+  <wpt lat="53.066880" lon="6.949999"><name>Nieuwe Pekela, Doorsnee</name><type>Halte</type></wpt>
+  <wpt lat="53.072115" lon="6.959145"><name>Nieuwe Pekela, Ommelanderbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.074236" lon="6.962622"><name>Nieuwe Pekela, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.076537" lon="6.965825"><name>Nieuwe Pekela, Prunuslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.078951" lon="6.969132"><name>Nieuwe Pekela, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.081061" lon="6.972042"><name>Nieuwe Pekela, Pekelwerk</name><type>Halte</type></wpt>
+  <wpt lat="53.085522" lon="6.978218"><name>Nieuwe Pekela, Zuidwendingerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.089889" lon="6.984221"><name>Oude Pekela, Wilhelminawijk</name><type>Halte</type></wpt>
+  <wpt lat="53.094164" lon="6.989651"><name>Oude Pekela, Van Haterenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.096920" lon="6.992719"><name>Oude Pekela, W.H. Bosgrastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.099127" lon="6.996138"><name>Oude Pekela, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.101687" lon="7.001107"><name>Oude Pekela, IJsbaanlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.105350" lon="7.005362"><name>Oude Pekela, Raadhuislaan</name><type>Halte</type></wpt>
+  <wpt lat="53.106937" lon="7.009562"><name>Oude Pekela, Meidoornstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.109328" lon="7.011010"><name>Oude Pekela, Titanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.110520" lon="7.014255"><name>Oude Pekela, Burg. v Weringstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.111608" lon="7.019767"><name>Oude Pekela, De Savornin Lohmanlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.113523" lon="7.021881"><name>Oude Pekela, Winschoterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.120462" lon="7.023714"><name>Winschoten, Zuiderveen 50</name><type>Halte</type></wpt>
+  <wpt lat="53.129141" lon="7.023670"><name>Winschoten, Zuiderveen 31</name><type>Halte</type></wpt>
+  <wpt lat="53.133011" lon="7.024595"><name>Winschoten, Udesweg</name><type>Halte</type></wpt>
+  <wpt lat="53.134355" lon="7.033431"><name>Winschoten, Merwedestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.136273" lon="7.032377"><name>Winschoten, Zaanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.137980" lon="7.030692"><name>Winschoten, Albert Verweijstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.139309" lon="7.036727"><name>Winschoten, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 15 (Winschoten - Stadskanaal) - Stadskanaal, Busstation naar Winschoten, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.9868793" lon="6.9562918"/>
     <trkpt lat="52.9868795" lon="6.9562769"/>

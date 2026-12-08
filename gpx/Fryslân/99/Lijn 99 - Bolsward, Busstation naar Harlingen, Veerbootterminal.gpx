@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 99 - Bolsward, Busstation naar Harlingen, Veerbootterminal</name></metadata>
+  <wpt lat="53.063110" lon="5.509723"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.062988" lon="5.505073"><name>Bolsward, De Marne</name><type>Halte</type></wpt>
+  <wpt lat="53.077858" lon="5.476041"><name>Schettens, Schettens</name><type>Halte</type></wpt>
+  <wpt lat="53.090949" lon="5.449887"><name>Witmarsum, Kievitshorne</name><type>Halte</type></wpt>
+  <wpt lat="53.098923" lon="5.459886"><name>Witmarsum, Koudehuisterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.101922" lon="5.465974"><name>Witmarsum, Kaatsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.110581" lon="5.480603"><name>Witmarsum, Bosplaats</name><type>Halte</type></wpt>
+  <wpt lat="53.114898" lon="5.486780"><name>Arum, Grauwe Kat</name><type>Halte</type></wpt>
+  <wpt lat="53.128976" lon="5.478835"><name>Arum, Van Camminghaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.130282" lon="5.475536"><name>Arum, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.133304" lon="5.470477"><name>Arum, Hoek Monnikenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.138710" lon="5.447834"><name>Kimswerd, Greate Pierwei</name><type>Halte</type></wpt>
+  <wpt lat="53.141136" lon="5.438968"><name>Kimswerd, Kimswerd</name><type>Halte</type></wpt>
+  <wpt lat="53.144568" lon="5.428443"><name>Kimswerd, Carpe Diem</name><type>Halte</type></wpt>
+  <wpt lat="53.160041" lon="5.427666"><name>Harlingen, Groot Ropens</name><type>Halte</type></wpt>
+  <wpt lat="53.163968" lon="5.427475"><name>Harlingen, De Batting</name><type>Halte</type></wpt>
+  <wpt lat="53.168587" lon="5.427704"><name>Harlingen, Kimswerderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.170759" lon="5.424340"><name>Harlingen, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.170989" lon="5.416444"><name>Harlingen, Steenhouwersstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.174936" lon="5.412769"><name>Harlingen, Havenplein</name><type>Halte</type></wpt>
+  <wpt lat="53.176444" lon="5.413892"><name>Harlingen, Veerbootterminal</name><type>Halte</type></wpt>
   <trk><name>Lijn 99 - Bolsward, Busstation naar Harlingen, Veerbootterminal</name><trkseg>
     <trkpt lat="53.0631087" lon="5.5098277"/>
     <trkpt lat="53.0630638" lon="5.5098275"/>

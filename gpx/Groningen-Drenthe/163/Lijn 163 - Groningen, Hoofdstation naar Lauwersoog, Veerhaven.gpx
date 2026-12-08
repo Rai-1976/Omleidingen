@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 163 - Groningen, Hoofdstation naar Lauwersoog, Veerhaven</name></metadata>
+  <wpt lat="53.209787" lon="6.563353"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.215892" lon="6.570979"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.223488" lon="6.570271"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.229215" lon="6.574949"><name>Groningen, Zaagmuldersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.238129" lon="6.593846"><name>Groningen, P+R Kardinge</name><type>Halte</type></wpt>
+  <wpt lat="53.242396" lon="6.572200"><name>Groningen, Boterdiepbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.276174" lon="6.535031"><name>Adorp, Wierumerschouwsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.292810" lon="6.533345"><name>Sauwerd, Burchtweg</name><type>Halte</type></wpt>
+  <wpt lat="53.329385" lon="6.512601"><name>Winsum, Priorstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.334322" lon="6.511588"><name>Winsum, Rotonde N361</name><type>Halte</type></wpt>
+  <wpt lat="53.353914" lon="6.465997"><name>Mensingeweer, Eenrummerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.358066" lon="6.414675"><name>Wehe den Hoorn, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.362991" lon="6.372659"><name>Leens, Breekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.361888" lon="6.335217"><name>Ulrum, Schapenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.364958" lon="6.258828"><name>Lauwersmeer, Marneweg</name><type>Halte</type></wpt>
+  <wpt lat="53.386322" lon="6.238567"><name>Lauwersmeer, De Rug</name><type>Halte</type></wpt>
+  <wpt lat="53.396704" lon="6.232387"><name>Lauwersmeer, Strandweg</name><type>Halte</type></wpt>
+  <wpt lat="53.402422" lon="6.218145"><name>Lauwersoog, Robbenoort</name><type>Halte</type></wpt>
+  <wpt lat="53.405899" lon="6.211955"><name>Lauwersoog, Dorp</name><type>Halte</type></wpt>
+  <wpt lat="53.407142" lon="6.200468"><name>Lauwersoog, Visafslag</name><type>Halte</type></wpt>
+  <wpt lat="53.410411" lon="6.196175"><name>Lauwersoog, Veerhaven</name><type>Halte</type></wpt>
   <trk><name>Lijn 163 - Groningen, Hoofdstation naar Lauwersoog, Veerhaven</name><trkseg>
     <trkpt lat="53.2098050" lon="6.5633415"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

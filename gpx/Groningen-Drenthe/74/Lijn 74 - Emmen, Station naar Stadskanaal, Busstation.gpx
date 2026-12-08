@@ -1,6 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 74 - Emmen, Station naar Stadskanaal, Busstation</name></metadata>
+  <wpt lat="52.790325" lon="6.898825"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.793346" lon="6.897848"><name>Emmen, Nijkampenweg 2</name><type>Halte</type></wpt>
+  <wpt lat="52.796470" lon="6.895599"><name>Emmen, Nijkampenweg 67</name><type>Halte</type></wpt>
+  <wpt lat="52.798853" lon="6.893935"><name>Emmen, Winkelcentrum Emmermeer</name><type>Halte</type></wpt>
+  <wpt lat="52.801756" lon="6.891998"><name>Emmen, Nijkampenweg 220</name><type>Halte</type></wpt>
+  <wpt lat="52.801973" lon="6.887386"><name>Emmen, W.B. Schragestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.805047" lon="6.880666"><name>Emmen, Odoornerweg 81</name><type>Halte</type></wpt>
+  <wpt lat="52.809549" lon="6.874062"><name>Emmen, Valterbospad</name><type>Halte</type></wpt>
+  <wpt lat="52.830571" lon="6.858996"><name>Klijndijk, Langeveldstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.833136" lon="6.863092"><name>Klijndijk, Wanstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.839412" lon="6.873155"><name>Valthe, Albertus Zefatweg</name><type>Halte</type></wpt>
+  <wpt lat="52.842397" lon="6.879481"><name>Valthe, Kampweg</name><type>Halte</type></wpt>
+  <wpt lat="52.848765" lon="6.897045"><name>Valthe, Vlintweg</name><type>Halte</type></wpt>
+  <wpt lat="52.856907" lon="6.914044"><name>Valthermond, Valtherblokken</name><type>Halte</type></wpt>
+  <wpt lat="52.859301" lon="6.918892"><name>Valthermond, Laan 1917</name><type>Halte</type></wpt>
+  <wpt lat="52.862984" lon="6.926430"><name>Valthermond, 84e Laan</name><type>Halte</type></wpt>
+  <wpt lat="52.866442" lon="6.933485"><name>Valthermond, Zuiderdiep 150</name><type>Halte</type></wpt>
+  <wpt lat="52.868496" lon="6.937607"><name>Valthermond, 72e Laan</name><type>Halte</type></wpt>
+  <wpt lat="52.872815" lon="6.946396"><name>Valthermond, Veenmoslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.874747" lon="6.950361"><name>Valthermond, Vrijheidslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.878308" lon="6.957559"><name>Valthermond, Zuiderdiep 291</name><type>Halte</type></wpt>
+  <wpt lat="52.879775" lon="6.960524"><name>Valthermond, 49e Laan</name><type>Halte</type></wpt>
+  <wpt lat="52.881356" lon="6.963759"><name>Valthermond, Zuiderdiep 326</name><type>Halte</type></wpt>
+  <wpt lat="52.883909" lon="6.968952"><name>Valthermond, Zuiderdiep 344</name><type>Halte</type></wpt>
+  <wpt lat="52.887136" lon="6.975485"><name>Valthermond, Zuiderdiep 400</name><type>Halte</type></wpt>
+  <wpt lat="52.889386" lon="6.980189"><name>Valthermond, Drentse Mondenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.892851" lon="6.987135"><name>Valthermond, Zuiderdiep 450</name><type>Halte</type></wpt>
+  <wpt lat="52.894984" lon="6.991474"><name>Valthermond, Zuiderdiep 468</name><type>Halte</type></wpt>
+  <wpt lat="52.897778" lon="6.997171"><name>Valthermond, 12e Laan</name><type>Halte</type></wpt>
+  <wpt lat="52.901538" lon="7.004846"><name>Valthermond, Kevelinglaan</name><type>Halte</type></wpt>
+  <wpt lat="52.907221" lon="7.009530"><name>Valthermond, Musselweg</name><type>Halte</type></wpt>
+  <wpt lat="52.913704" lon="7.011710"><name>Valthermond, Kavelingen 42</name><type>Halte</type></wpt>
+  <wpt lat="52.917439" lon="7.012979"><name>Valthermond, Kavelingen 49</name><type>Halte</type></wpt>
+  <wpt lat="52.922560" lon="7.014695"><name>Valthermond, Kavelingen 52a</name><type>Halte</type></wpt>
+  <wpt lat="52.926943" lon="7.017436"><name>Musselkanaal, IJzeren klap</name><type>Halte</type></wpt>
+  <wpt lat="52.929327" lon="7.014666"><name>Musselkanaal, Willem Diemerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.932701" lon="7.010746"><name>Musselkanaal, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.937188" lon="7.005528"><name>Musselkanaal, Brug 2e Exloërmond</name><type>Halte</type></wpt>
+  <wpt lat="52.941092" lon="7.000976"><name>Musselkanaal, Sluisstraat 101</name><type>Halte</type></wpt>
+  <wpt lat="52.944231" lon="6.997326"><name>Musselkanaal, Klein brugje</name><type>Halte</type></wpt>
+  <wpt lat="52.947823" lon="6.993157"><name>Musselkanaal, Sluisstraat 28</name><type>Halte</type></wpt>
+  <wpt lat="52.951332" lon="6.989074"><name>Musselkanaal, Brug 1e Exloërmond</name><type>Halte</type></wpt>
+  <wpt lat="52.954261" lon="6.985669"><name>Musselkanaal, Schoolstraat 122</name><type>Halte</type></wpt>
+  <wpt lat="52.957199" lon="6.982226"><name>Musselkanaal, Schoolstraat 119</name><type>Halte</type></wpt>
+  <wpt lat="52.959995" lon="6.978964"><name>Musselkanaal, 4e Sluis</name><type>Halte</type></wpt>
+  <wpt lat="52.963946" lon="6.974357"><name>Stadskanaal, Eikenbos</name><type>Halte</type></wpt>
+  <wpt lat="52.967718" lon="6.971635"><name>Stadskanaal, 2e Afdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.973755" lon="6.973537"><name>Stadskanaal, 1e Afdraai</name><type>Halte</type></wpt>
+  <wpt lat="52.976808" lon="6.968807"><name>Stadskanaal, Oosterstraat 38</name><type>Halte</type></wpt>
+  <wpt lat="52.978978" lon="6.965457"><name>Stadskanaal, Buinerbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.982175" lon="6.964286"><name>Stadskanaal, Cypressenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.984244" lon="6.961032"><name>Stadskanaal, Olmenhage</name><type>Halte</type></wpt>
+  <wpt lat="52.986917" lon="6.956350"><name>Stadskanaal, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 74 - Emmen, Station naar Stadskanaal, Busstation</name><trkseg>
     <trkpt lat="52.7903369" lon="6.8988337"/>
     <trkpt lat="52.7903182" lon="6.8988923"/>

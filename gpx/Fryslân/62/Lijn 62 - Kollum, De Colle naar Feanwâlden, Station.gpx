@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 62 - Kollum, De Colle naar Feanwâlden, Station</name></metadata>
+  <wpt lat="53.281260" lon="6.147505"><name>Kollum, De Colle</name><type>Halte</type></wpt>
+  <wpt lat="53.283842" lon="6.148522"><name>Kollum, Nij Meckama</name><type>Halte</type></wpt>
+  <wpt lat="53.278857" lon="6.141448"><name>Kollum, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.277844" lon="6.137541"><name>Kollum, De Anjen</name><type>Halte</type></wpt>
+  <wpt lat="53.277668" lon="6.130492"><name>Kollum, Krúshoeke</name><type>Halte</type></wpt>
+  <wpt lat="53.277919" lon="6.126272"><name>Aldwâld, Aula Nijehof</name><type>Halte</type></wpt>
+  <wpt lat="53.279025" lon="6.121078"><name>Aldwâld, Lange Ikker</name><type>Halte</type></wpt>
+  <wpt lat="53.279568" lon="6.112237"><name>Aldwâld, Foarwei</name><type>Halte</type></wpt>
+  <wpt lat="53.283093" lon="6.089221"><name>Westergeast, Simmerwei</name><type>Halte</type></wpt>
+  <wpt lat="53.277085" lon="6.085451"><name>De Trieme, De Trieme</name><type>Halte</type></wpt>
+  <wpt lat="53.265031" lon="6.084731"><name>Kollumersweach, Triemsterloane</name><type>Halte</type></wpt>
+  <wpt lat="53.262950" lon="6.081207"><name>Kollumersweach, Skoallestrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.262416" lon="6.073764"><name>Kollumersweach, De Trije Doarpen</name><type>Halte</type></wpt>
+  <wpt lat="53.261196" lon="6.068709"><name>Kollumersweach, Gezusters Bosma</name><type>Halte</type></wpt>
+  <wpt lat="53.261135" lon="6.060451"><name>Kollumersweach, Bounswei</name><type>Halte</type></wpt>
+  <wpt lat="53.261199" lon="6.055297"><name>Kollumersweach, Foarwei 241</name><type>Halte</type></wpt>
+  <wpt lat="53.261302" lon="6.046102"><name>De Westereen, Foarstrjitte Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.261665" lon="6.040708"><name>De Westereen, Foarstrjitte Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.261073" lon="6.030808"><name>De Westereen, Foarstrjitte West</name><type>Halte</type></wpt>
+  <wpt lat="53.238084" lon="5.998699"><name>Feanwâlden, Rûnwei</name><type>Halte</type></wpt>
+  <wpt lat="53.235582" lon="5.990726"><name>Feanwâlden, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 62 - Kollum, De Colle naar Feanwâlden, Station</name><trkseg>
     <trkpt lat="53.2812739" lon="6.1474092"/>
     <trkpt lat="53.2813544" lon="6.1474556"/>

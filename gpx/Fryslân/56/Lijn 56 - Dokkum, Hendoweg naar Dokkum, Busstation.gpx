@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 56 - Dokkum, Hendoweg naar Dokkum, Busstation</name></metadata>
+  <wpt lat="53.327853" lon="5.975436"><name>Dokkum, Hendoweg</name><type>Halte</type></wpt>
+  <wpt lat="53.329399" lon="5.980166"><name>Dokkum, Betterwird</name><type>Halte</type></wpt>
+  <wpt lat="53.327131" lon="5.986303"><name>Dokkum, Altenastreek</name><type>Halte</type></wpt>
+  <wpt lat="53.320444" lon="5.988418"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.317289" lon="5.990279"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.328026" lon="5.992394"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.330069" lon="6.001220"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 56 - Dokkum, Hendoweg naar Dokkum, Busstation</name><trkseg>
     <trkpt lat="53.3278853" lon="5.9754622"/>
     <trkpt lat="53.3276667" lon="5.9760746"/>

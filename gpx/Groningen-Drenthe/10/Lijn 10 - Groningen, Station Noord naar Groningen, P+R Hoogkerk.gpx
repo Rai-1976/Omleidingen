@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 10 - Groningen, Station Noord naar Groningen, P+R Hoogkerk</name></metadata>
+  <wpt lat="53.230248" lon="6.555890"><name>Groningen, Station Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.232578" lon="6.553373"><name>Groningen, Abeelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.234066" lon="6.556229"><name>Groningen, Eikenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.235469" lon="6.555506"><name>Groningen, Beukenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.237709" lon="6.554593"><name>Groningen, Bottelroosstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.236602" lon="6.567658"><name>Groningen, Curacaostraat</name><type>Halte</type></wpt>
+  <wpt lat="53.235914" lon="6.570628"><name>Groningen, Paramaribostraat</name><type>Halte</type></wpt>
+  <wpt lat="53.234831" lon="6.574079"><name>Groningen, Surinamestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.233455" lon="6.575560"><name>Groningen, St. Eustatiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.230878" lon="6.569854"><name>Groningen, Floresplein</name><type>Halte</type></wpt>
+  <wpt lat="53.229038" lon="6.565887"><name>Groningen, J. C. Kapteynlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.227399" lon="6.562345"><name>Groningen, Riouwstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.224181" lon="6.564240"><name>Groningen, Pijpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223805" lon="6.569317"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.220470" lon="6.570991"><name>Groningen, St. Jansbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209639" lon="6.562116"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204159" lon="6.563547"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.200140" lon="6.566596"><name>Groningen, H. R. Holststraat</name><type>Halte</type></wpt>
+  <wpt lat="53.197403" lon="6.568682"><name>Groningen, Jan Luykenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.198071" lon="6.557737"><name>Groningen, Overwinningsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.196313" lon="6.556462"><name>Groningen, Hippocrateslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.193521" lon="6.554781"><name>Groningen, Corpus den Hoorn Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.192767" lon="6.551729"><name>Groningen, MartiniZKH Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.195346" lon="6.549758"><name>Groningen, Boerhaavelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197396" lon="6.513404"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
   <trk><name>Lijn 10 - Groningen, Station Noord naar Groningen, P+R Hoogkerk</name><trkseg>
     <trkpt lat="53.2302767" lon="6.5559014"/>
     <trkpt lat="53.2302673" lon="6.5559461"/>

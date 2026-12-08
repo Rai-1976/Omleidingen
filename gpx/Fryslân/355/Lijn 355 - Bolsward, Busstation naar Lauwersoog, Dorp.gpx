@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 355 - Bolsward, Busstation naar Lauwersoog, Dorp</name></metadata>
+  <wpt lat="53.063281" lon="5.509603"><name>Bolsward, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.062145" lon="5.512271"><name>Bolsward, 1e Hollandiastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.062786" lon="5.518748"><name>Bolsward, Bargefenne</name><type>Halte</type></wpt>
+  <wpt lat="53.063769" lon="5.521663"><name>Bolsward, Laag Bolwerk</name><type>Halte</type></wpt>
+  <wpt lat="53.068216" lon="5.530848"><name>Bolsward, Eekwerdlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.071603" lon="5.531874"><name>Bolsward, Ugolaan</name><type>Halte</type></wpt>
+  <wpt lat="53.073209" lon="5.526418"><name>Bolsward, Koopman Heeresweg</name><type>Halte</type></wpt>
+  <wpt lat="53.108079" lon="5.581258"><name>Wommels, Wommels Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.192368" lon="5.753052"><name>Leeuwarden, Newtonlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.197070" lon="5.783407"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.196429" lon="5.791206"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197708" lon="5.796701"><name>Leeuwarden, Beursplein</name><type>Halte</type></wpt>
+  <wpt lat="53.199729" lon="5.799638"><name>Leeuwarden, Blokhuisplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209767" lon="5.808542"><name>Leeuwarden, Anemoonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.311522" lon="5.993618"><name>Dokkum, Tolhuis</name><type>Halte</type></wpt>
+  <wpt lat="53.316467" lon="5.991362"><name>Dokkum, Politiebureau</name><type>Halte</type></wpt>
+  <wpt lat="53.320669" lon="5.988476"><name>Dokkum, Sionsberg</name><type>Halte</type></wpt>
+  <wpt lat="53.328026" lon="5.992394"><name>Dokkum, Watertoren</name><type>Halte</type></wpt>
+  <wpt lat="53.329767" lon="6.001906"><name>Dokkum, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.358683" lon="6.076134"><name>Mitselwier, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.370357" lon="6.092853"><name>Moarre, Keechsdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.376942" lon="6.124411"><name>Eanjum, Nieuweweg</name><type>Halte</type></wpt>
+  <wpt lat="53.410513" lon="6.196201"><name>Lauwersoog, Veerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.406778" lon="6.201852"><name>Lauwersoog, Visafslag</name><type>Halte</type></wpt>
+  <wpt lat="53.404972" lon="6.212145"><name>Lauwersoog, Dorp</name><type>Halte</type></wpt>
   <trk><name>Lijn 355 - Bolsward, Busstation naar Lauwersoog, Dorp</name><trkseg>
     <trkpt lat="53.0632797" lon="5.5095895"/>
     <trkpt lat="53.0633785" lon="5.5097091"/>

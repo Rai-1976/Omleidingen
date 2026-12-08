@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 32 - Meppel, Station naar Hoogeveen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.691537" lon="6.197243"><name>Meppel, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.699014" lon="6.197045"><name>Meppel, Burg. Knopperslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.702367" lon="6.189813"><name>Meppel, Heinsiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.704391" lon="6.190990"><name>Meppel, Johan van Oldenbarneveltstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.704175" lon="6.195078"><name>Meppel, Thorbeckelaan</name><type>Halte</type></wpt>
+  <wpt lat="52.703793" lon="6.200103"><name>Meppel, Tweeloo</name><type>Halte</type></wpt>
+  <wpt lat="52.707070" lon="6.203280"><name>Meppel, Bedrijvenpark Noord</name><type>Halte</type></wpt>
+  <wpt lat="52.708221" lon="6.210564"><name>Meppel, Ruinerwoldseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.714463" lon="6.225523"><name>Ruinerwold, Boerpad</name><type>Halte</type></wpt>
+  <wpt lat="52.718539" lon="6.236734"><name>Ruinerwold, Haakswold 8</name><type>Halte</type></wpt>
+  <wpt lat="52.722037" lon="6.246853"><name>Ruinerwold, Vorenwolde</name><type>Halte</type></wpt>
+  <wpt lat="52.723502" lon="6.250913"><name>Ruinerwold, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.725174" lon="6.255392"><name>Ruinerwold, Gieser Wildemans</name><type>Halte</type></wpt>
+  <wpt lat="52.731801" lon="6.272311"><name>Ruinerwold, Dijkmansweg</name><type>Halte</type></wpt>
+  <wpt lat="52.737559" lon="6.283867"><name>Oosteinde, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.746346" lon="6.295387"><name>Oosteinde, Oosteinde 32</name><type>Halte</type></wpt>
+  <wpt lat="52.752261" lon="6.304111"><name>Oosteinde, Oosteinde 48</name><type>Halte</type></wpt>
+  <wpt lat="52.755412" lon="6.312005"><name>Oosteinde, Oosteinde 70</name><type>Halte</type></wpt>
+  <wpt lat="52.758362" lon="6.329070"><name>Ruinen, Wijkveld</name><type>Halte</type></wpt>
+  <wpt lat="52.759812" lon="6.346711"><name>Ruinen, Huttenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.762671" lon="6.352688"><name>Ruinen, De Stobbe</name><type>Halte</type></wpt>
+  <wpt lat="52.764163" lon="6.360282"><name>Ruinen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.766364" lon="6.370418"><name>Ruinen, Benderseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.764418" lon="6.385286"><name>Ruinen, Achter de Broeken</name><type>Halte</type></wpt>
+  <wpt lat="52.765544" lon="6.394904"><name>Ruinen, Leeuwte 22</name><type>Halte</type></wpt>
+  <wpt lat="52.766807" lon="6.402386"><name>Ruinen, Leeuwte 42</name><type>Halte</type></wpt>
+  <wpt lat="52.768403" lon="6.409152"><name>Ruinen, Defensieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.769857" lon="6.415826"><name>Anholt, Anholt</name><type>Halte</type></wpt>
+  <wpt lat="52.774471" lon="6.440866"><name>Ruinen, Eursinge 9</name><type>Halte</type></wpt>
+  <wpt lat="52.775252" lon="6.448346"><name>Pesse, Beilerstraat 2</name><type>Halte</type></wpt>
+  <wpt lat="52.770968" lon="6.451058"><name>Pesse, Dorpsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.756666" lon="6.461325"><name>Pesse, De Akker</name><type>Halte</type></wpt>
+  <wpt lat="52.752862" lon="6.464249"><name>Pesse, De Santbrincke</name><type>Halte</type></wpt>
+  <wpt lat="52.741051" lon="6.472979"><name>Hoogeveen, Wijsterseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.734603" lon="6.476046"><name>Hoogeveen, Marnixstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.732739" lon="6.473937"><name>Hoogeveen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 32 - Meppel, Station naar Hoogeveen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.6915372" lon="6.1972021"/>
     <trkpt lat="52.6916179" lon="6.1972331"/>

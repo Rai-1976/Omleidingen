@@ -1,6 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 70 - Leeuwarden, Busstation - Minnertsga, Mooie Paal (heen en terug)</name></metadata>
+  <wpt lat="53.196375" lon="5.790745"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.197126" lon="5.782899"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.194446" lon="5.774240"><name>Leeuwarden, Ampèrestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.194972" lon="5.765686"><name>Leeuwarden, Schenkenschans</name><type>Halte</type></wpt>
+  <wpt lat="53.200414" lon="5.766005"><name>Leeuwarden, Slauerhoffweg</name><type>Halte</type></wpt>
+  <wpt lat="53.230288" lon="5.693764"><name>Bitgummole, Bitgummole Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.236561" lon="5.681912"><name>Bitgum, Bitgum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.246342" lon="5.663417"><name>Berltsum, Berltsum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.268771" lon="5.658839"><name>Sint-Annaparochie, De Wissel</name><type>Halte</type></wpt>
+  <wpt lat="53.274084" lon="5.657733"><name>Sint-Annaparochie, Warmoesstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.276422" lon="5.655637"><name>Sint-Annaparochie, Van Harenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.276071" lon="5.649802"><name>Sint-Annaparochie, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.275423" lon="5.641132"><name>Sint-Annaparochie, AZC</name><type>Halte</type></wpt>
+  <wpt lat="53.275004" lon="5.635359"><name>Sint-Jacobiparochie, Koudeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.273894" lon="5.619913"><name>Sint-Jacobiparochie, Noordzigt</name><type>Halte</type></wpt>
+  <wpt lat="53.273175" lon="5.610360"><name>Sint-Jacobiparochie, Oosteinde</name><type>Halte</type></wpt>
+  <wpt lat="53.272877" lon="5.606132"><name>Sint-Jacobiparochie, Sint-Jacobiparochie</name><type>Halte</type></wpt>
+  <wpt lat="53.270689" lon="5.603797"><name>Sint-Jacobiparochie, Zuideinde</name><type>Halte</type></wpt>
+  <wpt lat="53.257169" lon="5.606981"><name>Minnertsga, Mooie Paal</name><type>Halte</type></wpt>
+  <wpt lat="53.257169" lon="5.606981"><name>Minnertsga, Mooie Paal</name><type>Halte</type></wpt>
+  <wpt lat="53.271435" lon="5.603786"><name>Sint-Jacobiparochie, Zuideinde</name><type>Halte</type></wpt>
+  <wpt lat="53.272842" lon="5.606551"><name>Sint-Jacobiparochie, Sint-Jacobiparochie</name><type>Halte</type></wpt>
+  <wpt lat="53.273156" lon="5.611155"><name>Sint-Jacobiparochie, Oosteinde</name><type>Halte</type></wpt>
+  <wpt lat="53.273760" lon="5.619552"><name>Sint-Jacobiparochie, Noordzigt</name><type>Halte</type></wpt>
+  <wpt lat="53.274861" lon="5.634803"><name>Sint-Jacobiparochie, Koudeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.275194" lon="5.639663"><name>Sint-Annaparochie, AZC</name><type>Halte</type></wpt>
+  <wpt lat="53.275920" lon="5.648828"><name>Sint-Annaparochie, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.276355" lon="5.656177"><name>Sint-Annaparochie, Van Harenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.273825" lon="5.657649"><name>Sint-Annaparochie, Warmoesstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.268259" lon="5.658761"><name>Sint-Annaparochie, De Wissel</name><type>Halte</type></wpt>
+  <wpt lat="53.245255" lon="5.663395"><name>Berltsum, Berltsum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.236808" lon="5.681090"><name>Bitgum, Bitgum Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.229942" lon="5.694049"><name>Bitgummole, Bitgummole Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.201058" lon="5.765989"><name>Leeuwarden, Slauerhoffweg</name><type>Halte</type></wpt>
+  <wpt lat="53.195821" lon="5.765608"><name>Leeuwarden, Schenkenschans</name><type>Halte</type></wpt>
+  <wpt lat="53.193588" lon="5.768624"><name>Leeuwarden, Zwettestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.194362" lon="5.774604"><name>Leeuwarden, Ampèrestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.197070" lon="5.783407"><name>Leeuwarden, Snekertrekweg</name><type>Halte</type></wpt>
+  <wpt lat="53.196772" lon="5.789072"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 70 - Leeuwarden, Busstation - Minnertsga, Mooie Paal (heen en terug)</name><trkseg>
     <trkpt lat="53.1963808" lon="5.7907626"/>
     <trkpt lat="53.1963717" lon="5.7907924"/>

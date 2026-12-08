@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 89 - Ureterp, Centrum naar Marum, P+R  Marum</name></metadata>
+  <wpt lat="53.095371" lon="6.174145"><name>Ureterp, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.095223" lon="6.178855"><name>Ureterp, Mounleane</name><type>Halte</type></wpt>
+  <wpt lat="53.095002" lon="6.187430"><name>Ureterp, Boerestreek</name><type>Halte</type></wpt>
+  <wpt lat="53.094338" lon="6.196029"><name>Frieschepalen, 't Tolhek</name><type>Halte</type></wpt>
+  <wpt lat="53.094879" lon="6.238096"><name>Siegerswoude, Voorwerkersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.098555" lon="6.244676"><name>Siegerswoude, Foarwurk</name><type>Halte</type></wpt>
+  <wpt lat="53.101114" lon="6.253385"><name>Siegerswoude, Middenwei</name><type>Halte</type></wpt>
+  <wpt lat="53.111754" lon="6.253257"><name>De Wilp, Skieppedrift</name><type>Halte</type></wpt>
+  <wpt lat="53.115607" lon="6.252749"><name>De Wilp, Plantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.119624" lon="6.252124"><name>De Wilp, Vijverstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.123230" lon="6.251617"><name>De Wilp, Nieuwlandweg</name><type>Halte</type></wpt>
+  <wpt lat="53.128301" lon="6.250428"><name>Marum, Wilpsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.139975" lon="6.249834"><name>Marum, Hoornweg 112</name><type>Halte</type></wpt>
+  <wpt lat="53.142830" lon="6.256943"><name>Marum, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.143968" lon="6.263472"><name>Marum, Lindsterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.144351" lon="6.268495"><name>Marum, Raadhuisstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.147546" lon="6.274778"><name>Marum, Alberdaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.153017" lon="6.271336"><name>Marum, P+R  Marum</name><type>Halte</type></wpt>
   <trk><name>Lijn 89 - Ureterp, Centrum naar Marum, P+R  Marum</name><trkseg>
     <trkpt lat="53.0954059" lon="6.1741422"/>
     <trkpt lat="53.0954051" lon="6.1742616"/>

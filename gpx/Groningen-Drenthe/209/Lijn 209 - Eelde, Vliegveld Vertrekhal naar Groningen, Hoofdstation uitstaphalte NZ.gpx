@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 209 - Eelde, Vliegveld Vertrekhal naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
+  <wpt lat="53.129455" lon="6.586903"><name>Eelde, Vliegveld Vertrekhal</name><type>Halte</type></wpt>
+  <wpt lat="53.130393" lon="6.590176"><name>Eelde, Airport</name><type>Halte</type></wpt>
+  <wpt lat="53.133390" lon="6.586115"><name>Eelde, Vosbergen</name><type>Halte</type></wpt>
+  <wpt lat="53.134592" lon="6.577731"><name>Eelde, Steenakkersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.132662" lon="6.569691"><name>Eelde, Eskampenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.132537" lon="6.564766"><name>Eelde, Kosterijweg</name><type>Halte</type></wpt>
+  <wpt lat="53.135157" lon="6.563746"><name>Eelde, Kerkhoflaan</name><type>Halte</type></wpt>
+  <wpt lat="53.138458" lon="6.564602"><name>Eelde, Duinerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.141189" lon="6.565037"><name>Eelde, Burg. J. Tonckensweg</name><type>Halte</type></wpt>
+  <wpt lat="53.145037" lon="6.565379"><name>Paterswolde, Novastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.149007" lon="6.567635"><name>Paterswolde, Vennerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.156537" lon="6.564143"><name>Paterswolde, Noordwijk</name><type>Halte</type></wpt>
+  <wpt lat="53.169450" lon="6.591407"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
+  <wpt lat="53.204632" lon="6.563934"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 209 - Eelde, Vliegveld Vertrekhal naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
     <trkpt lat="53.1295187" lon="6.5869658"/>
     <trkpt lat="53.1295186" lon="6.5869808"/>

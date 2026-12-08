@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 35 - Franeker, Station naar Sneek, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="53.182558" lon="5.549161"><name>Franeker, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.178043" lon="5.557028"><name>Franeker, Welsrijperhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.159411" lon="5.560378"><name>Tzum, Franekerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.158658" lon="5.565494"><name>Tzum, Meester Vrijburgstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163551" lon="5.595740"><name>Wjelsryp, Westerein</name><type>Halte</type></wpt>
+  <wpt lat="53.163835" lon="5.602533"><name>Wjelsryp, Wjelsryp</name><type>Halte</type></wpt>
+  <wpt lat="53.154394" lon="5.629106"><name>Winsum Fr, Kleasterdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.152907" lon="5.631654"><name>Winsum Fr, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.152603" lon="5.634956"><name>Winsum Fr, Tsjerkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.151070" lon="5.640020"><name>Winsum Fr, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.142257" lon="5.668034"><name>Baard, Baard</name><type>Halte</type></wpt>
+  <wpt lat="53.135283" lon="5.649993"><name>Easterlittens, Easterlittens</name><type>Halte</type></wpt>
+  <wpt lat="53.126624" lon="5.664416"><name>Easterlittens, Wammert</name><type>Halte</type></wpt>
+  <wpt lat="53.115799" lon="5.680553"><name>Britswert, Froonackerdyk</name><type>Halte</type></wpt>
+  <wpt lat="53.109364" lon="5.689319"><name>Wiuwert, Wiuwert</name><type>Halte</type></wpt>
+  <wpt lat="53.095016" lon="5.709237"><name>Boazum, Yndyk</name><type>Halte</type></wpt>
+  <wpt lat="53.087702" lon="5.695287"><name>Boazum, Boazum</name><type>Halte</type></wpt>
+  <wpt lat="53.061204" lon="5.676603"><name>Scharnegoutum, Legedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.057287" lon="5.679858"><name>Scharnegoutum, Rotonde Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.038904" lon="5.671326"><name>Sneek, Nij Nazareth</name><type>Halte</type></wpt>
+  <wpt lat="53.034623" lon="5.667006"><name>Sneek, Boeierstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.033968" lon="5.658739"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.031807" lon="5.651639"><name>Sneek, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 35 - Franeker, Station naar Sneek, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="53.1825735" lon="5.5491475"/>
     <trkpt lat="53.1825914" lon="5.5492223"/>

@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 19 - Groningen, Maartenshof naar Groningen, Hoofdstation</name></metadata>
+  <wpt lat="53.191856" lon="6.559207"><name>Groningen, Maartenshof</name><type>Halte</type></wpt>
+  <wpt lat="53.188683" lon="6.556005"><name>Groningen, Eisenhowerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.187537" lon="6.554729"><name>Groningen, Palmelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.188386" lon="6.551019"><name>Groningen, C.G. Wichmannstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.191418" lon="6.548332"><name>Groningen, Martini Ziekenhuis Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.192595" lon="6.552227"><name>Groningen, MartiniZKH Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.194498" lon="6.555644"><name>Groningen, Corpus den Hoorn Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.196968" lon="6.557206"><name>Groningen, Hippocrateslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.198733" lon="6.558627"><name>Groningen, Overwinningsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.201571" lon="6.559798"><name>Groningen, Laan v/d Vrede</name><type>Halte</type></wpt>
+  <wpt lat="53.204424" lon="6.558444"><name>Groningen, L. Springerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.207002" lon="6.559713"><name>Groningen, Kamerlingh Onnesstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 19 - Groningen, Maartenshof naar Groningen, Hoofdstation</name><trkseg>
     <trkpt lat="53.1918274" lon="6.5592317"/>
     <trkpt lat="53.1918100" lon="6.5591713"/>

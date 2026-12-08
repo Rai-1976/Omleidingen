@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 418 - Annen, Rotonde naar Groningen, Hoofdstation</name></metadata>
+  <wpt lat="53.051537" lon="6.721503"><name>Annen, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.086074" lon="6.654173"><name>Westlaren, P+R Westlaren</name><type>Halte</type></wpt>
+  <wpt lat="53.169450" lon="6.591407"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
+  <wpt lat="53.193297" lon="6.564516"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.204632" lon="6.563934"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 418 - Annen, Rotonde naar Groningen, Hoofdstation</name><trkseg>
     <trkpt lat="53.0515086" lon="6.7215188"/>
     <trkpt lat="53.0513780" lon="6.7211419"/>

@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 304 - Drachten, Himsterhout naar Groningen, Hoofdstation uitstaphalte NZ</name></metadata>
+  <wpt lat="53.090842" lon="6.062456"><name>Drachten, Himsterhout</name><type>Halte</type></wpt>
+  <wpt lat="53.093335" lon="6.067803"><name>Drachten, Zwemmer</name><type>Halte</type></wpt>
+  <wpt lat="53.094332" lon="6.070770"><name>Drachten, Morra</name><type>Halte</type></wpt>
+  <wpt lat="53.096265" lon="6.077126"><name>Drachten, Eems</name><type>Halte</type></wpt>
+  <wpt lat="53.095646" lon="6.088000"><name>Drachten, Eikesingel</name><type>Halte</type></wpt>
+  <wpt lat="53.097635" lon="6.099165"><name>Drachten, Bertilla</name><type>Halte</type></wpt>
+  <wpt lat="53.103354" lon="6.100350"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
+  <wpt lat="53.104091" lon="6.115726"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.105846" lon="6.120802"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.106370" lon="6.126124"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.153302" lon="6.271552"><name>Marum, P+R  Marum</name><type>Halte</type></wpt>
+  <wpt lat="53.170086" lon="6.334434"><name>Boerakker, P+R Boerakker</name><type>Halte</type></wpt>
+  <wpt lat="53.185489" lon="6.381144"><name>Leek, P+R Leek</name><type>Halte</type></wpt>
+  <wpt lat="53.202183" lon="6.474785"><name>Groningen, Westpoort</name><type>Halte</type></wpt>
+  <wpt lat="53.197736" lon="6.513890"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.207660" lon="6.543952"><name>Groningen, Bedrijven Peizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209469" lon="6.550227"><name>Groningen, Stadspark</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 304 - Drachten, Himsterhout naar Groningen, Hoofdstation uitstaphalte NZ</name><trkseg>
     <trkpt lat="53.0908941" lon="6.0624055"/>
     <trkpt lat="53.0909118" lon="6.0624506"/>

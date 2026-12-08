@@ -1,6 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 92 - Emmen, Station - Zwartemeer, Brug Santing (heen en terug)</name></metadata>
+  <wpt lat="52.790265" lon="6.898827"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.789047" lon="6.926223"><name>Emmen, Laan v.d. Eekharst</name><type>Halte</type></wpt>
+  <wpt lat="52.791357" lon="6.933421"><name>Emmen, Laan v.d. Marel</name><type>Halte</type></wpt>
+  <wpt lat="52.792030" lon="6.937487"><name>Emmen, Winkelcentrum Emmerhout</name><type>Halte</type></wpt>
+  <wpt lat="52.793255" lon="6.943691"><name>Emmen, De Schans</name><type>Halte</type></wpt>
+  <wpt lat="52.794524" lon="6.946000"><name>Emmen, Ln v.h. Kwekebos 1</name><type>Halte</type></wpt>
+  <wpt lat="52.796240" lon="6.944249"><name>Emmen, Ln v.h. Kwekebos 2</name><type>Halte</type></wpt>
+  <wpt lat="52.797770" lon="6.939962"><name>Emmen, Ln v.h. Kwekebos 3</name><type>Halte</type></wpt>
+  <wpt lat="52.800440" lon="6.939684"><name>Emmerschans, Emmerhoutstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.802547" lon="6.951521"><name>Emmen, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="52.802586" lon="6.964694"><name>Emmererfsch.veen, Kanaal A 11</name><type>Halte</type></wpt>
+  <wpt lat="52.803434" lon="6.973006"><name>Emmererfsch.veen, Kanaal A 38</name><type>Halte</type></wpt>
+  <wpt lat="52.803949" lon="6.977931"><name>Emmererfsch.veen, Kanaal A 55</name><type>Halte</type></wpt>
+  <wpt lat="52.804806" lon="6.986228"><name>Emmererfsch.veen, Kanaal A 93</name><type>Halte</type></wpt>
+  <wpt lat="52.805168" lon="6.989850"><name>Emmererfsch.veen, Kanaal A 84</name><type>Halte</type></wpt>
+  <wpt lat="52.806115" lon="6.999096"><name>Emmererfsch.veen, Eerste Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.806458" lon="7.002409"><name>Emmererfsch.veen, Tweede Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.807272" lon="7.010387"><name>Emmererfsch.veen, Derde Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.807734" lon="7.014911"><name>Emmererfsch.veen, Kanaal A N.Z. 223</name><type>Halte</type></wpt>
+  <wpt lat="52.810270" lon="7.018903"><name>Emmer Compascuum, Runde ZZ 3</name><type>Halte</type></wpt>
+  <wpt lat="52.811097" lon="7.027345"><name>Emmer Compascuum, Schuttingslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.811498" lon="7.035302"><name>Emmer Compascuum, Gruinten</name><type>Halte</type></wpt>
+  <wpt lat="52.811374" lon="7.040451"><name>Emmer Compascuum, Berkenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.811244" lon="7.044457"><name>Emmer Compascuum, De Spoel</name><type>Halte</type></wpt>
+  <wpt lat="52.805654" lon="7.045911"><name>Emmer-Compascuum, Schoollaan</name><type>Halte</type></wpt>
+  <wpt lat="52.800537" lon="7.045487"><name>Emmer-Compascuum, Oosterdiep Westzijde 97</name><type>Halte</type></wpt>
+  <wpt lat="52.795273" lon="7.045040"><name>Emmer-Compascuum, Westelijke Doorsnee</name><type>Halte</type></wpt>
+  <wpt lat="52.786299" lon="7.044215"><name>Emmer-Compascuum, Verlengde Tweede Groenedijk</name><type>Halte</type></wpt>
+  <wpt lat="52.771333" lon="7.043587"><name>Barger-Compascuum, Wethouder Hartmannbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.757314" lon="7.042416"><name>Barger-Compascuum, Posthoorn</name><type>Halte</type></wpt>
+  <wpt lat="52.754337" lon="7.042208"><name>Barger-Compascuum, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.741908" lon="7.041169"><name>Barger Compascuum, Verl. Oosterdiep OZ 165</name><type>Halte</type></wpt>
+  <wpt lat="52.733695" lon="7.040499"><name>Zwartemeer, Verl. Oosterdiep OZ 205</name><type>Halte</type></wpt>
+  <wpt lat="52.725191" lon="7.039770"><name>Zwartemeer, Zuidervaart OZ 25</name><type>Halte</type></wpt>
+  <wpt lat="52.722660" lon="7.038775"><name>Zwartemeer, Brug Santing</name><type>Halte</type></wpt>
+  <wpt lat="52.722591" lon="7.038235"><name>Zwartemeer, Brug Santing</name><type>Halte</type></wpt>
+  <wpt lat="52.724942" lon="7.039910"><name>Zwartemeer, Zuidervaart OZ 25</name><type>Halte</type></wpt>
+  <wpt lat="52.733597" lon="7.040639"><name>Zwartemeer, Verl. Oosterdiep OZ 205</name><type>Halte</type></wpt>
+  <wpt lat="52.742894" lon="7.041452"><name>Barger Compascuum, Verl. Oosterdiep OZ 165</name><type>Halte</type></wpt>
+  <wpt lat="52.754160" lon="7.042320"><name>Barger-Compascuum, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.757336" lon="7.042636"><name>Barger-Compascuum, Posthoorn</name><type>Halte</type></wpt>
+  <wpt lat="52.771580" lon="7.043749"><name>Barger-Compascuum, Wethouder Hartmannbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.786286" lon="7.044421"><name>Emmer-Compascuum, Verlengde Tweede Groenedijk</name><type>Halte</type></wpt>
+  <wpt lat="52.795267" lon="7.045172"><name>Emmer-Compascuum, Westelijke Doorsnee</name><type>Halte</type></wpt>
+  <wpt lat="52.800561" lon="7.045634"><name>Emmer-Compascuum, Oosterdiep Westzijde 97</name><type>Halte</type></wpt>
+  <wpt lat="52.805658" lon="7.046041"><name>Emmer-Compascuum, Schoollaan</name><type>Halte</type></wpt>
+  <wpt lat="52.811347" lon="7.044870"><name>Emmer Compascuum, De Spoel</name><type>Halte</type></wpt>
+  <wpt lat="52.811523" lon="7.039218"><name>Emmer Compascuum, Berkenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.811641" lon="7.034100"><name>Emmer Compascuum, Gruinten</name><type>Halte</type></wpt>
+  <wpt lat="52.811194" lon="7.027093"><name>Emmer Compascuum, Schuttingslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.810236" lon="7.017209"><name>Emmer Compascuum, Runde ZZ 3</name><type>Halte</type></wpt>
+  <wpt lat="52.807871" lon="7.015156"><name>Emmererfsch.veen, Kanaal A N.Z. 223</name><type>Halte</type></wpt>
+  <wpt lat="52.807446" lon="7.010514"><name>Emmererfsch.veen, Derde Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.806635" lon="7.002722"><name>Emmererfsch.veen, Tweede Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.806143" lon="6.998140"><name>Emmererfsch.veen, Eerste Verbindingsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.805247" lon="6.989613"><name>Emmererfsch.veen, Kanaal A 84</name><type>Halte</type></wpt>
+  <wpt lat="52.804845" lon="6.985263"><name>Emmererfsch.veen, Kanaal A 93</name><type>Halte</type></wpt>
+  <wpt lat="52.803972" lon="6.976974"><name>Emmererfsch.veen, Kanaal A 55</name><type>Halte</type></wpt>
+  <wpt lat="52.803371" lon="6.971387"><name>Emmererfsch.veen, Kanaal A 38</name><type>Halte</type></wpt>
+  <wpt lat="52.802731" lon="6.965117"><name>Emmererfsch.veen, Kanaal A 11</name><type>Halte</type></wpt>
+  <wpt lat="52.802635" lon="6.950738"><name>Emmen, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="52.800478" lon="6.939511"><name>Emmerschans, Emmerhoutstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.797334" lon="6.939547"><name>Emmen, Ln v.h. Kwekebos 3</name><type>Halte</type></wpt>
+  <wpt lat="52.796183" lon="6.944431"><name>Emmen, Ln v.h. Kwekebos 2</name><type>Halte</type></wpt>
+  <wpt lat="52.794537" lon="6.945812"><name>Emmen, Ln v.h. Kwekebos 1</name><type>Halte</type></wpt>
+  <wpt lat="52.793369" lon="6.943610"><name>Emmen, De Schans</name><type>Halte</type></wpt>
+  <wpt lat="52.792913" lon="6.937500"><name>Emmen, Winkelcentrum Emmerhout</name><type>Halte</type></wpt>
+  <wpt lat="52.791392" lon="6.931585"><name>Emmen, Laan v.d. Marel</name><type>Halte</type></wpt>
+  <wpt lat="52.789189" lon="6.924914"><name>Emmen, Laan v.d. Eekharst</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 92 - Emmen, Station - Zwartemeer, Brug Santing (heen en terug)</name><trkseg>
     <trkpt lat="52.7902740" lon="6.8988315"/>
     <trkpt lat="52.7902553" lon="6.8988902"/>

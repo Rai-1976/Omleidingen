@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 319 - Groningen, Hoofdstation naar Assen, Torenrotonde</name></metadata>
+  <wpt lat="53.209736" lon="6.565233"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="52.993175" lon="6.512192"><name>Assen, Torenrotonde</name><type>Halte</type></wpt>
   <trk><name>Lijn 319 - Groningen, Hoofdstation naar Assen, Torenrotonde</name><trkseg>
     <trkpt lat="53.2096966" lon="6.5652246"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

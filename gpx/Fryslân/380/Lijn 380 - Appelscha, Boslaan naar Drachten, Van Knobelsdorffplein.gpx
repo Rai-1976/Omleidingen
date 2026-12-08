@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 380 - Appelscha, Boslaan naar Drachten, Van Knobelsdorffplein</name></metadata>
+  <wpt lat="52.952195" lon="6.362109"><name>Appelscha, Boslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.955138" lon="6.354279"><name>Appelscha, Smidslaantje</name><type>Halte</type></wpt>
+  <wpt lat="52.959832" lon="6.345590"><name>Appelscha, Café Hulst</name><type>Halte</type></wpt>
+  <wpt lat="52.987027" lon="6.302082"><name>Oosterwolde, Houtwal</name><type>Halte</type></wpt>
+  <wpt lat="52.989079" lon="6.294122"><name>Oosterwolde, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.989626" lon="6.285171"><name>Oosterwolde, Jan Frankensingel</name><type>Halte</type></wpt>
+  <wpt lat="52.992509" lon="6.278922"><name>Oosterwolde, Nanningasluis</name><type>Halte</type></wpt>
+  <wpt lat="52.991939" lon="6.264900"><name>Oosterwolde, Drie Tolhekken</name><type>Halte</type></wpt>
+  <wpt lat="53.016576" lon="6.229537"><name>Donkerbroek, Donkerbroek Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.047088" lon="6.186062"><name>Wijnjewoude, Weinterp</name><type>Halte</type></wpt>
+  <wpt lat="53.096711" lon="6.140262"><name>Drachten, Industrieterrein Azeven</name><type>Halte</type></wpt>
+  <wpt lat="53.105975" lon="6.125646"><name>Drachten, Transferium Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.105572" lon="6.120432"><name>Drachten, Sportcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.104146" lon="6.114080"><name>Drachten, Splitting</name><type>Halte</type></wpt>
+  <wpt lat="53.103301" lon="6.100010"><name>Drachten, Van Knobelsdorffplein</name><type>Halte</type></wpt>
   <trk><name>Lijn 380 - Appelscha, Boslaan naar Drachten, Van Knobelsdorffplein</name><trkseg>
     <trkpt lat="52.9521688" lon="6.3620754"/>
     <trkpt lat="52.9523799" lon="6.3615295"/>

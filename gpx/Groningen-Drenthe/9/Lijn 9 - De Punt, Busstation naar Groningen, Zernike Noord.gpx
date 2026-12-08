@@ -1,6 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 9 - De Punt, Busstation naar Groningen, Zernike Noord</name></metadata>
+  <wpt lat="53.123010" lon="6.603607"><name>De Punt, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.124681" lon="6.596504"><name>Eelde, Burg. JG Legroweg 75</name><type>Halte</type></wpt>
+  <wpt lat="53.130393" lon="6.590176"><name>Eelde, Airport</name><type>Halte</type></wpt>
+  <wpt lat="53.133390" lon="6.586115"><name>Eelde, Vosbergen</name><type>Halte</type></wpt>
+  <wpt lat="53.134592" lon="6.577731"><name>Eelde, Steenakkersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.132662" lon="6.569691"><name>Eelde, Eskampenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.132537" lon="6.564766"><name>Eelde, Kosterijweg</name><type>Halte</type></wpt>
+  <wpt lat="53.135157" lon="6.563746"><name>Eelde, Kerkhoflaan</name><type>Halte</type></wpt>
+  <wpt lat="53.138458" lon="6.564602"><name>Eelde, Duinerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.141189" lon="6.565037"><name>Eelde, Burg. J. Tonckensweg</name><type>Halte</type></wpt>
+  <wpt lat="53.145037" lon="6.565379"><name>Paterswolde, Novastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.149007" lon="6.567635"><name>Paterswolde, Vennerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.156537" lon="6.564143"><name>Paterswolde, Noordwijk</name><type>Halte</type></wpt>
+  <wpt lat="53.161108" lon="6.558876"><name>Paterswolde, Groningerweg 19</name><type>Halte</type></wpt>
+  <wpt lat="53.165123" lon="6.555312"><name>Paterswolde, Reigerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.169549" lon="6.551809"><name>Eelderwolde, Groningerweg 33</name><type>Halte</type></wpt>
+  <wpt lat="53.173834" lon="6.546342"><name>Eelderwolde, Achterom</name><type>Halte</type></wpt>
+  <wpt lat="53.176911" lon="6.543967"><name>Eelderwolde, Elsborgpad</name><type>Halte</type></wpt>
+  <wpt lat="53.180569" lon="6.546616"><name>Groningen, Hoornseplas</name><type>Halte</type></wpt>
+  <wpt lat="53.183594" lon="6.544945"><name>Groningen, Lepelaar</name><type>Halte</type></wpt>
+  <wpt lat="53.191418" lon="6.548332"><name>Groningen, Martini Ziekenhuis Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.192595" lon="6.552227"><name>Groningen, MartiniZKH Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.194498" lon="6.555644"><name>Groningen, Corpus den Hoorn Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.196968" lon="6.557206"><name>Groningen, Hippocrateslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.198161" lon="6.558959"><name>Groningen, Overwinningsplein</name><type>Halte</type></wpt>
+  <wpt lat="53.197744" lon="6.569882"><name>Groningen, Jan Luykenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.199698" lon="6.567631"><name>Groningen, H. R. Holststraat</name><type>Halte</type></wpt>
+  <wpt lat="53.204632" lon="6.563934"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.214640" lon="6.566635"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213086" lon="6.562214"><name>Groningen, Emmaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.216216" lon="6.557354"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.218759" lon="6.556144"><name>Groningen, Verl. Visserstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.219776" lon="6.553054"><name>Groningen, Oranjesingel</name><type>Halte</type></wpt>
+  <wpt lat="53.219856" lon="6.548297"><name>Groningen, Regentessestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.221459" lon="6.547675"><name>Groningen, Nassauplein</name><type>Halte</type></wpt>
+  <wpt lat="53.223317" lon="6.548048"><name>Groningen, Stadhouderslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.226990" lon="6.544581"><name>Groningen, Grote Beerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229293" lon="6.542752"><name>Groningen, Winkelc P'poel</name><type>Halte</type></wpt>
+  <wpt lat="53.231291" lon="6.541493"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.234397" lon="6.539617"><name>Groningen, Kometenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.237977" lon="6.537562"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.240299" lon="6.535899"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.241429" lon="6.533877"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.244543" lon="6.530445"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
   <trk><name>Lijn 9 - De Punt, Busstation naar Groningen, Zernike Noord</name><trkseg>
     <trkpt lat="53.1230062" lon="6.6036220"/>
     <trkpt lat="53.1229344" lon="6.6036050"/>

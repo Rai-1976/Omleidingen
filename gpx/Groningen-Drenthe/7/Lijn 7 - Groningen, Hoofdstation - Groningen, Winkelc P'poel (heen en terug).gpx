@@ -1,6 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 7 - Groningen, Hoofdstation - Groningen, Winkelc P'poel (heen en terug)</name></metadata>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.213492" lon="6.569592"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.214640" lon="6.566635"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213086" lon="6.562214"><name>Groningen, Emmaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.216216" lon="6.557354"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.218332" lon="6.555537"><name>Groningen, Verl. Visserstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.217008" lon="6.549602"><name>Groningen, H. Colleniusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.218008" lon="6.544550"><name>Groningen, J. van Goyenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.222280" lon="6.534967"><name>Groningen, Goudlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.221676" lon="6.528611"><name>Groningen, Metaallaan</name><type>Halte</type></wpt>
+  <wpt lat="53.223858" lon="6.527505"><name>Groningen, Pyrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.227227" lon="6.525755"><name>Groningen, Barnsteenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229586" lon="6.525733"><name>Groningen, Diamantlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.229863" lon="6.529566"><name>Groningen, Edelsteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.226451" lon="6.532644"><name>Groningen, Siersteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.228040" lon="6.539304"><name>Groningen, Voermanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.228334" lon="6.543109"><name>Groningen, Winkelc P'poel</name><type>Halte</type></wpt>
+  <wpt lat="53.228701" lon="6.542192"><name>Groningen, Winkelc P'poel</name><type>Halte</type></wpt>
+  <wpt lat="53.227850" lon="6.537648"><name>Groningen, Voermanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.226961" lon="6.531784"><name>Groningen, Siersteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.230086" lon="6.529552"><name>Groningen, Edelsteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.229581" lon="6.525112"><name>Groningen, Diamantlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.226555" lon="6.525975"><name>Groningen, Barnsteenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223746" lon="6.527417"><name>Groningen, Pyrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.221193" lon="6.529542"><name>Groningen, Metaallaan</name><type>Halte</type></wpt>
+  <wpt lat="53.222226" lon="6.535167"><name>Groningen, Goudlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.217509" lon="6.545236"><name>Groningen, J. van Goyenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.217272" lon="6.551052"><name>Groningen, H. Colleniusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.217971" lon="6.556401"><name>Groningen, Verl. Visserstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.216163" lon="6.556866"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.213341" lon="6.562465"><name>Groningen, Emmaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.214722" lon="6.567621"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 7 - Groningen, Hoofdstation - Groningen, Winkelc P'poel (heen en terug)</name><trkseg>
     <trkpt lat="53.2098748" lon="6.5653791"/>
     <trkpt lat="53.2099173" lon="6.5665479"/>

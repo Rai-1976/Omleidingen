@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 4 (Stadsdienst Emmen Bargeres) - Emmen, Station naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.790567" lon="6.899255"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.789239" lon="6.893203"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.785363" lon="6.891568"><name>Emmen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.779726" lon="6.891900"><name>Emmen, Holdert</name><type>Halte</type></wpt>
+  <wpt lat="52.774780" lon="6.893124"><name>Emmen, Noordbargerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.770743" lon="6.895339"><name>Emmen, Hoenderkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.768299" lon="6.893444"><name>Emmen, Druwerbrink Zuid</name><type>Halte</type></wpt>
+  <wpt lat="52.765148" lon="6.894376"><name>Emmen, Balingerbrink 1</name><type>Halte</type></wpt>
+  <wpt lat="52.764688" lon="6.890190"><name>Emmen, Balingerbrink 2</name><type>Halte</type></wpt>
+  <wpt lat="52.762110" lon="6.887241"><name>Emmen, Ruinerbrink 1</name><type>Halte</type></wpt>
+  <wpt lat="52.760485" lon="6.884666"><name>Emmen, Ruinerbrink 2</name><type>Halte</type></wpt>
+  <wpt lat="52.761097" lon="6.880256"><name>Emmen, Rolderbrink</name><type>Halte</type></wpt>
+  <wpt lat="52.761833" lon="6.877223"><name>Emmen, Hesselterbrink</name><type>Halte</type></wpt>
+  <wpt lat="52.763191" lon="6.877685"><name>Emmen, Borgerbrink</name><type>Halte</type></wpt>
+  <wpt lat="52.765727" lon="6.878326"><name>Emmen, Holtingerbrink</name><type>Halte</type></wpt>
+  <wpt lat="52.767588" lon="6.881646"><name>Emmen, Geuzingerbrink</name><type>Halte</type></wpt>
+  <wpt lat="52.768579" lon="6.887590"><name>Emmen, Mantingerbrink</name><type>Halte</type></wpt>
+  <wpt lat="52.769774" lon="6.891559"><name>Emmen, Druwerbrink Noord</name><type>Halte</type></wpt>
+  <wpt lat="52.771639" lon="6.896074"><name>Emmen, Hoenderkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.774985" lon="6.893417"><name>Emmen, Noordbargerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.780899" lon="6.892259"><name>Emmen, Holdert</name><type>Halte</type></wpt>
+  <wpt lat="52.785458" lon="6.892233"><name>Emmen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.788797" lon="6.892619"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.790859" lon="6.898915"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 4 (Stadsdienst Emmen Bargeres) - Emmen, Station naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.7905658" lon="6.8992122"/>
     <trkpt lat="52.7906467" lon="6.8992150"/>

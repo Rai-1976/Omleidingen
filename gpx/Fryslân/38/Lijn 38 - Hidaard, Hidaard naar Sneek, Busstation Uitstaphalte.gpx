@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 38 - Hidaard, Hidaard naar Sneek, Busstation Uitstaphalte</name></metadata>
+  <wpt lat="53.079853" lon="5.603510"><name>Hidaard, Hidaard</name><type>Halte</type></wpt>
+  <wpt lat="53.108495" lon="5.580605"><name>Wommels, Wommels Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.108491" lon="5.587352"><name>Wommels, De Terp</name><type>Halte</type></wpt>
+  <wpt lat="53.098873" lon="5.618883"><name>Easterein, Stittenserleane</name><type>Halte</type></wpt>
+  <wpt lat="53.101097" lon="5.643246"><name>Itens, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.095773" lon="5.657606"><name>Rien, Rien</name><type>Halte</type></wpt>
+  <wpt lat="53.085003" lon="5.667553"><name>Lytsewierrum, Lytsewierrum</name><type>Halte</type></wpt>
+  <wpt lat="53.061204" lon="5.676603"><name>Scharnegoutum, Legedyk</name><type>Halte</type></wpt>
+  <wpt lat="53.057287" lon="5.679858"><name>Scharnegoutum, Rotonde Provincialeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.031468" lon="5.695067"><name>Offingawier, Fiifgeawei</name><type>Halte</type></wpt>
+  <wpt lat="53.026463" lon="5.656162"><name>Sneek, Frieswijkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.030357" lon="5.661858"><name>Sneek, Grootzand</name><type>Halte</type></wpt>
+  <wpt lat="53.032791" lon="5.662288"><name>Sneek, Oosterdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.033968" lon="5.658739"><name>Sneek, Prins Hendrikkade</name><type>Halte</type></wpt>
+  <wpt lat="53.031807" lon="5.651639"><name>Sneek, Busstation Uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 38 - Hidaard, Hidaard naar Sneek, Busstation Uitstaphalte</name><trkseg>
     <trkpt lat="53.0798248" lon="5.6034707"/>
     <trkpt lat="53.0798068" lon="5.6035005"/>

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (Vlieland-Dorp - Posthuys) - Vlieland, Dorp - Veerdam naar Vlieland, Posthuys - variant 2</name></metadata>
+  <wpt lat="53.296316" lon="5.075754"><name>Vlieland, Dorp - Veerdam</name><type>Halte</type></wpt>
+  <wpt lat="53.296313" lon="5.063879"><name>Vlieland, Dorp - Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.294774" lon="5.060693"><name>Vlieland, Vuurtoren</name><type>Halte</type></wpt>
+  <wpt lat="53.281363" lon="5.030495"><name>Vlieland, Kampeerterrein Lange Paal</name><type>Halte</type></wpt>
+  <wpt lat="53.276729" lon="5.009429"><name>Vlieland, Nieuwe Kooi</name><type>Halte</type></wpt>
+  <wpt lat="53.268288" lon="4.970111"><name>Vlieland, Posthuys</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (Vlieland-Dorp - Posthuys) - Vlieland, Dorp - Veerdam naar Vlieland, Posthuys - variant 2</name><trkseg>
     <trkpt lat="53.2962875" lon="5.0757547"/>
     <trkpt lat="53.2962783" lon="5.0756648"/>

@@ -1,6 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 178 - Wagenborgen, Fam Bronsweg naar Groningen, Hoofdstation uitstaphalte ZZ</name></metadata>
+  <wpt lat="53.257696" lon="6.936159"><name>Wagenborgen, Fam Bronsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.256201" lon="6.931033"><name>Wagenborgen, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.254374" lon="6.929640"><name>Wagenborgen, Hoofdweg 94</name><type>Halte</type></wpt>
+  <wpt lat="53.250425" lon="6.928349"><name>Wagenborgen, De hoogte</name><type>Halte</type></wpt>
+  <wpt lat="53.244656" lon="6.898749"><name>Leentjer, Wilderhofsterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.246203" lon="6.890194"><name>Leentjer, Leentjerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.250448" lon="6.874442"><name>Siddeburen, Leeuwerikhoogte</name><type>Halte</type></wpt>
+  <wpt lat="53.249541" lon="6.867505"><name>Siddeburen, Kerklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.249498" lon="6.862100"><name>Siddeburen, De potterij</name><type>Halte</type></wpt>
+  <wpt lat="53.245456" lon="6.854754"><name>Siddeburen, Zandelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.241044" lon="6.844743"><name>Hellum, Veenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.239675" lon="6.841013"><name>Hellum, Deldenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.238602" lon="6.836645"><name>Hellum, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.237919" lon="6.827451"><name>Schildwolde, Populierenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.235397" lon="6.819509"><name>Schildwolde, Brinkslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.234038" lon="6.816699"><name>Schildwolde, Toren</name><type>Halte</type></wpt>
+  <wpt lat="53.231933" lon="6.815119"><name>Schildwolde, H.G. Borgesiusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.228460" lon="6.812735"><name>Schildwolde, Schattersum</name><type>Halte</type></wpt>
+  <wpt lat="53.223257" lon="6.807493"><name>Slochteren, Kampenslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.219826" lon="6.805590"><name>Slochteren, Het Olderhof</name><type>Halte</type></wpt>
+  <wpt lat="53.217765" lon="6.807218"><name>Slochteren, Noorderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.215050" lon="6.805457"><name>Slochteren, Fraeylemaborg</name><type>Halte</type></wpt>
+  <wpt lat="53.213083" lon="6.803024"><name>Slochteren, Hoofdweg 60</name><type>Halte</type></wpt>
+  <wpt lat="53.208488" lon="6.797500"><name>Slochteren, Toren</name><type>Halte</type></wpt>
+  <wpt lat="53.203675" lon="6.792421"><name>Slochteren, Stichtinglaan</name><type>Halte</type></wpt>
+  <wpt lat="53.200721" lon="6.789312"><name>Slochteren, Edsersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.197498" lon="6.786025"><name>Froombosch, Boerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.192738" lon="6.779932"><name>Froombosch, Ruitenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.188953" lon="6.771072"><name>Froombosch, 2e Muggenbeeklaan</name><type>Halte</type></wpt>
+  <wpt lat="53.186392" lon="6.763483"><name>Kolham, Buitenhuizen</name><type>Halte</type></wpt>
+  <wpt lat="53.183524" lon="6.753366"><name>Kolham, Knijpslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.182086" lon="6.745183"><name>Kolham, Eikenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.182492" lon="6.735685"><name>Kolham, Molenhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.180931" lon="6.733065"><name>Kolham, Rengerslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.205321" lon="6.626194"><name>Groningen, Roodehaan</name><type>Halte</type></wpt>
+  <wpt lat="53.209503" lon="6.593597"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.212149" lon="6.587600"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.216129" lon="6.581433"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.220682" lon="6.576677"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.217208" lon="6.574769"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.216472" lon="6.571584"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 178 - Wagenborgen, Fam Bronsweg naar Groningen, Hoofdstation uitstaphalte ZZ</name><trkseg>
     <trkpt lat="53.2576140" lon="6.9361636"/>
     <trkpt lat="53.2576076" lon="6.9359686"/>

@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 564 - Appingedam, Busstation - Ten Boer, Koopmansplein (heen en terug)</name></metadata>
+  <wpt lat="53.320663" lon="6.867386"><name>Appingedam, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.319137" lon="6.860851"><name>Appingedam, Oosterdraai</name><type>Halte</type></wpt>
+  <wpt lat="53.315796" lon="6.858558"><name>Appingedam, Burg. Klauckelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.310963" lon="6.855668"><name>Appingedam, Pelikaanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.302905" lon="6.855770"><name>Appingedam, Fivelpoort Fivelingo</name><type>Halte</type></wpt>
+  <wpt lat="53.290724" lon="6.846196"><name>Laskwerd, Viersprong</name><type>Halte</type></wpt>
+  <wpt lat="53.287738" lon="6.814963"><name>Overschild, Graauwedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.283677" lon="6.792409"><name>Overschild, Oude Graauwedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.282268" lon="6.785732"><name>Overschild, Kruispunt</name><type>Halte</type></wpt>
+  <wpt lat="53.271217" lon="6.765452"><name>Overschild, Viersprong</name><type>Halte</type></wpt>
+  <wpt lat="53.283369" lon="6.750982"><name>Wittewierum, Woldjerweg 17</name><type>Halte</type></wpt>
+  <wpt lat="53.271251" lon="6.731264"><name>Woltersum, Dobbestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.273162" lon="6.700158"><name>Ten Boer, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.276962" lon="6.696417"><name>Ten Boer, Koopmansplein</name><type>Halte</type></wpt>
+  <wpt lat="53.276962" lon="6.696417"><name>Ten Boer, Koopmansplein</name><type>Halte</type></wpt>
+  <wpt lat="53.273076" lon="6.700053"><name>Ten Boer, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.271170" lon="6.731266"><name>Woltersum, Dobbestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.283309" lon="6.750834"><name>Wittewierum, Woldjerweg 17</name><type>Halte</type></wpt>
+  <wpt lat="53.271127" lon="6.765575"><name>Overschild, Viersprong</name><type>Halte</type></wpt>
+  <wpt lat="53.282245" lon="6.786070"><name>Overschild, Kruispunt</name><type>Halte</type></wpt>
+  <wpt lat="53.283608" lon="6.792469"><name>Overschild, Oude Graauwedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.287648" lon="6.815009"><name>Overschild, Graauwedijk</name><type>Halte</type></wpt>
+  <wpt lat="53.290916" lon="6.846509"><name>Laskwerd, Viersprong</name><type>Halte</type></wpt>
+  <wpt lat="53.303031" lon="6.855941"><name>Appingedam, Fivelpoort Fivelingo</name><type>Halte</type></wpt>
+  <wpt lat="53.311197" lon="6.855964"><name>Appingedam, Pelikaanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.317028" lon="6.859546"><name>Appingedam, Burg. Klauckelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.318696" lon="6.860731"><name>Appingedam, Oosterdraai</name><type>Halte</type></wpt>
+  <wpt lat="53.320663" lon="6.867386"><name>Appingedam, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 564 - Appingedam, Busstation - Ten Boer, Koopmansplein (heen en terug)</name><trkseg>
     <trkpt lat="53.3206601" lon="6.8674094"/>
     <trkpt lat="53.3205435" lon="6.8673904"/>

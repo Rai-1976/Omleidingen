@@ -1,6 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 51 - Groningen, Hoofdstation naar Assen, Station uitstaphalte</name></metadata>
+  <wpt lat="53.209660" lon="6.562821"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.208333" lon="6.572549"><name>Groningen, Vechtstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.205087" lon="6.574274"><name>Groningen, Zuiderplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.201863" lon="6.576634"><name>Groningen, Thomsonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.199883" lon="6.578706"><name>Groningen, Van Iddekingeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.195103" lon="6.581792"><name>Groningen, v. K. Verschuurlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.192176" lon="6.583353"><name>Groningen, Hilghepad</name><type>Halte</type></wpt>
+  <wpt lat="53.190247" lon="6.584367"><name>Groningen, Quintuslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.186711" lon="6.586820"><name>Groningen, Esserweg</name><type>Halte</type></wpt>
+  <wpt lat="53.184226" lon="6.589449"><name>Haren, Sportpark Esserberg</name><type>Halte</type></wpt>
+  <wpt lat="53.183746" lon="6.596079"><name>Haren, Hemmenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.182751" lon="6.602454"><name>Haren, Escampe</name><type>Halte</type></wpt>
+  <wpt lat="53.179673" lon="6.604211"><name>Haren, Hortus</name><type>Halte</type></wpt>
+  <wpt lat="53.175486" lon="6.607636"><name>Haren, Kromme Elleboog</name><type>Halte</type></wpt>
+  <wpt lat="53.174472" lon="6.617244"><name>Haren, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.168871" lon="6.621279"><name>Haren, Molenkampsteeg</name><type>Halte</type></wpt>
+  <wpt lat="53.168752" lon="6.625680"><name>Haren, Waterhuizerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.165788" lon="6.624633"><name>Haren, Blekenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.164036" lon="6.628490"><name>Haren, Felland</name><type>Halte</type></wpt>
+  <wpt lat="53.158523" lon="6.640027"><name>Onnen, Tijborgsteeg</name><type>Halte</type></wpt>
+  <wpt lat="53.154986" lon="6.642444"><name>Onnen, De Vennen</name><type>Halte</type></wpt>
+  <wpt lat="53.150030" lon="6.646740"><name>Onnen, Koelandssteeg</name><type>Halte</type></wpt>
+  <wpt lat="53.141928" lon="6.650929"><name>Onnen, Velakkersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.133074" lon="6.657631"><name>Noordlaren, Osdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.121295" lon="6.668330"><name>Noordlaren, Lageweg</name><type>Halte</type></wpt>
+  <wpt lat="53.111626" lon="6.675649"><name>Midlaren, Tolhuisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.103938" lon="6.685168"><name>Zuidlaren, Groningerstraat 34</name><type>Halte</type></wpt>
+  <wpt lat="53.099083" lon="6.689148"><name>Zuidlaren, Sprookjeshof</name><type>Halte</type></wpt>
+  <wpt lat="53.096802" lon="6.688022"><name>Zuidlaren, Laarwoud</name><type>Halte</type></wpt>
+  <wpt lat="53.093266" lon="6.688043"><name>Zuidlaren, Brink</name><type>Halte</type></wpt>
+  <wpt lat="53.090736" lon="6.691165"><name>Zuidlaren, Emmalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.086455" lon="6.693705"><name>Zuidlaren, Infanterielaan</name><type>Halte</type></wpt>
+  <wpt lat="53.080644" lon="6.696481"><name>Zuidlaren, Havezathelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.078076" lon="6.696714"><name>Zuidlaren, De Hilde</name><type>Halte</type></wpt>
+  <wpt lat="53.073819" lon="6.700104"><name>Schuilingsoord, Entinge</name><type>Halte</type></wpt>
+  <wpt lat="53.069562" lon="6.704686"><name>Schuilingsoord, Zwetdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.066365" lon="6.708649"><name>Schuilingsoord, Zuidlaarderweg 20</name><type>Halte</type></wpt>
+  <wpt lat="53.062079" lon="6.714374"><name>Annen, Hunebed</name><type>Halte</type></wpt>
+  <wpt lat="53.059631" lon="6.720338"><name>Annen, Zuidlaarderweg 90</name><type>Halte</type></wpt>
+  <wpt lat="53.057787" lon="6.724968"><name>Annen, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.053264" lon="6.725302"><name>Annen, Eexterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.051537" lon="6.721503"><name>Annen, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="53.048414" lon="6.712223"><name>Annen, P+R Annen</name><type>Halte</type></wpt>
+  <wpt lat="53.046493" lon="6.706789"><name>Anloo, Bosweg</name><type>Halte</type></wpt>
+  <wpt lat="53.042687" lon="6.700294"><name>Anloo, Lunsenhof</name><type>Halte</type></wpt>
+  <wpt lat="53.039976" lon="6.690053"><name>Anloo, Gasterenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.037563" lon="6.678575"><name>Gasteren, Oosteinde</name><type>Halte</type></wpt>
+  <wpt lat="53.036662" lon="6.664388"><name>Gasteren, Oudemolenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.033194" lon="6.661521"><name>Gasteren, Gagels</name><type>Halte</type></wpt>
+  <wpt lat="53.023187" lon="6.635214"><name>Gasteren, Balloërveld</name><type>Halte</type></wpt>
+  <wpt lat="53.013258" lon="6.611900"><name>Loon, Loneresweg</name><type>Halte</type></wpt>
+  <wpt lat="53.004841" lon="6.598988"><name>Assen, Lonerstraat 132</name><type>Halte</type></wpt>
+  <wpt lat="53.007619" lon="6.583129"><name>Assen, Winkler Prinsstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.003107" lon="6.574066"><name>Assen, W.A. Scholtenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.001807" lon="6.569825"><name>Assen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="52.997679" lon="6.567204"><name>Assen, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.993629" lon="6.565484"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.991756" lon="6.570112"><name>Assen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 51 - Groningen, Hoofdstation naar Assen, Station uitstaphalte</name><trkseg>
     <trkpt lat="53.2096304" lon="6.5628128"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

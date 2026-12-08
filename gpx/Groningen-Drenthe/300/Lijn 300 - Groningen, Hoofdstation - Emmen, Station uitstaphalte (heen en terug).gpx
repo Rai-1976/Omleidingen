@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 300 - Groningen, Hoofdstation - Emmen, Station uitstaphalte (heen en terug)</name></metadata>
+  <wpt lat="53.209715" lon="6.564522"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.192290" lon="6.563833"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.085489" lon="6.652908"><name>Westlaren, P+R Westlaren</name><type>Halte</type></wpt>
+  <wpt lat="53.008743" lon="6.750595"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="52.923162" lon="6.783820"><name>Borger, P+R Borger</name><type>Halte</type></wpt>
+  <wpt lat="52.788420" lon="6.889562"><name>Emmen, Frieslandweg</name><type>Halte</type></wpt>
+  <wpt lat="52.788797" lon="6.892619"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
+  <wpt lat="52.790542" lon="6.898826"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.789239" lon="6.893203"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.788804" lon="6.890133"><name>Emmen, Frieslandweg</name><type>Halte</type></wpt>
+  <wpt lat="52.923759" lon="6.785525"><name>Borger, P+R Borger</name><type>Halte</type></wpt>
+  <wpt lat="53.008918" lon="6.750531"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="53.086074" lon="6.654173"><name>Westlaren, P+R Westlaren</name><type>Halte</type></wpt>
+  <wpt lat="53.193297" lon="6.564516"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 300 - Groningen, Hoofdstation - Emmen, Station uitstaphalte (heen en terug)</name><trkseg>
     <trkpt lat="53.2096766" lon="6.5645205"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>

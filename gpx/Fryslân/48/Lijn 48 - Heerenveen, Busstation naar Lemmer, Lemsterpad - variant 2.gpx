@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 48 - Heerenveen, Busstation naar Lemmer, Lemsterpad - variant 2</name></metadata>
+  <wpt lat="52.959939" lon="5.916787"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962001" lon="5.921332"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.963879" lon="5.928484"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.959946" lon="5.934002"><name>Heerenveen, Abe Lenstraboulevard</name><type>Halte</type></wpt>
+  <wpt lat="52.957500" lon="5.928263"><name>Heerenveen, Burg. Kuperusplein</name><type>Halte</type></wpt>
+  <wpt lat="52.953529" lon="5.918128"><name>Heerenveen, De Munt</name><type>Halte</type></wpt>
+  <wpt lat="52.950332" lon="5.917524"><name>Heerenveen, De Valk</name><type>Halte</type></wpt>
+  <wpt lat="52.947697" lon="5.921012"><name>Heerenveen, Coornhertstate</name><type>Halte</type></wpt>
+  <wpt lat="52.945369" lon="5.918207"><name>Heerenveen, Roerdomplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.941356" lon="5.909040"><name>Rottum, Sydtakke</name><type>Halte</type></wpt>
+  <wpt lat="52.936176" lon="5.891099"><name>Rottum, Molenlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.932577" lon="5.885745"><name>Rottum, Badweg</name><type>Halte</type></wpt>
+  <wpt lat="52.928354" lon="5.874889"><name>Sintjohannesga, Scharweg</name><type>Halte</type></wpt>
+  <wpt lat="52.924724" lon="5.863473"><name>Sintjohannesga, Hoge Dijk</name><type>Halte</type></wpt>
+  <wpt lat="52.930921" lon="5.855450"><name>Sintjohannesga, Molenstelle</name><type>Halte</type></wpt>
+  <wpt lat="52.928376" lon="5.851169"><name>Rotsterhaule, Nieuwe Weg</name><type>Halte</type></wpt>
+  <wpt lat="52.923383" lon="5.845555"><name>Rotsterhaule, Kampweg</name><type>Halte</type></wpt>
+  <wpt lat="52.870290" lon="5.755088"><name>Oosterzee, Veendijk</name><type>Halte</type></wpt>
+  <wpt lat="52.869244" lon="5.750149"><name>Oosterzee, Buren</name><type>Halte</type></wpt>
+  <wpt lat="52.847762" lon="5.721371"><name>Lemmer, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.843789" lon="5.717922"><name>Lemmer, Houtmolen</name><type>Halte</type></wpt>
+  <wpt lat="52.838398" lon="5.717822"><name>Lemmer, Lemsterpad</name><type>Halte</type></wpt>
   <trk><name>Lijn 48 - Heerenveen, Busstation naar Lemmer, Lemsterpad - variant 2</name><trkseg>
     <trkpt lat="52.9599243" lon="5.9167627"/>
     <trkpt lat="52.9600147" lon="5.9166597"/>

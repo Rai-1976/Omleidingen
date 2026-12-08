@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 62 - Leeuwarden, Busstation naar Buitenpost, Station</name></metadata>
+  <wpt lat="53.196452" lon="5.791390"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204664" lon="5.795964"><name>Leeuwarden, Wissesdwinger</name><type>Halte</type></wpt>
+  <wpt lat="53.211719" lon="5.797152"><name>Leeuwarden, NHL Stenden</name><type>Halte</type></wpt>
+  <wpt lat="53.213821" lon="5.818537"><name>Leeuwarden, Ribesstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.217127" lon="5.830412"><name>Leeuwarden, Blitsaerd</name><type>Halte</type></wpt>
+  <wpt lat="53.217590" lon="5.868301"><name>Leeuwarden, Ouddeel</name><type>Halte</type></wpt>
+  <wpt lat="53.217852" lon="5.888115"><name>Leeuwarden, AquaZoo</name><type>Halte</type></wpt>
+  <wpt lat="53.217872" lon="5.910186"><name>Tytsjerk, Swarteweisein</name><type>Halte</type></wpt>
+  <wpt lat="53.219413" lon="5.981785"><name>Quatrebras, Quatrebras West</name><type>Halte</type></wpt>
+  <wpt lat="53.231878" lon="5.985731"><name>Feanwâlden, De Swette</name><type>Halte</type></wpt>
+  <wpt lat="53.235653" lon="5.990820"><name>Feanwâlden, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.238244" lon="5.999657"><name>Feanwâlden, Rûnwei</name><type>Halte</type></wpt>
+  <wpt lat="53.261237" lon="6.031904"><name>De Westereen, Foarstrjitte West</name><type>Halte</type></wpt>
+  <wpt lat="53.261589" lon="6.041917"><name>De Westereen, Foarstrjitte Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.261214" lon="6.046194"><name>De Westereen, Foarstrjitte Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.261021" lon="6.056688"><name>Kollumersweach, Foarwei 241</name><type>Halte</type></wpt>
+  <wpt lat="53.260991" lon="6.061827"><name>Kollumersweach, Bounswei</name><type>Halte</type></wpt>
+  <wpt lat="53.261115" lon="6.068738"><name>Kollumersweach, Gezusters Bosma</name><type>Halte</type></wpt>
+  <wpt lat="53.262365" lon="6.073839"><name>Kollumersweach, De Trije Doarpen</name><type>Halte</type></wpt>
+  <wpt lat="53.262896" lon="6.081325"><name>Kollumersweach, Skoallestrjitte</name><type>Halte</type></wpt>
+  <wpt lat="53.265380" lon="6.084887"><name>Kollumersweach, Triemsterloane</name><type>Halte</type></wpt>
+  <wpt lat="53.276959" lon="6.085599"><name>De Trieme, De Trieme</name><type>Halte</type></wpt>
+  <wpt lat="53.283021" lon="6.089145"><name>Westergeast, Simmerwei</name><type>Halte</type></wpt>
+  <wpt lat="53.279514" lon="6.112341"><name>Aldwâld, Foarwei</name><type>Halte</type></wpt>
+  <wpt lat="53.278958" lon="6.121117"><name>Aldwâld, Lange Ikker</name><type>Halte</type></wpt>
+  <wpt lat="53.277847" lon="6.126270"><name>Aldwâld, Aula Nijehof</name><type>Halte</type></wpt>
+  <wpt lat="53.277771" lon="6.131225"><name>Kollum, Krúshoeke</name><type>Halte</type></wpt>
+  <wpt lat="53.277788" lon="6.137994"><name>Kollum, De Anjen</name><type>Halte</type></wpt>
+  <wpt lat="53.279016" lon="6.141717"><name>Kollum, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.283815" lon="6.148385"><name>Kollum, Nij Meckama</name><type>Halte</type></wpt>
+  <wpt lat="53.281100" lon="6.147235"><name>Kollum, De Colle</name><type>Halte</type></wpt>
+  <wpt lat="53.278857" lon="6.141448"><name>Kollum, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.277844" lon="6.137541"><name>Kollum, De Anjen</name><type>Halte</type></wpt>
+  <wpt lat="53.277668" lon="6.130492"><name>Kollum, Krúshoeke</name><type>Halte</type></wpt>
+  <wpt lat="53.260870" lon="6.136471"><name>Buitenpost, Jeltingalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.256184" lon="6.144652"><name>Buitenpost, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 62 - Leeuwarden, Busstation naar Buitenpost, Station</name><trkseg>
     <trkpt lat="53.1964595" lon="5.7914067"/>
     <trkpt lat="53.1964504" lon="5.7914366"/>

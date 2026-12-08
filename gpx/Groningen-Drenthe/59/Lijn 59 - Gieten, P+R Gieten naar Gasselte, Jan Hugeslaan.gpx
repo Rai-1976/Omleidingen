@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 59 - Gieten, P+R Gieten naar Gasselte, Jan Hugeslaan</name></metadata>
+  <wpt lat="53.008642" lon="6.750400"><name>Gieten, P+R Gieten</name><type>Halte</type></wpt>
+  <wpt lat="53.005640" lon="6.759896"><name>Gieten, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.004804" lon="6.763662"><name>Gieten, Brink</name><type>Halte</type></wpt>
+  <wpt lat="53.001046" lon="6.765051"><name>Gieten, Kerspelstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.997181" lon="6.769244"><name>Gieten, Gasselterweg 36</name><type>Halte</type></wpt>
+  <wpt lat="52.992409" lon="6.774093"><name>Gieten, Kijktuinen</name><type>Halte</type></wpt>
+  <wpt lat="52.989445" lon="6.777231"><name>Gieten, Grensweg</name><type>Halte</type></wpt>
+  <wpt lat="52.983285" lon="6.783715"><name>Gasselte, Gieterweg 14</name><type>Halte</type></wpt>
+  <wpt lat="52.977029" lon="6.791651"><name>Gasselte, Jan Hugeslaan</name><type>Halte</type></wpt>
   <trk><name>Lijn 59 - Gieten, P+R Gieten naar Gasselte, Jan Hugeslaan</name><trkseg>
     <trkpt lat="53.0086109" lon="6.7503756"/>
     <trkpt lat="53.0086206" lon="6.7503163"/>

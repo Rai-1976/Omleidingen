@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 517 - Noordbroek, Markt - Hoogezand, Medisch Centrum (heen en terug)</name></metadata>
+  <wpt lat="53.194014" lon="6.874197"><name>Noordbroek, Markt</name><type>Halte</type></wpt>
+  <wpt lat="53.187293" lon="6.874291"><name>Noordbroek, Zuideromweg</name><type>Halte</type></wpt>
+  <wpt lat="53.179082" lon="6.875166"><name>Noordbroek, Drostenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.171061" lon="6.871612"><name>Zuidbroek, Siemenspark</name><type>Halte</type></wpt>
+  <wpt lat="53.170863" lon="6.863551"><name>Zuidbroek, Heiligelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.167566" lon="6.861903"><name>Zuidbroek, Rotonde A7</name><type>Halte</type></wpt>
+  <wpt lat="53.159216" lon="6.865258"><name>Zuidbroek, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.161118" lon="6.861664"><name>Zuidbroek, De Broeckhof</name><type>Halte</type></wpt>
+  <wpt lat="53.160350" lon="6.844207"><name>Zuidbroek, Pedro Boot</name><type>Halte</type></wpt>
+  <wpt lat="53.162929" lon="6.829465"><name>Sappemeer, Westeind</name><type>Halte</type></wpt>
+  <wpt lat="53.164630" lon="6.808970"><name>Sappemeer, Noorderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164600" lon="6.806348"><name>Sappemeer, Noordbroeksterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164458" lon="6.798857"><name>Sappemeer, Herenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164374" lon="6.794516"><name>Sappemeer, Compagniesterpoort</name><type>Halte</type></wpt>
+  <wpt lat="53.164216" lon="6.786850"><name>Sappemeer, Slochterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164115" lon="6.781969"><name>Sappemeer, Sint Jozefstichting</name><type>Halte</type></wpt>
+  <wpt lat="53.163966" lon="6.775079"><name>Sappemeer, Winkelhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.163498" lon="6.774040"><name>Sappemeer, Kees de Haanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.160070" lon="6.770303"><name>Hoogezand, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.155685" lon="6.761458"><name>Hoogezand, Zwembad</name><type>Halte</type></wpt>
+  <wpt lat="53.157312" lon="6.757031"><name>Hoogezand, De Hooge Meeren</name><type>Halte</type></wpt>
+  <wpt lat="53.159267" lon="6.753055"><name>Hoogezand, Medisch Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.159267" lon="6.753055"><name>Hoogezand, Medisch Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.162462" lon="6.756015"><name>Hoogezand, Kerkstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163608" lon="6.758469"><name>Hoogezand, Jan Huitzingstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163793" lon="6.764422"><name>Hoogezand, Beukemastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.163727" lon="6.771000"><name>Hoogezand, Rembrandtlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.163935" lon="6.776352"><name>Sappemeer, Winkelhoek</name><type>Halte</type></wpt>
+  <wpt lat="53.164038" lon="6.782085"><name>Sappemeer, Sint Jozefstichting</name><type>Halte</type></wpt>
+  <wpt lat="53.164139" lon="6.786925"><name>Sappemeer, Slochterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164250" lon="6.793029"><name>Sappemeer, Compagniesterpoort</name><type>Halte</type></wpt>
+  <wpt lat="53.164305" lon="6.802312"><name>Sappemeer, Herenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164369" lon="6.806717"><name>Sappemeer, Noordbroeksterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164491" lon="6.809405"><name>Sappemeer, Noorderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.162777" lon="6.830316"><name>Sappemeer, Westeind</name><type>Halte</type></wpt>
+  <wpt lat="53.160245" lon="6.844832"><name>Zuidbroek, Pedro Boot</name><type>Halte</type></wpt>
+  <wpt lat="53.160994" lon="6.862018"><name>Zuidbroek, De Broeckhof</name><type>Halte</type></wpt>
+  <wpt lat="53.159216" lon="6.865251"><name>Zuidbroek, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.167572" lon="6.862127"><name>Zuidbroek, Rotonde A7</name><type>Halte</type></wpt>
+  <wpt lat="53.170770" lon="6.863590"><name>Zuidbroek, Heiligelaan</name><type>Halte</type></wpt>
+  <wpt lat="53.171004" lon="6.871921"><name>Zuidbroek, Siemenspark</name><type>Halte</type></wpt>
+  <wpt lat="53.179561" lon="6.874988"><name>Noordbroek, Drostenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.187654" lon="6.874358"><name>Noordbroek, Zuideromweg</name><type>Halte</type></wpt>
+  <wpt lat="53.194014" lon="6.874197"><name>Noordbroek, Markt</name><type>Halte</type></wpt>
   <trk><name>Lijn 517 - Noordbroek, Markt - Hoogezand, Medisch Centrum (heen en terug)</name><trkseg>
     <trkpt lat="53.1940075" lon="6.8741173"/>
     <trkpt lat="53.1941694" lon="6.8741079"/>

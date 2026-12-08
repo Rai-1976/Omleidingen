@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 95 - Nieuw Schoonebeek, GRENS Dld naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.644062" lon="7.051300"><name>Nieuw Schoonebeek, GRENS Dld</name><type>Halte</type></wpt>
+  <wpt lat="52.643447" lon="7.047312"><name>Nieuw Schoonebeek, Europaweg 242</name><type>Halte</type></wpt>
+  <wpt lat="52.642354" lon="7.040335"><name>Nieuw Schoonebeek, H.A. Stheemansstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.640177" lon="7.030302"><name>Nieuw Schoonebeek, Km paal 21.1</name><type>Halte</type></wpt>
+  <wpt lat="52.639620" lon="7.018143"><name>Nieuw Schoonebeek, Europaweg 224</name><type>Halte</type></wpt>
+  <wpt lat="52.641740" lon="7.009783"><name>Nieuw Schoonebeek, Europaweg 221</name><type>Halte</type></wpt>
+  <wpt lat="52.643745" lon="7.001738"><name>Nieuw Schoonebeek, Europaweg 194</name><type>Halte</type></wpt>
+  <wpt lat="52.645751" lon="6.992282"><name>Nieuw Schoonebeek, Europaweg 157</name><type>Halte</type></wpt>
+  <wpt lat="52.646954" lon="6.986514"><name>Nieuw Schoonebeek, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.649833" lon="6.988106"><name>Nieuw Schoonebeek, De Vierakkers</name><type>Halte</type></wpt>
+  <wpt lat="52.659439" lon="6.993396"><name>Weiteveen, Boovenen</name><type>Halte</type></wpt>
+  <wpt lat="52.668672" lon="6.998550"><name>Weiteveen, Kerkenweg 28</name><type>Halte</type></wpt>
+  <wpt lat="52.671112" lon="6.998045"><name>Weiteveen, De Singel</name><type>Halte</type></wpt>
+  <wpt lat="52.671431" lon="6.991411"><name>Weiteveen, Zuidersloot 56</name><type>Halte</type></wpt>
+  <wpt lat="52.671713" lon="6.984935"><name>Weiteveen, Vogelwikke</name><type>Halte</type></wpt>
+  <wpt lat="52.671954" lon="6.979308"><name>Weiteveen, Varenhof</name><type>Halte</type></wpt>
+  <wpt lat="52.672099" lon="6.975713"><name>Weiteveen, Zonnedauw</name><type>Halte</type></wpt>
+  <wpt lat="52.688325" lon="6.976798"><name>Barger Oosterveen, Verl. Noordersloot</name><type>Halte</type></wpt>
+  <wpt lat="52.696309" lon="6.977735"><name>Barger Oosterveen, Schutwijk</name><type>Halte</type></wpt>
+  <wpt lat="52.704966" lon="6.983308"><name>Barger Oosterveen, Veenhoeksweg</name><type>Halte</type></wpt>
+  <wpt lat="52.709517" lon="6.983786"><name>Barger Oosterveen, Moorweg</name><type>Halte</type></wpt>
+  <wpt lat="52.714074" lon="6.984304"><name>Klazienaveen, Petatenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.718856" lon="6.984922"><name>Klazienaveen, Broekweg</name><type>Halte</type></wpt>
+  <wpt lat="52.722448" lon="6.985263"><name>Klazienaveen, Dordsedijk 510</name><type>Halte</type></wpt>
+  <wpt lat="52.725750" lon="6.985631"><name>Klazienaveen, Dordsebrug</name><type>Halte</type></wpt>
+  <wpt lat="52.730585" lon="6.980561"><name>Klazienaveen, Koriander</name><type>Halte</type></wpt>
+  <wpt lat="52.732845" lon="6.973725"><name>Klazienaveen, Tijm</name><type>Halte</type></wpt>
+  <wpt lat="52.732408" lon="6.964486"><name>Klazienaveen, Heemst</name><type>Halte</type></wpt>
+  <wpt lat="52.737358" lon="6.959333"><name>Emmen, Bellstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.739206" lon="6.964674"><name>Emmen, Edisonstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.745598" lon="6.953995"><name>Emmen, James Cookstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.748232" lon="6.943095"><name>Emmen, Roald Amundsenstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.752721" lon="6.938074"><name>Emmen, J. Roggeveenstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.755002" lon="6.934602"><name>Emmen, Karel Doormanstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.763543" lon="6.926951"><name>Emmen, Phileas Foggstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.774297" lon="6.943441"><name>Emmen, Stadion</name><type>Halte</type></wpt>
+  <wpt lat="52.777687" lon="6.939748"><name>Emmen, Rondweg</name><type>Halte</type></wpt>
+  <wpt lat="52.780096" lon="6.937464"><name>Emmen, Boerschaplaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780802" lon="6.932793"><name>Emmen, Kerspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.780300" lon="6.925968"><name>Emmen, Dingspellaan</name><type>Halte</type></wpt>
+  <wpt lat="52.779832" lon="6.923917"><name>Emmen, Winkelcentrum Angelslo</name><type>Halte</type></wpt>
+  <wpt lat="52.778908" lon="6.916367"><name>Emmen, Oude Meerdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.779008" lon="6.911362"><name>Emmen, Statenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.782236" lon="6.910798"><name>Emmen, Boermarkeweg 23</name><type>Halte</type></wpt>
+  <wpt lat="52.785055" lon="6.911279"><name>Emmen, Ziekenhuis</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 95 - Nieuw Schoonebeek, GRENS Dld naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.6440207" lon="7.0513117"/>
     <trkpt lat="52.6439463" lon="7.0508508"/>

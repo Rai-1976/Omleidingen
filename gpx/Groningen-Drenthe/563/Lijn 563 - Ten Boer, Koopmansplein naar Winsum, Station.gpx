@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 563 - Ten Boer, Koopmansplein naar Winsum, Station</name></metadata>
+  <wpt lat="53.276962" lon="6.696417"><name>Ten Boer, Koopmansplein</name><type>Halte</type></wpt>
+  <wpt lat="53.278440" lon="6.693157"><name>Ten Boer, Stadsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.297807" lon="6.668114"><name>Sint Annen, Bedumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.300267" lon="6.601338"><name>Bedum, De Vlijt</name><type>Halte</type></wpt>
+  <wpt lat="53.300775" lon="6.598174"><name>Bedum, Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.303464" lon="6.595771"><name>Bedum, Van Heemskerckstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.306720" lon="6.593101"><name>Bedum, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.306261" lon="6.599024"><name>Bedum, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.310089" lon="6.599913"><name>Bedum, Boterdiep W.Z. 45</name><type>Halte</type></wpt>
+  <wpt lat="53.313543" lon="6.598579"><name>Bedum, Wroetende Mol</name><type>Halte</type></wpt>
+  <wpt lat="53.332913" lon="6.591486"><name>Onderdendam, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.335446" lon="6.588363"><name>Onderdendam, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.336373" lon="6.522383"><name>Winsum, Praktijkschool</name><type>Halte</type></wpt>
+  <wpt lat="53.334812" lon="6.516898"><name>Winsum, Winkelcentrum</name><type>Halte</type></wpt>
+  <wpt lat="53.329590" lon="6.520005"><name>Winsum, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 563 - Ten Boer, Koopmansplein naar Winsum, Station</name><trkseg>
     <trkpt lat="53.2769306" lon="6.6964297"/>
     <trkpt lat="53.2768958" lon="6.6963237"/>

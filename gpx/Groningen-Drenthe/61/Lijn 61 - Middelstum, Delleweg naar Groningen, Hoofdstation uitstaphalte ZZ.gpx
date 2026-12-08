@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 61 - Middelstum, Delleweg naar Groningen, Hoofdstation uitstaphalte ZZ</name></metadata>
+  <wpt lat="53.344020" lon="6.645559"><name>Middelstum, Delleweg</name><type>Halte</type></wpt>
+  <wpt lat="53.339672" lon="6.628464"><name>Fraamklap, Fraamklap</name><type>Halte</type></wpt>
+  <wpt lat="53.337527" lon="6.605047"><name>Stitswerd, Stitswerderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.335439" lon="6.588225"><name>Onderdendam, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.332854" lon="6.591374"><name>Onderdendam, Kerk</name><type>Halte</type></wpt>
+  <wpt lat="53.314072" lon="6.598243"><name>Bedum, Wroetende Mol</name><type>Halte</type></wpt>
+  <wpt lat="53.309716" lon="6.599930"><name>Bedum, Boterdiep W.Z. 45</name><type>Halte</type></wpt>
+  <wpt lat="53.306280" lon="6.598864"><name>Bedum, Julianalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.303335" lon="6.595697"><name>Bedum, Van Heemskerckstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.300758" lon="6.598788"><name>Bedum, Molenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.297333" lon="6.603239"><name>Bedum, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.294086" lon="6.601323"><name>Bedum, Bedumerbos</name><type>Halte</type></wpt>
+  <wpt lat="53.277390" lon="6.601047"><name>Ellerhuizen, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.272423" lon="6.596773"><name>Noordwolde, Plattenburg</name><type>Halte</type></wpt>
+  <wpt lat="53.263500" lon="6.589519"><name>Zuidwolde, Noordwolderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.251049" lon="6.581509"><name>Groningen, Gemaal</name><type>Halte</type></wpt>
+  <wpt lat="53.238001" lon="6.594431"><name>Groningen, P+R Kardinge</name><type>Halte</type></wpt>
+  <wpt lat="53.235849" lon="6.593111"><name>Groningen, Beneluxweg</name><type>Halte</type></wpt>
+  <wpt lat="53.234925" lon="6.589218"><name>Groningen, Pop Dijkemaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.231545" lon="6.579889"><name>Groningen, Oliemuldersbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.228809" lon="6.576046"><name>Groningen, Wielewaalplein</name><type>Halte</type></wpt>
+  <wpt lat="53.225129" lon="6.580756"><name>Groningen, Klaprooslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.222690" lon="6.582957"><name>Groningen, Linnaeusplein</name><type>Halte</type></wpt>
+  <wpt lat="53.221656" lon="6.580022"><name>Groningen, Prof. Rankestraat</name><type>Halte</type></wpt>
+  <wpt lat="53.220682" lon="6.576677"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.217208" lon="6.574769"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.216472" lon="6.571584"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
   <trk><name>Lijn 61 - Middelstum, Delleweg naar Groningen, Hoofdstation uitstaphalte ZZ</name><trkseg>
     <trkpt lat="53.3440616" lon="6.6456291"/>
     <trkpt lat="53.3440436" lon="6.6456286"/>

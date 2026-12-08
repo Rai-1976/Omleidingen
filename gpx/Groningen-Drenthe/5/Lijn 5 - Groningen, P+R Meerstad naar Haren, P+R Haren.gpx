@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 5 - Groningen, P+R Meerstad naar Haren, P+R Haren</name></metadata>
+  <wpt lat="53.225119" lon="6.615457"><name>Groningen, P+R Meerstad</name><type>Halte</type></wpt>
+  <wpt lat="53.223040" lon="6.608976"><name>Groningen, Odenseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.220881" lon="6.601132"><name>Groningen, Stettinweg</name><type>Halte</type></wpt>
+  <wpt lat="53.218894" lon="6.590566"><name>Groningen, Brandweer</name><type>Halte</type></wpt>
+  <wpt lat="53.217543" lon="6.586742"><name>Groningen, IKEA</name><type>Halte</type></wpt>
+  <wpt lat="53.216129" lon="6.581433"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.220682" lon="6.576677"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.217208" lon="6.574769"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209660" lon="6.562821"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204159" lon="6.563547"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.192290" lon="6.563833"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.169450" lon="6.591407"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
   <trk><name>Lijn 5 - Groningen, P+R Meerstad naar Haren, P+R Haren</name><trkseg>
     <trkpt lat="53.2250807" lon="6.6154786"/>
     <trkpt lat="53.2249245" lon="6.6149351"/>

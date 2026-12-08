@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 28 - Dwingeloo, Valderseweg naar Meppel, Station</name></metadata>
+  <wpt lat="52.837957" lon="6.375341"><name>Dwingeloo, Valderseweg</name><type>Halte</type></wpt>
+  <wpt lat="52.836283" lon="6.372446"><name>Dwingeloo, Weverslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.834042" lon="6.369116"><name>Dwingeloo, Broeklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.834026" lon="6.365753"><name>Dwingeloo, Brink</name><type>Halte</type></wpt>
+  <wpt lat="52.836866" lon="6.365321"><name>Dwingeloo, Brinkweg</name><type>Halte</type></wpt>
+  <wpt lat="52.843025" lon="6.354667"><name>Dwingeloo, Stevensweg</name><type>Halte</type></wpt>
+  <wpt lat="52.846381" lon="6.340730"><name>Dieverbrug, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.823954" lon="6.312426"><name>Wittelte, Wittelterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.797464" lon="6.291188"><name>Uffelte, Weg achter de Es</name><type>Halte</type></wpt>
+  <wpt lat="52.791796" lon="6.287880"><name>Uffelte, Dorpsstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.784708" lon="6.280311"><name>Uffelte, Anserweg</name><type>Halte</type></wpt>
+  <wpt lat="52.766823" lon="6.246151"><name>Havelte, Havelterbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.771207" lon="6.235535"><name>Havelte, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.760944" lon="6.232128"><name>Havelte, Van Helomaweg</name><type>Halte</type></wpt>
+  <wpt lat="52.750091" lon="6.220515"><name>Pijlebrug, Lokbrug</name><type>Halte</type></wpt>
+  <wpt lat="52.717411" lon="6.191455"><name>Meppel, Paradijssluis</name><type>Halte</type></wpt>
+  <wpt lat="52.713714" lon="6.189954"><name>Meppel, Israelitische Begraafplaats</name><type>Halte</type></wpt>
+  <wpt lat="52.703197" lon="6.182695"><name>Meppel, Steenwijkerstraatweg</name><type>Halte</type></wpt>
+  <wpt lat="52.701797" lon="6.187078"><name>Meppel, Hugo de Grootstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.698370" lon="6.197393"><name>Meppel, Burg. Knopperslaan</name><type>Halte</type></wpt>
+  <wpt lat="52.691555" lon="6.197164"><name>Meppel, Station</name><type>Halte</type></wpt>
   <trk><name>Lijn 28 - Dwingeloo, Valderseweg naar Meppel, Station</name><trkseg>
     <trkpt lat="52.8379600" lon="6.3754080"/>
     <trkpt lat="52.8377442" lon="6.3754179"/>

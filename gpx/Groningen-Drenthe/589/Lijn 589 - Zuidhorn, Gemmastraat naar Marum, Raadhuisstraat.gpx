@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 589 - Zuidhorn, Gemmastraat naar Marum, Raadhuisstraat</name></metadata>
+  <wpt lat="53.248141" lon="6.412891"><name>Zuidhorn, Gemmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.249027" lon="6.405498"><name>Zuidhorn, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.244451" lon="6.409270"><name>Zuidhorn, Overtuinen</name><type>Halte</type></wpt>
+  <wpt lat="53.232537" lon="6.374460"><name>Faan, Millinghaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.229501" lon="6.362342"><name>Niekerk, Spes Valuta</name><type>Halte</type></wpt>
+  <wpt lat="53.228322" lon="6.355740"><name>Niekerk, Het Moor</name><type>Halte</type></wpt>
+  <wpt lat="53.226543" lon="6.354261"><name>Niekerk, Bloemersmastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.224155" lon="6.353644"><name>Niekerk, Aldringastraat</name><type>Halte</type></wpt>
+  <wpt lat="53.221870" lon="6.349419"><name>Niekerk, Zuiderkluft</name><type>Halte</type></wpt>
+  <wpt lat="53.220859" lon="6.345324"><name>Oldekerk, Middenpad</name><type>Halte</type></wpt>
+  <wpt lat="53.183611" lon="6.379566"><name>Leek, P+R Leek</name><type>Halte</type></wpt>
+  <wpt lat="53.177624" lon="6.380595"><name>Midwolde, Nienoordsrand</name><type>Halte</type></wpt>
+  <wpt lat="53.167532" lon="6.381042"><name>Leek, Tolberterstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.164120" lon="6.389215"><name>Leek, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.163696" lon="6.380298"><name>Leek, Euroweg</name><type>Halte</type></wpt>
+  <wpt lat="53.163327" lon="6.375295"><name>Leek, Nijenoertweg</name><type>Halte</type></wpt>
+  <wpt lat="53.162342" lon="6.368435"><name>Leek, Weth. I. Hutstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.166579" lon="6.365774"><name>Tolbert, Beelen</name><type>Halte</type></wpt>
+  <wpt lat="53.170784" lon="6.364452"><name>Tolbert, Rotonde Tolbert</name><type>Halte</type></wpt>
+  <wpt lat="53.171205" lon="6.353282"><name>Tolbert, Tolbertervaart</name><type>Halte</type></wpt>
+  <wpt lat="53.169409" lon="6.344675"><name>Tolbert, De Holm</name><type>Halte</type></wpt>
+  <wpt lat="53.168248" lon="6.339683"><name>Tolbert, 't Leege Land</name><type>Halte</type></wpt>
+  <wpt lat="53.166126" lon="6.334659"><name>Niebert, Boerakkerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.161147" lon="6.326407"><name>Niebert, J.H. de Boerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.158450" lon="6.321832"><name>Niebert, Molenweg 40</name><type>Halte</type></wpt>
+  <wpt lat="53.155953" lon="6.317682"><name>Niebert, Hagedoornsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.153930" lon="6.313550"><name>Nuis, Lietsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.152072" lon="6.304924"><name>Nuis, Coenderslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.150350" lon="6.291826"><name>Nuis, Zuiderhoekseweg</name><type>Halte</type></wpt>
+  <wpt lat="53.148654" lon="6.281092"><name>Marum, De Petten</name><type>Halte</type></wpt>
+  <wpt lat="53.147193" lon="6.274586"><name>Marum, Alberdaweg</name><type>Halte</type></wpt>
+  <wpt lat="53.144453" lon="6.268611"><name>Marum, Raadhuisstraat</name><type>Halte</type></wpt>
   <trk><name>Lijn 589 - Zuidhorn, Gemmastraat naar Marum, Raadhuisstraat</name><trkseg>
     <trkpt lat="53.2480736" lon="6.4128994"/>
     <trkpt lat="53.2480657" lon="6.4127794"/>

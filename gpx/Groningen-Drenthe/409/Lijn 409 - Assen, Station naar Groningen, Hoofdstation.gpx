@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 409 - Assen, Station naar Groningen, Hoofdstation</name></metadata>
+  <wpt lat="52.992042" lon="6.570657"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.993810" lon="6.565652"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.996463" lon="6.567541"><name>Assen, Rolderstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.002386" lon="6.568954"><name>Assen, Industrieweg</name><type>Halte</type></wpt>
+  <wpt lat="53.003400" lon="6.565996"><name>Assen, A.H.G. Fokkerstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.009452" lon="6.568364"><name>Assen, Smetanalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.012283" lon="6.569685"><name>Assen, Noorderstaete</name><type>Halte</type></wpt>
+  <wpt lat="53.017704" lon="6.572445"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
+  <wpt lat="53.026239" lon="6.571832"><name>Assen, Peelerpark</name><type>Halte</type></wpt>
+  <wpt lat="53.193297" lon="6.564516"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.204632" lon="6.563934"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 409 - Assen, Station naar Groningen, Hoofdstation</name><trkseg>
     <trkpt lat="52.9920388" lon="6.5706184"/>
     <trkpt lat="52.9921016" lon="6.5706350"/>

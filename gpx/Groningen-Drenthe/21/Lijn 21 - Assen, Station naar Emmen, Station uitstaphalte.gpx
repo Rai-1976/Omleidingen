@@ -1,6 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 21 - Assen, Station naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.992058" lon="6.570579"><name>Assen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.993810" lon="6.565652"><name>Assen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="52.995132" lon="6.580542"><name>Assen, Rembrandtlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.991027" lon="6.593486"><name>Assen, Amelte</name><type>Halte</type></wpt>
+  <wpt lat="52.989207" lon="6.609833"><name>Deurze, Bezoekerscentrum</name><type>Halte</type></wpt>
+  <wpt lat="52.990149" lon="6.622453"><name>Rolde, Weg naar Balloo</name><type>Halte</type></wpt>
+  <wpt lat="52.988518" lon="6.634169"><name>Rolde, Ruigeveld</name><type>Halte</type></wpt>
+  <wpt lat="52.988306" lon="6.644856"><name>Rolde, Kerkbrink</name><type>Halte</type></wpt>
+  <wpt lat="52.984940" lon="6.648608"><name>Rolde, Grote Brink</name><type>Halte</type></wpt>
+  <wpt lat="52.981115" lon="6.649168"><name>Rolde, Grolloërstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.977210" lon="6.650557"><name>Rolde, Rotonde Rolde</name><type>Halte</type></wpt>
+  <wpt lat="52.974790" lon="6.652183"><name>Rolde, P+R Rolde</name><type>Halte</type></wpt>
+  <wpt lat="52.970684" lon="6.654584"><name>Rolde, Marienkamp</name><type>Halte</type></wpt>
+  <wpt lat="52.966362" lon="6.657064"><name>Nooitgedacht, Weg n Nooitgedacht</name><type>Halte</type></wpt>
+  <wpt lat="52.949058" lon="6.667532"><name>Grolloo, Hogeveldweg</name><type>Halte</type></wpt>
+  <wpt lat="52.938467" lon="6.673633"><name>Grolloo, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.933790" lon="6.676150"><name>Grolloo, Meerkampsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.924492" lon="6.683821"><name>Grolloo, Uteringsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.919902" lon="6.689319"><name>Grolloo, Tienmaatsweg</name><type>Halte</type></wpt>
+  <wpt lat="52.909918" lon="6.695840"><name>Schoonloo, Hoofdstraat 4</name><type>Halte</type></wpt>
+  <wpt lat="52.904778" lon="6.698880"><name>Schoonloo, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.900721" lon="6.703317"><name>Schoonloo, Olle Hullenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.891104" lon="6.711052"><name>Ellertshaar, Ellertshaar</name><type>Halte</type></wpt>
+  <wpt lat="52.878685" lon="6.720937"><name>Schoonloo, Hoofdstraat 38</name><type>Halte</type></wpt>
+  <wpt lat="52.871960" lon="6.728668"><name>De Kiel, Rolderstraat 57</name><type>Halte</type></wpt>
+  <wpt lat="52.867627" lon="6.739464"><name>De Kiel, Noorderweg</name><type>Halte</type></wpt>
+  <wpt lat="52.862326" lon="6.746376"><name>De Kiel, Eeserstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.857317" lon="6.749633"><name>De Kiel, De Tip</name><type>Halte</type></wpt>
+  <wpt lat="52.853055" lon="6.752413"><name>Schoonoord, Ellert en Brammert</name><type>Halte</type></wpt>
+  <wpt lat="52.849348" lon="6.754819"><name>Schoonoord, Tramstraat 43</name><type>Halte</type></wpt>
+  <wpt lat="52.845757" lon="6.757203"><name>Schoonoord, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.841542" lon="6.760020"><name>Schoonoord, Sportparklaan</name><type>Halte</type></wpt>
+  <wpt lat="52.836479" lon="6.764239"><name>Schoonoord, Slenerweg 80</name><type>Halte</type></wpt>
+  <wpt lat="52.832654" lon="6.767436"><name>Schoonoord, Slenerweg 86</name><type>Halte</type></wpt>
+  <wpt lat="52.828853" lon="6.770631"><name>Schoonoord, Slenerweg 79</name><type>Halte</type></wpt>
+  <wpt lat="52.821164" lon="6.777120"><name>Schoonoord, Papeloze Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.812025" lon="6.786747"><name>Noord Sleen, Kibbelveen</name><type>Halte</type></wpt>
+  <wpt lat="52.804726" lon="6.792343"><name>Noord Sleen, De Kibbelkoele</name><type>Halte</type></wpt>
+  <wpt lat="52.797860" lon="6.795828"><name>Noord Sleen, 't Haantje</name><type>Halte</type></wpt>
+  <wpt lat="52.788420" lon="6.889562"><name>Emmen, Frieslandweg</name><type>Halte</type></wpt>
+  <wpt lat="52.788797" lon="6.892619"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 21 - Assen, Station naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.9920577" lon="6.5705296"/>
     <trkpt lat="52.9921203" lon="6.5705610"/>

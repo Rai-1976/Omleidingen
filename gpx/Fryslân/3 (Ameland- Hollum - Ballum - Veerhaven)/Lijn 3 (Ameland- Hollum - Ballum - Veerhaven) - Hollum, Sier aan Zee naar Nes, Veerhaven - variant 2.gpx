@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 3 (Ameland: Hollum - Ballum - Veerhaven) - Hollum, Sier aan Zee naar Nes, Veerhaven - variant 2</name></metadata>
+  <wpt lat="53.448619" lon="5.620560"><name>Hollum, Sier aan Zee</name><type>Halte</type></wpt>
+  <wpt lat="53.448672" lon="5.628404"><name>Hollum, Vuurtoren/Landal</name><type>Halte</type></wpt>
+  <wpt lat="53.447143" lon="5.632787"><name>Hollum, De Blieke</name><type>Halte</type></wpt>
+  <wpt lat="53.444606" lon="5.640357"><name>Hollum, Fabrieksweg</name><type>Halte</type></wpt>
+  <wpt lat="53.442053" lon="5.638985"><name>Hollum, Welkoop</name><type>Halte</type></wpt>
+  <wpt lat="53.442277" lon="5.637484"><name>Hollum, Yme Dunenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.439856" lon="5.634988"><name>Hollum, De Stelp</name><type>Halte</type></wpt>
+  <wpt lat="53.439213" lon="5.636434"><name>Hollum, Westerlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.438310" lon="5.639990"><name>Hollum, Herenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.438040" lon="5.643809"><name>Hollum, Ridderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.437297" lon="5.656134"><name>Hollum, Weidevilla's</name><type>Halte</type></wpt>
+  <wpt lat="53.437110" lon="5.664797"><name>Hollum, Pietje Miedeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.441679" lon="5.686478"><name>Ballum, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="53.444509" lon="5.686648"><name>Ballum, Centrum Ballum</name><type>Halte</type></wpt>
+  <wpt lat="53.446566" lon="5.691647"><name>Ballum, Snikkepad</name><type>Halte</type></wpt>
+  <wpt lat="53.446535" lon="5.699199"><name>Ballum, Heideveld</name><type>Halte</type></wpt>
+  <wpt lat="53.445546" lon="5.725996"><name>Ballum, Zwanewater</name><type>Halte</type></wpt>
+  <wpt lat="53.445450" lon="5.764651"><name>Nes, Achterdijken</name><type>Halte</type></wpt>
+  <wpt lat="53.443316" lon="5.774120"><name>Nes, Centrum/Reeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.441976" lon="5.772782"><name>Nes, Wagenborg</name><type>Halte</type></wpt>
+  <wpt lat="53.434471" lon="5.774770"><name>Nes, Veerhaven</name><type>Halte</type></wpt>
   <trk><name>Lijn 3 (Ameland: Hollum - Ballum - Veerhaven) - Hollum, Sier aan Zee naar Nes, Veerhaven - variant 2</name><trkseg>
     <trkpt lat="53.4486264" lon="5.6205738"/>
     <trkpt lat="53.4486083" lon="5.6206189"/>

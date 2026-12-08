@@ -1,6 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 6 - Delfzijl, Station naar Haren, P+R Haren</name></metadata>
+  <wpt lat="53.333745" lon="6.924904"><name>Delfzijl, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.335806" lon="6.925359"><name>Delfzijl, MuzeeAquarium</name><type>Halte</type></wpt>
+  <wpt lat="53.341593" lon="6.915089"><name>Delfzijl, Hoogwatum</name><type>Halte</type></wpt>
+  <wpt lat="53.343535" lon="6.910300"><name>Delfzijl, Limfjord</name><type>Halte</type></wpt>
+  <wpt lat="53.344616" lon="6.908590"><name>Delfzijl, Naterijflat</name><type>Halte</type></wpt>
+  <wpt lat="53.343646" lon="6.903856"><name>Delfzijl, Kustweg</name><type>Halte</type></wpt>
+  <wpt lat="53.338877" lon="6.904042"><name>Delfzijl, Eemsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.334400" lon="6.905975"><name>Delfzijl, De Platen</name><type>Halte</type></wpt>
+  <wpt lat="53.328992" lon="6.907997"><name>Delfzijl, Botterlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.325796" lon="6.908715"><name>Delfzijl, Delfzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.320996" lon="6.912886"><name>Delfzijl, Brandweer</name><type>Halte</type></wpt>
+  <wpt lat="53.319161" lon="6.909565"><name>Delfzijl, Vliethoven</name><type>Halte</type></wpt>
+  <wpt lat="53.319292" lon="6.901183"><name>Delfzijl, Valkenhorst</name><type>Halte</type></wpt>
+  <wpt lat="53.321551" lon="6.896842"><name>Delfzijl, Eilandzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.322204" lon="6.887724"><name>Delfzijl, Sikkel</name><type>Halte</type></wpt>
+  <wpt lat="53.319861" lon="6.875881"><name>Appingedam, Farmsumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.320660" lon="6.867118"><name>Appingedam, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.325602" lon="6.863121"><name>Appingedam, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.322468" lon="6.857570"><name>Appingedam, Koningstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.321954" lon="6.855304"><name>Appingedam, 't Bolwerk</name><type>Halte</type></wpt>
+  <wpt lat="53.321639" lon="6.849829"><name>Appingedam, Westersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.321013" lon="6.843782"><name>Appingedam, Hoflanden</name><type>Halte</type></wpt>
+  <wpt lat="53.320109" lon="6.835692"><name>Tjamsweer, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.317912" lon="6.794047"><name>Eekwerd, Eekwerd</name><type>Halte</type></wpt>
+  <wpt lat="53.315580" lon="6.784149"><name>Wirdum, Wirdum</name><type>Halte</type></wpt>
+  <wpt lat="53.312702" lon="6.768330"><name>Garrelsweer, Brug</name><type>Halte</type></wpt>
+  <wpt lat="53.311710" lon="6.759214"><name>Garrelsweer, Tjuchumerpad</name><type>Halte</type></wpt>
+  <wpt lat="53.306589" lon="6.742347"><name>Winneweer, Winneweer</name><type>Halte</type></wpt>
+  <wpt lat="53.299622" lon="6.726376"><name>Ten Post, Eestumerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.287211" lon="6.716592"><name>Ten Post, Rijksweg 113</name><type>Halte</type></wpt>
+  <wpt lat="53.278737" lon="6.706653"><name>Ten Boer, Dijkshorn</name><type>Halte</type></wpt>
+  <wpt lat="53.273262" lon="6.698432"><name>Ten Boer, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="53.269895" lon="6.693491"><name>Ten Boer, Groene Zoom</name><type>Halte</type></wpt>
+  <wpt lat="53.260326" lon="6.679583"><name>Ten Boer, Bovenrijgeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.243271" lon="6.653791"><name>Garmerwolde, Dorpsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.233806" lon="6.632846"><name>Groningen, Ruischerbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.230737" lon="6.618980"><name>Groningen, Ruischerwaard</name><type>Halte</type></wpt>
+  <wpt lat="53.227961" lon="6.605894"><name>Groningen, Ringweg Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.226155" lon="6.595551"><name>Groningen, Oostersluis</name><type>Halte</type></wpt>
+  <wpt lat="53.224369" lon="6.592750"><name>Groningen, Florakade</name><type>Halte</type></wpt>
+  <wpt lat="53.221765" lon="6.587344"><name>Groningen, Oliemuldersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.220436" lon="6.582913"><name>Groningen, Zaagmuldersweg</name><type>Halte</type></wpt>
+  <wpt lat="53.220682" lon="6.576677"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.217208" lon="6.574769"><name>Groningen, Schuitendiep</name><type>Halte</type></wpt>
+  <wpt lat="53.215325" lon="6.569290"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209660" lon="6.562821"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.204159" lon="6.563547"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.169450" lon="6.591407"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
   <trk><name>Lijn 6 - Delfzijl, Station naar Haren, P+R Haren</name><trkseg>
     <trkpt lat="53.3337150" lon="6.9248923"/>
     <trkpt lat="53.3337269" lon="6.9246675"/>

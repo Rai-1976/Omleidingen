@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 18 - Groningen, P+R Hoogkerk naar Groningen, Zernike Noord</name></metadata>
+  <wpt lat="53.197682" lon="6.513112"><name>Groningen, P+R Hoogkerk</name><type>Halte</type></wpt>
+  <wpt lat="53.201544" lon="6.513340"><name>Hoogkerk, J. v Zwedenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.215321" lon="6.517910"><name>Hoogkerk, UT Delfiaweg-Oost</name><type>Halte</type></wpt>
+  <wpt lat="53.214740" lon="6.527101"><name>Groningen, Halfweg</name><type>Halte</type></wpt>
+  <wpt lat="53.217503" lon="6.529901"><name>Groningen, Protonstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.219546" lon="6.528946"><name>Groningen, Travertijnstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.221676" lon="6.528611"><name>Groningen, Metaallaan</name><type>Halte</type></wpt>
+  <wpt lat="53.223858" lon="6.527505"><name>Groningen, Pyrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.226451" lon="6.532644"><name>Groningen, Siersteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.228040" lon="6.539304"><name>Groningen, Voermanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229293" lon="6.542752"><name>Groningen, Winkelc P'poel</name><type>Halte</type></wpt>
+  <wpt lat="53.231291" lon="6.541493"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.234397" lon="6.539617"><name>Groningen, Kometenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.237977" lon="6.537562"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.240299" lon="6.535899"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.241429" lon="6.533877"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.244543" lon="6.530445"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
   <trk><name>Lijn 18 - Groningen, P+R Hoogkerk naar Groningen, Zernike Noord</name><trkseg>
     <trkpt lat="53.1976708" lon="6.5130292"/>
     <trkpt lat="53.1977338" lon="6.5130159"/>

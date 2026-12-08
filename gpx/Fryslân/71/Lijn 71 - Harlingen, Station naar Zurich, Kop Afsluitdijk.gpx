@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 71 - Harlingen, Station naar Zurich, Kop Afsluitdijk</name></metadata>
+  <wpt lat="53.170738" lon="5.425753"><name>Harlingen, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.168097" lon="5.427504"><name>Harlingen, Kimswerderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.165532" lon="5.427342"><name>Harlingen, Grettingalaan</name><type>Halte</type></wpt>
+  <wpt lat="53.162593" lon="5.427369"><name>Harlingen, De Batting</name><type>Halte</type></wpt>
+  <wpt lat="53.159898" lon="5.427561"><name>Harlingen, Groot Ropens</name><type>Halte</type></wpt>
+  <wpt lat="53.144505" lon="5.428309"><name>Kimswerd, Carpe Diem</name><type>Halte</type></wpt>
+  <wpt lat="53.109365" lon="5.394100"><name>Zurich, Zurich</name><type>Halte</type></wpt>
+  <wpt lat="53.098262" lon="5.384635"><name>Zurich, Kop Afsluitdijk</name><type>Halte</type></wpt>
   <trk><name>Lijn 71 - Harlingen, Station naar Zurich, Kop Afsluitdijk</name><trkseg>
     <trkpt lat="53.1707888" lon="5.4257318"/>
     <trkpt lat="53.1708246" lon="5.4261955"/>

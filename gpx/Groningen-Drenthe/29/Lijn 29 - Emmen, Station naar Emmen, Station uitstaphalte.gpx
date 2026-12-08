@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 29 - Emmen, Station naar Emmen, Station uitstaphalte</name></metadata>
+  <wpt lat="52.790212" lon="6.898826"><name>Emmen, Station</name><type>Halte</type></wpt>
+  <wpt lat="52.789239" lon="6.893203"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.788804" lon="6.890133"><name>Emmen, Frieslandweg</name><type>Halte</type></wpt>
+  <wpt lat="52.797460" lon="6.794881"><name>Noord Sleen, 't Haantje</name><type>Halte</type></wpt>
+  <wpt lat="52.793559" lon="6.794725"><name>Noord Sleen, Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.774462" lon="6.807476"><name>Sleen, Boelkenweg</name><type>Halte</type></wpt>
+  <wpt lat="52.767859" lon="6.808502"><name>Sleen, Bannerschultestraat</name><type>Halte</type></wpt>
+  <wpt lat="52.755973" lon="6.819042"><name>Erm, Oosterlangen</name><type>Halte</type></wpt>
+  <wpt lat="52.751993" lon="6.819765"><name>Erm, Esweg</name><type>Halte</type></wpt>
+  <wpt lat="52.788420" lon="6.889562"><name>Emmen, Frieslandweg</name><type>Halte</type></wpt>
+  <wpt lat="52.788797" lon="6.892619"><name>Emmen, Weerdingerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.790531" lon="6.899128"><name>Emmen, Station uitstaphalte</name><type>Halte</type></wpt>
   <trk><name>Lijn 29 - Emmen, Station naar Emmen, Station uitstaphalte</name><trkseg>
     <trkpt lat="52.7902201" lon="6.8988297"/>
     <trkpt lat="52.7902014" lon="6.8988883"/>

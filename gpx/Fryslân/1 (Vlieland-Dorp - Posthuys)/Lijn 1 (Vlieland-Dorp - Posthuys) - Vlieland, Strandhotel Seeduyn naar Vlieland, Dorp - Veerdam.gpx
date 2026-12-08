@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 1 (Vlieland-Dorp - Posthuys) - Vlieland, Strandhotel Seeduyn naar Vlieland, Dorp - Veerdam</name></metadata>
+  <wpt lat="53.303367" lon="5.051883"><name>Vlieland, Strandhotel Seeduyn</name><type>Halte</type></wpt>
+  <wpt lat="53.301752" lon="5.055443"><name>Vlieland, Duinkersoord - Badweg</name><type>Halte</type></wpt>
+  <wpt lat="53.301548" lon="5.047771"><name>Vlieland, Ankerplaats</name><type>Halte</type></wpt>
+  <wpt lat="53.301909" lon="5.057715"><name>Vlieland, Duinkersoord - Toppunt</name><type>Halte</type></wpt>
+  <wpt lat="53.302475" lon="5.060151"><name>Vlieland, Duinkersoord - Zilvermeeuw</name><type>Halte</type></wpt>
+  <wpt lat="53.303161" lon="5.062025"><name>Vlieland, Duinkersoord - Koekoek</name><type>Halte</type></wpt>
+  <wpt lat="53.303957" lon="5.064029"><name>Vlieland, Duinkersoord - Bosrand</name><type>Halte</type></wpt>
+  <wpt lat="53.305020" lon="5.068266"><name>Vlieland, Stortemelk - Het Sluisje</name><type>Halte</type></wpt>
+  <wpt lat="53.302698" lon="5.077253"><name>Vlieland, Kampeerterrein Stortemelk</name><type>Halte</type></wpt>
+  <wpt lat="53.296316" lon="5.075754"><name>Vlieland, Dorp - Veerdam</name><type>Halte</type></wpt>
   <trk><name>Lijn 1 (Vlieland-Dorp - Posthuys) - Vlieland, Strandhotel Seeduyn naar Vlieland, Dorp - Veerdam</name><trkseg>
     <trkpt lat="53.3033847" lon="5.0518982"/>
     <trkpt lat="53.3033669" lon="5.0519433"/>

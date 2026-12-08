@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 7 - Groningen, Goudlaan naar Groningen, Winkelc P'poel</name></metadata>
+  <wpt lat="53.222280" lon="6.534967"><name>Groningen, Goudlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.221676" lon="6.528611"><name>Groningen, Metaallaan</name><type>Halte</type></wpt>
+  <wpt lat="53.223858" lon="6.527505"><name>Groningen, Pyrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.227227" lon="6.525755"><name>Groningen, Barnsteenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229586" lon="6.525733"><name>Groningen, Diamantlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.229863" lon="6.529566"><name>Groningen, Edelsteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.226451" lon="6.532644"><name>Groningen, Siersteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.228040" lon="6.539304"><name>Groningen, Voermanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.228334" lon="6.543109"><name>Groningen, Winkelc P'poel</name><type>Halte</type></wpt>
   <trk><name>Lijn 7 - Groningen, Goudlaan naar Groningen, Winkelc P'poel</name><trkseg>
     <trkpt lat="53.2222382" lon="6.5349760"/>
     <trkpt lat="53.2221699" lon="6.5345998"/>

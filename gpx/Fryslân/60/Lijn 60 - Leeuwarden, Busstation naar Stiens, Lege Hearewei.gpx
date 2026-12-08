@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 60 - Leeuwarden, Busstation naar Stiens, Lege Hearewei</name></metadata>
+  <wpt lat="53.196364" lon="5.790652"><name>Leeuwarden, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="53.203697" lon="5.787643"><name>Leeuwarden, Harlingersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.206187" lon="5.787322"><name>Leeuwarden, Hoek Spanjaardslaan</name><type>Halte</type></wpt>
+  <wpt lat="53.209828" lon="5.784018"><name>Leeuwarden, Sint Bonifatiuspark</name><type>Halte</type></wpt>
+  <wpt lat="53.215581" lon="5.780688"><name>Leeuwarden, De Bontekoe</name><type>Halte</type></wpt>
+  <wpt lat="53.221188" lon="5.780514"><name>Leeuwarden, Vliegveld</name><type>Halte</type></wpt>
+  <wpt lat="53.229849" lon="5.778212"><name>Jelsum, Vijverzathe</name><type>Halte</type></wpt>
+  <wpt lat="53.235381" lon="5.776540"><name>Jelsum, Jelsum</name><type>Halte</type></wpt>
+  <wpt lat="53.241921" lon="5.774112"><name>Koarnjum, Weg naar Koarnjum</name><type>Halte</type></wpt>
+  <wpt lat="53.252311" lon="5.770415"><name>Stiens, Menno van Coehoornwei</name><type>Halte</type></wpt>
+  <wpt lat="53.256855" lon="5.765480"><name>Stiens, Wythusterwei</name><type>Halte</type></wpt>
+  <wpt lat="53.258583" lon="5.760251"><name>Stiens, Uniawei</name><type>Halte</type></wpt>
+  <wpt lat="53.261316" lon="5.758551"><name>Stiens, Langebuorren</name><type>Halte</type></wpt>
+  <wpt lat="53.263813" lon="5.756055"><name>Stiens, Nije Poarte</name><type>Halte</type></wpt>
+  <wpt lat="53.265483" lon="5.759306"><name>Stiens, Lege Hearewei</name><type>Halte</type></wpt>
   <trk><name>Lijn 60 - Leeuwarden, Busstation naar Stiens, Lege Hearewei</name><trkseg>
     <trkpt lat="53.1963721" lon="5.7906727"/>
     <trkpt lat="53.1963540" lon="5.7907025"/>

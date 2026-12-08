@@ -1,6 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 41 - Heerenveen, Busstation naar Lemmer, Busstation</name></metadata>
+  <wpt lat="52.959980" lon="5.916847"><name>Heerenveen, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962001" lon="5.921332"><name>Heerenveen, Gemeentehuis</name><type>Halte</type></wpt>
+  <wpt lat="52.963879" lon="5.928484"><name>Heerenveen, Oost A32</name><type>Halte</type></wpt>
+  <wpt lat="52.958982" lon="5.813116"><name>Joure, Busstation</name><type>Halte</type></wpt>
+  <wpt lat="52.962448" lon="5.806615"><name>Joure, Koningin Wilhelminalaan</name><type>Halte</type></wpt>
+  <wpt lat="52.964231" lon="5.800363"><name>Joure, Scheen</name><type>Halte</type></wpt>
+  <wpt lat="52.960213" lon="5.796110"><name>Joure, Prins Bernhardlaan</name><type>Halte</type></wpt>
+  <wpt lat="52.958051" lon="5.794118"><name>Joure, Zuiderveldstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.955791" lon="5.792387"><name>Scharsterbrug, Roazebosk</name><type>Halte</type></wpt>
+  <wpt lat="52.949440" lon="5.789900"><name>Scharsterbrug, Sintelweg</name><type>Halte</type></wpt>
+  <wpt lat="52.946950" lon="5.784225"><name>Scharsterbrug, Pompstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.945132" lon="5.779463"><name>Scharsterbrug, Schoolstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.938918" lon="5.767002"><name>Scharsterbrug, Scharren</name><type>Halte</type></wpt>
+  <wpt lat="52.936012" lon="5.759510"><name>Sint Nicolaasga, Heidedijk</name><type>Halte</type></wpt>
+  <wpt lat="52.933488" lon="5.756890"><name>Sint Nicolaasga, Huisterheide</name><type>Halte</type></wpt>
+  <wpt lat="52.926491" lon="5.749361"><name>Sint Nicolaasga, De Rijlst</name><type>Halte</type></wpt>
+  <wpt lat="52.924263" lon="5.746101"><name>Sint Nicolaasga, Wilhelminaoord</name><type>Halte</type></wpt>
+  <wpt lat="52.922616" lon="5.740749"><name>Sint Nicolaasga, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.921355" lon="5.735877"><name>Sint Nicolaasga, Groenendal</name><type>Halte</type></wpt>
+  <wpt lat="52.918946" lon="5.720187"><name>Sint Nicolaasga, Noed</name><type>Halte</type></wpt>
+  <wpt lat="52.911086" lon="5.699048"><name>Spannenburg, Spannenburg</name><type>Halte</type></wpt>
+  <wpt lat="52.904005" lon="5.678834"><name>Tjerkgaast, Tjerkgaast</name><type>Halte</type></wpt>
+  <wpt lat="52.899149" lon="5.663832"><name>Tjerkgaast, Kleingaast</name><type>Halte</type></wpt>
+  <wpt lat="52.895572" lon="5.652055"><name>Sloten, Spanjaardsdijk</name><type>Halte</type></wpt>
+  <wpt lat="52.895682" lon="5.647242"><name>Sloten, Sloten</name><type>Halte</type></wpt>
+  <wpt lat="52.893776" lon="5.641171"><name>Sloten, Christelijke Basisschool</name><type>Halte</type></wpt>
+  <wpt lat="52.891300" lon="5.632683"><name>Wijckel, Jeen Hornstraweg</name><type>Halte</type></wpt>
+  <wpt lat="52.888854" lon="5.624632"><name>Wijckel, Hervormde Kerk</name><type>Halte</type></wpt>
+  <wpt lat="52.890094" lon="5.620389"><name>Wijckel, Du Toursstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.891041" lon="5.608819"><name>Wijckel, Unrest</name><type>Halte</type></wpt>
+  <wpt lat="52.890691" lon="5.603900"><name>Wijckel, Bargebek</name><type>Halte</type></wpt>
+  <wpt lat="52.894355" lon="5.595389"><name>Wijckel, Meerzicht</name><type>Halte</type></wpt>
+  <wpt lat="52.896668" lon="5.587925"><name>Balk, Meineszleane</name><type>Halte</type></wpt>
+  <wpt lat="52.894945" lon="5.581037"><name>Balk, Talmahiem</name><type>Halte</type></wpt>
+  <wpt lat="52.897437" lon="5.577691"><name>Balk, Centrum</name><type>Halte</type></wpt>
+  <wpt lat="52.902206" lon="5.569730"><name>Harich, Harich Rotonde</name><type>Halte</type></wpt>
+  <wpt lat="52.879508" lon="5.610814"><name>Sondel, De Vinkebuorren</name><type>Halte</type></wpt>
+  <wpt lat="52.854953" lon="5.668495"><name>Lemmer, Lemsterhoek</name><type>Halte</type></wpt>
+  <wpt lat="52.849409" lon="5.685516"><name>Lemmer, Ir. D.F. Woudagemaal</name><type>Halte</type></wpt>
+  <wpt lat="52.847537" lon="5.705696"><name>Lemmer, Urkerstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.846396" lon="5.710565"><name>Lemmer, Pampusstraat</name><type>Halte</type></wpt>
+  <wpt lat="52.847870" lon="5.721207"><name>Lemmer, Busstation</name><type>Halte</type></wpt>
   <trk><name>Lijn 41 - Heerenveen, Busstation naar Lemmer, Busstation</name><trkseg>
     <trkpt lat="52.9599690" lon="5.9168228"/>
     <trkpt lat="52.9600593" lon="5.9167197"/>

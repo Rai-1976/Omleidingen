@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Qbuzz NeTEx GPX converter" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Lijn 309 - Groningen, Hoofdstation naar Assen, Busstation Marsdijk</name></metadata>
+  <wpt lat="53.209736" lon="6.565233"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <wpt lat="53.192290" lon="6.563833"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.025173" lon="6.571472"><name>Assen, Peelerpark</name><type>Halte</type></wpt>
+  <wpt lat="53.017649" lon="6.572634"><name>Assen, Busstation Marsdijk</name><type>Halte</type></wpt>
   <trk><name>Lijn 309 - Groningen, Hoofdstation naar Assen, Busstation Marsdijk</name><trkseg>
     <trkpt lat="53.2096966" lon="6.5652246"/>
     <trkpt lat="53.2096106" lon="6.5620788"/>
