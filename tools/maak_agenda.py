@@ -113,5 +113,5 @@ for d, n in sorted(rooster.items()):
     if not ev: continue
     schrijf(os.path.join(OUT, d + '.ics'), 'Qbuzz', ev)
     if d >= grens: alle += ev
-schrijf(os.path.join(OUT, 'qbuzz.ics'), 'Qbuzz diensten', alle, abonnement=True)
+schrijf(os.path.join(OUT, 'qbuzz.ics'), 'Qbuzz', alle, abonnement=True)
 print(f'{len(rooster)} roosterdagen, {sum(1 for l in alle if l == "BEGIN:VEVENT")} afspraken in abonnement')
