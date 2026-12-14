@@ -296,7 +296,7 @@ function openBestand(blob,naam){const f=new File([blob],naam,{type:blob.type});i
  const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=naam;if(/calendar/.test(blob.type))a.removeAttribute('download');document.body.appendChild(a);a.click();setTimeout(()=>{a.remove();URL.revokeObjectURL(u)},60000)}
 // ---- dienstblad als afbeelding ----
 function dienstbladJpg(x,datum){const rs=x.dienst.regels||[];const W=1600,P=60,RH=46;const c=document.createElement('canvas');
- const TT=regelTijden(datum,rs);const regels=[];rs.forEach((r,ri)=>{const sv=TT[ri]?strVoorRit(r,TT[ri].st):[];if(r.extra&&(r.k==='Overnemen'||r.k==='Van lader'))regels.push({bt:r.extra});else if(r.extra&&r.k==='Opstap'){regels.push(r);regels.push({bt:r.extra});return}regels.push(r);if(r.via)String(r.via).split(' · ').forEach(v=>regels.push({via:v}));sv.forEach(y=>regels.push({strm:'⚠ '+y.nr+' '+y.traject+(y.soort?' ('+y.soort.toLowerCase()+')':'')}))});
+ const TT=regelTijden(datum,rs);const regels=[];rs.forEach((r,ri)=>{const sv=TT[ri]?strVoorRit(r,TT[ri].st):[];if(r.extra&&(r.k==='Overnemen'||r.k==='Van lader'))regels.push({bt:r.extra});else if(r.extra&&r.k==='Opstap'){regels.push(r);regels.push({bt:r.extra});return}regels.push(r);if(r.via)String(r.via).split(' · ').forEach(v=>regels.push({vr:v}));sv.forEach(y=>regels.push({strm:'⚠ '+y.nr+' '+y.traject+(y.soort?' ('+y.soort.toLowerCase()+')':'')}))});
  c.width=W;c.height=P*2+150+46+regels.length*RH+20;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,c.height);
  const F=(w,sz,st)=>g.font=(st||'')+' '+w+' '+sz+'px -apple-system,Helvetica,Arial,sans-serif';
  g.fillStyle='#000';F('700',52);g.fillText(x.dienst.nr+' · '+datumT(datum)+' · '+(x.start||'')+'–'+(x.eind||'')+(x.lengte?' ('+x.lengte+')':''),P,P+50);
@@ -306,7 +306,7 @@ function dienstbladJpg(x,datum){const rs=x.dienst.regels||[];const W=1600,P=60,R
  const KL={rit:'#dbe9f8',mat:'#dff2dc',pauze:'#fdeeaa',onbetaald:'#fdeeaa',laden:'#f7d4d4',tussen:'#ebebeb'};
  const IC={pauze:'🍴 ',onbetaald:'🍴 ',laden:'⚡ ',afstap:'🏁 ',tussen:'🚻 '};
  regels.forEach(r=>{if(r.strm){g.fillStyle='#fde3b0';g.fillRect(P,y,W-2*P,RH);g.fillStyle='#b45309';F('700',27);g.fillText(r.strm,X[1],y+32);y+=RH;return}if(r.bt){g.fillStyle='#666';F('400',29,'italic');g.fillText(r.bt,X[1],y+32);y+=RH;return}
-  if(r.via){g.fillStyle=KL.rit;g.fillRect(P,y,W-2*P,RH);g.fillStyle='#666';F('400',26);const m=/^(.*?)\s+(\d{1,2}:\d{2})$/.exec(r.via);g.fillText(m?m[2]:'',X[0],y+31);g.fillText('via '+(m?m[1]:r.via),X[3],y+31);y+=RH;return}
+  if(r.vr){g.fillStyle=KL.rit;g.fillRect(P,y,W-2*P,RH);g.fillStyle='#666';F('400',26);const m=/^(.*?)\s+(\d{1,2}:\d{2})$/.exec(r.vr);g.fillText(m?m[2]:'',X[0],y+31);g.fillText('via '+(m?m[1]:r.vr),X[3],y+31);y+=RH;return}
   const kl=KL[r.soort];if(kl){g.fillStyle=kl;g.fillRect(P,y,W-2*P,RH)}if(r.soort==='onbetaald'){g.strokeStyle='rgba(180,140,0,.35)';g.lineWidth=6;for(let i=-RH;i<W;i+=24){g.beginPath();g.moveTo(P+i,y+RH);g.lineTo(P+i+RH,y);g.stroke()}}
   const sz=r.soort==='tussen'?26:32;g.fillStyle='#000';F('400',sz);g.fillText(r.t||'',X[0],y+33);
   F(r.soort==='rit'?'700':'400',sz);g.fillText((r.auto?'🚗 ':'')+(IC[r.soort]||'')+(r.soort==='onbetaald'?'Onbetaalde pauze':r.k||''),X[1],y+33);
