@@ -1,113 +1,110 @@
 {
-"bijgewerkt": "2026-12-07",
-"stremmingen": [
-{
-"nr": "GD26-S212",
-"soort": "Verkeershinder",
-"plaats": "Groningen",
-"traject": "Tersluis (eindpunt)",
-"lijnen": [
-"5"
-],
-"van": "2026-09-28T05:00",
-"tot": "",
-"naar": "Tersluis",
-"tekst": "Richting Tersluis: na halte Het Spui de tijdelijke keerlus met de klok mee rijden, dan sta je recht onder de laadpaal."
-},
-{
-"nr": "GD26-S254",
-"soort": "Omleiding",
-"plaats": "Groningen",
-"traject": "Korreweg",
-"lijnen": [
-"10"
-],
-"van": "2026-12-13T05:00",
-"tot": "2026-12-19T05:00",
-"tekst": "Vervallen: Floresplein, St. Eustatiusstraat, Surinamestraat, Arubastraat, Curaçaostraat. Tijdelijk: J.C. Kapteynlaan, Poortstraat. Richting Station Noord: na J.C. Kapteynlaan rotonde 3e afslag Sumatralaan, RA Bedumerweg, na Poortstraat route vervolgen. Richting Hoofdstation: Bedumerweg, na Floresstraat LA Sumatralaan, rotonde 1e afslag Korreweg, na J.C. Kapteynlaan route vervolgen.",
-"rit": "Noord|GnNS|StNrd|StNo"
-},
-{
-"nr": "GD26-S175w1",
-"soort": "Omleiding",
-"plaats": "Groningen",
-"traject": "Korreweg",
-"lijnen": [
-"10"
-],
-"van": "2026-08-26T05:00",
-"tot": "2026-12-18T18:00",
-"tekst": "Zelfde omleiding als GD26-S254: via Sumatralaan en Bedumerweg. Tijdelijke haltes J.C. Kapteynlaan en Poortstraat.",
-"rit": "Noord|GnNS|StNrd|StNo"
-},
-{
-"nr": "GD26-G387w1",
-"soort": "Omleiding",
-"plaats": "Haren",
-"traject": "Felland Noord",
-"lijnen": [
-"51"
-],
-"van": "2026-11-23T05:00",
-"tot": "",
-"tekst": "Vervallen: Waterhuizerweg, Blekenweg (tijdelijke haltes aan de Waterhuizerweg). Richting Onnen: na Molenkampsteeg rechtdoor Waterhuizerweg, RA Cantersveen, RA Doctor Ebelsweg, rotonde 2e afslag Felland Noord, LA Felland. Richting Groningen: na Felland RA Felland Noord, rotonde 1e afslag Doctor Ebelsweg, LA Cantersveen, LA Waterhuizerweg, na spoorwegovergang RA Middelhorsterweg."
-},
-{
-"nr": "GD26-G215",
-"soort": "Verkeershinder",
-"plaats": "Haren - Onnen",
-"traject": "Felland",
-"lijnen": [
-"51"
-],
-"van": "2026-07-13T05:00",
-"tot": "",
-"tekst": "De 2,3 meter-maatregel mag je negeren; bussen mogen er gewoon door."
-},
-{
-"nr": "GD26-G074",
-"soort": "Verkeershinder",
-"plaats": "Haren",
-"traject": "Dorpsweg",
-"lijnen": [
-"51"
-],
-"van": "2026-04-07T05:00",
-"tot": "2026-12-18T16:00",
-"tekst": "Fietsers op de rijbaan, verkeersregelaars aanwezig."
-},
-{
-"nr": "GD26-G201",
-"soort": "Chauffeursinstructie",
-"plaats": "Drachten",
-"traject": "Transferium Oost",
-"lijnen": [
-"304",
-"314"
-],
-"van": "2026-06-28T05:00",
-"tot": "2027-12-31T23:59",
-"tekst": "Halte D (richting Groningen) vervalt: halte J aan de Ureterpvallaat. Halte H (richting Himsterhout) vervalt: halte D."
-},
-{
-"nr": "732",
-"soort": "Stremming",
-"plaats": "Drachten",
-"traject": "Van Knobelsdorffplein",
-"lijnen": [
-"13",
-"20",
-"21",
-"55",
-"304",
-"314",
-"320",
-"324"
-],
-"van": "2026-12-10T20:00",
-"tot": "2026-12-11T01:00",
-"naar": "Transferium|Leeuwarden",
-"tekst": "Alleen richting Transferium/Leeuwarden: niet halteren op perron A, B en C, maar aan de doorgaande weg (grote kraan op de haltes)."
-}
-]
+ "bijgewerkt": "2026-12-14",
+ "stremmingen": [
+  {
+   "nr": "GD26-S254",
+   "soort": "Omleiding",
+   "plaats": "Groningen",
+   "traject": "Korreweg",
+   "lijnen": [
+    "10"
+   ],
+   "van": "2026-12-13T05:00",
+   "tot": "2026-12-19T05:00",
+   "tekst": "Vervallen: Floresplein, St. Eustatiusstraat, Surinamestraat, Arubastraat, Curaçaostraat. Tijdelijk: J.C. Kapteynlaan, Poortstraat. Richting Station Noord: na J.C. Kapteynlaan rotonde 3e afslag Sumatralaan, RA Bedumerweg, na Poortstraat route vervolgen. Richting Hoofdstation: Bedumerweg, na Floresstraat LA Sumatralaan, rotonde 1e afslag Korreweg, na J.C. Kapteynlaan route vervolgen.",
+   "rit": "Noord|GnNS|StNrd|StNo"
+  },
+  {
+   "nr": "GD26-G387w1",
+   "soort": "Omleiding",
+   "plaats": "Haren",
+   "traject": "Felland Noord",
+   "lijnen": [
+    "51"
+   ],
+   "van": "2026-11-23T05:00",
+   "tot": "",
+   "tekst": "Vervallen: Waterhuizerweg, Blekenweg (tijdelijke haltes aan de Waterhuizerweg). Richting Onnen: na Molenkampsteeg rechtdoor Waterhuizerweg, RA Cantersveen, RA Doctor Ebelsweg, rotonde 2e afslag Felland Noord, LA Felland. Richting Groningen: na Felland RA Felland Noord, rotonde 1e afslag Doctor Ebelsweg, LA Cantersveen, LA Waterhuizerweg, na spoorwegovergang RA Middelhorsterweg."
+  },
+  {
+   "nr": "GD26-G338w1",
+   "soort": "Omleiding",
+   "plaats": "Uithuizen",
+   "traject": "Borgweg",
+   "lijnen": [
+    "61"
+   ],
+   "van": "2026-10-07T05:00",
+   "tot": "",
+   "tekst": "Vervallen: Menkemaborg. Tijdelijk: Station. Richting Uithuizen: na halte Menkemaborg rechtdoor Dingeweg, einde weg LA N363, LA spoorwegovergang Departementsstraat, LA Hogelandsterstraat, route vervolgen. Richting Middelstum: na halte Station Hogelandsterstraat, RA Departementsstraat, over het spoor RA N363, RA Dingeweg, na halte Menkemaborg route vervolgen."
+  },
+  {
+   "nr": "GD26-G395",
+   "soort": "Verkeershinder",
+   "plaats": "Kolham",
+   "traject": "Hoofdweg",
+   "lijnen": [
+    "178"
+   ],
+   "van": "2026-11-30T05:00",
+   "tot": "",
+   "tekst": "Route normaal. Halte Knijpslaan vervalt; tijdelijke halte Buitenhuizen. Tijden kunnen enkele minuten afwijken."
+  },
+  {
+   "nr": "GD26-G410",
+   "soort": "Omleiding",
+   "plaats": "Boerakker",
+   "traject": "P+R Boerakker",
+   "lijnen": [
+    "304"
+   ],
+   "van": "2026-12-14T20:00",
+   "tot": "2026-12-15T06:00",
+   "naar": "^Gn|Groningen|Hoogkerk",
+   "tekst": "Alleen richting Groningen: P+R Boerakker A7 overslaan (halte Boerakker Rijksweg A7 vervalt, tijdelijke halte P+R Leek), daarna route normaal. Richting Drachten normaal."
+  },
+  {
+   "nr": "GD26-G411",
+   "soort": "Omleiding",
+   "plaats": "Westpoort",
+   "traject": "A7 Hoogkerk-Drachten",
+   "lijnen": [
+    "133",
+    "304"
+   ],
+   "van": "2026-12-14T20:00",
+   "tot": "2026-12-15T06:00",
+   "naar": "^Gn|Groningen|Hoogkerk",
+   "tekst": "Alleen richting Groningen: na halte P+R Leek op de A7 blijven, na halte P+R Hoogkerk route vervolgen. Halte Westpoort vervalt; tijdelijke halte P+R Hoogkerk. Richting Drachten normaal."
+  },
+  {
+   "nr": "GD26-G412",
+   "soort": "Omleiding",
+   "plaats": "Siddeburen",
+   "traject": "N33",
+   "lijnen": [
+    "178"
+   ],
+   "van": "2026-12-17T21:00",
+   "tot": "2026-12-18T06:00",
+   "mat": "Sidd|Sdb|Apd|Apgd|Appingedam",
+   "tekst": "Ook voor MAT-ritten Siddeburen-Appingedam v.v. Richting Appingedam: na halte Leeuwerikhoogte RA Oudeweg, RA Damsterweg-Tolweg, rotonde 2e afslag Fivelpoort, LA Fivelpoort, route vervolgen. Richting Siddeburen: Buxzijlweg, RA Fivelpoort, rotonde 2e afslag Tolweg-Damsterweg, LA Oudeweg, LA Huisweersterweg, route vervolgen."
+  },
+  {
+   "nr": "GD26-S264",
+   "soort": "Verkeershinder",
+   "plaats": "Groningen",
+   "traject": "Busbaan Zaanstraat",
+   "lijnen": [
+    "3",
+    "4",
+    "304",
+    "315",
+    "324"
+   ],
+   "van": "2026-12-15T17:00",
+   "tot": "2026-12-15T20:00",
+   "tekst": "Route normaal. Verkeershinder bij de Zaanbrug door werkzaamheden. Geldt ook voor MAT-ritten over de busbaan Zaanstraat."
+  }
+ ]
 }
