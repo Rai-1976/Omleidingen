@@ -58,9 +58,9 @@ def items(x, datum):
         if (re.search('overdragen', k) or k.startswith('Aan lader')) and out: out[-1]['oms'].append('Daarna ' + k.lower()); continue
         vn = ' → '.join(v for v in (r.get('van'), r.get('naar')) if v)
         if k == 'Opstap':
-            titel = '🚌 Opstap'; oms.append('Dienst ' + x['dienst']['nr'])
+            titel = '🚌 Opstap' + (' · ' + vn if vn else ''); oms.append('Dienst ' + x['dienst']['nr'])
             if r.get('extra'): oms.append(r['extra'])
-        elif s == 'afstap': titel = '🏁 Afstap'
+        elif s == 'afstap': titel = '🏁 Afstap' + (' · ' + vn if vn else '')
         elif s == 'pauze': titel = '🍴 Pauze'
         elif s == 'onbetaald': titel = '🍴 Onbetaalde pauze'
         elif s == 'laden': titel = '⚡ Laden'
