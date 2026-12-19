@@ -62,6 +62,7 @@ h1::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ac
 .dr .via{display:block;color:var(--mute);font-size:13px}
 .dr.rit{--bar:#3b82f6;background:color-mix(in srgb,#3b82f6 10%,transparent)}
 .dr.mat{--bar:#22c55e;background:color-mix(in srgb,#22c55e 10%,transparent)}
+.bnav{display:flex;gap:6px;align-items:center;margin:4px 0 8px}.bnav input{flex:1;min-width:0;font:inherit;padding:6px 8px;border-radius:8px}.bnav button{min-width:40px}
 .dr.letop{--bar:#f97316;background:color-mix(in srgb,#f97316 24%,transparent);box-shadow:inset 0 0 0 2px #f97316}.dr.letop::before{width:7px}.dr .lo{grid-column:2/-1;font-size:13.5px;color:#f97316;font-weight:700}.lob{background:#f97316;color:#fff;border-radius:10px;padding:10px 12px;margin:6px 0 10px;font-size:15px;line-height:1.35}
 .dr.pauze{--bar:#eab308;background:color-mix(in srgb,#eab308 14%,transparent)}
 .dr.onbetaald{--bar:#eab308;background:repeating-linear-gradient(135deg,color-mix(in srgb,#eab308 16%,transparent) 0 8px,transparent 8px 14px);padding-block:12px}
@@ -267,7 +268,11 @@ function wxCell(m){if(!wx||!dag||m==null)return '<span class="wc"></span>';const
  const r=wx.precipitation[i];return `<span class="wc" title="Wind ${Math.round(wx.wind_speed_10m[i])} km/u"><span><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[wxIco(wx.weather_code[i])]}</svg><b>${Math.round(wx.temperature_2m[i])}°</b></span>${r>=0.1?`<i>${String(r.toFixed(1)).replace('.',',')} mm</i>`:''}</span>`}
 const planKey='focusdash-planning';let plan={};try{plan=JSON.parse(localStorage.getItem(planKey)||'{}')||{}}catch(e){}
 const planSave=()=>{const g=gisteren();Object.keys(plan).forEach(d=>{if(d<g)delete plan[d]});try{localStorage.setItem(planKey,JSON.stringify(plan))}catch(e){}};
-let planOpen=false,planDatum='';
+let planOpen=false,planDatum='',bekijk='';
+const dagPlus=(d,n)=>{const x=new Date(d+'T12:00');x.setDate(x.getDate()+n);return isoD(x)};
+const werkdagen=()=>[...new Set([...Object.keys((pakket&&pakket.rooster)||{}),...Object.keys(plan||{})])].filter(d=>planVan(d)).sort();
+const volgendeDienst=(d,r)=>{const w=werkdagen();return r<0?w.filter(x=>x<d).pop()||'':w.find(x=>x>d)||''};
+function bekijkNav(bd){const c=bd||today();return `<div class="bnav"><button data-a="bkPrev" aria-label="Vorige dienst">◀</button><input type="date" id="bkdat" value="${esc(c)}" aria-label="Dienst op datum bekijken"><button data-a="bkNext" aria-label="Volgende dienst">▶</button>${bd?'<button class="pri" data-a="bkNu">Vandaag</button>':''}</div>`}
 const morgen=()=>{const d=new Date();d.setDate(d.getDate()+1);return isoD(d)};
 const DAG=['zo','ma','di','wo','do','vr','za'],MND=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];
 const datumT=d=>{const x=new Date(d+'T12:00');return DAG[x.getDay()]+' '+x.getDate()+' '+MND[x.getMonth()]};
@@ -331,23 +336,25 @@ function strBlok(lijst){if(!lijst.length)return '';return `<div class="strb"><h3
 function kiesBlok(){if(!pakket)return '';const lijst=geldigeDiensten(today());const cur=dag&&dag.dienst?dag.dienst.nr:'';const opts=lijst.map(x=>x.dienst.nr);if(cur&&!opts.includes(cur))opts.unshift(cur);
  const pk=lijst[0]&&lijst[0].pakket?lijst[0].pakket+(lijst[0].dagen?' · '+lijst[0].dagen.toLowerCase():''):(lijst.length?'':'Geen diensten voor vandaag');
  return `<div class="kies"><select id="kiesd" aria-label="Kies je dienst van vandaag"><option value="">Kies je dienst…</option>${opts.map(n=>{const x=lijst.find(y=>y.dienst.nr===n);return `<option value="${esc(n)}"${n===cur?' selected':''}>${esc(n)}${x&&x.start?' · '+esc(x.start)+'–'+esc(x.eind):''}</option>`}).join('')}</select>${pk?`<small>${esc(pk)}</small>`:''}</div>`}
-function dienstBlock(){
- const d=dag&&dag.dienst;if(!d||!Array.isArray(d.regels)||!d.regels.length)return pakket?`<section class="dnst" id="dnst"><h2>Mijn dienst</h2>${kiesBlok()}${planBlok()}</section>`:'';
- const now=nuMin()+(dag.overnacht?1440:0);
+function dienstBlock(){const echt=dag;const bd=bekijk&&bekijk!==today()?bekijk:'';if(bd){const nr=planVan(bd);const x=nr?dienstVoor(bd,nr):null;dag=x?metLijnen(x,bd):null}try{return dienstBlock0(bd)}finally{dag=echt}}
+function dienstBlock0(bd){
+ const d=dag&&dag.dienst;if(!d||!Array.isArray(d.regels)||!d.regels.length){if(!pakket)return '';if(bd){const nr=planVan(bd);return `<section class="dnst" id="dnst"><h2>Dienst ${esc(datumT(bd))}</h2>${bekijkNav(bd)}<p class="stat">${nr?'Dienst <b>'+esc(nr)+'</b>: het dienstblad ontbreekt nog.':((pakket.vrij||[]).includes(bd)?'Vrij.':'Geen dienst in je rooster.')}</p></section>`}const vd=volgendeDienst(today(),1);return `<section class="dnst" id="dnst"><h2>Mijn dienst</h2>${bekijkNav('')}${vd?`<button class="verder" data-a="bkGa" data-g="${esc(vd)}">Volgende dienst bekijken: ${esc(datumT(vd))} · ${esc(planVan(vd))}</button>`:''}${kiesBlok()}${planBlok()}</section>`}
+ const now=bd?-1e5:nuMin()+(dag.overnacht?1440:0);
  const rs=d.regels;let prev=null;const tm=rs.map(r=>{let m=mins(r.t);if(m!=null&&prev!=null&&m<prev-600)m+=1440;if(m!=null)prev=m;return m});
  let cur=-1;tm.forEach((m,i)=>{if(m!=null&&m<=now)cur=i});
  const end=tm.filter(m=>m!=null).pop();
  const nxt=rs.findIndex((r,i)=>tm[i]!=null&&tm[i]>now&&r.soort!=='tussen');
  let stat='',eindT='';
  if(tm[0]!=null&&now<tm[0])stat=`Dienst begint om <b>${esc(rs[0].t)}</b> <span>(over ${duur(tm[0]-now)})</span>`;
- else if(end!=null&&now>end+5)stat='Dienst is afgelopen.';
+ else if(end!=null&&now>end+5){const vd=volgendeDienst(today(),1);stat='Dienst is afgelopen.'+(vd?`<br><button class="pri" data-a="bkGa" data-g="${esc(vd)}">Volgende dienst bekijken: ${esc(datumT(vd))} · ${esc(planVan(vd))}</button>`:'')}
  else{const rest=end-now;eindT=`<span class="eindt">Nog <b>${duur(Math.max(0,rest))}</b> tot afstap (${esc(rs[rs.length-1].aankomst||rs[rs.length-1].t)})</span>`;if(cur<0)stat=eindT+'<br>';const c=rs[cur];stat+=(c?`Nu: <b>${esc(c.k)}</b> ${esc(c.naar||c.van||'')}`:'')+(nxt>=0?`<br><span>Volgende: ${esc(rs[nxt].k)} om ${esc(rs[nxt].t)} (over ${duur(tm[nxt]-now)})</span>`:'')}
  const DI={pauze:'<path d="M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-2 6 0 8v10"/>',onbetaald:'<path d="M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-2 6 0 8v10"/>',laden:'<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/>',afstap:'<path d="M5 21V4M5 4h12l-2 4 2 4H5"/>',auto:'<path d="M5 16V11l2-5h10l2 5v5M3 16h18M7 19a1.5 1.5 0 1 0 0-.1M17 19a1.5 1.5 0 1 0 0-.1M5 11h14"/>',tussen:'<path d="M7 4h10M8 4v6a4 4 0 0 0 8 0V4M10 18h4M12 14v4"/>'};
- const wk=wxMode==='kolom'&&!!wx;
+ if(bd)stat=`${esc(datumT(bd))} · ${esc(rs[0].t)}–${esc(rs[rs.length-1].aankomst||rs[rs.length-1].t)}${dag.lengte?' ('+esc(dag.lengte)+')':''}`;
+ const wk=!bd&&wxMode==='kolom'&&!!wx;
  const rT=i=>{if(tm[i]==null)return null;const b=new Date(dag.datum+'T00:00');b.setMinutes(tm[i]);return b};
  const rStr=rs.map((r,i)=>{const t=rT(i);return t?strVoorRit(r,t):[]});const alleStr=[...new Map(rStr.flat().map(x=>[x.nr,x])).values()];
  const row=(r,i)=>`<div class="dr ${esc(r.soort||'actie')}${r.letop?' letop':''}${i<cur?' past':''}${i===cur?' nu':''}${rStr[i].length?' st':''}"><span>${esc(r.t||'')}</span><span class="k">${r.soort==='rit'&&lijnData(r.k)?`<button class="lk${omlVoor(r.k).length?' heeftoml':''}" data-a="dLijn" data-g="${i}" aria-expanded="${openDL===i}"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2">${ICONS.kaart}</svg>${esc(r.k)}${omlVoor(r.k).length?' ⚠':''}</button>`:''}${r.soort==='rit'&&lijnData(r.k)?'':`${r.auto?`<svg viewBox="0 0 24 24" aria-hidden="true">${DI.auto}</svg>`:''}${DI[r.soort]?`<svg viewBox="0 0 24 24" aria-hidden="true">${DI[r.soort]}</svg>`:''}${r.letop?'⚠️ ':''}${esc(r.k||'')}`}</span><span class="om">${r.omloop&&!r.auto?`<a class="oml" href="${esc(omUrl(norm(r.omloop)))}"${standalone?'':' target="_blank" rel="noopener"'}>${esc(norm(r.omloop))}</a>`:esc(norm(r.omloop))}</span><span>${esc([r.van,r.naar].filter(Boolean).join(' → '))}${r.via?`<span class="via">via ${esc(r.via)}</span>`:''}</span><span class="an">${esc(r.aankomst||'')}</span>${wk?wxCell(tm[i]):''}${r.letop?`<span class="lo">⚠ Let op: ${esc(r.letop)}</span>`:''}${rStr[i].length?`<span class="sb">⚠ ${rStr[i].map(x=>esc(x.nr)+' '+esc(x.traject)).join(' · ')}</span>`:''}${i===cur&&eindT?eindT:''}${r.extra?(r.soort==='actie'&&/overnemen|van lader/i.test(r.k||'')?btBlock(r.extra):`<span class="xr">${esc(r.extra)}</span>`):''}${openDL===i&&lijnData(r.k)?`<div class="varlist">${r.gpx?`<b class="vh">Deze rit</b>${rLink(r.gpx,r.gpxnaam||'Route deze rit','deze')}`:''}${omlVoor(r.k).length?`<b class="vh">Omleidingen lijn ${esc(r.k)}</b>${omlVoor(r.k).map(v=>rLink(v.pad,v.naam,'oml-r',v.tijd)).join('')}`:`<b class="vh">Geen actieve omleidingen op lijn ${esc(r.k)}</b>`}<b class="vh">Alle routes lijn ${esc(r.k)}</b>${(lijnData(r.k).gpx||[]).map(v=>rLink(v.pad,v.naam)).join('')}<small class="vtip">Tik op een route: de opdracht ‘Route naar OsmAnd’ opent hem in OsmAnd. ⬇ = alleen downloaden.</small></div>`:''}</div>`;
- return `<section class="dnst${wk?' wk':''}" id="dnst"><h2 style="display:flex;align-items:center;gap:8px">Mijn dienst${d.nr?' '+esc(d.nr):''}${wx?`<button class="wxsw" data-a="wxSw">Weer: ${wxMode==='kolom'?'achter dienst':'bovenaan'}</button>`:''}</h2>${kiesBlok()}${planBlok()}<p class="stat">${stat}</p>${rs.filter(r=>r.letop).map(r=>`<div class="lob">⚠️ <b>Let op vandaag: ${esc(r.t)} ${esc(r.k)} ${esc([r.van,r.naar].filter(Boolean).join(' → '))}</b><br>${esc(r.letop)}</div>`).join('')}${strBlok(alleStr)}${rs.map((r,i)=>row(r,i)).join('')}${d.pagina?`<a class="verder" href="${esc(safe(d.pagina))}"${standalone?'':' target="_blank" rel="noopener"'}>Volledig dienstblad openen</a>`:''}</section>`;
+ return `<section class="dnst${wk?' wk':''}" id="dnst"><h2 style="display:flex;align-items:center;gap:8px">${bd?'Dienst '+esc(datumT(bd)):'Mijn dienst'}${d.nr?' '+esc(d.nr):''}${wx?`<button class="wxsw" data-a="wxSw">Weer: ${wxMode==='kolom'?'achter dienst':'bovenaan'}</button>`:''}</h2>${bekijkNav(bd)}${bd?'':kiesBlok()+planBlok()}<p class="stat">${stat}</p>${rs.filter(r=>r.letop).map(r=>`<div class="lob">⚠️ <b>${bd?'Let op':'Let op vandaag'}: ${esc(r.t)} ${esc(r.k)} ${esc([r.van,r.naar].filter(Boolean).join(' → '))}</b><br>${esc(r.letop)}</div>`).join('')}${strBlok(alleStr)}${rs.map((r,i)=>row(r,i)).join('')}${d.pagina?`<a class="verder" href="${esc(safe(d.pagina))}"${standalone?'':' target="_blank" rel="noopener"'}>Volledig dienstblad openen</a>`:''}</section>`;
 }
 setInterval(()=>{const el=document.getElementById('dnst');if(el){const n=document.createElement('div');n.innerHTML=dienstBlock();if(n.firstElementChild)el.replaceWith(n.firstElementChild)}},20000);
 const clockT=()=>new Date().toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'});
@@ -459,6 +466,10 @@ const acts={
  planDel(i){const d=planLijst()[i];if(d){delete plan[d];planSave();planOpen=true;render()}},
  inst(){instOpen=!instOpen;render()},
  piepTest(){audio();piep3()},
+ bkPrev(){const c=bekijk||today();bekijk=volgendeDienst(c,-1)||dagPlus(c,-1);render();scrollTo(0,document.getElementById('dnst').offsetTop-10)},
+ bkNext(){const c=bekijk||today();bekijk=volgendeDienst(c,1)||dagPlus(c,1);render();scrollTo(0,document.getElementById('dnst').offsetTop-10)},
+ bkNu(){bekijk='';render();zoekNu()},
+ bkGa(){bekijk=volgendeDienst(today(),1);render();scrollTo(0,document.getElementById('dnst').offsetTop-10)},
  wxSw(){wxMode=wxMode==='kolom'?'strip':'kolom';try{localStorage.setItem('focusdash-weer',wxMode)}catch(e){}render()},
  dLijn(i){openDL=openDL===i?null:i;const el=document.getElementById('dnst');if(el){const n=document.createElement('div');n.innerHTML=dienstBlock();el.replaceWith(n.firstElementChild)}},
  lijnOpen(i){openLijn=openLijn===i?null:i;render()},
@@ -471,6 +482,7 @@ R.addEventListener('submit',e=>{if(e.target.id!=='omf')return;e.preventDefault()
 R.addEventListener('change',e=>{const id=e.target.id;
  if(id==='instPiep'){inst.piep=e.target.checked;instSave();if(inst.piep)audio();piepAan();const b=document.querySelector('.instbtn');if(b)b.classList.toggle('piep',inst.piep);return}
  if(id==='instStraal'){inst.straal=+e.target.value||75;armed={};instSave();return}
+ if(id==='bkdat'){bekijk=e.target.value||'';render();return}
  if(id==='pdat'){planDatum=e.target.value||'';planOpen=true;render();return}
  if(id==='pkies'){const d=planDatum||morgen();if(e.target.value)plan[d]=e.target.value;else delete plan[d];planSave();planOpen=true;if(d===today()){dag=null;zetGekozen()||opDatum()}render();return}
  if(id!=='kiesd')return;const nr=e.target.value;try{localStorage.setItem(kiesKey,JSON.stringify({datum:today(),nr}))}catch(x){}if(nr){plan[today()]=nr}else delete plan[today()];planSave();if(nr){zetGekozen()}render()});
