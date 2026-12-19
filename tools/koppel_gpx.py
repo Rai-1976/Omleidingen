@@ -10,10 +10,7 @@ TOON = '--toon' in sys.argv
 os.chdir(ROOT)
 # Afkortingen die je niet uit de haltenaam kunt afleiden
 VAST = {'GnCS': 'Groningen, Hoofdstation', 'GnCS Uit': 'Groningen, Hoofdstation uitstaphalte',
-        'GnHoornM': 'Groningen, Maartenshof', 'GnBey': 'Groningen, Wibenaheerd',
-        'HrnP+R': 'Haren, P+R Haren', 'LeekBsml': 'Tolbert, Bousemalaan', 'GnRsb': 'Groningen, Ruischerbrug',
-        'DzNS': 'Delfzijl, Station', 'WsmNS': 'Winsum, Station', 'EmnNS': 'Emmen, Station', 'MdsDlw': 'Middelstum, Delleweg',
-        'AnnenRot': 'Annen, Zuid', 'ZhNS': 'Zuidhorn, Station'}
+        'AnnenRot': 'Annen, Zuid'}  # alleen als reserve: de officiële lijst staat in data/afkortingen.json
 lijnen = json.load(open('data/lijnen.json'))
 cache = {}
 def bestanden(nr, regio='Groningen-Drenthe'):
@@ -32,32 +29,63 @@ def subseq(a, b):
         k = b.find(c, j)
         if k >= 0: n += 1; j = k + 1
     return n / max(1, len(a))
-def score(ab, halte):
+AFK = json.load(open('data/afkortingen.json')) if os.path.exists('data/afkortingen.json') else {}
+from difflib import SequenceMatcher
+def basis_van(ab):
+    ab = ab.strip()
+    if ab in AFK: return ab, False
+    m = re.match(r'^(.*?)\s+(Uit|[A-Z]\d?)$', ab)
+    if m: return m.group(1), m.group(2) == 'Uit'
+    return ab, False
+def officieel(ab):
+    b, uit = basis_van(ab)
+    n = AFK.get(b)
+    return (re.sub(r'\s*\(Perron [^)]*\)', '', n).strip(), uit) if n else (None, uit)
+def score_officieel(ab, halte):
+    n, uit = officieel(ab)
+    if not n: return None
+    h, v = halte.lower(), n.lower()
+    if h == v: return .9 if uit else 1.0
+    if h.startswith(v + ' uitstaphalte'): return 1.0 if uit else .95
+    if h.startswith(v) or v.startswith(h): return .97
+    r = SequenceMatcher(None, h, v).ratio()
+    return r * .95 if r >= .85 else 0.0
+def score_oud(ab, halte):
     basis = re.sub(r'\s+([A-Z]\d?|Uit)$', lambda m: '' if m.group(1) != 'Uit' else ' Uit', ab.strip())
     if basis in VAST:
         v = VAST[basis].lower(); h = halte.lower()
         if h == v: return 1.0
-        return .95 if h.startswith(v) else 0.0  # bijv. Hoofdstation uitstaphalte ZZ
+        return .95 if h.startswith(v) else 0.0
     a = re.sub(r'[^a-z0-9+]', '', basis.lower()); h = re.sub(r'[^a-z0-9+]', '', halte.lower())
-    if not a or not h or a[0] != h[0] and a[0] not in h.split('+')[0][:1]: pass
+    if not a or not h: return 0.0
     s = subseq(a, h)
     if a[0] != h[0]: s -= .15
     return s
+def score(ab, halte, oud=False):
+    if not oud:
+        s = score_officieel(ab, halte)
+        if s is not None: return s
+    return score_oud(ab, halte)
 def dist(p, q):
     return math.hypot((p[0] - q[0]) * 111, (p[1] - q[1]) * 67)
-def zoek(nr, van, naar):
+def zoek(nr, van, naar, oud=False):
     best = None
+    alle = [h[2] for L in bestanden(nr) for v in L['varianten'] for h in v['haltes']]
+    # officiële naam gebruiken als die op deze lijn voorkomt, anders per halte terugvallen
+    ov = oud or max((score(van, h) for h in alle), default=0) < .8
+    on = oud or max((score(naar, h) for h in alle), default=0) < .8
     for L in bestanden(nr):
         for v in L['varianten']:
             hs = v['haltes']
             for i, hi in enumerate(hs):
-                si = score(van, hi[2])
+                si = score(van, hi[2], ov)
                 if si < .8: continue
                 for j in range(i + 1, len(hs)):
-                    sj = score(naar, hs[j][2])
+                    sj = score(naar, hs[j][2], on)
                     if sj < .8: continue
                     key = (si + sj, -(len(hs) - (j - i)), -(j - i))
                     if not best or key > best[0]: best = (key, v, i, j)
+    if not best and not oud: return zoek(nr, van, naar, True)
     return best
 def knip(v, i, j):
     sp = v['spoor']; a = v['haltes'][i]; b = v['haltes'][j]
