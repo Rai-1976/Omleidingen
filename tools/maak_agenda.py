@@ -73,6 +73,7 @@ def items(x, datum):
             if r.get('via'): oms.append('via ' + r['via'])
             for y in strm(r, tt[0]): titel = '⚠ ' + titel; oms.append(f"Stremming {y['nr']} {y['traject']}: {y['tekst']}")
         else: titel = k + (' ' + vn if vn else '')
+        if r.get('letop'): titel = '⚠️ ' + titel; oms.insert(0, 'LET OP: ' + r['letop'])
         if pend: oms = pend + oms; pend = []
         en = tt[1] if tt[1] and tt[1] > tt[0] else tt[0] + timedelta(minutes=1)
         out.append({'titel': titel, 'oms': oms, 'st': tt[0], 'en': en})
