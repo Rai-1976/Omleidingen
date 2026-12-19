@@ -10,3 +10,4 @@
 - Site: GitHub Pages vanaf `main` (root). Dashboard: `index.html`.
 - Commit-berichten in het Nederlands.
 - Agenda: na elke wijziging van `dashboard/diensten.json` `python3 tools/maak_agenda.py .` draaien (abonnement `dashboard/agenda/qbuzz.ics`, agenda "Qbuzz", per afspraak alleen melding 15 min vooraf).
+- Na elke wijziging van `dashboard/diensten.json` ook `python3 tools/koppel_gpx.py .` draaien: dat koppelt elke rit aan precies het stuk route van halte tot halte (GPX in `dienstgpx/`). Onbekende afkortingen toevoegen aan `VAST` in dat script.

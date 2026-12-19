@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Qbuzz dienst-GPX" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Lijn 7 - Groningen, Winkelc P'poel naar Groningen, Hoofdstation uitstaphalte ZZ</name></metadata>
+  <wpt lat="53.228701" lon="6.542192"><name>Groningen, Winkelc P'poel</name><type>Halte</type></wpt>
+  <wpt lat="53.227850" lon="6.537648"><name>Groningen, Voermanstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.226961" lon="6.531784"><name>Groningen, Siersteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.230086" lon="6.529552"><name>Groningen, Edelsteenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.229581" lon="6.525112"><name>Groningen, Diamantlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.226555" lon="6.525975"><name>Groningen, Barnsteenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223746" lon="6.527417"><name>Groningen, Pyrietstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.221193" lon="6.529542"><name>Groningen, Metaallaan</name><type>Halte</type></wpt>
+  <wpt lat="53.222226" lon="6.535167"><name>Groningen, Goudlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.217509" lon="6.545236"><name>Groningen, J. van Goyenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.217272" lon="6.551052"><name>Groningen, H. Colleniusstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.217971" lon="6.556401"><name>Groningen, Verl. Visserstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.216163" lon="6.556866"><name>Groningen, Westerhaven</name><type>Halte</type></wpt>
+  <wpt lat="53.213341" lon="6.562465"><name>Groningen, Emmaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.214722" lon="6.567621"><name>Groningen, Zuiderdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.213144" lon="6.569670"><name>Groningen, Hereplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209687" lon="6.564284"><name>Groningen, Hoofdstation uitstaphalte ZZ</name><type>Halte</type></wpt>
+  <trk><name>Lijn 7 - Groningen, Winkelc P'poel naar Groningen, Hoofdstation uitstaphalte ZZ</name><trkseg>
+      <trkpt lat="53.228657" lon="6.542200"/>
+      <trkpt lat="53.227945" lon="6.538632"/>
+      <trkpt lat="53.227580" lon="6.536421"/>
+      <trkpt lat="53.226765" lon="6.533329"/>
+      <trkpt lat="53.226552" lon="6.532141"/>
+      <trkpt lat="53.226590" lon="6.531947"/>
+      <trkpt lat="53.226762" lon="6.531802"/>
+      <trkpt lat="53.229119" lon="6.530606"/>
+      <trkpt lat="53.229427" lon="6.530315"/>
+      <trkpt lat="53.229856" lon="6.529637"/>
+      <trkpt lat="53.230235" lon="6.529408"/>
+      <trkpt lat="53.229462" lon="6.524700"/>
+      <trkpt lat="53.228154" lon="6.525219"/>
+      <trkpt lat="53.225824" lon="6.526416"/>
+      <trkpt lat="53.225581" lon="6.526484"/>
+      <trkpt lat="53.225456" lon="6.526421"/>
+      <trkpt lat="53.225156" lon="6.526758"/>
+      <trkpt lat="53.221644" lon="6.528537"/>
+      <trkpt lat="53.221094" lon="6.528732"/>
+      <trkpt lat="53.221066" lon="6.528836"/>
+      <trkpt lat="53.221239" lon="6.529484"/>
+      <trkpt lat="53.222494" lon="6.536375"/>
+      <trkpt lat="53.222816" lon="6.537492"/>
+      <trkpt lat="53.222815" lon="6.537642"/>
+      <trkpt lat="53.221390" lon="6.539116"/>
+      <trkpt lat="53.220784" lon="6.539459"/>
+      <trkpt lat="53.220262" lon="6.539610"/>
+      <trkpt lat="53.220215" lon="6.539818"/>
+      <trkpt lat="53.220250" lon="6.540822"/>
+      <trkpt lat="53.219283" lon="6.542294"/>
+      <trkpt lat="53.217667" lon="6.545020"/>
+      <trkpt lat="53.216385" lon="6.547396"/>
+      <trkpt lat="53.216940" lon="6.549492"/>
+      <trkpt lat="53.218235" lon="6.554932"/>
+      <trkpt lat="53.218358" lon="6.556238"/>
+      <trkpt lat="53.216341" lon="6.557516"/>
+      <trkpt lat="53.216071" lon="6.556640"/>
+      <trkpt lat="53.215665" lon="6.556809"/>
+      <trkpt lat="53.214378" lon="6.556040"/>
+      <trkpt lat="53.213823" lon="6.555831"/>
+      <trkpt lat="53.212880" lon="6.557692"/>
+      <trkpt lat="53.212776" lon="6.558213"/>
+      <trkpt lat="53.212775" lon="6.559201"/>
+      <trkpt lat="53.212158" lon="6.561669"/>
+      <trkpt lat="53.213221" lon="6.562342"/>
+      <trkpt lat="53.214609" lon="6.562769"/>
+      <trkpt lat="53.214485" lon="6.563559"/>
+      <trkpt lat="53.214406" lon="6.566057"/>
+      <trkpt lat="53.214517" lon="6.566703"/>
+      <trkpt lat="53.215072" lon="6.568769"/>
+      <trkpt lat="53.214044" lon="6.569086"/>
+      <trkpt lat="53.212279" lon="6.570400"/>
+      <trkpt lat="53.211924" lon="6.568998"/>
+      <trkpt lat="53.211499" lon="6.569271"/>
+      <trkpt lat="53.211311" lon="6.569191"/>
+      <trkpt lat="53.210930" lon="6.568611"/>
+      <trkpt lat="53.210099" lon="6.568184"/>
+      <trkpt lat="53.209984" lon="6.568002"/>
+      <trkpt lat="53.209844" lon="6.567579"/>
+      <trkpt lat="53.209798" lon="6.566769"/>
+      <trkpt lat="53.209746" lon="6.566648"/>
+      <trkpt lat="53.209679" lon="6.564281"/>
+    </trkseg></trk>
+</gpx>

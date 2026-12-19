@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Qbuzz dienst-GPX" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Lijn 2 - Groningen, P+R Reitdiep naar Zuidhorn, Station</name></metadata>
+  <wpt lat="53.236472" lon="6.520220"><name>Groningen, P+R Reitdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.243056" lon="6.492998"><name>Slaperstil, Zijlvesterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.249324" lon="6.456672"><name>Aduard, Aduarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.247587" lon="6.435587"><name>Zuidhorn, Spanjaardsdijk Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.248697" lon="6.405778"><name>Zuidhorn, Station</name><type>Halte</type></wpt>
+  <trk><name>Lijn 2 - Groningen, P+R Reitdiep naar Zuidhorn, Station</name><trkseg>
+      <trkpt lat="53.236334" lon="6.520223"/>
+      <trkpt lat="53.236227" lon="6.520100"/>
+      <trkpt lat="53.236141" lon="6.519738"/>
+      <trkpt lat="53.236770" lon="6.516849"/>
+      <trkpt lat="53.236896" lon="6.515909"/>
+      <trkpt lat="53.240286" lon="6.503220"/>
+      <trkpt lat="53.242215" lon="6.495749"/>
+      <trkpt lat="53.243795" lon="6.490023"/>
+      <trkpt lat="53.244300" lon="6.487893"/>
+      <trkpt lat="53.244672" lon="6.485581"/>
+      <trkpt lat="53.244811" lon="6.482198"/>
+      <trkpt lat="53.244924" lon="6.480643"/>
+      <trkpt lat="53.245118" lon="6.479045"/>
+      <trkpt lat="53.245714" lon="6.475734"/>
+      <trkpt lat="53.246858" lon="6.471493"/>
+      <trkpt lat="53.247222" lon="6.469959"/>
+      <trkpt lat="53.247505" lon="6.468438"/>
+      <trkpt lat="53.248262" lon="6.464232"/>
+      <trkpt lat="53.249284" lon="6.456512"/>
+      <trkpt lat="53.249511" lon="6.454150"/>
+      <trkpt lat="53.249569" lon="6.452758"/>
+      <trkpt lat="53.248977" lon="6.442466"/>
+      <trkpt lat="53.248636" lon="6.440330"/>
+      <trkpt lat="53.247724" lon="6.436712"/>
+      <trkpt lat="53.247467" lon="6.435253"/>
+      <trkpt lat="53.246459" lon="6.425086"/>
+      <trkpt lat="53.246488" lon="6.424832"/>
+      <trkpt lat="53.246607" lon="6.424610"/>
+      <trkpt lat="53.246886" lon="6.424557"/>
+      <trkpt lat="53.247141" lon="6.424128"/>
+      <trkpt lat="53.247385" lon="6.424044"/>
+      <trkpt lat="53.247627" lon="6.424035"/>
+      <trkpt lat="53.249832" lon="6.424762"/>
+      <trkpt lat="53.250749" lon="6.424740"/>
+      <trkpt lat="53.251515" lon="6.424398"/>
+      <trkpt lat="53.251517" lon="6.424249"/>
+      <trkpt lat="53.251274" lon="6.423194"/>
+      <trkpt lat="53.250574" lon="6.416779"/>
+      <trkpt lat="53.249744" lon="6.408774"/>
+      <trkpt lat="53.249780" lon="6.407711"/>
+      <trkpt lat="53.249659" lon="6.407139"/>
+      <trkpt lat="53.249525" lon="6.407091"/>
+      <trkpt lat="53.249443" lon="6.407179"/>
+      <trkpt lat="53.248517" lon="6.406258"/>
+      <trkpt lat="53.248537" lon="6.406019"/>
+      <trkpt lat="53.248735" lon="6.405918"/>
+      <trkpt lat="53.248919" lon="6.405398"/>
+      <trkpt lat="53.248838" lon="6.405456"/>
+      <trkpt lat="53.248718" lon="6.405798"/>
+    </trkseg></trk>
+</gpx>

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Qbuzz dienst-GPX" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Lijn 2 - Zuidhorn, Station naar Groningen, Station Europapark</name></metadata>
+  <wpt lat="53.248697" lon="6.405778"><name>Zuidhorn, Station</name><type>Halte</type></wpt>
+  <wpt lat="53.247690" lon="6.436846"><name>Zuidhorn, Spanjaardsdijk Zuid</name><type>Halte</type></wpt>
+  <wpt lat="53.248824" lon="6.459307"><name>Aduard, Aduarderweg</name><type>Halte</type></wpt>
+  <wpt lat="53.242392" lon="6.494713"><name>Slaperstil, Zijlvesterweg</name><type>Halte</type></wpt>
+  <wpt lat="53.236720" lon="6.520651"><name>Groningen, P+R Reitdiep</name><type>Halte</type></wpt>
+  <wpt lat="53.240325" lon="6.519309"><name>Groningen, Prof. Uilkensweg</name><type>Halte</type></wpt>
+  <wpt lat="53.242241" lon="6.521809"><name>Groningen, Hoogeweg</name><type>Halte</type></wpt>
+  <wpt lat="53.244434" lon="6.530893"><name>Groningen, Zernike Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.241126" lon="6.534019"><name>Groningen, Zernikeplein</name><type>Halte</type></wpt>
+  <wpt lat="53.239937" lon="6.535960"><name>Groningen, Nijenborgh</name><type>Halte</type></wpt>
+  <wpt lat="53.238491" lon="6.537014"><name>Groningen, Aletta Jacobshal</name><type>Halte</type></wpt>
+  <wpt lat="53.233359" lon="6.539787"><name>Groningen, Kometenstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.230870" lon="6.542891"><name>Groningen, De Trefkoel</name><type>Halte</type></wpt>
+  <wpt lat="53.232248" lon="6.550373"><name>Groningen, Elzenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.232125" lon="6.553277"><name>Groningen, Abeelstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.229976" lon="6.555664"><name>Groningen, Station Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.227402" lon="6.560277"><name>Groningen, Noorderplantsoen</name><type>Halte</type></wpt>
+  <wpt lat="53.224181" lon="6.564240"><name>Groningen, Pijpstraat</name><type>Halte</type></wpt>
+  <wpt lat="53.223805" lon="6.569317"><name>Groningen, UMCG Noord</name><type>Halte</type></wpt>
+  <wpt lat="53.221096" lon="6.574492"><name>Groningen, Oostersingel</name><type>Halte</type></wpt>
+  <wpt lat="53.220907" lon="6.577693"><name>Groningen, UMCG Hoofdingang</name><type>Halte</type></wpt>
+  <wpt lat="53.215338" lon="6.582228"><name>Groningen, Sontplein</name><type>Halte</type></wpt>
+  <wpt lat="53.211971" lon="6.587668"><name>Groningen, Lubeckweg</name><type>Halte</type></wpt>
+  <wpt lat="53.208969" lon="6.592213"><name>Groningen, P+R Euroborg</name><type>Halte</type></wpt>
+  <wpt lat="53.207172" lon="6.589795"><name>Groningen, Boumaboulevard</name><type>Halte</type></wpt>
+  <wpt lat="53.204502" lon="6.587305"><name>Groningen, Station Europapark</name><type>Halte</type></wpt>
+  <trk><name>Lijn 2 - Zuidhorn, Station naar Groningen, Station Europapark</name><trkseg>
+      <trkpt lat="53.248718" lon="6.405798"/>
+      <trkpt lat="53.248654" lon="6.405962"/>
+      <trkpt lat="53.248537" lon="6.406019"/>
+      <trkpt lat="53.248517" lon="6.406258"/>
+      <trkpt lat="53.249417" lon="6.407133"/>
+      <trkpt lat="53.249459" lon="6.407479"/>
+      <trkpt lat="53.249682" lon="6.407649"/>
+      <trkpt lat="53.249787" lon="6.407981"/>
+      <trkpt lat="53.249744" lon="6.408774"/>
+      <trkpt lat="53.251023" lon="6.421030"/>
+      <trkpt lat="53.251274" lon="6.423194"/>
+      <trkpt lat="53.251471" lon="6.424292"/>
+      <trkpt lat="53.250975" lon="6.424550"/>
+      <trkpt lat="53.250245" lon="6.424772"/>
+      <trkpt lat="53.249832" lon="6.424762"/>
+      <trkpt lat="53.247484" lon="6.423972"/>
+      <trkpt lat="53.246999" lon="6.424005"/>
+      <trkpt lat="53.246884" lon="6.423808"/>
+      <trkpt lat="53.246740" lon="6.423774"/>
+      <trkpt lat="53.246558" lon="6.424010"/>
+      <trkpt lat="53.246555" lon="6.424369"/>
+      <trkpt lat="53.246435" lon="6.424801"/>
+      <trkpt lat="53.247467" lon="6.435253"/>
+      <trkpt lat="53.247724" lon="6.436712"/>
+      <trkpt lat="53.248636" lon="6.440330"/>
+      <trkpt lat="53.248884" lon="6.441760"/>
+      <trkpt lat="53.249026" lon="6.443021"/>
+      <trkpt lat="53.249452" lon="6.450718"/>
+      <trkpt lat="53.249492" lon="6.452262"/>
+      <trkpt lat="53.249458" lon="6.454059"/>
+      <trkpt lat="53.249192" lon="6.456734"/>
+      <trkpt lat="53.248262" lon="6.464232"/>
+      <trkpt lat="53.247505" lon="6.468438"/>
+      <trkpt lat="53.247222" lon="6.469959"/>
+      <trkpt lat="53.246858" lon="6.471493"/>
+      <trkpt lat="53.245714" lon="6.475734"/>
+      <trkpt lat="53.245118" lon="6.479045"/>
+      <trkpt lat="53.244924" lon="6.480643"/>
+      <trkpt lat="53.244811" lon="6.482198"/>
+      <trkpt lat="53.244672" lon="6.485581"/>
+      <trkpt lat="53.244527" lon="6.486715"/>
+      <trkpt lat="53.244150" lon="6.488593"/>
+      <trkpt lat="53.243414" lon="6.491421"/>
+      <trkpt lat="53.242356" lon="6.495094"/>
+      <trkpt lat="53.240286" lon="6.503220"/>
+      <trkpt lat="53.236821" lon="6.516191"/>
+      <trkpt lat="53.236445" lon="6.517050"/>
+      <trkpt lat="53.235668" lon="6.519396"/>
+      <trkpt lat="53.235478" lon="6.519541"/>
+      <trkpt lat="53.235450" lon="6.519690"/>
+      <trkpt lat="53.235537" lon="6.519962"/>
+      <trkpt lat="53.236019" lon="6.520319"/>
+      <trkpt lat="53.236172" lon="6.520263"/>
+      <trkpt lat="53.236726" lon="6.520562"/>
+      <trkpt lat="53.237237" lon="6.520681"/>
+      <trkpt lat="53.237428" lon="6.520491"/>
+      <trkpt lat="53.238086" lon="6.520298"/>
+      <trkpt lat="53.240794" lon="6.519021"/>
+      <trkpt lat="53.241135" lon="6.519030"/>
+      <trkpt lat="53.241465" lon="6.519323"/>
+      <trkpt lat="53.241859" lon="6.520352"/>
+      <trkpt lat="53.243954" lon="6.526924"/>
+      <trkpt lat="53.244760" lon="6.530031"/>
+      <trkpt lat="53.244505" lon="6.530354"/>
+      <trkpt lat="53.244436" lon="6.531027"/>
+      <trkpt lat="53.243798" lon="6.532013"/>
+      <trkpt lat="53.241635" lon="6.533589"/>
+      <trkpt lat="53.241054" lon="6.534158"/>
+      <trkpt lat="53.240971" lon="6.534410"/>
+      <trkpt lat="53.240919" lon="6.535188"/>
+      <trkpt lat="53.240745" lon="6.535468"/>
+      <trkpt lat="53.238456" lon="6.537099"/>
+      <trkpt lat="53.238051" lon="6.537208"/>
+      <trkpt lat="53.236848" lon="6.538030"/>
+      <trkpt lat="53.231591" lon="6.540811"/>
+      <trkpt lat="53.230728" lon="6.541776"/>
+      <trkpt lat="53.230717" lon="6.541955"/>
+      <trkpt lat="53.231122" lon="6.543778"/>
+      <trkpt lat="53.231666" lon="6.547028"/>
+      <trkpt lat="53.231762" lon="6.547330"/>
+      <trkpt lat="53.232803" lon="6.552989"/>
+      <trkpt lat="53.231015" lon="6.553885"/>
+      <trkpt lat="53.230517" lon="6.554261"/>
+      <trkpt lat="53.230298" lon="6.554674"/>
+      <trkpt lat="53.229694" lon="6.556679"/>
+      <trkpt lat="53.229347" lon="6.558123"/>
+      <trkpt lat="53.228895" lon="6.559368"/>
+      <trkpt lat="53.228568" lon="6.559689"/>
+      <trkpt lat="53.228135" lon="6.559917"/>
+      <trkpt lat="53.228025" lon="6.560138"/>
+      <trkpt lat="53.227764" lon="6.560161"/>
+      <trkpt lat="53.226209" lon="6.561107"/>
+      <trkpt lat="53.226127" lon="6.561240"/>
+      <trkpt lat="53.226132" lon="6.561674"/>
+      <trkpt lat="53.225304" lon="6.562700"/>
+      <trkpt lat="53.224118" lon="6.564450"/>
+      <trkpt lat="53.223255" lon="6.565399"/>
+      <trkpt lat="53.224106" lon="6.567519"/>
+      <trkpt lat="53.224487" lon="6.568098"/>
+      <trkpt lat="53.221545" lon="6.573932"/>
+      <trkpt lat="53.220241" lon="6.575798"/>
+      <trkpt lat="53.220822" lon="6.577087"/>
+      <trkpt lat="53.221114" lon="6.578368"/>
+      <trkpt lat="53.221048" lon="6.578695"/>
+      <trkpt lat="53.220967" lon="6.578768"/>
+      <trkpt lat="53.220059" lon="6.578728"/>
+      <trkpt lat="53.219460" lon="6.578472"/>
+      <trkpt lat="53.219175" lon="6.578179"/>
+      <trkpt lat="53.218978" lon="6.578099"/>
+      <trkpt lat="53.218771" lon="6.578138"/>
+      <trkpt lat="53.218292" lon="6.578484"/>
+      <trkpt lat="53.217746" lon="6.579128"/>
+      <trkpt lat="53.216179" lon="6.581286"/>
+      <trkpt lat="53.215024" lon="6.582691"/>
+      <trkpt lat="53.211926" lon="6.587860"/>
+      <trkpt lat="53.211754" lon="6.587930"/>
+      <trkpt lat="53.209142" lon="6.592123"/>
+      <trkpt lat="53.208879" lon="6.592400"/>
+      <trkpt lat="53.208636" lon="6.592364"/>
+      <trkpt lat="53.208097" lon="6.591525"/>
+      <trkpt lat="53.205579" lon="6.587220"/>
+      <trkpt lat="53.205429" lon="6.586871"/>
+      <trkpt lat="53.205242" lon="6.586761"/>
+      <trkpt lat="53.204517" lon="6.587370"/>
+    </trkseg></trk>
+</gpx>

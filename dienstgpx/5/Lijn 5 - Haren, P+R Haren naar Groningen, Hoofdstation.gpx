@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Qbuzz dienst-GPX" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Lijn 5 - Haren, P+R Haren naar Groningen, Hoofdstation</name></metadata>
+  <wpt lat="53.169450" lon="6.591407"><name>Haren, P+R Haren</name><type>Halte</type></wpt>
+  <wpt lat="53.193297" lon="6.564516"><name>Groningen, v. K. Verschuurbrug</name><type>Halte</type></wpt>
+  <wpt lat="53.204632" lon="6.563934"><name>Groningen, Julianaplein</name><type>Halte</type></wpt>
+  <wpt lat="53.209804" lon="6.563561"><name>Groningen, Hoofdstation uitstaphalte NZ</name><type>Halte</type></wpt>
+  <wpt lat="53.209855" lon="6.565391"><name>Groningen, Hoofdstation</name><type>Halte</type></wpt>
+  <trk><name>Lijn 5 - Haren, P+R Haren naar Groningen, Hoofdstation</name><trkseg>
+      <trkpt lat="53.169430" lon="6.591287"/>
+      <trkpt lat="53.169691" lon="6.591250"/>
+      <trkpt lat="53.169798" lon="6.591312"/>
+      <trkpt lat="53.169858" lon="6.591583"/>
+      <trkpt lat="53.170011" lon="6.591617"/>
+      <trkpt lat="53.170112" lon="6.591381"/>
+      <trkpt lat="53.170060" lon="6.591200"/>
+      <trkpt lat="53.170135" lon="6.590918"/>
+      <trkpt lat="53.171620" lon="6.589808"/>
+      <trkpt lat="53.172701" lon="6.588626"/>
+      <trkpt lat="53.181989" lon="6.577290"/>
+      <trkpt lat="53.182536" lon="6.576558"/>
+      <trkpt lat="53.183459" lon="6.574952"/>
+      <trkpt lat="53.185288" lon="6.570858"/>
+      <trkpt lat="53.185937" lon="6.569694"/>
+      <trkpt lat="53.186621" lon="6.568726"/>
+      <trkpt lat="53.187376" lon="6.567833"/>
+      <trkpt lat="53.187856" lon="6.567368"/>
+      <trkpt lat="53.188843" lon="6.566617"/>
+      <trkpt lat="53.189865" lon="6.566001"/>
+      <trkpt lat="53.192048" lon="6.565133"/>
+      <trkpt lat="53.195329" lon="6.563187"/>
+      <trkpt lat="53.196265" lon="6.563108"/>
+      <trkpt lat="53.197234" lon="6.563269"/>
+      <trkpt lat="53.197420" lon="6.563469"/>
+      <trkpt lat="53.199109" lon="6.564442"/>
+      <trkpt lat="53.199947" lon="6.565109"/>
+      <trkpt lat="53.200418" lon="6.565660"/>
+      <trkpt lat="53.200518" lon="6.565588"/>
+      <trkpt lat="53.200715" lon="6.564770"/>
+      <trkpt lat="53.200816" lon="6.564564"/>
+      <trkpt lat="53.200960" lon="6.564463"/>
+      <trkpt lat="53.203419" lon="6.563871"/>
+      <trkpt lat="53.203652" lon="6.564012"/>
+      <trkpt lat="53.203774" lon="6.564345"/>
+      <trkpt lat="53.204035" lon="6.564352"/>
+      <trkpt lat="53.204170" lon="6.564266"/>
+      <trkpt lat="53.204335" lon="6.563986"/>
+      <trkpt lat="53.205130" lon="6.563514"/>
+      <trkpt lat="53.205590" lon="6.563391"/>
+      <trkpt lat="53.206006" lon="6.563059"/>
+      <trkpt lat="53.207985" lon="6.561960"/>
+      <trkpt lat="53.208114" lon="6.562562"/>
+      <trkpt lat="53.209631" lon="6.561810"/>
+      <trkpt lat="53.209721" lon="6.561812"/>
+      <trkpt lat="53.209765" lon="6.561948"/>
+      <trkpt lat="53.209875" lon="6.565379"/>
+    </trkseg></trk>
+</gpx>

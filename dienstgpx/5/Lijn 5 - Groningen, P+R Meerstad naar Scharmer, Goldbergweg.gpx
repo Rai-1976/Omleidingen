@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Qbuzz dienst-GPX" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Lijn 5 - Groningen, P+R Meerstad naar Scharmer, Goldbergweg</name></metadata>
+  <wpt lat="53.225250" lon="6.616216"><name>Groningen, P+R Meerstad</name><type>Halte</type></wpt>
+  <wpt lat="53.229421" lon="6.632372"><name>Groningen, Driebondsweg</name><type>Halte</type></wpt>
+  <wpt lat="53.225225" lon="6.634340"><name>Middelbert, Meerstadlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.222186" lon="6.636283"><name>Middelbert, Kerkpad</name><type>Halte</type></wpt>
+  <wpt lat="53.216955" lon="6.640899"><name>Middelbert, Middelberterweg 54</name><type>Halte</type></wpt>
+  <wpt lat="53.214720" lon="6.641355"><name>Engelbert, Olgerweg</name><type>Halte</type></wpt>
+  <wpt lat="53.209671" lon="6.645891"><name>Engelbert, Lintdal</name><type>Halte</type></wpt>
+  <wpt lat="53.207473" lon="6.649313"><name>Engelbert, Sportveld</name><type>Halte</type></wpt>
+  <wpt lat="53.210868" lon="6.663201"><name>Harkstede, Grunostrand</name><type>Halte</type></wpt>
+  <wpt lat="53.209299" lon="6.670065"><name>Harkstede, Veldzicht</name><type>Halte</type></wpt>
+  <wpt lat="53.209710" lon="6.681676"><name>Harkstede, Hoofdlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.211630" lon="6.689555"><name>Harkstede, Pilotenweg</name><type>Halte</type></wpt>
+  <wpt lat="53.212563" lon="6.694034"><name>Harkstede, Dorpshuisweg</name><type>Halte</type></wpt>
+  <wpt lat="53.213533" lon="6.700826"><name>Harkstede, Hertenkamp</name><type>Halte</type></wpt>
+  <wpt lat="53.211249" lon="6.705270"><name>Harkstede, Hoofdweg 3</name><type>Halte</type></wpt>
+  <wpt lat="53.206883" lon="6.706927"><name>Scharmer, Woudbloemlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.204184" lon="6.706858"><name>Scharmer, Herenlaan</name><type>Halte</type></wpt>
+  <wpt lat="53.198511" lon="6.708714"><name>Scharmer, Borgmeren</name><type>Halte</type></wpt>
+  <wpt lat="53.193532" lon="6.711776"><name>Scharmer, Goldbergweg</name><type>Halte</type></wpt>
+  <trk><name>Lijn 5 - Groningen, P+R Meerstad naar Scharmer, Goldbergweg</name><trkseg>
+      <trkpt lat="53.225410" lon="6.616656"/>
+      <trkpt lat="53.225362" lon="6.616999"/>
+      <trkpt lat="53.225009" lon="6.617244"/>
+      <trkpt lat="53.225393" lon="6.619171"/>
+      <trkpt lat="53.225936" lon="6.618872"/>
+      <trkpt lat="53.226069" lon="6.618981"/>
+      <trkpt lat="53.229200" lon="6.629943"/>
+      <trkpt lat="53.229796" lon="6.632266"/>
+      <trkpt lat="53.226442" lon="6.633352"/>
+      <trkpt lat="53.226117" lon="6.633538"/>
+      <trkpt lat="53.225100" lon="6.634512"/>
+      <trkpt lat="53.224008" lon="6.634989"/>
+      <trkpt lat="53.222278" lon="6.636257"/>
+      <trkpt lat="53.220953" lon="6.637491"/>
+      <trkpt lat="53.218597" lon="6.639400"/>
+      <trkpt lat="53.216655" lon="6.641230"/>
+      <trkpt lat="53.215632" lon="6.641949"/>
+      <trkpt lat="53.215379" lon="6.642046"/>
+      <trkpt lat="53.215155" lon="6.641965"/>
+      <trkpt lat="53.214489" lon="6.641182"/>
+      <trkpt lat="53.214284" lon="6.641071"/>
+      <trkpt lat="53.213137" lon="6.641562"/>
+      <trkpt lat="53.212611" lon="6.642086"/>
+      <trkpt lat="53.210597" lon="6.644707"/>
+      <trkpt lat="53.209667" lon="6.645967"/>
+      <trkpt lat="53.208927" lon="6.647113"/>
+      <trkpt lat="53.208511" lon="6.647430"/>
+      <trkpt lat="53.207915" lon="6.647712"/>
+      <trkpt lat="53.207424" lon="6.648252"/>
+      <trkpt lat="53.208580" lon="6.660425"/>
+      <trkpt lat="53.208650" lon="6.660637"/>
+      <trkpt lat="53.208828" lon="6.660837"/>
+      <trkpt lat="53.211317" lon="6.661658"/>
+      <trkpt lat="53.210717" lon="6.663991"/>
+      <trkpt lat="53.209957" lon="6.666154"/>
+      <trkpt lat="53.209410" lon="6.669461"/>
+      <trkpt lat="53.209288" lon="6.670745"/>
+      <trkpt lat="53.209236" lon="6.672285"/>
+      <trkpt lat="53.209178" lon="6.675996"/>
+      <trkpt lat="53.209227" lon="6.678976"/>
+      <trkpt lat="53.209292" lon="6.679592"/>
+      <trkpt lat="53.209505" lon="6.680631"/>
+      <trkpt lat="53.212214" lon="6.691939"/>
+      <trkpt lat="53.213752" lon="6.700055"/>
+      <trkpt lat="53.213711" lon="6.700518"/>
+      <trkpt lat="53.213572" lon="6.700873"/>
+      <trkpt lat="53.212938" lon="6.702156"/>
+      <trkpt lat="53.211582" lon="6.704540"/>
+      <trkpt lat="53.211258" lon="6.705398"/>
+      <trkpt lat="53.210462" lon="6.706677"/>
+      <trkpt lat="53.210135" lon="6.706951"/>
+      <trkpt lat="53.209928" lon="6.706990"/>
+      <trkpt lat="53.209044" lon="6.706499"/>
+      <trkpt lat="53.207196" lon="6.707011"/>
+      <trkpt lat="53.203108" lon="6.706901"/>
+      <trkpt lat="53.201564" lon="6.707587"/>
+      <trkpt lat="53.198848" lon="6.708612"/>
+      <trkpt lat="53.195341" lon="6.710390"/>
+      <trkpt lat="53.194012" lon="6.711173"/>
+      <trkpt lat="53.193169" lon="6.711805"/>
+      <trkpt lat="53.193247" lon="6.712032"/>
+      <trkpt lat="53.193319" lon="6.712049"/>
+      <trkpt lat="53.193493" lon="6.711740"/>
+    </trkseg></trk>
+</gpx>
