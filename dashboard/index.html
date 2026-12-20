@@ -5,7 +5,7 @@
    PICTURE: klok bovenaan, daaronder het raster van knoppen met eigen symbolen
    COLOUR and TYPE: nachtgrijs, elke focus een eigen accentkleur; Figtree
    LAYOUT: focus-tabs, klok en datum, groepen met tegels */
-:root{color-scheme:dark;--bg:#0e1014;--card:#171a20;--card2:#1e222a;--ink:#e8e9ec;--mute:#8b9099;--line:#262a32;--ac:#c8102e}
+:root{color-scheme:dark;--bg:#0e1014;--card:#171a20;--card2:#1e222a;--ink:#e8e9ec;--mute:#a7adb7;--line:#262a32;--ac:#c8102e}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:radial-gradient(1200px 500px at 50% -200px,color-mix(in srgb,var(--ac) 22%,transparent),transparent 70%),var(--bg);background-attachment:fixed;color:var(--ink);font:16px/1.5 Figtree,system-ui,-apple-system,sans-serif;overflow-x:clip;min-height:100vh}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -13,6 +13,11 @@ button{min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--
 button:disabled{opacity:.4}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 .top{position:sticky;top:0;z-index:5;display:flex;gap:10px;align-items:center;padding:calc(10px + env(safe-area-inset-top)) max(4vw,12px) 10px;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top{flex-wrap:wrap}
+.nubar{flex-basis:100%;display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;padding:8px 12px;border-radius:14px;background:color-mix(in srgb,var(--ac) 18%,var(--card));border:1px solid color-mix(in srgb,var(--ac) 45%,transparent);font-variant-numeric:tabular-nums;font-size:17px;line-height:1.3}.nubar:empty{display:none}
+.nubar .nk{font-size:22px;font-weight:700}.nubar .nv{flex-basis:100%;color:var(--ink);font-size:16px;opacity:.9}
+.gereden,.andag{display:block;width:100%;text-align:left;margin:4px 0 8px;color:var(--ink);font-size:15px;background:var(--card2)}
+html.nacht #root{filter:sepia(1) saturate(4) hue-rotate(-50deg) brightness(.6)}
 .tabs{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:none}
 .tab{flex:none;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;text-decoration:none;color:var(--mute);background:transparent;border:1px solid var(--line);font-weight:600;white-space:nowrap}
 .tab i{width:8px;height:8px;border-radius:50%;background:var(--c)}
@@ -57,9 +62,9 @@ h1::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ac
 .dr{position:relative;display:grid;grid-template-columns:44px 88px 54px minmax(0,1fr) 42px;gap:6px;align-items:baseline;padding:7px 6px 7px 14px;border-radius:10px;margin:2px 0;font-variant-numeric:tabular-nums;font-size:15px}
 .dr::before{content:"";position:absolute;left:4px;top:6px;bottom:6px;width:4px;border-radius:2px;background:var(--bar)}
 .dr .k{font-weight:700}
-.dr .om,.dr .an{color:var(--mute);font-size:14px}
+.dr .om,.dr .an{color:var(--mute);font-size:15px}
 .dr .an{text-align:right}
-.dr .via{display:block;color:var(--mute);font-size:13px}
+.dr .via{display:block;color:var(--mute);font-size:14.5px}
 .dr.rit{--bar:#3b82f6;background:color-mix(in srgb,#3b82f6 10%,transparent)}
 .dr.mat{--bar:#22c55e;background:color-mix(in srgb,#22c55e 10%,transparent)}
 .andr{margin-top:8px}.andr summary{cursor:pointer;font-size:13px;opacity:.75;padding:4px 0}
@@ -87,7 +92,7 @@ h1::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ac
 .dwx b{color:var(--ink)}.dwx i{color:#5fb3ff;font-style:normal}.dwx em{font-style:normal;margin-left:auto}
 .dnst .verder{display:block;text-align:center;margin-top:8px;color:var(--mute);font-size:14px}
 @media(max-width:420px){.dr{grid-template-columns:40px 80px 52px minmax(0,1fr) 38px;gap:4px;font-size:14px}}
-.dr .om{white-space:nowrap;font-size:13px;overflow:hidden;text-overflow:clip}
+.dr .om{white-space:nowrap;font-size:14px;overflow:hidden;text-overflow:clip}
 .dr.nu{grid-template-columns:58px 84px 54px minmax(0,1fr) 56px}
 .dnst.wk .dr.nu{grid-template-columns:58px 80px 54px minmax(0,1fr) 54px 50px}
 @media(max-width:420px){.dr.nu{grid-template-columns:56px 70px 48px minmax(0,1fr) 54px;font-size:18px}.dnst.wk .dr.nu{grid-template-columns:54px 64px 46px minmax(0,1fr) 50px 44px}}
@@ -107,7 +112,7 @@ a.lk{text-decoration:none}
 .chip small{font-weight:600;font-size:13px;color:var(--mute);margin-left:-2px}
 .dr .k{display:flex;gap:4px;align-items:center;line-height:1.2}.dr .k svg{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .dr a.bt{color:#7dd3fc;text-decoration:none;font-weight:600;margin-left:8px;white-space:nowrap;display:inline-block;padding:4px 0}
-.dr .xr{grid-column:2/-1;color:var(--mute);font-size:13px;margin-top:-2px}
+.dr .xr{grid-column:2/-1;color:var(--mute);font-size:14px;margin-top:-2px}
 .hd small{display:block;margin-top:4px;color:var(--mute);font-size:13px}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.row.end{justify-content:flex-end}
 .grp{margin-bottom:28px}
@@ -335,8 +340,13 @@ function strVoorRit(r,t){if(r.soort==='mat')return strActief(t).filter(x=>x.mat&
 function strDienst(x,datum){const T=regelTijden(datum,x.dienst.regels||[]);const m=new Map();(x.dienst.regels||[]).forEach((r,i)=>{if(T[i])strVoorRit(r,T[i].st).forEach(y=>m.set(y.nr,y))});return [...m.values()]}
 function strBlok(lijst){if(!lijst.length)return '';return `<div class="strb"><h3>⚠ Stremmingen in je dienst (${lijst.length})</h3>${lijst.map(x=>`<details><summary><b>${esc(x.nr)}</b> · lijn ${esc((x.lijnen||[]).join(', '))} · ${esc(x.plaats)}, ${esc(x.traject)}</summary><p>${esc(x.tekst)}</p><small>${esc(x.soort||'')}${x.tot?' · t/m '+esc(x.tot.replace('T',' ')):' · tot nader bericht'}</small></details>`).join('')}</div>`}
 function kiesBlok(){if(!pakket)return '';const lijst=geldigeDiensten(today());const cur=dag&&dag.dienst?dag.dienst.nr:'';const opts=lijst.map(x=>x.dienst.nr);if(cur&&!opts.includes(cur))opts.unshift(cur);
- const pk=lijst[0]&&lijst[0].pakket?lijst[0].pakket+(lijst[0].dagen?' · '+lijst[0].dagen.toLowerCase():''):(lijst.length?'':'Geen diensten voor vandaag');
+ const pk=lijst[0]&&lijst[0].pakket?lijst[0].pakket+(lijst[0].dagen?' · '+lijst[0].dagen.toLowerCase():''):(lijst.length||cur?'':'Geen diensten voor vandaag');
  return `<div class="kies"><select id="kiesd" aria-label="Kies je dienst van vandaag"><option value="">Kies je dienst…</option>${opts.map(n=>{const x=lijst.find(y=>y.dienst.nr===n);return `<option value="${esc(n)}"${n===cur?' selected':''}>${esc(n)}${x&&x.start?' · '+esc(x.start)+'–'+esc(x.eind):''}</option>`}).join('')}</select>${pk?`<small>${esc(pk)}</small>`:''}</div>`}
+let gerOpen=false,navOpen=false;
+function nuBalk(){const d=dag&&dag.dienst;if(!d||!Array.isArray(d.regels)||!d.regels.length||(dag.datum!==today()&&!dag.overnacht))return '';const rs=d.regels,now=nuMin()+(dag.overnacht?1440:0);let prev=null;const tm=rs.map(r=>{let m=mins(r.t);if(m!=null&&prev!=null&&m<prev-600)m+=1440;if(m!=null)prev=m;return m});
+ let cur=-1;tm.forEach((m,i)=>{if(m!=null&&m<=now)cur=i});const end=tm.filter(m=>m!=null).pop();if(end!=null&&now>end+5)return '';
+ const nxt=rs.findIndex((r,i)=>tm[i]!=null&&tm[i]>now&&r.soort!=='tussen');const c=rs[cur];const wat=r=>esc(r.k)+(r.naar||r.van?' → '+esc(r.naar||r.van):'');
+ return `<b class="nk">${clockT()}</b><span>${c?'Nu: <b>'+wat(c)+'</b>':'Dienst begint om <b>'+esc(rs[0].t)+'</b>'+(tm[0]!=null?' (over '+duur(tm[0]-now)+')':'')}</span>${nxt>=0&&c?`<span class="nv">Volgende: <b>${wat(rs[nxt])}</b> om ${esc(rs[nxt].t)} · over ${duur(tm[nxt]-now)}</span>`:''}`}
 function dienstBlock(){const echt=dag;const bd=bekijk&&bekijk!==today()?bekijk:'';if(bd){const nr=planVan(bd);const x=nr?dienstVoor(bd,nr):null;dag=x?metLijnen(x,bd):null}try{return dienstBlock0(bd)}finally{dag=echt}}
 function dienstBlock0(bd){
  const d=dag&&dag.dienst;if(!d||!Array.isArray(d.regels)||!d.regels.length){if(!pakket)return '';if(bd){const nr=planVan(bd);return `<section class="dnst" id="dnst"><h2>Dienst ${esc(datumT(bd))}</h2>${bekijkNav(bd)}<p class="stat">${nr?'Dienst <b>'+esc(nr)+'</b>: het dienstblad ontbreekt nog.':((pakket.vrij||[]).includes(bd)?'Vrij.':'Geen dienst in je rooster.')}</p></section>`}const vd=volgendeDienst(today(),1);return `<section class="dnst" id="dnst"><h2>Mijn dienst</h2>${bekijkNav('')}${vd?`<button class="verder" data-a="bkGa" data-g="${esc(vd)}">Volgende dienst bekijken: ${esc(datumT(vd))} · ${esc(planVan(vd))}</button>`:''}${kiesBlok()}${planBlok()}</section>`}
@@ -355,12 +365,14 @@ function dienstBlock0(bd){
  const rT=i=>{if(tm[i]==null)return null;const b=new Date(dag.datum+'T00:00');b.setMinutes(tm[i]);return b};
  const rStr=rs.map((r,i)=>{const t=rT(i);return t?strVoorRit(r,t):[]});const alleStr=[...new Map(rStr.flat().map(x=>[x.nr,x])).values()];
  const row=(r,i)=>`<div class="dr ${esc(r.soort||'actie')}${r.letop?' letop':''}${i<cur?' past':''}${i===cur?' nu':''}${rStr[i].length?' st':''}"><span>${esc(r.t||'')}</span><span class="k">${r.soort==='rit'&&lijnData(r.k)?`<button class="lk${omlVoor(r.k).length?' heeftoml':''}" data-a="dLijn" data-g="${i}" aria-expanded="${openDL===i}"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2">${ICONS.kaart}</svg>${esc(r.k)}${omlVoor(r.k).length?' ⚠':''}</button>`:''}${r.soort==='rit'&&lijnData(r.k)?'':`${r.auto?`<svg viewBox="0 0 24 24" aria-hidden="true">${DI.auto}</svg>`:''}${DI[r.soort]?`<svg viewBox="0 0 24 24" aria-hidden="true">${DI[r.soort]}</svg>`:''}${r.letop?'⚠️ ':''}${esc(r.k||'')}`}</span><span class="om">${r.omloop&&!r.auto?`<a class="oml" href="${esc(omUrl(norm(r.omloop)))}"${standalone?'':' target="_blank" rel="noopener"'}>${esc(norm(r.omloop))}</a>`:esc(norm(r.omloop))}</span><span>${esc([r.van,r.naar].filter(Boolean).join(' → '))}${r.via?`<span class="via">via ${esc(r.via)}</span>`:''}</span><span class="an">${esc(r.aankomst||'')}</span>${wk?wxCell(tm[i]):''}${r.letop?`<span class="lo">⚠ Let op: ${esc(r.letop)}</span>`:''}${rStr[i].length?`<span class="sb">⚠ ${rStr[i].map(x=>esc(x.nr)+' '+esc(x.traject)).join(' · ')}</span>`:''}${i===cur&&eindT?eindT:''}${r.extra?(r.soort==='actie'&&/overnemen|van lader/i.test(r.k||'')?btBlock(r.extra):`<span class="xr">${esc(r.extra)}</span>`):''}${openDL===i&&lijnData(r.k)?`<div class="varlist">${r.gpx?`<b class="vh">Deze rit</b>${rLink(r.gpx,r.gpxnaam||'Route deze rit','deze')}`:''}${omlVoor(r.k).length?`<b class="vh">Omleidingen lijn ${esc(r.k)}</b>${omlVoor(r.k).map(v=>rLink(v.pad,v.naam,'oml-r',v.tijd)).join('')}`:`<b class="vh">Geen actieve omleidingen op lijn ${esc(r.k)}</b>`}${r.gpx?`<details class="andr"><summary>Andere routes lijn ${esc(r.k)} (${(lijnData(r.k).gpx||[]).length})</summary>${(lijnData(r.k).gpx||[]).map(v=>rLink(v.pad,v.naam)).join('')}</details>`:`<b class="vh">Alle routes lijn ${esc(r.k)}</b>${(lijnData(r.k).gpx||[]).map(v=>rLink(v.pad,v.naam)).join('')}`}<small class="vtip">Tik op een route: de opdracht ‘Route naar OsmAnd’ opent hem in OsmAnd. ⬇ = alleen downloaden.</small></div>`:''}</div>`;
- return `<section class="dnst${wk?' wk':''}" id="dnst"><h2 style="display:flex;align-items:center;gap:8px">${bd?'Dienst '+esc(datumT(bd)):'Mijn dienst'}${d.nr?' '+esc(d.nr):''}${wx?`<button class="wxsw" data-a="wxSw">Weer: ${wxMode==='kolom'?'achter dienst':'bovenaan'}</button>`:''}</h2>${bekijkNav(bd)}${bd?'':kiesBlok()+planBlok()}<p class="stat">${stat}</p>${rs.filter(r=>r.letop).map(r=>`<div class="lob">⚠️ <b>${bd?'Let op':'Let op vandaag'}: ${esc(r.t)} ${esc(r.k)} ${esc([r.van,r.naar].filter(Boolean).join(' → '))}</b><br>${esc(r.letop)}</div>`).join('')}${strBlok(alleStr)}${rs.map((r,i)=>row(r,i)).join('')}${d.pagina?`<a class="verder" href="${esc(safe(d.pagina))}"${standalone?'':' target="_blank" rel="noopener"'}>Volledig dienstblad openen</a>`:''}</section>`;
+ const nVoorbij=!bd&&cur>1?cur:0,nGer=rs.slice(0,nVoorbij).filter(r=>r.soort==='rit').length;
+ const rijen=(nVoorbij?`<button class="gereden" data-a="gerT" aria-expanded="${gerOpen}">${gerOpen?'▾':'▸'} ${nVoorbij} regels voorbij${nGer?' · '+nGer+' '+(nGer===1?'rit':'ritten')+' gereden':''}</button>`:'')+rs.map((r,i)=>i<nVoorbij&&!gerOpen?'':row(r,i)).join('');
+ return `<section class="dnst${wk?' wk':''}" id="dnst"><h2 style="display:flex;align-items:center;gap:8px">${bd?'Dienst '+esc(datumT(bd)):'Mijn dienst'}${d.nr?' '+esc(d.nr):''}${wx?`<button class="wxsw" data-a="wxSw">Weer: ${wxMode==='kolom'?'achter dienst':'bovenaan'}</button>`:''}</h2>${bd?bekijkNav(bd):`<button class="andag" data-a="navT" aria-expanded="${navOpen||planOpen}">${navOpen||planOpen?'▾':'▸'} Andere dag · dienst kiezen · vooruit plannen</button>`+(navOpen||planOpen?bekijkNav('')+kiesBlok()+planBlok():'')}<p class="stat">${stat}</p>${rs.filter(r=>r.letop).map(r=>`<div class="lob">⚠️ <b>${bd?'Let op':'Let op vandaag'}: ${esc(r.t)} ${esc(r.k)} ${esc([r.van,r.naar].filter(Boolean).join(' → '))}</b><br>${esc(r.letop)}</div>`).join('')}${strBlok(alleStr)}${rijen}${d.pagina?`<a class="verder" href="${esc(safe(d.pagina))}"${standalone?'':' target="_blank" rel="noopener"'}>Volledig dienstblad openen</a>`:''}</section>`;
 }
 setInterval(()=>{const el=document.getElementById('dnst');if(el){const n=document.createElement('div');n.innerHTML=dienstBlock();if(n.firstElementChild)el.replaceWith(n.firstElementChild)}},20000);
 const clockT=()=>new Date().toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'});
 const dateT=()=>{const d=new Date().toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});return d[0].toUpperCase()+d.slice(1)};
-setInterval(()=>{const c=document.getElementById('clk'),d=document.getElementById('dt');if(c)c.textContent=clockT();if(d)d.textContent=dateT()},10000);
+setInterval(()=>{const c=document.getElementById('clk'),d=document.getElementById('dt');if(c)c.textContent=clockT();if(d)d.textContent=dateT();const nb=document.getElementById('nubar');if(nb)nb.innerHTML=bekijk?'':nuBalk()},10000);
 /* ---------- instellingen: drie piepjes bij haltes van de huidige rit ---------- */
 const instKey='focusdash-inst';
 let inst={piep:false,straal:75,spraak:false};try{Object.assign(inst,JSON.parse(localStorage.getItem(instKey))||{})}catch(e){}
@@ -411,12 +423,15 @@ function instBlok(){return `<section class="inst" id="inst"><h2>Instellingen</h2
  <label class="sw"><input type="checkbox" id="instPiep"${inst.piep?' checked':''}><span>Drie piepjes bij een halte</span></label>
  <label class="rij">Afstand tot de halte <select id="instStraal">${[50,75,100,150,200].map(n=>`<option value="${n}"${n===inst.straal?' selected':''}>${n} m</option>`).join('')}</select></label>
  <div class="row"><button data-a="piepTest">Test piepjes</button></div>
+ <label class="sw"><input type="checkbox" id="instNacht"${inst.nacht?' checked':''}><span>Nachtstand (rood en gedimd)</span></label>
  <label class="sw"><input type="checkbox" id="instSpraak"${inst.spraak?' checked':''}><span>Gesproken melding een kwartier voor elk agenda-item</span></label>
  <div class="row"><button data-a="spraakTest">Test stem</button></div>
  <p class="pst" id="piepSt">${esc(inst.piep?(piepTxt||'Wachten op GPS…'):'Uit')}</p>
- <small>Piept alleen bij de haltes van de rit die je volgens je dienst nu rijdt, één keer per halte. Het dashboard moet open blijven; het scherm blijft dan vanzelf aan. Tik na het openen één keer op het scherm, anders mag de iPhone geen geluid maken. Staat de stil-schakelaar aan, dan hoor je niets. De gesproken melding zegt dezelfde items als de agenda Qbuzz, een kwartier vooraf, ook via je AirPods; ook daarvoor moet het dashboard open blijven (het scherm blijft aan). Zolang het scherm aan is, stuurt de iPhone de agendameldingen niet naar je Watch.</small></section>`}
+ <small>Piept alleen bij de haltes van de rit die je volgens je dienst nu rijdt, één keer per halte. Het dashboard moet open blijven; het scherm blijft dan vanzelf aan. Tik na het openen één keer op het scherm, anders mag de iPhone geen geluid maken. Staat de stil-schakelaar aan, dan hoor je niets. De gesproken melding zegt dezelfde items als de agenda Qbuzz, een kwartier vooraf, ook via je AirPods; ook daarvoor moet het dashboard open blijven (het scherm blijft aan). Zolang het scherm aan is, stuurt de iPhone de agendameldingen niet naar je Watch.</small>
+ <div class="row"><button data-a="toggle">Tegels bewerken</button></div></section>`}
 function render(){
  const f=F();
+ document.documentElement.classList.toggle('nacht',!!inst.nacht);
  document.documentElement.style.setProperty('--ac',f?col(f.color):'#555');
  const tabs=st.focuses.map(x=>`<a class="tab${f&&x.id===f.id?' on':''}" href="#${esc(x.id)}" style="--c:${col(x.color)}"><i></i>${esc(x.name)}</a>`).join('')+(edit?'<button class="tab add" data-a="addF">+ Focus</button>':'');
  let body;
@@ -430,7 +445,7 @@ function render(){
    (edit?`<button class="tile addt" data-a="addT" data-g="${gi}"><span class="ic">+</span><span class="nm">Toevoegen</span></button>`:'')+'</div></section>').join('')+
   (f.groups.length?'':'<p class="empty">Deze focus is nog leeg. Tik op Bewerken en dan + Groep.</p>');
  }
- R.innerHTML=`<header class="top"><nav class="tabs">${tabs}</nav><button class="instbtn${instOpen?' on':''}${inst.piep?' piep':''}" data-a="inst" aria-label="Instellingen" aria-expanded="${instOpen}">⚙︎</button><button class="edbtn${edit?' on':''}" data-a="toggle">${edit?'Klaar':'Bewerken'}</button></header><main>${instOpen?instBlok():''}${body}${edit?tools():''}</main><p class="status">${esc(msg)}</p>`;
+ R.innerHTML=`<header class="top"><nav class="tabs">${tabs}</nav><button class="instbtn${instOpen?' on':''}${inst.piep||inst.spraak?' piep':''}" data-a="inst" aria-label="Instellingen" aria-expanded="${instOpen}">⚙︎</button>${edit?'<button class="edbtn on" data-a="toggle">Klaar</button>':''}${f&&f.omlopen?`<div class="nubar" id="nubar">${bekijk?'':nuBalk()}</div>`:''}</header><main>${instOpen?instBlok():''}${body}${edit?tools():''}</main><p class="status">${esc(msg)}</p>`;
 }
 function save(){
  st.updated=Date.now();st.sample=false;dirty=true;
@@ -465,7 +480,9 @@ const SYMS=Object.keys(ICONS);
 const iconOf=v=>+v.sym>0?'i:'+SYMS[+v.sym-1]:v.icon.slice(0,3);
 const tileFields=(t,f,gi)=>[{k:'name',l:'Naam',v:t.name,req:1},{k:'url',l:'Link',v:t.url,url:1,req:1,ph:'https://… of shortcuts://…',hint:'Website, of een app-link zoals shortcuts://run-shortcut?name=Mijn%20opdracht'},{k:'sym',l:'Symbool',opts:['Geen (letters)'].concat(SYMS),v:String(t.icon||'').startsWith('i:')?SYMS.indexOf(t.icon.slice(2))+1:0},{k:'icon',l:'Of letters (1–3 tekens, mag leeg)',v:String(t.icon||'').startsWith('i:')?'':t.icon,hint:'Leeg = beginletters van de naam'},colF(t.color||f.color)].concat(f.groups.length>1?[{k:'grp',l:'Groep',opts:f.groups.map(g=>g.name),v:gi}]:[]);
 const acts={
- toggle(){edit=!edit;if(!edit)publish();render()},
+ toggle(){edit=!edit;instOpen=false;if(!edit)publish();render()},
+ gerT(){gerOpen=!gerOpen;const el=document.getElementById('dnst');if(el){const n=document.createElement('div');n.innerHTML=dienstBlock();el.replaceWith(n.firstElementChild)}},
+ navT(){navOpen=!(navOpen||planOpen);planOpen=false;render()},
  undo(){if(!undo.length)return;st=JSON.parse(undo.pop());save();render()},
  addF(){form('Nieuwe focus',[{k:'name',l:'Naam',req:1,ph:'Bijv. Thuis'},colF('#0f766e'),{k:'note',l:'Ondertitel (mag leeg)'}],v=>{const id=uniq(slug(v.name));st.focuses.push({id,name:v.name,color:v.color,note:v.note,groups:[{name:'Snelkoppelingen',tiles:[]}]});location.hash=id})},
  editF(){const f=F(),i=st.focuses.indexOf(f);form('Focus wijzigen',[{k:'name',l:'Naam',v:f.name,req:1},colF(f.color),{k:'note',l:'Ondertitel (mag leeg)',v:f.note}],v=>{f.name=v.name;f.color=v.color;f.note=v.note},
@@ -486,7 +503,7 @@ const acts={
  spraakTest(){spraakVrij();const v=agItems.filter(e=>e.t>Date.now()).sort((a,b)=>a.t-b.t)[0];zeg(v?'Test. Volgende: '+spreekTekst(v.s):'Test. Gesproken meldingen staan aan.')},
  bkPrev(){const c=bekijk||today();bekijk=volgendeDienst(c,-1)||dagPlus(c,-1);render();scrollTo(0,document.getElementById('dnst').offsetTop-10)},
  bkNext(){const c=bekijk||today();bekijk=volgendeDienst(c,1)||dagPlus(c,1);render();scrollTo(0,document.getElementById('dnst').offsetTop-10)},
- bkNu(){bekijk='';render();zoekNu()},
+ bkNu(){bekijk='';navOpen=false;render();zoekNu()},
  bkGa(){bekijk=volgendeDienst(today(),1);render();scrollTo(0,document.getElementById('dnst').offsetTop-10)},
  wxSw(){wxMode=wxMode==='kolom'?'strip':'kolom';try{localStorage.setItem('focusdash-weer',wxMode)}catch(e){}render()},
  dLijn(i){openDL=openDL===i?null:i;const el=document.getElementById('dnst');if(el){const n=document.createElement('div');n.innerHTML=dienstBlock();el.replaceWith(n.firstElementChild)}},
@@ -500,6 +517,7 @@ R.addEventListener('submit',e=>{if(e.target.id!=='omf')return;e.preventDefault()
 R.addEventListener('change',e=>{const id=e.target.id;
  if(id==='instPiep'){inst.piep=e.target.checked;instSave();if(inst.piep)audio();piepAan();const b=document.querySelector('.instbtn');if(b)b.classList.toggle('piep',inst.piep);return}
  if(id==='instSpraak'){inst.spraak=e.target.checked;instSave();if(inst.spraak){spraakVrij();audio()}piepAan();const b=document.querySelector('.instbtn');if(b)b.classList.toggle('piep',inst.piep||inst.spraak);return}
+ if(id==='instNacht'){inst.nacht=e.target.checked;instSave();document.documentElement.classList.toggle('nacht',inst.nacht);return}
  if(id==='instStraal'){inst.straal=+e.target.value||75;armed={};instSave();return}
  if(id==='bkdat'){bekijk=e.target.value||'';render();return}
  if(id==='pdat'){planDatum=e.target.value||'';planOpen=true;render();return}
