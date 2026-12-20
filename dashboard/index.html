@@ -363,11 +363,24 @@ const dateT=()=>{const d=new Date().toLocaleDateString('nl-NL',{weekday:'long',d
 setInterval(()=>{const c=document.getElementById('clk'),d=document.getElementById('dt');if(c)c.textContent=clockT();if(d)d.textContent=dateT()},10000);
 /* ---------- instellingen: drie piepjes bij haltes van de huidige rit ---------- */
 const instKey='focusdash-inst';
-let inst={piep:false,straal:75};try{Object.assign(inst,JSON.parse(localStorage.getItem(instKey))||{})}catch(e){}
+let inst={piep:false,straal:75,spraak:false};try{Object.assign(inst,JSON.parse(localStorage.getItem(instKey))||{})}catch(e){}
 let instOpen=false,piepTxt='',actx=null,gpsId=null,wl=null,armed={},ritSl=null;
 const instSave=()=>{try{localStorage.setItem(instKey,JSON.stringify(inst))}catch(e){}};
 function audio(){try{if(!actx)actx=new (window.AudioContext||window.webkitAudioContext)();if(actx.state!=='running')actx.resume()}catch(e){}return actx}
-document.addEventListener('pointerdown',()=>{if(inst.piep)audio()},true);
+document.addEventListener('pointerdown',()=>{if(inst.piep||inst.spraak)audio();if(inst.spraak)spraakVrij()},true);
+/* ---------- gesproken melding 15 min voor elk agenda-item (zelfde items als agenda Qbuzz) ---------- */
+let agItems=[],spraakOk=false;
+function spraakVrij(){if(spraakOk||!('speechSynthesis' in window))return;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u);spraakOk=true}catch(e){}}
+function zeg(t){if(!('speechSynthesis' in window))return false;try{const u=new SpeechSynthesisUtterance(t);u.lang='nl-NL';const v=speechSynthesis.getVoices().find(v=>/^nl/i.test(v.lang));if(v)u.voice=v;u.rate=.95;speechSynthesis.cancel();speechSynthesis.speak(u);return true}catch(e){return false}}
+function spreekTekst(t){return String(t).replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{FE0F}]/gu,'').replace(/→/g,' naar ').replace(/·/g,', ').replace(/\(([^)]*)\)/g,'').replace(/\bP\+R\b/g,'P en R').replace(/\s+/g,' ').replace(/\s+,/g,',').trim()}
+function laadAgenda(){fetch('agenda/qbuzz.ics',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(tx=>{if(!tx)return;const L=tx.replace(/\r?\n[ \t]/g,'').split(/\r?\n/);const out=[];let ev=null,inAl=false;
+ for(const l of L){if(l==='BEGIN:VEVENT')ev={};else if(l==='END:VEVENT'){if(ev&&ev.t)out.push(ev);ev=null}else if(l==='BEGIN:VALARM')inAl=true;else if(l==='END:VALARM')inAl=false;else if(ev&&!inAl){const m=l.match(/^([A-Z-]+)(?:;[^:]*)?:(.*)$/);if(!m)continue;
+  if(m[1]==='UID')ev.uid=m[2];else if(m[1]==='SUMMARY')ev.s=m[2].replace(/\\([,;\\])/g,'$1').replace(/\\n/gi,' ');else if(m[1]==='DTSTART'){const d=m[2].match(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)/);if(d)ev.t=new Date(+d[1],d[2]-1,+d[3],+d[4],+d[5]).getTime()}}}
+ agItems=out}).catch(()=>{})}
+function spraakTik(){if(!inst.spraak||!agItems.length)return;const nu=Date.now();let gehad={};try{gehad=JSON.parse(localStorage.getItem('focusdash-gezegd'))||{}}catch(e){}
+ for(const ev of agItems){const k=(ev.uid||'')+'@'+ev.t,w=ev.t-15*60000;if(nu>=w&&nu<w+3*60000&&!gehad[k]){if(zeg('Over een kwartier: '+spreekTekst(ev.s))){gehad[k]=nu;break}}}
+ for(const k in gehad)if(nu-gehad[k]>2*86400e3)delete gehad[k];try{localStorage.setItem('focusdash-gezegd',JSON.stringify(gehad))}catch(e){}}
+laadAgenda();setInterval(laadAgenda,30*60000);setInterval(spraakTik,15000);
 function piep3(){const a=audio();if(!a)return;const t0=a.currentTime+.05;for(let i=0;i<3;i++){const o=a.createOscillator(),g=a.createGain(),t=t0+i*.25;o.type='sine';o.frequency.value=1400;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.7,t+.01);g.gain.setValueAtTime(.7,t+.13);g.gain.linearRampToValueAtTime(0,t+.15);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+.17)}}
 const lijnCache={};
 function lijnSleutel(r){const l=lijnData(r.k);const pad=r.gpx||(l&&l.gpx&&l.gpx[0]&&l.gpx[0].pad)||'';const m=/^gpx\/([^/]+)\/([^/]+)\//.exec(pad);return m?m[1]+'-'+m[2]:null}
@@ -379,11 +392,12 @@ function ritHaltes(r){const k=lijnSleutel(r);if(!k)return {fout:'geen route beke
  return h.length?{haltes:h,alle:!v}:{fout:'nog geen haltes in de lijngegevens'}}
 function piepStatus(t){piepTxt=t;const el=document.getElementById('piepSt');if(el)el.textContent=t}
 const afst=(a,b)=>{const k=Math.cos((a[0]+b[0])/360*Math.PI)*111320;return Math.hypot((a[1]-b[1])*k,(a[0]-b[0])*111320)};
-async function houdWakker(){try{if(inst.piep&&'wakeLock' in navigator&&!wl&&document.visibilityState==='visible'){wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>wl=null)}}catch(e){}}
+async function houdWakker(){try{if((inst.piep||inst.spraak)&&'wakeLock' in navigator&&!wl&&document.visibilityState==='visible'){wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>wl=null)}}catch(e){}}
 document.addEventListener('visibilitychange',houdWakker);
 function piepAan(){
  if(inst.piep&&gpsId==null){if(!('geolocation' in navigator)){piepStatus('Deze browser heeft geen GPS.');return}piepStatus('Wachten op GPS…');gpsId=navigator.geolocation.watchPosition(opPos,()=>piepStatus('Geen GPS: geef het dashboard toegang tot je locatie.'),{enableHighAccuracy:true,maximumAge:2000,timeout:20000});houdWakker()}
- if(!inst.piep&&gpsId!=null){navigator.geolocation.clearWatch(gpsId);gpsId=null;try{wl&&wl.release()}catch(e){}wl=null;piepStatus('Uit')}}
+ if(!inst.piep&&gpsId!=null){navigator.geolocation.clearWatch(gpsId);gpsId=null;piepStatus('Uit')}
+ if(!inst.piep&&!inst.spraak){try{wl&&wl.release()}catch(e){}wl=null}else houdWakker()}
 let laatstePos=null;
 function opPos(g){laatstePos=g;const p=[g.coords.latitude,g.coords.longitude],acc=Math.round(g.coords.accuracy);
  const r=huidigeRit();if(!r){piepStatus(`Geen rit bezig, dus geen piepjes · GPS ±${acc} m`);return}
@@ -397,8 +411,10 @@ function instBlok(){return `<section class="inst" id="inst"><h2>Instellingen</h2
  <label class="sw"><input type="checkbox" id="instPiep"${inst.piep?' checked':''}><span>Drie piepjes bij een halte</span></label>
  <label class="rij">Afstand tot de halte <select id="instStraal">${[50,75,100,150,200].map(n=>`<option value="${n}"${n===inst.straal?' selected':''}>${n} m</option>`).join('')}</select></label>
  <div class="row"><button data-a="piepTest">Test piepjes</button></div>
+ <label class="sw"><input type="checkbox" id="instSpraak"${inst.spraak?' checked':''}><span>Gesproken melding een kwartier voor elk agenda-item</span></label>
+ <div class="row"><button data-a="spraakTest">Test stem</button></div>
  <p class="pst" id="piepSt">${esc(inst.piep?(piepTxt||'Wachten op GPS…'):'Uit')}</p>
- <small>Piept alleen bij de haltes van de rit die je volgens je dienst nu rijdt, één keer per halte. Het dashboard moet open blijven; het scherm blijft dan vanzelf aan. Tik na het openen één keer op het scherm, anders mag de iPhone geen geluid maken. Staat de stil-schakelaar aan, dan hoor je niets.</small></section>`}
+ <small>Piept alleen bij de haltes van de rit die je volgens je dienst nu rijdt, één keer per halte. Het dashboard moet open blijven; het scherm blijft dan vanzelf aan. Tik na het openen één keer op het scherm, anders mag de iPhone geen geluid maken. Staat de stil-schakelaar aan, dan hoor je niets. De gesproken melding zegt dezelfde items als de agenda Qbuzz, een kwartier vooraf, ook via je AirPods; ook daarvoor moet het dashboard open blijven (het scherm blijft aan). Zolang het scherm aan is, stuurt de iPhone de agendameldingen niet naar je Watch.</small></section>`}
 function render(){
  const f=F();
  document.documentElement.style.setProperty('--ac',f?col(f.color):'#555');
@@ -467,6 +483,7 @@ const acts={
  planDel(i){const d=planLijst()[i];if(d){delete plan[d];planSave();planOpen=true;render()}},
  inst(){instOpen=!instOpen;render()},
  piepTest(){audio();piep3()},
+ spraakTest(){spraakVrij();const v=agItems.filter(e=>e.t>Date.now()).sort((a,b)=>a.t-b.t)[0];zeg(v?'Test. Volgende: '+spreekTekst(v.s):'Test. Gesproken meldingen staan aan.')},
  bkPrev(){const c=bekijk||today();bekijk=volgendeDienst(c,-1)||dagPlus(c,-1);render();scrollTo(0,document.getElementById('dnst').offsetTop-10)},
  bkNext(){const c=bekijk||today();bekijk=volgendeDienst(c,1)||dagPlus(c,1);render();scrollTo(0,document.getElementById('dnst').offsetTop-10)},
  bkNu(){bekijk='';render();zoekNu()},
@@ -482,6 +499,7 @@ R.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return
 R.addEventListener('submit',e=>{if(e.target.id!=='omf')return;e.preventDefault();const v=String(e.target.n.value||'').replace(/\D/g,'');if(v&&!om.list.includes(v)){if(om.date!==today())om={date:today(),list:[]};om.list.push(v);omSave()}render();const i=document.querySelector('#omf input');if(i)i.focus()});
 R.addEventListener('change',e=>{const id=e.target.id;
  if(id==='instPiep'){inst.piep=e.target.checked;instSave();if(inst.piep)audio();piepAan();const b=document.querySelector('.instbtn');if(b)b.classList.toggle('piep',inst.piep);return}
+ if(id==='instSpraak'){inst.spraak=e.target.checked;instSave();if(inst.spraak){spraakVrij();audio()}piepAan();const b=document.querySelector('.instbtn');if(b)b.classList.toggle('piep',inst.piep||inst.spraak);return}
  if(id==='instStraal'){inst.straal=+e.target.value||75;armed={};instSave();return}
  if(id==='bkdat'){bekijk=e.target.value||'';render();return}
  if(id==='pdat'){planDatum=e.target.value||'';planOpen=true;render();return}
