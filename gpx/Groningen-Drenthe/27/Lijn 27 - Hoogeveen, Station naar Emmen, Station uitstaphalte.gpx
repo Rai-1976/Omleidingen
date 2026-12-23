@@ -33,6 +33,7 @@
   <wpt lat="52.751071" lon="6.692773"><name>Gees, Oude Steeg</name><type>Halte</type></wpt>
   <wpt lat="52.757003" lon="6.710720"><name>Oosterhesselen, Geserweg</name><type>Halte</type></wpt>
   <wpt lat="52.761826" lon="6.707541"><name>Oosterhesselen, De Kockstraat 1</name><type>Halte</type></wpt>
+  <wpt lat="52.767227" lon="6.704613"><name>Oosterhesselen, De Kockstraat 2A</name><type>Halte</type></wpt>
   <wpt lat="52.771887" lon="6.702342"><name>Meppen, De Kockstraat 12</name><type>Halte</type></wpt>
   <wpt lat="52.782013" lon="6.701657"><name>Meppen, Driesprong</name><type>Halte</type></wpt>
   <wpt lat="52.788474" lon="6.717795"><name>Aalden, Oud Aalden</name><type>Halte</type></wpt>
@@ -602,6 +603,7 @@
     <trkpt lat="52.7643262" lon="6.7058901"/>
     <trkpt lat="52.7647150" lon="6.7056795"/>
     <trkpt lat="52.7654559" lon="6.7053314"/>
+    <trkpt lat="52.7672086" lon="6.7045098"/>
     <trkpt lat="52.7673442" lon="6.7044398"/>
     <trkpt lat="52.7675340" lon="6.7043418"/>
     <trkpt lat="52.7680401" lon="6.7040903"/>
